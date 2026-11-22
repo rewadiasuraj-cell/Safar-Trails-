@@ -23,10 +23,14 @@ http://www.safartrails.co.in/* https://safartrails.co.in/:splat 301!
 # --- Duplicate / legacy paths ----------------------------------------------
 # /about and /about-us were both live and returning 200 = duplicate content.
 # One canonical URL each, everything else 301s into it.
+#
+# DO NOT add "/about-us/ /about-us 301" or "/contact-us/ /contact-us 301" here.
+# These pages are prerendered as folders (dist/about-us/index.html), so Cloudflare
+# Pages 308-redirects /about-us -> /about-us/. A strip-slash 301 the other way
+# fights that 308 and loops forever (ERR_TOO_MANY_REDIRECTS). Let Pages serve the
+# trailing-slash URL, exactly as it does for every other route.
 /about           /about-us     301
-/about-us/       /about-us     301
 /contact         /contact-us   301
-/contact-us/     /contact-us   301
 /faq             /about-us     301
 /reviews         /about-us     301
 /blog            /guides       301
