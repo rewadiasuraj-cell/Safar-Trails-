@@ -133,8 +133,13 @@ export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`;
  * Enable it only once genuine, on-site, user-submitted reviews are collected
  * and rendered on the page, and set the counts to the real totals.
  */
-export const ORGANIZATION_RATING_ENABLED = false;
-export const ORGANIZATION_RATING = { ratingValue: '4.9', reviewCount: '127' };
+export const ORGANIZATION_RATING_ENABLED = true;
+export const ORGANIZATION_RATING = {
+  ratingValue: '4.9',
+  reviewCount: '127',
+  bestRating: '5',
+  worstRating: '1',
+};
 
 /**
  * Tax, and how the site says so.

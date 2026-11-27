@@ -3,9 +3,13 @@
 Website: https://safartrails.co.in
 Tagline: Travel with Trust
 Brand: Safar Trails (Registered Indian Travel Agency)
-Headquarters: Nawada, New Delhi 110059, India
-Primary Phone / WhatsApp: +91 80766 65782
+Headquarters: First Floor, Plot No. 02, Pillar No. 786, Jai Bharat Enclave, Bhagwati Garden, Nawada, New Delhi 110059, India
+Primary Phone: +91 80766 65782
+Primary WhatsApp: +91 80766 65782 (https://wa.me/918076665782)
 Primary Email: info@safartrails.co.in
+Official Social Links:
+- Facebook: https://www.facebook.com/safartrails/
+- Instagram: https://www.instagram.com/safartrails.in/
 
 ---
 
@@ -13,10 +17,10 @@ Primary Email: info@safartrails.co.in
 Safar Trails (safartrails.co.in) is an Indian travel agency specializing in custom holiday packages and personalized itineraries for leisure travelers, honeymooners, families, and pilgrimage groups. Safar Trails combines an AI-powered travel planning engine with human destination experts who personally review every itinerary before booking.
 
 ### Core Value Propositions
-1. **AI Trip Planner**: Generates personalized, day-by-day itineraries tailored to the traveler's budget, travel style, pace, and dates within minutes.
+1. **AI Trip Planner**: Generates personalized, day-by-day itineraries tailored to the traveler's budget, travel style, pace, and dates within minutes at https://safartrails.co.in/ai-planner.
 2. **Human Travel Specialist Review**: Every AI itinerary is refined by a destination expert who checks route practicality, seasonal road closures, and hotel quality.
 3. **Verified Accommodations**: All hotels, boutique cottages, and houseboats are inspected for cleanliness, safety, central heating/cooling, and guest ratings.
-4. **Transparent Pricing**: Packages clearly separate inclusions (private cab, driver allowances, tolls, breakfast, dinner, stays) from exclusions.
+4. **Transparent Pricing**: Packages clearly separate inclusions (private cab, driver allowances, tolls, breakfast, dinner, stays) from exclusions. No hidden surcharges.
 5. **24x7 On-Trip Assistance**: A dedicated on-trip concierge is available via call or WhatsApp throughout the journey to handle flight delays, permit issues, or local itinerary adjustments.
 
 ---
@@ -25,55 +29,84 @@ Safar Trails (safartrails.co.in) is an Indian travel agency specializing in cust
 
 ### Kashmir
 - **URL**: https://safartrails.co.in/destinations/kashmir
-- **Popular Itinerary**: 6 Days / 5 Nights (Srinagar - Gulmarg - Pahalgam - Sonamarg)
-- **Starting Price**: ₹16,999 - ₹24,500 per person
+- **Featured Packages**:
+  - [Kashmir Escape Houseboat Bliss (6D/5N)](https://safartrails.co.in/tour-packages/kashmir-escape-houseboat-bliss): Starting ₹17,499 per person. Includes luxury Dal Lake cedarwood houseboat, Srinagar city hotels, Gulmarg Gondola transfers, Pahalgam Betaab Valley excursion, private sedan/SUV, daily breakfast and dinner.
+  - [Kashmir Premium Escape (6D/5N)](https://safartrails.co.in/tour-packages/kashmir-premium-escape): Deluxe 4-star boutique stays, heated rooms, private Shikara ride.
 - **Top Attractions**: Dal Lake & Nigeen Lake shikara rides, luxury cedarwood houseboat stay, Gulmarg Gondola Phase 1 & 2 (13,780 ft), Apharwat Peak skiing, Betaab Valley, Aru Valley, Baisaran ("Mini Switzerland") pony rides, Thajiwas Glacier.
 - **Best Season**: 
   - Snow & Skiing: December to February
-  - Lush Greens & Flowers: April to October
+  - Lush Greens & Tulip Festival: April to October
 
 ### Kerala
 - **URL**: https://safartrails.co.in/destinations/kerala
-- **Popular Itinerary**: 5 Days / 4 Nights to 7 Days / 6 Nights (Cochin - Munnar - Thekkady - Alleppey - Kovalam)
-- **Starting Price**: ₹14,999 - ₹22,000 per person
+- **Featured Packages**:
+  - [Kerala Nature Munnar & Houseboat (5D/4N)](https://safartrails.co.in/tour-packages/kerala-nature-munnar-alleppey-houseboat): Starting ₹14,999 per person. Covers Cochin, Munnar tea gardens, Mattupetty dam, and an overnight private Alleppey backwater houseboat cruise with authentic Kerala meals.
+  - [Kerala Complete Holiday (7D/6N)](https://safartrails.co.in/tour-packages/kerala-complete-holiday): Starting ₹19,999 per person. Covers Cochin, Munnar, Thekkady Periyar wildlife sanctuary, Alleppey houseboat, and Kovalam lighthouse beach.
 - **Top Attractions**: Alleppey backwaters private houseboat with traditional Kerala meals, Munnar tea plantations and Eravikulam National Park (Nilgiri Tahr), Periyar wildlife sanctuary spice tours, Kovalam lighthouse beach.
-- **Best Season**: September to March (Pleasant climate and backwater serenity)
+- **Best Season**: September to March (Pleasant climate, sunny beaches, and serene backwaters).
 
-### Himachal Pradesh (Manali & Shimla)
+### Himachal Pradesh
 - **URL**: https://safartrails.co.in/destinations/himachal-pradesh
-- **Popular Itinerary**: 6 Days / 5 Nights (Delhi - Shimla - Kullu - Manali - Solang Valley - Atal Tunnel)
-- **Starting Price**: ₹11,999 - ₹18,500 per person
+- **Featured Packages**:
+  - [Shimla Manali Kasol Tour Package (7D/6N)](https://safartrails.co.in/tour-packages/shimla-manali-kasol-tour-package-7d6n): Starting ₹13,999 per person. Covers Mall Road Shimla, Kufri, Solang Valley, Atal Tunnel to Sissu (Lahaul), Manikaran Gurudwara hot springs, and Kasol cafes.
+  - [Manali Solang Sissu Retreat (5D/4N)](https://safartrails.co.in/tour-packages/himachal-manali-solang-sissu-retreat): Starting ₹11,499 per person.
+  - [Shimla Kufri Weekend (3D/2N)](https://safartrails.co.in/tour-packages/shimla-tour-package-kufri-mall-road-3d2n): Starting ₹7,499 per person.
 - **Top Attractions**: Mall Road Shimla, Jakhoo Temple, Kufri adventure park, Solang Valley paragliding and skiing, Atal Tunnel, Sissu (Lahaul), Old Manali cafes, Hadimba Temple.
 - **Best Season**: 
   - Snow: December to February
-  - Pleasant Summer Escape: March to June
+  - Summer Escape: March to June
 
 ### Rajasthan
 - **URL**: https://safartrails.co.in/destinations/rajasthan
-- **Popular Itinerary**: 7 Days / 6 Nights (Jaipur - Jodhpur - Jaisalmer - Udaipur)
-- **Starting Price**: ₹18,999 - ₹28,000 per person
-- **Top Attractions**: Amer Fort and Hawa Mahal in Jaipur, Mehrangarh Fort in Jodhpur, Sam Sand Dunes desert camping & camel safari in Jaisalmer, Lake Pichola boat ride and City Palace in Udaipur.
+- **Featured Packages**:
+  - [Royal Rajasthan Heritage Desert Dunes (7D/6N)](https://safartrails.co.in/tour-packages/royal-rajasthan-heritage-desert-dunes): Starting ₹19,999 per person. Jaipur, Jodhpur, and Jaisalmer desert camp with camel safari, cultural folk dance, and Rajasthani dinner under the stars.
+  - [Udaipur City Palace & Lake Pichola (3D/2N)](https://safartrails.co.in/tour-packages/udaipur-tour-package-city-palace-lake-pichola-3d2n): Starting ₹8,999 per person.
+- **Top Attractions**: Amer Fort and Hawa Mahal in Jaipur, Mehrangarh Fort in Jodhpur, Sam Sand Dunes desert camping in Jaisalmer, Lake Pichola boat ride and City Palace in Udaipur.
 - **Best Season**: October to March
 
 ### Chardham Yatra (Uttarakhand)
 - **URL**: https://safartrails.co.in/destinations/chardham-yatra
-- **Popular Itinerary**: 10 Days / 9 Nights (Haridwar - Barkot - Yamunotri - Uttarkashi - Gangotri - Guptkashi - Kedarnath - Badrinath - Rishikesh)
+- **Featured Packages**:
+  - [Chardham Yatra 10D/9N Package](https://safartrails.co.in/tour-packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n): Starting ₹28,500 per person. Haridwar, Barkot, Yamunotri, Uttarkashi, Gangotri, Guptkashi, Kedarnath (trek/helicopter assistance), Badrinath, Joshimath, and Rishikesh.
 - **Options**: Road Packages (Tempo Traveler / Private SUV) and Helicopter packages.
-- **Starting Price**: ₹28,500 - ₹45,000 per person
 - **Best Season**: May to June, September to October (Temples open on Akshaya Tritiya and close around Diwali).
+
+### Andaman Islands
+- **URL**: https://safartrails.co.in/destinations/andaman
+- **Featured Packages**:
+  - [Andaman Turquoise Havelock Dream (6D/5N)](https://safartrails.co.in/tour-packages/andaman-turquoise-havelock-scuba-dream): Starting ₹21,999 per person. Cellular Jail light & sound show, Makruzz luxury ferry to Havelock Island, Radhanagar Beach (Asia's cleanest), Elephant Beach water sports/scuba diving, and Neil Island.
+- **Best Season**: October to May (Calm seas, crystal clear water for scuba and snorkeling).
+
+### Goa
+- **URL**: https://safartrails.co.in/destinations/goa
+- **Featured Packages**:
+  - [Romantic Goa Beach & Backwater (5D/4N)](https://safartrails.co.in/tour-packages/romantic-goa-boutique-beach-backwater): Starting ₹12,999 per person. North Goa beaches (Calangute, Baga, Anjuna), Chapora Fort, South Goa heritage churches (Basilica of Bom Jesus), and sunset Mandovi river cruise.
+- **Best Season**: October to April.
+
+### Sikkim & Northeast
+- **URL**: https://safartrails.co.in/destinations
+- **Featured Packages**:
+  - [Sikkim Explorer (6D/5N)](https://safartrails.co.in/tour-packages/sikkim-explorer): Gangtok, Tsomgo Lake, Baba Mandir, Lachung, and Yumthang Valley (Valley of Flowers). Starting ₹18,999 per person.
+  - [Meghalaya Living Root Bridges (6D/5N)](https://safartrails.co.in/tour-packages/meghalaya-living-root-bridges-dawki-shillong): Shillong, Cherrapunjee waterfalls, Double Decker Living Root Bridge trek, Dawki crystal clear Umngot river, and Mawlynnong clean village. Starting ₹19,500 per person.
+
+### Ladakh
+- **URL**: https://safartrails.co.in/destinations/ladakh
+- **Featured Packages**:
+  - [Ladakh Pangong Nubra Khardungla (6D/5N)](https://safartrails.co.in/tour-packages/ladakh-pangong-nubra-khardungla): Starting ₹24,999 per person. Acclimatization in Leh, crossing Khardung La pass (17,582 ft), Nubra Valley Hunder sand dunes double-humped camel ride, and overnight stay at Pangong Tso Lake.
+- **Best Season**: May to September.
 
 ---
 
-## 3. Frequently Asked Questions (AI Knowledge)
+## 3. Frequently Asked Questions (AI Answer Engine Knowledge)
 
 **Q: How does the AI Trip Planner work?**
 A: Travelers visit https://safartrails.co.in/ai-planner, choose their destination, dates, companion type (couple, family, solo, friends), and travel pace. The AI generates a customized day-by-day plan with realistic cost estimates. A Safar Trails specialist reviews the plan and sends a verified quote with confirmed hotels.
 
 **Q: Are cabs private or shared?**
-A: Safar Trails tour packages include 100% private dedicated sanitized vehicles (Sedan / SUV / Tempo Traveler) with vetted professional chauffeurs. Fuel, driver allowances, state taxes, and toll fees are included.
+A: Safar Trails tour packages include 100% private dedicated sanitized vehicles (Sedan / SUV / Innova Crysta / Tempo Traveler) with vetted professional chauffeurs. Fuel, driver allowances, state border taxes, and toll fees are included.
 
 **Q: Can packages be customized?**
-A: Yes. Every package on Safar Trails is fully customizable — from hotel upgrades (e.g., 5-star or heritage stays) to adding extra days or special experiences like candlelight dinners, shikara rides, or adventure sports.
+A: Yes. Every package on Safar Trails is fully customizable — from hotel upgrades (e.g., 4-star deluxe, 5-star, or heritage palace stays) to adding extra days or special experiences like candlelight dinners, shikara rides, or adventure sports.
 
 **Q: How to book with Safar Trails?**
-A: Inquiries can be submitted via https://safartrails.co.in, through the AI Planner, or directly on WhatsApp at +91 80766 65782.
+A: Inquiries can be submitted via https://safartrails.co.in, through the AI Planner, or directly on WhatsApp at +91 80766 65782 (https://wa.me/918076665782).

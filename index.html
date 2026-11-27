@@ -1,9 +1,14 @@
 <!doctype html>
 <html lang="en" class="scroll-smooth">
   <head>
-    <!-- Google Analytics 4 (gtag.js) is bootstrapped from src/lib/analytics.ts so the
-         measurement ID can come from an env var reliably, with per-route page_view
-         events fired on every React Router navigation. -->
+    <!-- Google Analytics 4 (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0VMQX8NMJZ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-0VMQX8NMJZ', { send_page_view: false });
+    </script>
     <!-- The tags below are the HOMEPAGE defaults. scripts/prerender.ts rewrites
          them per route at build time, and src/lib/seo/Seo.tsx keeps them correct
          across client-side navigation. Edit the copy in src/lib/seo/routes.ts. -->

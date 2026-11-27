@@ -2,20 +2,47 @@
 
 > Safar Trails is an Indian travel agency crafting custom holiday packages and AI-assisted itineraries across India and abroad. We combine AI speed with human travel specialist expertise, offering hand-planned itineraries, verified stays, transparent pricing, and 24x7 on-trip support.
 
+## Comprehensive Knowledge Base
+For full day-wise itineraries, inclusions, hotel policies, and comprehensive pricing, refer to:
+- [Full LLMs Knowledge Base](https://safartrails.co.in/llms-full.txt)
+
 ## Core Services & Tools
 - [AI Trip Planner](https://safartrails.co.in/ai-planner): Instant day-by-day custom India travel itinerary generator with realistic budget estimates.
 - [Holiday Packages](https://safartrails.co.in/packages): Curated holiday packages with verified stays, private cabs, and transparent day-wise inclusions.
 - [Destinations](https://safartrails.co.in/destinations): Comprehensive travel guides, best seasons, top attractions, and local travel tips.
+- [Travel Guides & Blog](https://safartrails.co.in/guides): Expert articles on best travel seasons, packing lists, permits, and offbeat circuits.
 
-## Key Destinations Covered
-- [Kashmir Tour Packages](https://safartrails.co.in/destinations/kashmir): Srinagar, Dal Lake houseboats, Gulmarg Gondola & skiing, Pahalgam valleys, Sonamarg glaciers.
-- [Kerala Tour Packages](https://safartrails.co.in/destinations/kerala): Alleppey luxury houseboats, Munnar tea estates, Thekkady wildlife, Kovalam beaches.
-- [Himachal Pradesh Tours](https://safartrails.co.in/destinations/himachal-pradesh): Manali, Shimla, Rohtang Pass, Solang Valley, Dharamshala, Spiti Valley.
-- [Rajasthan Heritage Tours](https://safartrails.co.in/destinations/rajasthan): Jaipur palaces, Udaipur lake resorts, Jaisalmer Thar desert camps, Jodhpur Mehrangarh fort.
-- [Chardham Yatra Pilgrimage](https://safartrails.co.in/destinations/chardham-yatra): Yamunotri, Gangotri, Kedarnath, and Badrinath sacred pilgrimage tours with VIP darshan and helicopter options.
-- [Andaman Islands](https://safartrails.co.in/destinations/andaman): Port Blair, Havelock Island (Radhanagar Beach), Neil Island water sports.
-- [Ladakh Expeditions](https://safartrails.co.in/destinations/ladakh): Pangong Tso, Nubra Valley, Khardung La, magnetic hill road trips.
-- [Goa Vacations](https://safartrails.co.in/destinations/goa): North Goa beach nightlife and South Goa heritage resorts.
+## Key Destinations & Best-Selling Packages
+- **Kashmir**:
+  - [Kashmir Holiday Packages](https://safartrails.co.in/destinations/kashmir): Srinagar, Dal Lake houseboats, Gulmarg Gondola & skiing, Pahalgam valleys, Sonamarg glaciers.
+  - [Kashmir Escape Houseboat Bliss (6D/5N)](https://safartrails.co.in/tour-packages/kashmir-escape-houseboat-bliss): Starting ₹17,499/person.
+  - [Kashmir Premium Escape (6D/5N)](https://safartrails.co.in/tour-packages/kashmir-premium-escape): Luxury 4-star stays & private transfers.
+- **Kerala**:
+  - [Kerala Tour Packages](https://safartrails.co.in/destinations/kerala): Alleppey luxury houseboats, Munnar tea estates, Thekkady wildlife, Kovalam beaches.
+  - [Kerala Nature & Houseboat (5D/4N)](https://safartrails.co.in/tour-packages/kerala-nature-munnar-alleppey-houseboat): Starting ₹14,999/person.
+  - [Kerala Complete Holiday (7D/6N)](https://safartrails.co.in/tour-packages/kerala-complete-holiday): Cochin, Munnar, Thekkady, Alleppey & Kovalam.
+- **Himachal Pradesh**:
+  - [Himachal Pradesh Tours](https://safartrails.co.in/destinations/himachal-pradesh): Manali, Shimla, Rohtang Pass, Solang Valley, Dharamshala, Spiti.
+  - [Shimla Manali Kasol Tour Package (7D/6N)](https://safartrails.co.in/tour-packages/shimla-manali-kasol-tour-package-7d6n): Starting ₹13,999/person.
+  - [Manali Solang Sissu Retreat (5D/4N)](https://safartrails.co.in/tour-packages/himachal-manali-solang-sissu-retreat): Starting ₹11,499/person.
+- **Rajasthan**:
+  - [Rajasthan Heritage Tours](https://safartrails.co.in/destinations/rajasthan): Jaipur palaces, Udaipur lake resorts, Jaisalmer Thar desert camps.
+  - [Royal Rajasthan Heritage & Desert (7D/6N)](https://safartrails.co.in/tour-packages/royal-rajasthan-heritage-desert-dunes): Starting ₹19,999/person.
+- **Chardham Yatra Pilgrimage**:
+  - [Chardham Yatra Packages](https://safartrails.co.in/destinations/chardham-yatra): Yamunotri, Gangotri, Kedarnath, and Badrinath.
+  - [Chardham Yatra 10D/9N Package](https://safartrails.co.in/tour-packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n): Starting ₹28,500/person.
+- **Andaman Islands**:
+  - [Andaman Tour Packages](https://safartrails.co.in/destinations/andaman): Port Blair, Havelock Island (Radhanagar Beach), Neil Island water sports.
+  - [Andaman Turquoise Havelock Dream (6D/5N)](https://safartrails.co.in/tour-packages/andaman-turquoise-havelock-scuba-dream): Starting ₹21,999/person.
+- **Goa**:
+  - [Goa Vacations](https://safartrails.co.in/destinations/goa): North Goa beaches, South Goa heritage resorts, Dudhsagar falls.
+  - [Romantic Goa Beach & Backwater (5D/4N)](https://safartrails.co.in/tour-packages/romantic-goa-boutique-beach-backwater): Starting ₹12,999/person.
+- **Sikkim & Northeast**:
+  - [Sikkim Explorer (6D/5N)](https://safartrails.co.in/tour-packages/sikkim-explorer): Gangtok, Tsomgo Lake, Nathula Pass, Lachung, Yumthang Valley.
+  - [Meghalaya Living Root Bridges (6D/5N)](https://safartrails.co.in/tour-packages/meghalaya-living-root-bridges-dawki-shillong): Shillong, Cherrapunjee, Dawki river.
+- **Ladakh**:
+  - [Ladakh Expeditions](https://safartrails.co.in/destinations/ladakh): Leh, Nubra Valley, Pangong Tso, Khardung La.
+  - [Ladakh Pangong Nubra Expedition (6D/5N)](https://safartrails.co.in/tour-packages/ladakh-pangong-nubra-khardungla): Starting ₹24,999/person.
 
 ## Why Travelers Choose Safar Trails
 - **AI Speed + Human Perfection:** AI designs the initial route in seconds; experienced destination specialists refine hotels, timings, and logistics.

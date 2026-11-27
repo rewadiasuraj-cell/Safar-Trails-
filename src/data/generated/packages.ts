@@ -487,8 +487,8 @@ export const packagesData: Package[] = [
     "season": "All Season",
     "isFeatured": true,
     "isPopular": true,
-    "seoTitle": "Shimla Manali Kasol Tour Package – Manali Adventure & Sightseeing",
-    "seoDescription": "Explore Manali with the Shimla Manali Kasol tour package. Visit Hadimba Temple, Old Manali, Mall Road and Solang Valley, with Atal Tunnel and Rohtang Pass subject to access.",
+    "seoTitle": "Shimla Manali Kasol Tour Package (7D/6N) – Delhi to Himachal Itinerary & Price",
+    "seoDescription": "Book complete 7D/6N Shimla Manali Kasol tour package from Delhi starting ₹15,999/person. Includes 6 nights hotel, private cab, Atal Tunnel, Sissu, Kasol cafes & meals.",
     "faqs": [
       {
         "question": "What is the best time to visit Shimla, Manali and Kasol?",
@@ -5054,8 +5054,8 @@ export const packagesData: Package[] = [
       "actionLabel": "Get Your Personalised Tour Quote"
     },
     "season": "September to March (Pleasant) & All Season",
-    "seoTitle": "Kerala Tour Package – Best Deals & Offers | Safar Trails",
-    "seoDescription": "Book a 5N/6D Kerala Tour Package with Safar Trails. Explore Cochin, Munnar tea hills, Thekkady spice plantations, and an Alleppey backwater houseboat cruise.",
+    "seoTitle": "Kerala Tour Package: Munnar Hills & Alleppey Houseboat Booking | Safar Trails",
+    "seoDescription": "Book 5N/6D Kerala tour package featuring Munnar tea hills, Thekkady spice plantations & luxury private Alleppey houseboat booking starting ₹15,999/person.",
     "isFeatured": true,
     "isPopular": true
   },

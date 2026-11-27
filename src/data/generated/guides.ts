@@ -295,8 +295,19 @@ export const guidesData: TravelGuide[] = [
     "publishedDate": "January 2026",
     "heroImage": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=1200&auto=format&fit=crop",
     "category": "Best Time",
-    "excerpt": "Whether you dream of waking up to fresh powder snow outside a pine cottage or floating past saffron blossoms in autumn, Kashmir has four distinct seasons, each offering a unique experience.",
+    "excerpt": "The best time to visit Kashmir depends on your travel goals: March to May offers blooming flowers and the Indira Gandhi Tulip Garden, June to August provides cool summer weather for families, September to November showcases golden Chinar leaves, and December to February brings heavy snowfall and Gulmarg skiing.",
     "contentSections": [
+      {
+        "heading": "Quick Answer: When is the Best Time to Visit Kashmir?",
+        "content": "Overall, the best time to visit Kashmir is from March to October for pleasant sightseeing, blooming meadows, and family holidays, and from December to February for snow lovers, honeymooners, and skiing in Gulmarg. Temperatures range from -8°C in peak winter to 28°C during mid-summer.",
+        "bulletPoints": [
+          "Best for Snow & Skiing: December, January, February (Gulmarg, Sonamarg, Pahalgam).",
+          "Best for Flowers & Tulip Garden: Late March to late April (Srinagar).",
+          "Best for Families & Summer Relief: May, June, July, August (All valleys pleasant).",
+          "Best for Romantic Autumn Scenery: September, October, November (Golden Chinar trees & apple harvest).",
+          "Average Package Cost: Custom 6-day itineraries range from ₹16,999 to ₹24,500 per person including private cab, stays, and Dal Lake houseboat."
+        ]
+      },
       {
         "heading": "Spring (March to May): The Grand Bloom & Tulip Festival",
         "content": "Spring is Kashmir’s most colorful awakening. The snow begins to melt in the lower valleys, filling rivers with fresh mountain run-off. Asia’s largest Tulip Garden (Indira Gandhi Memorial Tulip Garden in Srinagar) opens from late March to late April with over 60 varieties of vibrant tulips.",

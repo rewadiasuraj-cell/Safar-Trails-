@@ -8,8 +8,11 @@ Disallow: /api/
 # near-duplicates of /ai-planner itself.
 Disallow: /*?search=
 
-# AI Crawlers & Generative Engine Optimization (GEO)
+# AI Crawlers & Generative Engine Optimization (GEO / AEO)
 User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ClaudeBot
@@ -19,6 +22,21 @@ User-agent: PerplexityBot
 Allow: /
 
 User-agent: Google-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bytespider
 Allow: /
 
 Sitemap: https://safartrails.co.in/sitemap.xml

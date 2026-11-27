@@ -195,9 +195,22 @@ function renderSitemap(routes: RouteSeo[]): string {
 
 function writeRoute(templateHtml: string, seo: RouteSeo): void {
   const html = applyBody(applyHead(templateHtml, seo), seo);
-  const outDir = seo.path === '/' ? DIST : path.join(DIST, seo.path);
+  if (seo.path === '/') {
+    fs.writeFileSync(path.join(DIST, 'index.html'), html, 'utf8');
+    return;
+  }
+  // 1. Directory-based output (dist/<path>/index.html) for trailing-slash URLs
+  const outDir = path.join(DIST, seo.path);
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(path.join(outDir, 'index.html'), html, 'utf8');
+
+  // 2. Flat HTML file (dist/<path>.html) so Cloudflare Pages serves non-trailing-slash
+  // canonical URLs with 200 OK directly, eliminating 308 redirect loops in Search Console
+  const cleanPath = seo.path.startsWith('/') ? seo.path.slice(1) : seo.path;
+  const flatHtmlPath = path.join(DIST, `${cleanPath}.html`);
+  const flatDir = path.dirname(flatHtmlPath);
+  fs.mkdirSync(flatDir, { recursive: true });
+  fs.writeFileSync(flatHtmlPath, html, 'utf8');
 }
 
 function main() {
