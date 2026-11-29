@@ -336,6 +336,10 @@ const DESTINATION_TITLE_OVERRIDES: Record<string, string> = {
   // is the one a buyer should land on. Same split as Shimla and Manali.
   andaman: 'Andaman Travel Guide – Places to Visit & Cost | Safar Trails',
   ladakh: 'Ladakh Tour Packages – Pangong & Nubra | Safar Trails',
+  varanasi: 'Varanasi Tour Packages – Kashi & Ganga Aarti | Safar Trails',
+  udaipur: 'Udaipur Travel Guide – Lake Pichola & Cost | Safar Trails',
+  'spiti-valley': 'Spiti Valley Tour Packages – Kaza & Lakes | Safar Trails',
+  'coorg-chikmagalur': 'Coorg & Chikmagalur Tours – Coffee Hills | Safar Trails',
 };
 
 /* ------------------------------------------------------------------ *

@@ -1,0 +1,166 @@
+{
+  "id": "pkg-udaipur-jodhpur-5d4n",
+  "slug": "udaipur-jodhpur-romantic-heritage-5d4n",
+  "title": "Udaipur & Jodhpur Royal Lake-Blue City Tour (5D/4N)",
+  "destination": "Udaipur & Jodhpur, Rajasthan",
+  "destinationSlug": "udaipur",
+  "state": "Rajasthan",
+  "durationDays": 5,
+  "durationNights": 4,
+  "startingPrice": 16999,
+  "originalPrice": 21500,
+  "tripType": [
+    "Couple",
+    "Honeymoon",
+    "Heritage",
+    "Luxury",
+    "Family"
+  ],
+  "hotelCategory": "Heritage Boutique",
+  "ratings": 4.9,
+  "reviewCount": 74,
+  "startingCity": "Udaipur (Pickup) & Jodhpur (Drop)",
+  "bestFor": "Couples, Heritage Lovers & Boutique Family Holidays",
+  "heroImage": "/content/destinations/udaipur/1.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/udaipur/1.jpg",
+      "caption": "Shimmering Lake Pichola & City Palace Facades in Udaipur"
+    },
+    {
+      "src": "/content/destinations/rajasthan/2.jpg",
+      "caption": "Royal Courtyards & Heritage Architecture of Mewar"
+    },
+    {
+      "src": "/content/destinations/rajasthan/4.avif",
+      "caption": "Towering Mehrangarh Fort overlooking Jodhpur's Blue City"
+    }
+  ],
+  "overview": "Pair Rajasthan’s romantic City of Lakes with its dramatic Blue City on Safar Trails' 5 Days / 4 Nights Udaipur & Jodhpur Heritage Tour. Designed for couples and families who prefer heritage havelis and unhurried sightseeing over exhausting mega-loops, this itinerary moves gracefully from Udaipur's Lake Pichola across the forested Aravallis via Kumbhalgarh Fort and Ranakpur’s 1,444-pillar marble Jain temple into majestic Jodhpur.",
+  "packageDetails": [
+    {
+      "label": "Duration",
+      "value": "4 Nights / 5 Days"
+    },
+    {
+      "label": "Route",
+      "value": "Udaipur (2N) → Kumbhalgarh & Ranakpur → Jodhpur (2N)"
+    },
+    {
+      "label": "Accommodation",
+      "value": "Restored Heritage Havelis & Boutique 4★ Properties"
+    },
+    {
+      "label": "Transfers",
+      "value": "100% Private AC Sedan / Innova Crysta (Udaipur pickup to Jodhpur drop)"
+    },
+    {
+      "label": "Meals Included",
+      "value": "Daily Breakfast at all heritage stays"
+    }
+  ],
+  "highlights": [
+    "Udaipur City Palace Museum, Jagdish Temple & Lake Pichola golden-hour boat views",
+    "Sajjangarh Monsoon Palace Aravalli sunset & Fateh Sagar Lake promenade",
+    "Kumbhalgarh UNESCO Fort (36 km Great Wall of India) & Ranakpur Marble Jain Temple",
+    "Mighty Mehrangarh Fort, Jaswant Thada marble cenotaph & Toorji Ka Jhalra stepwell",
+    "Blue City heritage walking lanes & Jodhpur Clock Tower spice bazaars",
+    "Convenient one-way routing (land Udaipur, depart Jodhpur) saving backtracking"
+  ],
+  "inclusions": [
+    "4 Nights stay in vetted heritage boutique hotels (2N Udaipur, 2N Jodhpur).",
+    "Daily Breakfast at hotels.",
+    "100% Private AC Sedan/SUV from Udaipur arrival to Jodhpur Airport/Station departure.",
+    "En-route sightseeing stop at Kumbhalgarh Fort and Ranakpur Jain Temples.",
+    "All fuel, driver allowances, tolls, and parking fees."
+  ],
+  "exclusions": [
+    "Flight or train tickets into Udaipur and out of Jodhpur.",
+    "Monument entry tickets, City Palace fees, audio guides & Lake Pichola boat tickets.",
+    "Lunches, rooftop dinners, personal shopping, and 5% GST."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Arrival in Udaipur – Lake Pichola & Bagore Ki Haveli",
+      "location": "Udaipur",
+      "description": "Arrive at Udaipur Airport or Station and transfer to your heritage haveli. Spend late afternoon beside Lake Pichola and Gangaur Ghat, then attend the traditional Rajasthani folk dance show at Bagore Ki Haveli before a rooftop lakeside dinner.",
+      "morningActivity": "Udaipur Airport / Station pickup & check-in",
+      "afternoonActivity": "Relax by Gangaur Ghat & optional sunset boat ride on Lake Pichola",
+      "eveningActivity": "Bagore Ki Haveli Dharohar folk dance & lakeside rooftop dining",
+      "stay": "Heritage Boutique Hotel, Udaipur",
+      "mealsIncluded": "No meals Day 1",
+      "transfers": "Private AC pickup"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Udaipur Royal Palaces, Saheliyon Ki Bari & Monsoon Palace",
+      "location": "Udaipur",
+      "description": "Explore the sprawling City Palace Museum and Jagdish Temple in the morning, continue to fountain gardens at Saheliyon Ki Bari and Fateh Sagar Lake, and end the day watching sunset spill across the Aravallis from Sajjangarh Monsoon Palace.",
+      "morningActivity": "Guided visit to City Palace Complex & Jagdish Temple",
+      "afternoonActivity": "Saheliyon Ki Bari gardens & Fateh Sagar Lake drive",
+      "eveningActivity": "Sunset panorama from Sajjangarh Monsoon Palace",
+      "stay": "Heritage Boutique Hotel, Udaipur",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private AC sightseeing cab"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Udaipur to Jodhpur via Kumbhalgarh Fort & Ranakpur Temples",
+      "location": "Kumbhalgarh & Ranakpur → Jodhpur",
+      "description": "Drive north into the Aravalli hills to walk the massive ramparts of Kumbhalgarh Fort, then descend to Ranakpur’s serene 15th-century marble Chaumukha Temple (no two pillars carved alike). Reach Jodhpur by dusk.",
+      "morningActivity": "Drive from Udaipur to Kumbhalgarh Fort",
+      "afternoonActivity": "Explore Ranakpur Jain Temples & continue through Marwar plains",
+      "eveningActivity": "Check into Jodhpur boutique hotel near Old City or Ratanada",
+      "stay": "Heritage Boutique Hotel, Jodhpur",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private AC intercity cab"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Jodhpur – Mehrangarh Fort, Jaswant Thada & Blue City Walk",
+      "location": "Jodhpur",
+      "description": "Ascend towering Mehrangarh Fort—one of India's finest preserved hill forts—along with serene marble Jaswant Thada and Umaid Bhawan Palace Museum. Spend late afternoon exploring indigo-painted Blue City lanes, Toorji Ka Jhalra stepwell, and Clock Tower spice shops.",
+      "morningActivity": "Mehrangarh Fort palaces, museum & Jaswant Thada",
+      "afternoonActivity": "Umaid Bhawan Palace Museum & Toorji Ka Jhalra stepwell",
+      "eveningActivity": "Blue City heritage walk & Clock Tower spice market",
+      "stay": "Heritage Boutique Hotel, Jodhpur",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private AC sightseeing cab"
+    },
+    {
+      "dayNumber": 5,
+      "title": "Departure from Jodhpur",
+      "location": "Jodhpur Departure",
+      "description": "Enjoy Rajasthani breakfast before private transfer to Jodhpur Airport (JDH) or Jodhpur Junction for your journey home (or optional return transfer to Udaipur if arranged).",
+      "morningActivity": "Breakfast & check-out",
+      "afternoonActivity": "Private drop-off at Jodhpur Airport / Railway Station",
+      "stay": "Tour Concludes",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private airport/station drop"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a 5-day Udaipur and Jodhpur heritage tour cost?",
+      "answer": "Our 5D/4N Udaipur & Jodhpur package starts at ₹16,999 per person on twin sharing, including boutique heritage haveli stays, daily breakfast, Kumbhalgarh & Ranakpur stops, and a 100% private AC cab."
+    },
+    {
+      "question": "Are Kumbhalgarh Fort and Ranakpur Jain Temples easy to cover on the drive from Udaipur to Jodhpur?",
+      "answer": "Yes! Both sit right along the scenic Aravalli corridor between Udaipur and Jodhpur, making Day 3 an iconic architectural drive with manageable walking times."
+    },
+    {
+      "question": "What is the best time to visit Udaipur and Jodhpur?",
+      "answer": "October to March offers pleasant daytime sightseeing weather (12°C–26°C). Monsoon (July–August) makes Udaipur's lakes and Aravalli hills wonderfully lush."
+    },
+    {
+      "question": "Can this trip be upgraded with palace stays or a Jaisalmer desert extension?",
+      "answer": "Yes. You can add 2 nights in Jaisalmer Sam Sand Dunes or upgrade to 5-star heritage palaces like Taj/Oberoi/WelcomHeritage properties."
+    }
+  ],
+  "season": "All Season (October to March Peak Season)",
+  "seoTitle": "Udaipur & Jodhpur Tour Package (5D/4N) – Heritage Havelis",
+  "seoDescription": "Book 5D/4N Udaipur & Jodhpur heritage tour from ₹16,999. Includes Lake Pichola, City Palace, Kumbhalgarh, Ranakpur, Mehrangarh Fort & private AC cab.",
+  "isFeatured": true,
+  "isPopular": true
+}

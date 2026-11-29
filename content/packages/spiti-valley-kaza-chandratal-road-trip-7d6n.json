@@ -1,0 +1,195 @@
+{
+  "id": "pkg-spiti-valley-7d6n",
+  "slug": "spiti-valley-kaza-chandratal-road-trip-7d6n",
+  "title": "Spiti Valley Full Circuit – Kaza & Chandratal (7D/6N)",
+  "destination": "Spiti Valley, Himachal Pradesh",
+  "destinationSlug": "spiti-valley",
+  "state": "Himachal Pradesh",
+  "durationDays": 7,
+  "durationNights": 6,
+  "startingPrice": 18999,
+  "originalPrice": 23500,
+  "tripType": [
+    "Adventure",
+    "Friends",
+    "Group",
+    "Couple",
+    "Nature"
+  ],
+  "hotelCategory": "Standard 3★",
+  "ratings": 4.9,
+  "reviewCount": 84,
+  "startingCity": "Shimla / Chandigarh (Pickup) & Manali / Chandigarh (Drop)",
+  "bestFor": "Adventure Seekers, Photographers, Groups & Mountain Road-Trippers",
+  "heroImage": "/content/destinations/himachal-pradesh/4.avif",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/himachal-pradesh/4.avif",
+      "caption": "High-Altitude Mountain Valleys & Passes of Spiti"
+    },
+    {
+      "src": "/content/destinations/ladakh/2.jpg",
+      "caption": "Ancient Cliffside Monasteries & Himalayan Prayer Flags"
+    },
+    {
+      "src": "/content/destinations/ladakh/1.jpg",
+      "caption": "Crystal Alpine Waters & Chandratal Lake Reflections"
+    }
+  ],
+  "overview": "Experience Himachal’s dramatic trans-Himalayan cold desert safely with Safar Trails' 7 Days / 6 Nights Spiti Valley Full Circuit. Engineered around gradual altitude gain via Shimla, Kinnaur, Kalpa, and Tabo before ascending to Kaza (12,500 ft) and exiting across Kunzum Pass and Chandratal Lake into Manali, this route drastically reduces altitude discomfort compared to rushed Manali-side entries.\n\nExplore 1,000-year-old Tabo and Key Monasteries, mail postcards from Hikkim (the world's highest post office), stand on Asia's highest suspension bridge at Chicham, and camp under Milky Way stars beside crescent-shaped Chandratal Lake.",
+  "packageDetails": [
+    {
+      "label": "Duration",
+      "value": "6 Nights / 7 Days"
+    },
+    {
+      "label": "Circuit Route",
+      "value": "Chandigarh/Shimla → Kalpa → Tabo → Kaza → Chandratal → Manali → Chandigarh"
+    },
+    {
+      "label": "Accommodation",
+      "value": "Boutique mountain hotels, authentic heated Spitian homestays & Chandratal Swiss camp"
+    },
+    {
+      "label": "Vehicle",
+      "value": "Private mountain SUV (Innova/Scorpio/Bolero) or Tempo Traveller for groups"
+    },
+    {
+      "label": "Meals Included",
+      "value": "Daily Breakfast & Dinner (6 Breakfasts & 6 Dinners)"
+    },
+    {
+      "label": "Best Season",
+      "value": "Mid-May to Early October (Full Circuit); Winter Spiti via Shimla returns Nov–Apr"
+    }
+  ],
+  "highlights": [
+    "Gradual acclimatized routing via Kinnaur Valley, Kalpa & Nako Lake",
+    "Key Monastery, Chicham Bridge (Asia's highest bridge) & Kibber wildlife plateau",
+    "World's highest inhabited villages: Hikkim Post Office, Komic & Langza Buddha Statue",
+    "Overnight alpine camping near Chandratal Lake under crystal night skies (seasonal)",
+    "1,000-year-old Tabo Monastery murals & cliffside Dhankar Monastery",
+    "Drive through Kunzum La (14,931 ft) and the 9.02 km Atal Tunnel into Manali"
+  ],
+  "inclusions": [
+    "6 Nights accommodation across Kalpa/Sangla, Tabo, Kaza (2 nights), Chandratal camps, and Manali.",
+    "Daily Breakfast and Dinner throughout the itinerary.",
+    "100% Private high-clearance mountain SUV / Tempo Traveller with expert Himalayan driver.",
+    "All fuel, driver allowances, state entry fees, toll taxes, and oxygen cylinder backup in vehicle.",
+    "24x7 Safar Trails route monitoring and permit coordination."
+  ],
+  "exclusions": [
+    "Flights or train tickets to/from Chandigarh or Delhi.",
+    "Lunches, monastery entry donations, and Inner Line Permits for foreign nationals.",
+    "River rafting, zipline, or optional adventure activities in Manali/Solang.",
+    "Unforeseen weather roadblocks, extra stays due to landslides, and 5% GST."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Chandigarh / Shimla to Kalpa – Entering the Sutlej Gorge",
+      "location": "Kalpa, Kinnaur",
+      "description": "Meet your mountain driver at Chandigarh or Shimla and drive along the dramatic Hindustan–Tibet Highway past Narkanda and Rampur into Kinnaur Valley. Reach Kalpa by evening for views of the sacred Kinner Kailash massif.",
+      "morningActivity": "Pickup from Chandigarh/Shimla and drive through Narkanda apple belt",
+      "afternoonActivity": "Scenic drive alongside the Sutlej river cliffs into Kinnaur",
+      "eveningActivity": "Sunset view of Kinner Kailash peaks, dinner & stay in Kalpa",
+      "stay": "Mountain Hotel in Kalpa",
+      "mealsIncluded": "Dinner",
+      "transfers": "Private SUV/Tempo Traveller"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Kalpa to Tabo via Nako Lake & Gue Mummy Monastery",
+      "location": "Nako & Tabo",
+      "description": "Visit Suicide Point in Roghi and cross Khab Sangam (where the Spiti River meets the Sutlej). Stop at reflective Nako Lake for lunch and detour to Gue Village to view the preserved 500-year-old monk mummy before checking in at Tabo.",
+      "morningActivity": "Drive past Khab confluence and climb Nako loops",
+      "afternoonActivity": "Explore Nako Lake & Gue Monastery (subject to road access)",
+      "eveningActivity": "Check-in at Tabo heritage guesthouse & dinner",
+      "stay": "Guesthouse / Hotel in Tabo",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private mountain vehicle"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Tabo Monastery & Dhankar Cliff Fortress to Kaza",
+      "location": "Tabo → Dhankar → Kaza",
+      "description": "Explore the ancient 996 AD mud chambers of Tabo Monastery, then wind up to dramatic Dhankar Monastery balancing above the Spiti–Pin confluence. Arrive in Kaza, the vibrant heart of Spiti Valley, by evening.",
+      "morningActivity": "Guided visit to Tabo Monastery & drive to Dhankar cliffside gompa",
+      "afternoonActivity": "Pin Valley viewpoint (or quick Mudh detour time permitting) & drive to Kaza",
+      "eveningActivity": "Stroll Kaza local market and café street; dinner & overnight stay",
+      "stay": "Boutique Hotel / Homestay in Kaza",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private mountain vehicle"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Kaza High Villages – Key Monastery, Chicham, Langza, Hikkim & Komic",
+      "location": "Spiti High-Altitude Loop",
+      "description": "Set out on Spiti’s iconic high-altitude circuit. Receive morning butter tea at Key Monastery, cross Chicham Suspension Bridge at 13,596 ft, post stamped letters from Hikkim (highest post office), dine at Komic, and photograph the golden Buddha of Langza.",
+      "morningActivity": "Visit Key Monastery & Chicham Bridge across Samba Lamba Nallah",
+      "afternoonActivity": "High-village circuit covering Kibber, Komic, Hikkim & Langza fossil village",
+      "eveningActivity": "Return to Kaza for warm dinner and stargazing",
+      "stay": "Boutique Hotel / Homestay in Kaza",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private mountain vehicle"
+    },
+    {
+      "dayNumber": 5,
+      "title": "Kaza to Chandratal Lake via Kunzum Pass (14,931 ft)",
+      "location": "Kunzum La & Chandratal",
+      "description": "Drive along barren riverbeds to Losar, cross prayer-flag-draped Kunzum Pass, and turn off toward Chandratal Lake (open mid-June–early Oct; off-season substitutes return route). Walk to the crescent lake shore before retiring to your cozy camp.",
+      "morningActivity": "Breakfast & drive past Losar up to Kunzum La stupas",
+      "afternoonActivity": "Visit Chandratal ('Moon Lake') shoreline at 14,100 ft",
+      "eveningActivity": "Hot camp dinner and Milky Way stargazing (weather permitting)",
+      "stay": "Swiss / Dome Camps near Chandratal (or Batal/Sissu off-season)",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private 4x4/SUV transfer"
+    },
+    {
+      "dayNumber": 6,
+      "title": "Chandratal to Manali via Batal, Gramphu & Atal Tunnel",
+      "location": "Chandratal → Manali",
+      "description": "Cross the rugged Chandra Valley riverbed through Chhatru and Gramphu before joining the smooth paved highway at the Atal Tunnel portal into green Kullu-Manali.",
+      "morningActivity": "Drive along Chandra Valley river crossing toward Gramphu",
+      "afternoonActivity": "Pass through Atal Tunnel and Solang Valley into Manali",
+      "eveningActivity": "Relax at Old Manali cafés, hot shower, dinner & hotel stay",
+      "stay": "3★ Hotel in Manali",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private mountain vehicle"
+    },
+    {
+      "dayNumber": 7,
+      "title": "Manali to Chandigarh Departure",
+      "location": "Manali → Chandigarh",
+      "description": "Enjoy breakfast amidst pine trees before descending along the Beas River via Kullu and Mandi back to Chandigarh Airport/Station (or overnight Volvo/cab to Delhi).",
+      "morningActivity": "Breakfast & scenic Beas river drive toward Chandigarh",
+      "afternoonActivity": "Drop at Chandigarh Airport / Railway Station",
+      "stay": "Tour Concludes",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private return highway transfer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the best time for this 7-day Spiti Valley full circuit?",
+      "answer": "Mid-June to early October is best for the full Shimla–Kaza–Chandratal–Manali loop when Kunzum Pass and Chandratal Lake are open. From November to May, Spiti remains accessible via the Shimla–Kinnaur highway only."
+    },
+    {
+      "question": "Why does this itinerary enter via Shimla instead of Manali?",
+      "answer": "Entering via Shimla rises gradually from 7,000 ft to 9,700 ft (Kalpa) to 10,700 ft (Tabo) to 12,500 ft (Kaza), letting your body acclimatize naturally and preventing acute altitude sickness."
+    },
+    {
+      "question": "How much does a Spiti Valley tour package cost per person?",
+      "answer": "Our 7D/6N private Spiti circuit starts at ₹18,999 per person (based on 4–6 travellers sharing an SUV/Tempo Traveller), including 6 nights stay, daily breakfast and dinner, tolls, and oxygen backup."
+    },
+    {
+      "question": "Can couples or solo travellers book this Spiti Valley trip?",
+      "answer": "Yes. Couples can book a private SUV (Dzire/Ertiga/Innova depending on season), and solo travellers can join our curated small-group Tempo Traveller departures."
+    }
+  ],
+  "season": "May to October (Full Circuit) | Winter Spiti Nov to April",
+  "seoTitle": "Spiti Valley Tour Package (7D/6N) – Kaza & Chandratal Price",
+  "seoDescription": "Book 7D/6N Spiti Valley road trip from ₹18,999 ex-Shimla/Chandigarh. Acclimatized Kalpa–Tabo–Key Monastery–Hikkim–Chandratal Lake–Manali SUV tour.",
+  "isFeatured": true,
+  "isPopular": true
+}

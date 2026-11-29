@@ -1,0 +1,168 @@
+{
+  "id": "pkg-coorg-chikmagalur-5d4n",
+  "slug": "coorg-chikmagalur-coffee-hills-escape-5d4n",
+  "title": "Coorg & Chikmagalur Coffee Hills Escape (5D/4N)",
+  "destination": "Coorg & Chikmagalur, Karnataka",
+  "destinationSlug": "coorg-chikmagalur",
+  "state": "Karnataka",
+  "durationDays": 5,
+  "durationNights": 4,
+  "startingPrice": 13999,
+  "originalPrice": 17500,
+  "tripType": [
+    "Couple",
+    "Family",
+    "Friends",
+    "Nature",
+    "Weekend",
+    "Relaxation"
+  ],
+  "hotelCategory": "Deluxe 4★",
+  "ratings": 4.9,
+  "reviewCount": 92,
+  "startingCity": "Bengaluru (Airport / Railway Station Pickup)",
+  "bestFor": "Couples, Bengaluru Weekenders, Families & Nature Lovers",
+  "heroImage": "/content/destinations/kerala/3.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/kerala/3.jpg",
+      "caption": "Misty Coffee Estates & Rolling Green Western Ghats Hills"
+    },
+    {
+      "src": "/content/destinations/kerala/1.jpg",
+      "caption": "Lush Rainforest Valleys & Cloud-Covered Ridges"
+    },
+    {
+      "src": "/content/destinations/kerala/2.avif",
+      "caption": "Tranquil South Indian Highland Landscapes"
+    }
+  ],
+  "overview": "Unwind amidst Karnataka’s mist-kissed Western Ghats on Safar Trails' 5 Days / 4 Nights Coorg & Chikmagalur Coffee Hills Escape starting right from Bengaluru. Designed for couples, families, and small groups, this smooth loop pairs two nights in aromatic Chikmagalur coffee estates with two nights in Coorg ('Scotland of India'), plus an optional Mysuru Palace or Belur–Halebidu Hoysala temple stopover.\n\nWatch sunrise from Mullayanagiri (Karnataka's highest summit), take guided walks through Arabica and cardamom plantations, stroll across Abbey Falls, and experience Coorg's serene Tibetan Golden Temple and Dubare riverside.",
+  "packageDetails": [
+    {
+      "label": "Duration",
+      "value": "4 Nights / 5 Days"
+    },
+    {
+      "label": "Tour Route",
+      "value": "Bengaluru → Chikmagalur (2N) → Coorg / Madikeri (2N) → Bengaluru"
+    },
+    {
+      "label": "Accommodation",
+      "value": "Boutique Coffee Estate Cottages / 4★ Highland Resorts"
+    },
+    {
+      "label": "Transfers",
+      "value": "100% Private AC Sedan or SUV from Bengaluru Airport/Station"
+    },
+    {
+      "label": "Meals",
+      "value": "Daily Breakfast (Dinner & Kodava meals optional on estate)"
+    }
+  ],
+  "highlights": [
+    "Sunrise drive & short ridge walk up Mullayanagiri Peak & Baba Budangiri Hills",
+    "Belur Chennakeshava Hoysala Heritage Temple en route to Chikmagalur",
+    "Guided coffee estate walk tasting fresh Western Ghats Arabica & spice vines",
+    "Coorg highlights: Abbey Falls, Raja’s Seat sunset & Dubare Elephant Camp",
+    "Bylakuppe Namdroling Monastery (Golden Temple) & optional Mandalpatti 4x4 ridge",
+    "Private AC cab with Bengaluru/Mysuru flexible pickup & drop"
+  ],
+  "inclusions": [
+    "4 Nights stay in vetted boutique coffee-estate cottages or 4★ resorts (2N Chikmagalur, 2N Coorg).",
+    "Daily Breakfast at all properties.",
+    "100% Private AC Sedan / SUV from Bengaluru pickup to drop-off.",
+    "All driver allowances, fuel, highway tolls, and parking fees."
+  ],
+  "exclusions": [
+    "Flights or train tickets to/from Bengaluru.",
+    "Local 4x4 Jeep hires for Hebbe Falls (Chikmagalur) and Mandalpatti Peak (Coorg).",
+    "Entry tickets at Dubare boat crossing, parks, waterfalls, and Mysuru Palace.",
+    "Lunches, dinners, personal expenses, and 5% GST."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Bengaluru to Chikmagalur via Belur Hoysala Temple",
+      "location": "Chikmagalur",
+      "description": "Meet your chauffeur in Bengaluru and drive west into Karnataka’s coffee belt (approx. 4.5–5 hours). Stop at the 12th-century Hoysala star-shaped Chennakeshava Temple in Belur before checking into your serene Chikmagalur coffee plantation retreat.",
+      "morningActivity": "Bengaluru pickup and highway drive toward Hassan & Belur",
+      "afternoonActivity": "Explore Belur temple stone carvings & check in at Chikmagalur estate",
+      "eveningActivity": "Relax over estate filter coffee & quiet plantation sunset",
+      "stay": "Coffee Estate Resort / Cottage, Chikmagalur",
+      "mealsIncluded": "No meals Day 1",
+      "transfers": "Private AC cab from Bengaluru"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Mullayanagiri Sunrise, Baba Budangiri & Coffee Estate Walk",
+      "location": "Chikmagalur",
+      "description": "Drive early up winding mountain ridges to Mullayanagiri (6,330 ft), Karnataka’s highest peak, followed by Baba Budangiri cliffs and Jhari/Hebbe Falls (optional local jeep). Spend the afternoon touring your coffee & pepper plantation and watching sunset at Hirekolale Lake.",
+      "morningActivity": "Early morning drive to Mullayanagiri Peak & Baba Budangiri viewpoints",
+      "afternoonActivity": "Optional Hebbe/Jhari Falls jeep trail & Hirekolale Lake",
+      "eveningActivity": "Guided coffee estate walk and bonfire evening",
+      "stay": "Coffee Estate Resort / Cottage, Chikmagalur",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private sightseeing cab"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Chikmagalur to Coorg via Golden Temple Bylakuppe",
+      "location": "Chikmagalur → Coorg",
+      "description": "Drive south across lush Malnad countryside toward Kodagu (approx. 4 hrs). Pause in Bylakuppe to admire the shimmering 40-foot golden Buddha statues inside Namdroling Monastery before reaching Madikeri, where evening views await at Raja’s Seat.",
+      "morningActivity": "Breakfast & scenic drive south toward Kushalnagar",
+      "afternoonActivity": "Visit Namdroling Tibetan Monastery (Golden Temple) & check-in at Coorg",
+      "eveningActivity": "Sunset stroll over misty valleys from Raja’s Seat, Madikeri",
+      "stay": "4★ Resort / Estate Stay, Coorg",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private intercity cab"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Coorg Sightseeing – Dubare, Abbey Falls & Mandalpatti Ridge",
+      "location": "Coorg (Kodagu)",
+      "description": "Start morning beside the Kaveri River at Dubare Elephant Camp (check feeding hours early morning), continue past pepper estates to cascading Abbey Falls, visit Omkareshwara Temple, and optionally ride a 4x4 jeep to cloud-swept Mandalpatti.",
+      "morningActivity": "Dubare riverside visit & Abbey Falls suspension-bridge walk",
+      "afternoonActivity": "Optional Mandalpatti 4x4 jeep ride & Madikeri Fort / spice shopping",
+      "eveningActivity": "Leisure evening at your Coorg resort",
+      "stay": "4★ Resort / Estate Stay, Coorg",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private sightseeing cab"
+    },
+    {
+      "dayNumber": 5,
+      "title": "Coorg to Bengaluru via Optional Mysuru Palace Stop",
+      "location": "Coorg → Bengaluru",
+      "description": "Enjoy fresh Kodava breakfast and check out. En route back to Bengaluru (approx. 5.5 hrs via Mysuru), stop briefly to admire royal Mysuru Palace if your evening flight/train allows before final drop-off.",
+      "morningActivity": "Breakfast, check-out & drive east via Mysuru highway",
+      "afternoonActivity": "Optional exterior/quick visit at Mysuru Palace & drive to Bengaluru",
+      "eveningActivity": "Drop-off at Bengaluru Airport / Railway Station",
+      "stay": "Tour Concludes",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private return transfer to Bengaluru"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a 5-day Coorg and Chikmagalur package cost from Bengaluru?",
+      "answer": "Our 5D/4N Coorg & Chikmagalur Coffee Hills Escape starts at ₹13,999 per person on twin sharing, including 4 nights in boutique coffee-estate/4-star stays, daily breakfast, and a 100% private AC cab from Bengaluru."
+    },
+    {
+      "question": "Can we book this trip for a 3-day weekend covering just Coorg or Chikmagalur?",
+      "answer": "Yes. Safar Trails easily customizes this into a 3D/2N Coorg or Chikmagalur weekend getaway ex-Bengaluru or ex-Mysuru on request."
+    },
+    {
+      "question": "What is the best time to visit Coorg and Chikmagalur?",
+      "answer": "September to May offers clear sunrise peaks and pleasant 12°C–28°C temperatures, while July–August is lush with roaring waterfalls for monsoon lovers."
+    },
+    {
+      "question": "Are honeymoons and coffee-estate spa resorts available?",
+      "answer": "Yes. Couples can upgrade to private pool cottages or luxury spa estates in Madikeri and Chikmagalur with candlelight dinner arrangements."
+    }
+  ],
+  "season": "All Season (Sept to May Best Sightseeing & Monsoon Waterfalls Jul–Aug)",
+  "seoTitle": "Coorg & Chikmagalur Package (5D/4N) – Bengaluru Cab Price",
+  "seoDescription": "Book 5D/4N Coorg & Chikmagalur package from ₹13,999 ex-Bengaluru. Coffee estate stays, Mullayanagiri, Abbey Falls, Golden Temple & private AC cab.",
+  "isFeatured": true,
+  "isPopular": true
+}

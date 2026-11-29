@@ -1,0 +1,87 @@
+{
+  "slug": "spiti-valley",
+  "name": "Spiti Valley",
+  "tagline": "The Middle Land — High-Altitude Monasteries, Chandratal Lake & Fossil Villages",
+  "state": "Himachal Pradesh",
+  "heroImage": "/content/destinations/himachal-pradesh/4.avif",
+  "cardImage": "/content/destinations/himachal-pradesh/4.avif",
+  "shortDescription": "Centuries-old cliffside Key Monastery, stargazing camps beside crescent-shaped Chandratal Lake, Hikkim's highest post office, and stark trans-Himalayan passes.",
+  "fullOverview": "Tucked above 12,500 feet between India and Tibet in Himachal Pradesh, Spiti Valley ('The Middle Land') is one of Asia’s most dramatic high-altitude road trips. Whether you drive the full circular route from Shimla through Kinnaur into Kaza and exit via Kunzum Pass and Manali (June to early October), or take an adventurous winter expedition via the Shimla–Kinnaur highway, Safar Trails arranges experienced mountain SUVs, oxygen backup, and verified heated homestays.",
+  "bestTime": "Mid-May to October (Full Shimla–Kaza–Chandratal–Manali circuit open) | January to March (Winter snow leopard & white Spiti via Shimla only)",
+  "temperatureRange": "Summer: 5°C - 22°C | Winter: -20°C - 2°C",
+  "startingPrice": 18999,
+  "idealDays": "7 to 9 Days",
+  "highlights": [
+    "Key Monastery perched dramatically above the turquoise Spiti River",
+    "World's highest villages: Komic (monastery), Hikkim (highest post office) & Langza (Buddha statue)",
+    "Crescent-shaped alpine Chandratal Lake camping under Milky Way skies (summer)",
+    "Pin Valley National Park, Dhankar cliff monastery & 1,000-year-old Tabo mud monastery",
+    "Crossing Chicham Bridge (Asia's highest suspension bridge) & Kunzum La (14,931 ft)",
+    "Gradual Shimla–Kalpa–Nako acclimatization route engineered to minimize altitude sickness"
+  ],
+  "howToReach": {
+    "air": "Chandigarh Airport (IXC) is the primary gateway for the safer Shimla–Kinnaur gradual ascent; Bhuntar (KUU) serves the Manali exit side in summer.",
+    "rail": "Kalka (KLK) or Chandigarh (CDG) railway stations connect from Delhi NCR before continuing by private mountain SUV/Tempo Traveller.",
+    "road": "Two routes connect Kaza: the all-weather Shimla–Reckong Peo–Nako–Tabo highway (gradual ascent, open year-round) and the seasonal Manali–Atal Tunnel–Kunzum Pass–Kaza route (open roughly June to mid-October)."
+  },
+  "topAttractions": [
+    {
+      "name": "Key Monastery & Kibber / Chicham Bridge",
+      "description": "An iconic 1,000-year-old Tibetan Buddhist monastery overlooking Spiti River, minutes from Asia's highest suspension bridge at Chicham.",
+      "image": "/content/destinations/ladakh/2.jpg"
+    },
+    {
+      "name": "Langza, Hikkim & Komic Loop",
+      "description": "High-altitude fossil villages above 14,000 ft featuring a towering golden Buddha statue, the world's highest post office, and monastic views.",
+      "image": "/content/destinations/himachal-pradesh/4.avif"
+    },
+    {
+      "name": "Chandratal Lake (Moon Lake)",
+      "description": "A vivid cobalt alpine lake at 14,100 ft near Kunzum Pass, famous for mirror mountain reflections and summer tented camps.",
+      "image": "/content/destinations/ladakh/1.jpg"
+    },
+    {
+      "name": "Tabo & Dhankar Monasteries",
+      "description": "Tabo's UNESCO-recognized 996 AD mud murals ('Ajanta of the Himalayas') and Dhankar's dramatic cliff-edge fortress monastery.",
+      "image": "/content/destinations/himachal-pradesh/2.jpg"
+    }
+  ],
+  "stayCategories": [
+    {
+      "category": "Authentic Spitian Homestays & Guesthouses",
+      "priceRange": "₹1,800 – ₹3,500 / night",
+      "recommendation": "Warm mud-brick family homes in Kaza, Langza, or Tabo serving fresh home-cooked meals and hot bukhari heating."
+    },
+    {
+      "category": "Boutique Mountain Hotels & Chandratal Swiss Camps",
+      "priceRange": "₹4,000 – ₹8,500 / night",
+      "recommendation": "Attached modern baths and heated rooms in Kaza/Kalpa plus comfortable dome/Swiss tents near Chandratal."
+    }
+  ],
+  "travelTips": [
+    "Always enter Spiti via Shimla–Kinnaur–Tabo rather than direct Manali–Kunzum Pass if travelling with first-timers, so your body acclimatizes gradually.",
+    "BSNL and Jio postpaid SIMs work best in Kaza; carry cash as ATMs in Kaza frequently run dry in peak season.",
+    "Non-Indian citizens require an Inner Line Permit (ILP) at Reckong Peo or Shimla to cross Pooh–Khab–Sumdo; Indian nationals need valid photo ID.",
+    "Chandratal Lake campsites operate strictly from mid-June to late September/early October before Kunzum Pass snow closures."
+  ],
+  "faqs": [
+    {
+      "question": "Which route is best for a Spiti Valley trip: Shimla side or Manali side?",
+      "answer": "Entering via Shimla–Kalpa–Tabo and exiting via Chandratal–Atal Tunnel–Manali is the safest, most scenic full circuit because altitude rises gradually over 4 days, reducing Acute Mountain Sickness (AMS)."
+    },
+    {
+      "question": "How many days and budget are needed for a Spiti Valley road trip?",
+      "answer": "A complete circuit from Delhi or Chandigarh needs 7 to 9 days. Safar Trails' 7D/6N Shimla–Spiti–Manali private SUV/Tempo Traveller packages start at ₹18,999 per person including stays, breakfast, dinner, and mountain driver."
+    },
+    {
+      "question": "When is Chandratal Lake open for Spiti Valley visitors?",
+      "answer": "Chandratal Lake and Kunzum Pass are typically accessible from mid-June to early October, depending on Border Roads Organisation (BRO) snow clearance."
+    },
+    {
+      "question": "Is Spiti Valley suitable for families and solo travellers?",
+      "answer": "Fit families, couples, and friends travel comfortably via private Innova/Scorpio/Tempo Traveller on the Shimla route. Very young children and travellers with severe respiratory or heart conditions should consult a doctor before travelling above 12,500 ft."
+    }
+  ],
+  "seoTitle": "Spiti Valley Tour Packages 2027 – Kaza & Lakes | Safar Trails",
+  "seoDescription": "Book 7D/6N Spiti Valley road trips from ₹18,999. Shimla–Kalpa–Kaza–Key Monastery–Chandratal Lake–Manali circuit in mountain SUVs with acclimatized routing."
+}

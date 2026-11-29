@@ -1,0 +1,163 @@
+{
+  "id": "pkg-varanasi-ayodhya-prayagraj-5d4n",
+  "slug": "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
+  "title": "Kashi, Prayagraj & Ayodhya Spiritual Tour (5D/4N)",
+  "destination": "Varanasi, Prayagraj & Ayodhya, UP",
+  "destinationSlug": "varanasi",
+  "state": "Uttar Pradesh",
+  "durationDays": 5,
+  "durationNights": 4,
+  "startingPrice": 14999,
+  "originalPrice": 18500,
+  "tripType": [
+    "Spiritual",
+    "Family",
+    "Group",
+    "Heritage",
+    "Cultural"
+  ],
+  "hotelCategory": "Deluxe 4★",
+  "ratings": 4.9,
+  "reviewCount": 118,
+  "startingCity": "Varanasi (Pickup) & Ayodhya / Varanasi (Drop)",
+  "bestFor": "Families, Senior Citizens & Spiritual Pilgrims",
+  "heroImage": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/hero.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/hero.jpg",
+      "caption": "Sacred Dawn Ghats of Kashi along the Ganga"
+    },
+    {
+      "src": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/ganga-aarti.jpg",
+      "caption": "Evening Ganga Aarti at Dashashwamedh Ghat, Varanasi"
+    }
+  ],
+  "overview": "Complete North India’s sacred golden triangle in comfort with Safar Trails' 5 Days / 4 Nights Varanasi, Prayagraj & Ayodhya Spiritual Tour. Thoughtfully paced for senior citizens and multi-generational families, this private cab pilgrimage connects Kashi Vishwanath Corridor, evening Ganga Aarti, Sarnath, Prayagraj’s holy Triveni Sangam, and Shri Ram Janmabhoomi Mandir in Ayodhya.\n\nWe handle clean elevator-equipped hotels, morning and evening boat arrangements on the Ganga and Sangam, and flexible drop-off at either Ayodhya Airport/Station or back in Varanasi.",
+  "packageDetails": [
+    {
+      "label": "Duration",
+      "value": "4 Nights / 5 Days"
+    },
+    {
+      "label": "Sacred Route",
+      "value": "Varanasi (2N) → Prayagraj (Day Visit) → Ayodhya (2N or 1N+Varanasi)"
+    },
+    {
+      "label": "Accommodation",
+      "value": "Clean 3★ / Deluxe 4★ Hotels with lift access for elders"
+    },
+    {
+      "label": "Transfers",
+      "value": "100% Private AC Sedan / Innova Crysta / Tempo Traveller"
+    },
+    {
+      "label": "Meals Included",
+      "value": "Daily Pure-Veg Breakfast (Dinner option available on request)"
+    }
+  ],
+  "highlights": [
+    "Kashi Vishwanath Jyotirlinga Corridor, Kal Bhairav & Sankat Mochan darshan",
+    "Sunrise rowing boat cruise & evening Dashashwamedh Ghat Ganga Aarti",
+    "Sarnath Dhamek Stupa & Buddhist heritage excursion",
+    "Triveni Sangam boat visit, Bade Hanuman Ji & Anand Bhawan in Prayagraj",
+    "Shri Ram Janmabhoomi Mandir, Hanuman Garhi, Kanak Bhawan & Saryu Aarti in Ayodhya",
+    "Senior-citizen friendly pacing with private cab & elevator-equipped stays"
+  ],
+  "inclusions": [
+    "4 Nights accommodation in vetted 3★/4★ hotels (2N Varanasi, 1N Prayagraj/Ayodhya & 1N Ayodhya/Varanasi as chosen).",
+    "Daily Breakfast (pure vegetarian options available).",
+    "100% Private AC vehicle for all airport/station transfers and intercity highway runs.",
+    "One sunrise Ganga boat ride in Varanasi and Sangam boat assistance coordination.",
+    "All fuel, driver allowances, highway tolls, and parking fees."
+  ],
+  "exclusions": [
+    "Flight or train tickets to Varanasi / Ayodhya.",
+    "Official VIP / Sugam Darshan passes (guided free online registration provided; charges if applicable paid directly).",
+    "E-rickshaw / auto shuttle fares inside pedestrianized temple zones.",
+    "Lunches, dinners, monument entry tickets, and 5% GST."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Arrival in Varanasi – Evening Ganga Aarti",
+      "location": "Varanasi",
+      "description": "Arrive at Varanasi Airport or Railway Station and transfer to your hotel. Rest and refresh before heading toward Dashashwamedh Ghat in the evening for the mesmerizing Ganga Aarti ritual accompanied by temple bells and brass lamps.",
+      "morningActivity": "Varanasi Airport / Station pickup & hotel check-in",
+      "afternoonActivity": "Relax and enjoy authentic Banarasi snacks",
+      "eveningActivity": "Witness evening Ganga Aarti at Dashashwamedh Ghat",
+      "stay": "Hotel in Varanasi",
+      "mealsIncluded": "No meals Day 1",
+      "transfers": "Private AC pickup"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Sunrise Ganga Boat Ride, Kashi Vishwanath & Sarnath",
+      "location": "Varanasi & Sarnath",
+      "description": "Begin at dawn with a peaceful boat cruise along the ghats from Assi to Manikarnika, followed by darshan at Kashi Vishwanath Corridor and Annapurna Temple. Afternoon visit to Sarnath’s Dhamek Stupa and museum, plus Sankat Mochan and Tulsi Manas temples.",
+      "morningActivity": "Sunrise Ganga boat cruise & Kashi Vishwanath Jyotirlinga darshan",
+      "afternoonActivity": "Excursion to Sarnath Buddhist Stupa & Museum",
+      "eveningActivity": "Visit Sankat Mochan & local Banarasi silk market",
+      "stay": "Hotel in Varanasi",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private AC sightseeing cab"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Varanasi to Prayagraj Triveni Sangam – Onward to Ayodhya",
+      "location": "Prayagraj → Ayodhya",
+      "description": "Drive 2.5 hours to Prayagraj for a sacred boat visit to Triveni Sangam (confluence of Ganga, Yamuna & Saraswati), Bade Hanuman Mandir, and Anand Bhawan. Continue roughly 3.5–4 hours north to Ayodhya for overnight check-in.",
+      "morningActivity": "Drive Varanasi to Prayagraj & boat ride to Triveni Sangam",
+      "afternoonActivity": "Visit Bade Hanuman Temple & Anand Bhawan museum; drive to Ayodhya",
+      "eveningActivity": "Evening check-in & rest in Ayodhya",
+      "stay": "Hotel in Ayodhya",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private intercity AC vehicle"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Ayodhya Darshan – Shri Ram Mandir, Hanuman Garhi & Saryu Aarti",
+      "location": "Ayodhya",
+      "description": "Experience morning darshan at the grand Shri Ram Janmabhoomi Mandir, followed by hilltop Hanuman Garhi, Kanak Bhawan, and Dashrath Mahal. At dusk, attend the peaceful Saryu River Aarti at Ram Ki Paidi.",
+      "morningActivity": "Morning darshan at Shri Ram Janmabhoomi Mandir & Hanuman Garhi",
+      "afternoonActivity": "Visit Kanak Bhawan & Dashrath Mahal; lunch rest at hotel",
+      "eveningActivity": "Illuminated Saryu River Aarti at Ram Ki Paidi ghats",
+      "stay": "Hotel in Ayodhya (or return drive to Varanasi overnight)",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private local vehicle (e-cart where restricted)"
+    },
+    {
+      "dayNumber": 5,
+      "title": "Departure from Ayodhya or Varanasi",
+      "location": "Ayodhya / Varanasi Departure",
+      "description": "After breakfast, check out for private drop-off at Maharishi Valmiki International Airport / Ayodhya Dham Junction (or return 4-hour drive to Varanasi Airport/Station depending on your return booking).",
+      "morningActivity": "Breakfast & check-out",
+      "afternoonActivity": "Drop at Ayodhya or Varanasi Airport / Railway Station",
+      "stay": "Tour Concludes",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private departure transfer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a 5-day Varanasi, Prayagraj and Ayodhya package cost?",
+      "answer": "Our 5D/4N Kashi–Prayagraj–Ayodhya Spiritual Tour starts at ₹14,999 per person on twin sharing, covering 4 nights in clean 3★/4★ hotels, daily breakfast, sunrise Ganga boat ride, and a 100% private AC cab."
+    },
+    {
+      "question": "Can we start in Varanasi and fly out directly from Ayodhya Airport?",
+      "answer": "Yes! Arriving at Varanasi Airport (VNS) and departing from Ayodhya Airport (AYJ)—or vice versa—saves a 4-hour return drive and is included at no extra routing hassle."
+    },
+    {
+      "question": "Is this pilgrimage tour comfortable for elderly parents and senior citizens?",
+      "answer": "Yes. We select elevator-equipped hotels, schedule unhurried morning darshans, and arrange private AC Innova Crystas or Tempo Travellers with minimal highway fatigue."
+    },
+    {
+      "question": "Are Ram Mandir and Kashi Vishwanath VIP darshan passes included?",
+      "answer": "Temple entry at both shrines is free. Paid Sugam Darshan or official Aarti slots are booked directly with devotee Aadhaar ID on official trust portals, and our team guides you through securing them early."
+    }
+  ],
+  "season": "All Season (October to March Most Pleasant)",
+  "seoTitle": "Varanasi Ayodhya Prayagraj Tour (5D/4N) – Kashi Package",
+  "seoDescription": "Book 5D/4N Kashi, Prayagraj Triveni Sangam & Ayodhya Ram Mandir tour from ₹14,999. Private AC cab, elevator-equipped stays & Ganga boat included.",
+  "isFeatured": true,
+  "isPopular": true
+}

@@ -246,6 +246,7 @@ export const packagesData: Package[] = [
     "displayOrder": 2,
     "title": "Dev Deepawali Kashi Package",
     "destination": "Varanasi, Uttar Pradesh",
+    "destinationSlug": "varanasi",
     "state": "Uttar Pradesh",
     "durationDays": 3,
     "durationNights": 2,
@@ -268,7 +269,7 @@ export const packagesData: Package[] = [
         "caption": "Ganga Aarti, Varanasi"
       }
     ],
-    "overview": "Once a year Varanasi does something no other city can: every ghat along the river is lit with lakhs of diyas, and for one night the whole riverfront glows. That is Dev Deepawali, and pictures genuinely do not do it justice. It falls on 24 November 2026, and Safar Trails has put together a 3 days / 2 nights package from ₹11,999 per person so you are not booking hotels, cabs and boats separately in the busiest week of the year. Two nights in a hotel close to the ghats, a private cab for your pickup, drop and sightseeing, Ganga Aarti at Dashashwamedh Ghat, and a boat on the river on Dev Deepawali night itself — which is the part everyone books the trip for.",
+    "overview": "Once a year Varanasi does something no other city can: every ghat along the river is lit with lakhs of diyas, and for one night the whole riverfront glows. That is Dev Deepawali on Kartik Purnima, and pictures genuinely do not do it justice. Safar Trails has put together a 3 days / 2 nights package from ₹11,999 per person so you are not booking hotels, cabs and boats separately in the busiest week of the year. Two nights in a hotel close to the ghats, a private cab for your pickup, drop and sightseeing, Ganga Aarti at Dashashwamedh Ghat, and a boat on the river on Dev Deepawali night itself — which is the part everyone books the trip for.",
     "highlights": [
       "Dev Deepawali night — the ghats lit end to end with lakhs of diyas",
       "Boat on the Ganga on Dev Deepawali night, booked in advance rather than haggled for on the day",
@@ -2086,7 +2087,7 @@ export const packagesData: Package[] = [
     "displayOrder": 10,
     "title": "Affordable Udaipur Tour Package with Hotels & Sightseeing",
     "destination": "Udaipur, Rajasthan",
-    "destinationSlug": "rajasthan",
+    "destinationSlug": "udaipur",
     "state": "Rajasthan",
     "durationDays": 3,
     "durationNights": 2,
@@ -3678,6 +3679,174 @@ export const packagesData: Package[] = [
         "answer": "Pilgrims, especially those over 50, should consult their physician for general cardiovascular fitness. We advise carrying personal routine medications, keeping warm thermal innerwear, drinking warm water throughout, and allowing gradual acclimatization as designed in our itinerary."
       }
     ]
+  },
+  {
+    "id": "pkg-coorg-chikmagalur-5d4n",
+    "slug": "coorg-chikmagalur-coffee-hills-escape-5d4n",
+    "title": "Coorg & Chikmagalur Coffee Hills Escape (5D/4N)",
+    "destination": "Coorg & Chikmagalur, Karnataka",
+    "destinationSlug": "coorg-chikmagalur",
+    "state": "Karnataka",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 13999,
+    "originalPrice": 17500,
+    "tripType": [
+      "Couple",
+      "Family",
+      "Friends",
+      "Nature",
+      "Weekend",
+      "Relaxation"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.9,
+    "reviewCount": 92,
+    "startingCity": "Bengaluru (Airport / Railway Station Pickup)",
+    "bestFor": "Couples, Bengaluru Weekenders, Families & Nature Lovers",
+    "heroImage": "/content/destinations/kerala/3.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/kerala/3.jpg",
+        "caption": "Misty Coffee Estates & Rolling Green Western Ghats Hills"
+      },
+      {
+        "src": "/content/destinations/kerala/1.jpg",
+        "caption": "Lush Rainforest Valleys & Cloud-Covered Ridges"
+      },
+      {
+        "src": "/content/destinations/kerala/2.avif",
+        "caption": "Tranquil South Indian Highland Landscapes"
+      }
+    ],
+    "overview": "Unwind amidst Karnataka’s mist-kissed Western Ghats on Safar Trails' 5 Days / 4 Nights Coorg & Chikmagalur Coffee Hills Escape starting right from Bengaluru. Designed for couples, families, and small groups, this smooth loop pairs two nights in aromatic Chikmagalur coffee estates with two nights in Coorg ('Scotland of India'), plus an optional Mysuru Palace or Belur–Halebidu Hoysala temple stopover.\n\nWatch sunrise from Mullayanagiri (Karnataka's highest summit), take guided walks through Arabica and cardamom plantations, stroll across Abbey Falls, and experience Coorg's serene Tibetan Golden Temple and Dubare riverside.",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "4 Nights / 5 Days"
+      },
+      {
+        "label": "Tour Route",
+        "value": "Bengaluru → Chikmagalur (2N) → Coorg / Madikeri (2N) → Bengaluru"
+      },
+      {
+        "label": "Accommodation",
+        "value": "Boutique Coffee Estate Cottages / 4★ Highland Resorts"
+      },
+      {
+        "label": "Transfers",
+        "value": "100% Private AC Sedan or SUV from Bengaluru Airport/Station"
+      },
+      {
+        "label": "Meals",
+        "value": "Daily Breakfast (Dinner & Kodava meals optional on estate)"
+      }
+    ],
+    "highlights": [
+      "Sunrise drive & short ridge walk up Mullayanagiri Peak & Baba Budangiri Hills",
+      "Belur Chennakeshava Hoysala Heritage Temple en route to Chikmagalur",
+      "Guided coffee estate walk tasting fresh Western Ghats Arabica & spice vines",
+      "Coorg highlights: Abbey Falls, Raja’s Seat sunset & Dubare Elephant Camp",
+      "Bylakuppe Namdroling Monastery (Golden Temple) & optional Mandalpatti 4x4 ridge",
+      "Private AC cab with Bengaluru/Mysuru flexible pickup & drop"
+    ],
+    "inclusions": [
+      "4 Nights stay in vetted boutique coffee-estate cottages or 4★ resorts (2N Chikmagalur, 2N Coorg).",
+      "Daily Breakfast at all properties.",
+      "100% Private AC Sedan / SUV from Bengaluru pickup to drop-off.",
+      "All driver allowances, fuel, highway tolls, and parking fees."
+    ],
+    "exclusions": [
+      "Flights or train tickets to/from Bengaluru.",
+      "Local 4x4 Jeep hires for Hebbe Falls (Chikmagalur) and Mandalpatti Peak (Coorg).",
+      "Entry tickets at Dubare boat crossing, parks, waterfalls, and Mysuru Palace.",
+      "Lunches, dinners, personal expenses, and 5% GST."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Bengaluru to Chikmagalur via Belur Hoysala Temple",
+        "location": "Chikmagalur",
+        "description": "Meet your chauffeur in Bengaluru and drive west into Karnataka’s coffee belt (approx. 4.5–5 hours). Stop at the 12th-century Hoysala star-shaped Chennakeshava Temple in Belur before checking into your serene Chikmagalur coffee plantation retreat.",
+        "morningActivity": "Bengaluru pickup and highway drive toward Hassan & Belur",
+        "afternoonActivity": "Explore Belur temple stone carvings & check in at Chikmagalur estate",
+        "eveningActivity": "Relax over estate filter coffee & quiet plantation sunset",
+        "stay": "Coffee Estate Resort / Cottage, Chikmagalur",
+        "mealsIncluded": "No meals Day 1",
+        "transfers": "Private AC cab from Bengaluru"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mullayanagiri Sunrise, Baba Budangiri & Coffee Estate Walk",
+        "location": "Chikmagalur",
+        "description": "Drive early up winding mountain ridges to Mullayanagiri (6,330 ft), Karnataka’s highest peak, followed by Baba Budangiri cliffs and Jhari/Hebbe Falls (optional local jeep). Spend the afternoon touring your coffee & pepper plantation and watching sunset at Hirekolale Lake.",
+        "morningActivity": "Early morning drive to Mullayanagiri Peak & Baba Budangiri viewpoints",
+        "afternoonActivity": "Optional Hebbe/Jhari Falls jeep trail & Hirekolale Lake",
+        "eveningActivity": "Guided coffee estate walk and bonfire evening",
+        "stay": "Coffee Estate Resort / Cottage, Chikmagalur",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private sightseeing cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Chikmagalur to Coorg via Golden Temple Bylakuppe",
+        "location": "Chikmagalur → Coorg",
+        "description": "Drive south across lush Malnad countryside toward Kodagu (approx. 4 hrs). Pause in Bylakuppe to admire the shimmering 40-foot golden Buddha statues inside Namdroling Monastery before reaching Madikeri, where evening views await at Raja’s Seat.",
+        "morningActivity": "Breakfast & scenic drive south toward Kushalnagar",
+        "afternoonActivity": "Visit Namdroling Tibetan Monastery (Golden Temple) & check-in at Coorg",
+        "eveningActivity": "Sunset stroll over misty valleys from Raja’s Seat, Madikeri",
+        "stay": "4★ Resort / Estate Stay, Coorg",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private intercity cab"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Coorg Sightseeing – Dubare, Abbey Falls & Mandalpatti Ridge",
+        "location": "Coorg (Kodagu)",
+        "description": "Start morning beside the Kaveri River at Dubare Elephant Camp (check feeding hours early morning), continue past pepper estates to cascading Abbey Falls, visit Omkareshwara Temple, and optionally ride a 4x4 jeep to cloud-swept Mandalpatti.",
+        "morningActivity": "Dubare riverside visit & Abbey Falls suspension-bridge walk",
+        "afternoonActivity": "Optional Mandalpatti 4x4 jeep ride & Madikeri Fort / spice shopping",
+        "eveningActivity": "Leisure evening at your Coorg resort",
+        "stay": "4★ Resort / Estate Stay, Coorg",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private sightseeing cab"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Coorg to Bengaluru via Optional Mysuru Palace Stop",
+        "location": "Coorg → Bengaluru",
+        "description": "Enjoy fresh Kodava breakfast and check out. En route back to Bengaluru (approx. 5.5 hrs via Mysuru), stop briefly to admire royal Mysuru Palace if your evening flight/train allows before final drop-off.",
+        "morningActivity": "Breakfast, check-out & drive east via Mysuru highway",
+        "afternoonActivity": "Optional exterior/quick visit at Mysuru Palace & drive to Bengaluru",
+        "eveningActivity": "Drop-off at Bengaluru Airport / Railway Station",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private return transfer to Bengaluru"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 5-day Coorg and Chikmagalur package cost from Bengaluru?",
+        "answer": "Our 5D/4N Coorg & Chikmagalur Coffee Hills Escape starts at ₹13,999 per person on twin sharing, including 4 nights in boutique coffee-estate/4-star stays, daily breakfast, and a 100% private AC cab from Bengaluru."
+      },
+      {
+        "question": "Can we book this trip for a 3-day weekend covering just Coorg or Chikmagalur?",
+        "answer": "Yes. Safar Trails easily customizes this into a 3D/2N Coorg or Chikmagalur weekend getaway ex-Bengaluru or ex-Mysuru on request."
+      },
+      {
+        "question": "What is the best time to visit Coorg and Chikmagalur?",
+        "answer": "September to May offers clear sunrise peaks and pleasant 12°C–28°C temperatures, while July–August is lush with roaring waterfalls for monsoon lovers."
+      },
+      {
+        "question": "Are honeymoons and coffee-estate spa resorts available?",
+        "answer": "Yes. Couples can upgrade to private pool cottages or luxury spa estates in Madikeri and Chikmagalur with candlelight dinner arrangements."
+      }
+    ],
+    "season": "All Season (Sept to May Best Sightseeing & Monsoon Waterfalls Jul–Aug)",
+    "seoTitle": "Coorg & Chikmagalur Package (5D/4N) – Bengaluru Cab Price",
+    "seoDescription": "Book 5D/4N Coorg & Chikmagalur package from ₹13,999 ex-Bengaluru. Coffee estate stays, Mullayanagiri, Abbey Falls, Golden Temple & private AC cab.",
+    "isFeatured": true,
+    "isPopular": true
   },
   {
     "id": "pkg-goa-premium-holiday",
@@ -6035,6 +6204,551 @@ export const packagesData: Package[] = [
     "isPopular": true
   },
   {
+    "id": "pkg-shimla-manali-honeymoon-6d5n",
+    "slug": "shimla-manali-honeymoon-package-delhi-6d5n",
+    "title": "Shimla & Manali Honeymoon Special from Delhi (6D/5N)",
+    "destination": "Shimla & Manali, Himachal Pradesh",
+    "destinationSlug": "himachal-pradesh",
+    "state": "Himachal Pradesh",
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 15499,
+    "originalPrice": 19999,
+    "tripType": [
+      "Honeymoon",
+      "Couple",
+      "Relaxation",
+      "Nature",
+      "Luxury"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.9,
+    "reviewCount": 146,
+    "startingCity": "Delhi / Chandigarh (Private Cab or Volvo + Cab)",
+    "bestFor": "Honeymooners & Romantic Couples",
+    "heroImage": "/content/destinations/manali/2.avif",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/manali/2.avif",
+        "caption": "Snow-Capped Himalayan Peaks & Pine Ridges of Manali"
+      },
+      {
+        "src": "/content/destinations/shimla/1.jpg",
+        "caption": "Colonial Charm & Himalayan Ridge Views in Shimla"
+      },
+      {
+        "src": "/content/destinations/himachal-pradesh/1.jpg",
+        "caption": "Apple Orchards & Romantic Mountain Drives"
+      }
+    ],
+    "overview": "Begin married life amidst cedar forests and snow-draped peaks on Safar Trails' 6 Days / 5 Nights Shimla & Manali Honeymoon Package from Delhi or Chandigarh. Crafted exclusively for couples with zero shared buses, this private sedan itinerary features cozy hill-view stays, Kufri meadows, scenic Kullu river drives, Solang Valley, and snow views through the 9.02 km Atal Tunnel into Sissu.\n\nEvery honeymoon booking includes complimentary flower bed decoration, a honeymoon cake, two glasses of hot badam milk, and an intimate candlelit dinner at your Manali orchard resort.",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "5 Nights / 6 Days"
+      },
+      {
+        "label": "Route",
+        "value": "Delhi / Chandigarh → Shimla (2N) → Manali (3N) → Delhi / Chandigarh"
+      },
+      {
+        "label": "Accommodation",
+        "value": "Deluxe 4★ Honeymoon Suites & Apple Orchard Cottages"
+      },
+      {
+        "label": "Honeymoon Freebies",
+        "value": "Candlelit dinner, flower bed decoration, honeymoon cake & saffron badam milk"
+      },
+      {
+        "label": "Transfers",
+        "value": "100% Private AC Sedan (Etios/Dzire) for couples; AC off on steep climbs"
+      },
+      {
+        "label": "Meals Included",
+        "value": "5 Breakfasts & 5 Dinners (including 1 Candlelit Dinner)"
+      }
+    ],
+    "highlights": [
+      "Complimentary honeymoon inclusions in Manali: floral bed setup, cake & candlelit dinner",
+      "Kufri Himalayan viewpoints, Christ Church, Scandal Point & Mall Road strolls in Shimla",
+      "Scenic Pandoh Dam, Hanogi Mata Temple & Kullu Beas valley river views en route",
+      "Solang Valley ropeway & snow adventures plus Atal Tunnel drive into Sissu (Lahaul)",
+      "Hadimba Devi cedar forest temple, Vashisht hot springs & Old Manali riverside cafés",
+      "Door-to-door private couple cab from Delhi NCR or Chandigarh Airport/Station"
+    ],
+    "inclusions": [
+      "5 Nights stay in cozy double rooms (2 Nights Shimla, 3 Nights Manali).",
+      "Daily Breakfast and Dinner (5 Breakfasts, 5 Dinners) including 1 Candlelit Honeymoon Dinner.",
+      "One-time Honeymoon Flower Bed Decoration, Honeymoon Cake & Saffron Badam Milk.",
+      "100% Private dedicated cab (Dzire/Etios) from Delhi/Chandigarh pickup to drop-off.",
+      "All driver allowances, fuel, tolls, parking, and Himachal interstate permits."
+    ],
+    "exclusions": [
+      "Airfare or train fare to Delhi / Chandigarh.",
+      "Rohtang Pass NGT Permit & local snow-season 4x4 vehicles (if Rohtang open & opted).",
+      "Solang adventure activities (paragliding, zorbing, ATV, skiing, ropeway tickets).",
+      "Heater charges if levied by hotel directly, lunches, entry tickets & 5% GST."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Chandigarh to Shimla – Colonial Hill Arrival",
+        "location": "Shimla",
+        "description": "Your private chauffeur meets you in Delhi or Chandigarh for the scenic climb into pine-scented Shimla. Check in to your hill-view hotel and take a romantic evening stroll past Christ Church along The Ridge and Lakkar Bazaar.",
+        "morningActivity": "Private pickup from Delhi / Chandigarh and scenic Shivalik foothills climb",
+        "afternoonActivity": "Check in to Shimla hotel and unwind",
+        "eveningActivity": "Walk hand-in-hand on Mall Road & The Ridge; dinner at hotel",
+        "stay": "4★ Hill Hotel, Shimla",
+        "mealsIncluded": "Dinner",
+        "transfers": "Private Sedan pickup"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kufri Snow Ridges, Green Valley & Jakhoo Sunset",
+        "location": "Kufri & Shimla",
+        "description": "After breakfast, drive past Green Valley pines to Kufri for panoramic Himalayan views and optional adventure park fun. Return in the afternoon to explore Viceregal Lodge or Jakhoo Temple sunset viewpoints.",
+        "morningActivity": "Breakfast & scenic drive to Green Valley and Kufri highlands",
+        "afternoonActivity": "Visit Viceregal Lodge / Jakhoo Ropeway & sunset views",
+        "eveningActivity": "Cozy café evening on Mall Road & dinner at hotel",
+        "stay": "4★ Hill Hotel, Shimla",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private sightseeing cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Shimla to Manali via Kullu Valley & River Rafting Stop",
+        "location": "Shimla → Kullu → Manali",
+        "description": "Embark on one of Himachal's prettiest mountain drives past Sundernagar Lake, Pandoh Dam, and the roaring Beas River in Kullu (optional white-water rafting or Pashmina shawl factory stop). Check into your Manali orchard resort to floral bed decoration and a candlelit dinner.",
+        "morningActivity": "Drive from Shimla past Pandoh Dam & Beas gorge",
+        "afternoonActivity": "Optional Kullu river rafting / local shawl weavers visit; arrive Manali",
+        "eveningActivity": "Floral bed welcome, honeymoon cake & candlelit dinner",
+        "stay": "4★ Orchard Resort / Cottage, Manali",
+        "mealsIncluded": "Breakfast & Candlelit Dinner",
+        "transfers": "Private intercity cab"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Solang Valley Snow Adventure & Atal Tunnel to Sissu",
+        "location": "Solang & Sissu (Lahaul)",
+        "description": "Head up to Solang Valley for scenic ropeway views, zorbing, or snow play in winter, then drive through the engineering marvel of the 9.02 km Atal Tunnel into dramatic Lahaul Valley and Sissu Waterfall (weather/road permitting).",
+        "morningActivity": "Drive to Solang Valley for meadows, snow & ropeway options",
+        "afternoonActivity": "Cross Atal Tunnel into Sissu Village & riverside photography",
+        "eveningActivity": "Return to Manali resort for hot Kahwa/tea and dinner",
+        "stay": "4★ Orchard Resort / Cottage, Manali",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private excursion cab"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Old Manali Cafés, Hadimba Forest & Vashisht Springs",
+        "location": "Manali Local",
+        "description": "Keep Day 5 unhurried for couples. Walk beneath giant deodars at 1553 Hadimba Devi Temple, visit Vashisht hot sulphur springs, spend a relaxed afternoon at river-facing cafés in Old Manali, and shop at Mall Road.",
+        "morningActivity": "Quiet morning walk at Hadimba Devi Temple & Van Vihar pines",
+        "afternoonActivity": "Vashisht Temple hot springs & riverside coffee in Old Manali",
+        "eveningActivity": "Souvenir shopping at Manali Mall Road & farewell dinner",
+        "stay": "4★ Orchard Resort / Cottage, Manali",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private local cab"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Manali to Delhi / Chandigarh Departure",
+        "location": "Manali → Delhi / Chandigarh",
+        "description": "After breakfast, check out and begin the scenic descent back to Chandigarh (approx. 8 hrs) or Delhi NCR (approx. 12 hrs) with timeless Himachal honeymoon memories.",
+        "morningActivity": "Breakfast & check-out from Manali resort",
+        "afternoonActivity": "Scenic highway drive along the Beas Valley",
+        "eveningActivity": "Drop-off at Chandigarh / Delhi Airport or Railway Station",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private return cab"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a Shimla Manali honeymoon package from Delhi cost?",
+        "answer": "Our 6 Days / 5 Nights Shimla & Manali Honeymoon Package starts at ₹15,499 per person (₹30,998 per couple), including 4-star hill stays, daily breakfast & dinner, candlelit dinner, flower bed decoration, cake, and a 100% private sedan from Delhi or Chandigarh."
+      },
+      {
+        "question": "Can we take an overnight Volvo from Delhi instead of a private cab all the way?",
+        "answer": "Yes. You can opt for semi-sleeper Volvo tickets from Delhi to Shimla/Manali with a private local cab for sightseeing, which reduces long highway sitting time and cuts total cost."
+      },
+      {
+        "question": "When is the best time for snowfall on a Shimla Manali honeymoon?",
+        "answer": "Late December through February brings the highest snowfall around Shimla, Kufri, Solang Valley, and Sissu via the Atal Tunnel. March to June is ideal for lush apple blossoms and pleasant weather."
+      },
+      {
+        "question": "Is Atal Tunnel to Sissu included in the private cab package?",
+        "answer": "Yes, a day excursion to Solang Valley and through the Atal Tunnel to Sissu (Lahaul) is included in the standard itinerary, subject to local snow clearance and highway opening."
+      }
+    ],
+    "season": "All Season (Dec–Feb Snowfall & Mar–Jun Pleasant)",
+    "seoTitle": "Shimla Manali Honeymoon Package Delhi (6D/5N) – ₹15,499",
+    "seoDescription": "Book 6D/5N Shimla Manali honeymoon package from Delhi at ₹15,499/person. Includes 4-star stays, candlelit dinner, flower bed, Solang & Atal Tunnel cab.",
+    "isFeatured": true,
+    "isPopular": true
+  },
+  {
+    "id": "pkg-spiti-valley-7d6n",
+    "slug": "spiti-valley-kaza-chandratal-road-trip-7d6n",
+    "title": "Spiti Valley Full Circuit – Kaza & Chandratal (7D/6N)",
+    "destination": "Spiti Valley, Himachal Pradesh",
+    "destinationSlug": "spiti-valley",
+    "state": "Himachal Pradesh",
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 18999,
+    "originalPrice": 23500,
+    "tripType": [
+      "Adventure",
+      "Friends",
+      "Group",
+      "Couple",
+      "Nature"
+    ],
+    "hotelCategory": "Standard 3★",
+    "ratings": 4.9,
+    "reviewCount": 84,
+    "startingCity": "Shimla / Chandigarh (Pickup) & Manali / Chandigarh (Drop)",
+    "bestFor": "Adventure Seekers, Photographers, Groups & Mountain Road-Trippers",
+    "heroImage": "/content/destinations/himachal-pradesh/4.avif",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/himachal-pradesh/4.avif",
+        "caption": "High-Altitude Mountain Valleys & Passes of Spiti"
+      },
+      {
+        "src": "/content/destinations/ladakh/2.jpg",
+        "caption": "Ancient Cliffside Monasteries & Himalayan Prayer Flags"
+      },
+      {
+        "src": "/content/destinations/ladakh/1.jpg",
+        "caption": "Crystal Alpine Waters & Chandratal Lake Reflections"
+      }
+    ],
+    "overview": "Experience Himachal’s dramatic trans-Himalayan cold desert safely with Safar Trails' 7 Days / 6 Nights Spiti Valley Full Circuit. Engineered around gradual altitude gain via Shimla, Kinnaur, Kalpa, and Tabo before ascending to Kaza (12,500 ft) and exiting across Kunzum Pass and Chandratal Lake into Manali, this route drastically reduces altitude discomfort compared to rushed Manali-side entries.\n\nExplore 1,000-year-old Tabo and Key Monasteries, mail postcards from Hikkim (the world's highest post office), stand on Asia's highest suspension bridge at Chicham, and camp under Milky Way stars beside crescent-shaped Chandratal Lake.",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "6 Nights / 7 Days"
+      },
+      {
+        "label": "Circuit Route",
+        "value": "Chandigarh/Shimla → Kalpa → Tabo → Kaza → Chandratal → Manali → Chandigarh"
+      },
+      {
+        "label": "Accommodation",
+        "value": "Boutique mountain hotels, authentic heated Spitian homestays & Chandratal Swiss camp"
+      },
+      {
+        "label": "Vehicle",
+        "value": "Private mountain SUV (Innova/Scorpio/Bolero) or Tempo Traveller for groups"
+      },
+      {
+        "label": "Meals Included",
+        "value": "Daily Breakfast & Dinner (6 Breakfasts & 6 Dinners)"
+      },
+      {
+        "label": "Best Season",
+        "value": "Mid-May to Early October (Full Circuit); Winter Spiti via Shimla returns Nov–Apr"
+      }
+    ],
+    "highlights": [
+      "Gradual acclimatized routing via Kinnaur Valley, Kalpa & Nako Lake",
+      "Key Monastery, Chicham Bridge (Asia's highest bridge) & Kibber wildlife plateau",
+      "World's highest inhabited villages: Hikkim Post Office, Komic & Langza Buddha Statue",
+      "Overnight alpine camping near Chandratal Lake under crystal night skies (seasonal)",
+      "1,000-year-old Tabo Monastery murals & cliffside Dhankar Monastery",
+      "Drive through Kunzum La (14,931 ft) and the 9.02 km Atal Tunnel into Manali"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across Kalpa/Sangla, Tabo, Kaza (2 nights), Chandratal camps, and Manali.",
+      "Daily Breakfast and Dinner throughout the itinerary.",
+      "100% Private high-clearance mountain SUV / Tempo Traveller with expert Himalayan driver.",
+      "All fuel, driver allowances, state entry fees, toll taxes, and oxygen cylinder backup in vehicle.",
+      "24x7 Safar Trails route monitoring and permit coordination."
+    ],
+    "exclusions": [
+      "Flights or train tickets to/from Chandigarh or Delhi.",
+      "Lunches, monastery entry donations, and Inner Line Permits for foreign nationals.",
+      "River rafting, zipline, or optional adventure activities in Manali/Solang.",
+      "Unforeseen weather roadblocks, extra stays due to landslides, and 5% GST."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Chandigarh / Shimla to Kalpa – Entering the Sutlej Gorge",
+        "location": "Kalpa, Kinnaur",
+        "description": "Meet your mountain driver at Chandigarh or Shimla and drive along the dramatic Hindustan–Tibet Highway past Narkanda and Rampur into Kinnaur Valley. Reach Kalpa by evening for views of the sacred Kinner Kailash massif.",
+        "morningActivity": "Pickup from Chandigarh/Shimla and drive through Narkanda apple belt",
+        "afternoonActivity": "Scenic drive alongside the Sutlej river cliffs into Kinnaur",
+        "eveningActivity": "Sunset view of Kinner Kailash peaks, dinner & stay in Kalpa",
+        "stay": "Mountain Hotel in Kalpa",
+        "mealsIncluded": "Dinner",
+        "transfers": "Private SUV/Tempo Traveller"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kalpa to Tabo via Nako Lake & Gue Mummy Monastery",
+        "location": "Nako & Tabo",
+        "description": "Visit Suicide Point in Roghi and cross Khab Sangam (where the Spiti River meets the Sutlej). Stop at reflective Nako Lake for lunch and detour to Gue Village to view the preserved 500-year-old monk mummy before checking in at Tabo.",
+        "morningActivity": "Drive past Khab confluence and climb Nako loops",
+        "afternoonActivity": "Explore Nako Lake & Gue Monastery (subject to road access)",
+        "eveningActivity": "Check-in at Tabo heritage guesthouse & dinner",
+        "stay": "Guesthouse / Hotel in Tabo",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private mountain vehicle"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Tabo Monastery & Dhankar Cliff Fortress to Kaza",
+        "location": "Tabo → Dhankar → Kaza",
+        "description": "Explore the ancient 996 AD mud chambers of Tabo Monastery, then wind up to dramatic Dhankar Monastery balancing above the Spiti–Pin confluence. Arrive in Kaza, the vibrant heart of Spiti Valley, by evening.",
+        "morningActivity": "Guided visit to Tabo Monastery & drive to Dhankar cliffside gompa",
+        "afternoonActivity": "Pin Valley viewpoint (or quick Mudh detour time permitting) & drive to Kaza",
+        "eveningActivity": "Stroll Kaza local market and café street; dinner & overnight stay",
+        "stay": "Boutique Hotel / Homestay in Kaza",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private mountain vehicle"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Kaza High Villages – Key Monastery, Chicham, Langza, Hikkim & Komic",
+        "location": "Spiti High-Altitude Loop",
+        "description": "Set out on Spiti’s iconic high-altitude circuit. Receive morning butter tea at Key Monastery, cross Chicham Suspension Bridge at 13,596 ft, post stamped letters from Hikkim (highest post office), dine at Komic, and photograph the golden Buddha of Langza.",
+        "morningActivity": "Visit Key Monastery & Chicham Bridge across Samba Lamba Nallah",
+        "afternoonActivity": "High-village circuit covering Kibber, Komic, Hikkim & Langza fossil village",
+        "eveningActivity": "Return to Kaza for warm dinner and stargazing",
+        "stay": "Boutique Hotel / Homestay in Kaza",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private mountain vehicle"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Kaza to Chandratal Lake via Kunzum Pass (14,931 ft)",
+        "location": "Kunzum La & Chandratal",
+        "description": "Drive along barren riverbeds to Losar, cross prayer-flag-draped Kunzum Pass, and turn off toward Chandratal Lake (open mid-June–early Oct; off-season substitutes return route). Walk to the crescent lake shore before retiring to your cozy camp.",
+        "morningActivity": "Breakfast & drive past Losar up to Kunzum La stupas",
+        "afternoonActivity": "Visit Chandratal ('Moon Lake') shoreline at 14,100 ft",
+        "eveningActivity": "Hot camp dinner and Milky Way stargazing (weather permitting)",
+        "stay": "Swiss / Dome Camps near Chandratal (or Batal/Sissu off-season)",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private 4x4/SUV transfer"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Chandratal to Manali via Batal, Gramphu & Atal Tunnel",
+        "location": "Chandratal → Manali",
+        "description": "Cross the rugged Chandra Valley riverbed through Chhatru and Gramphu before joining the smooth paved highway at the Atal Tunnel portal into green Kullu-Manali.",
+        "morningActivity": "Drive along Chandra Valley river crossing toward Gramphu",
+        "afternoonActivity": "Pass through Atal Tunnel and Solang Valley into Manali",
+        "eveningActivity": "Relax at Old Manali cafés, hot shower, dinner & hotel stay",
+        "stay": "3★ Hotel in Manali",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private mountain vehicle"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Manali to Chandigarh Departure",
+        "location": "Manali → Chandigarh",
+        "description": "Enjoy breakfast amidst pine trees before descending along the Beas River via Kullu and Mandi back to Chandigarh Airport/Station (or overnight Volvo/cab to Delhi).",
+        "morningActivity": "Breakfast & scenic Beas river drive toward Chandigarh",
+        "afternoonActivity": "Drop at Chandigarh Airport / Railway Station",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private return highway transfer"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time for this 7-day Spiti Valley full circuit?",
+        "answer": "Mid-June to early October is best for the full Shimla–Kaza–Chandratal–Manali loop when Kunzum Pass and Chandratal Lake are open. From November to May, Spiti remains accessible via the Shimla–Kinnaur highway only."
+      },
+      {
+        "question": "Why does this itinerary enter via Shimla instead of Manali?",
+        "answer": "Entering via Shimla rises gradually from 7,000 ft to 9,700 ft (Kalpa) to 10,700 ft (Tabo) to 12,500 ft (Kaza), letting your body acclimatize naturally and preventing acute altitude sickness."
+      },
+      {
+        "question": "How much does a Spiti Valley tour package cost per person?",
+        "answer": "Our 7D/6N private Spiti circuit starts at ₹18,999 per person (based on 4–6 travellers sharing an SUV/Tempo Traveller), including 6 nights stay, daily breakfast and dinner, tolls, and oxygen backup."
+      },
+      {
+        "question": "Can couples or solo travellers book this Spiti Valley trip?",
+        "answer": "Yes. Couples can book a private SUV (Dzire/Ertiga/Innova depending on season), and solo travellers can join our curated small-group Tempo Traveller departures."
+      }
+    ],
+    "season": "May to October (Full Circuit) | Winter Spiti Nov to April",
+    "seoTitle": "Spiti Valley Tour Package (7D/6N) – Kaza & Chandratal Price",
+    "seoDescription": "Book 7D/6N Spiti Valley road trip from ₹18,999 ex-Shimla/Chandigarh. Acclimatized Kalpa–Tabo–Key Monastery–Hikkim–Chandratal Lake–Manali SUV tour.",
+    "isFeatured": true,
+    "isPopular": true
+  },
+  {
+    "id": "pkg-udaipur-jodhpur-5d4n",
+    "slug": "udaipur-jodhpur-romantic-heritage-5d4n",
+    "title": "Udaipur & Jodhpur Royal Lake-Blue City Tour (5D/4N)",
+    "destination": "Udaipur & Jodhpur, Rajasthan",
+    "destinationSlug": "udaipur",
+    "state": "Rajasthan",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 16999,
+    "originalPrice": 21500,
+    "tripType": [
+      "Couple",
+      "Honeymoon",
+      "Heritage",
+      "Luxury",
+      "Family"
+    ],
+    "hotelCategory": "Heritage Boutique",
+    "ratings": 4.9,
+    "reviewCount": 74,
+    "startingCity": "Udaipur (Pickup) & Jodhpur (Drop)",
+    "bestFor": "Couples, Heritage Lovers & Boutique Family Holidays",
+    "heroImage": "/content/destinations/udaipur/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/udaipur/1.jpg",
+        "caption": "Shimmering Lake Pichola & City Palace Facades in Udaipur"
+      },
+      {
+        "src": "/content/destinations/rajasthan/2.jpg",
+        "caption": "Royal Courtyards & Heritage Architecture of Mewar"
+      },
+      {
+        "src": "/content/destinations/rajasthan/4.avif",
+        "caption": "Towering Mehrangarh Fort overlooking Jodhpur's Blue City"
+      }
+    ],
+    "overview": "Pair Rajasthan’s romantic City of Lakes with its dramatic Blue City on Safar Trails' 5 Days / 4 Nights Udaipur & Jodhpur Heritage Tour. Designed for couples and families who prefer heritage havelis and unhurried sightseeing over exhausting mega-loops, this itinerary moves gracefully from Udaipur's Lake Pichola across the forested Aravallis via Kumbhalgarh Fort and Ranakpur’s 1,444-pillar marble Jain temple into majestic Jodhpur.",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "4 Nights / 5 Days"
+      },
+      {
+        "label": "Route",
+        "value": "Udaipur (2N) → Kumbhalgarh & Ranakpur → Jodhpur (2N)"
+      },
+      {
+        "label": "Accommodation",
+        "value": "Restored Heritage Havelis & Boutique 4★ Properties"
+      },
+      {
+        "label": "Transfers",
+        "value": "100% Private AC Sedan / Innova Crysta (Udaipur pickup to Jodhpur drop)"
+      },
+      {
+        "label": "Meals Included",
+        "value": "Daily Breakfast at all heritage stays"
+      }
+    ],
+    "highlights": [
+      "Udaipur City Palace Museum, Jagdish Temple & Lake Pichola golden-hour boat views",
+      "Sajjangarh Monsoon Palace Aravalli sunset & Fateh Sagar Lake promenade",
+      "Kumbhalgarh UNESCO Fort (36 km Great Wall of India) & Ranakpur Marble Jain Temple",
+      "Mighty Mehrangarh Fort, Jaswant Thada marble cenotaph & Toorji Ka Jhalra stepwell",
+      "Blue City heritage walking lanes & Jodhpur Clock Tower spice bazaars",
+      "Convenient one-way routing (land Udaipur, depart Jodhpur) saving backtracking"
+    ],
+    "inclusions": [
+      "4 Nights stay in vetted heritage boutique hotels (2N Udaipur, 2N Jodhpur).",
+      "Daily Breakfast at hotels.",
+      "100% Private AC Sedan/SUV from Udaipur arrival to Jodhpur Airport/Station departure.",
+      "En-route sightseeing stop at Kumbhalgarh Fort and Ranakpur Jain Temples.",
+      "All fuel, driver allowances, tolls, and parking fees."
+    ],
+    "exclusions": [
+      "Flight or train tickets into Udaipur and out of Jodhpur.",
+      "Monument entry tickets, City Palace fees, audio guides & Lake Pichola boat tickets.",
+      "Lunches, rooftop dinners, personal shopping, and 5% GST."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Udaipur – Lake Pichola & Bagore Ki Haveli",
+        "location": "Udaipur",
+        "description": "Arrive at Udaipur Airport or Station and transfer to your heritage haveli. Spend late afternoon beside Lake Pichola and Gangaur Ghat, then attend the traditional Rajasthani folk dance show at Bagore Ki Haveli before a rooftop lakeside dinner.",
+        "morningActivity": "Udaipur Airport / Station pickup & check-in",
+        "afternoonActivity": "Relax by Gangaur Ghat & optional sunset boat ride on Lake Pichola",
+        "eveningActivity": "Bagore Ki Haveli Dharohar folk dance & lakeside rooftop dining",
+        "stay": "Heritage Boutique Hotel, Udaipur",
+        "mealsIncluded": "No meals Day 1",
+        "transfers": "Private AC pickup"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Udaipur Royal Palaces, Saheliyon Ki Bari & Monsoon Palace",
+        "location": "Udaipur",
+        "description": "Explore the sprawling City Palace Museum and Jagdish Temple in the morning, continue to fountain gardens at Saheliyon Ki Bari and Fateh Sagar Lake, and end the day watching sunset spill across the Aravallis from Sajjangarh Monsoon Palace.",
+        "morningActivity": "Guided visit to City Palace Complex & Jagdish Temple",
+        "afternoonActivity": "Saheliyon Ki Bari gardens & Fateh Sagar Lake drive",
+        "eveningActivity": "Sunset panorama from Sajjangarh Monsoon Palace",
+        "stay": "Heritage Boutique Hotel, Udaipur",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private AC sightseeing cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Udaipur to Jodhpur via Kumbhalgarh Fort & Ranakpur Temples",
+        "location": "Kumbhalgarh & Ranakpur → Jodhpur",
+        "description": "Drive north into the Aravalli hills to walk the massive ramparts of Kumbhalgarh Fort, then descend to Ranakpur’s serene 15th-century marble Chaumukha Temple (no two pillars carved alike). Reach Jodhpur by dusk.",
+        "morningActivity": "Drive from Udaipur to Kumbhalgarh Fort",
+        "afternoonActivity": "Explore Ranakpur Jain Temples & continue through Marwar plains",
+        "eveningActivity": "Check into Jodhpur boutique hotel near Old City or Ratanada",
+        "stay": "Heritage Boutique Hotel, Jodhpur",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private AC intercity cab"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Jodhpur – Mehrangarh Fort, Jaswant Thada & Blue City Walk",
+        "location": "Jodhpur",
+        "description": "Ascend towering Mehrangarh Fort—one of India's finest preserved hill forts—along with serene marble Jaswant Thada and Umaid Bhawan Palace Museum. Spend late afternoon exploring indigo-painted Blue City lanes, Toorji Ka Jhalra stepwell, and Clock Tower spice shops.",
+        "morningActivity": "Mehrangarh Fort palaces, museum & Jaswant Thada",
+        "afternoonActivity": "Umaid Bhawan Palace Museum & Toorji Ka Jhalra stepwell",
+        "eveningActivity": "Blue City heritage walk & Clock Tower spice market",
+        "stay": "Heritage Boutique Hotel, Jodhpur",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private AC sightseeing cab"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Departure from Jodhpur",
+        "location": "Jodhpur Departure",
+        "description": "Enjoy Rajasthani breakfast before private transfer to Jodhpur Airport (JDH) or Jodhpur Junction for your journey home (or optional return transfer to Udaipur if arranged).",
+        "morningActivity": "Breakfast & check-out",
+        "afternoonActivity": "Private drop-off at Jodhpur Airport / Railway Station",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private airport/station drop"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 5-day Udaipur and Jodhpur heritage tour cost?",
+        "answer": "Our 5D/4N Udaipur & Jodhpur package starts at ₹16,999 per person on twin sharing, including boutique heritage haveli stays, daily breakfast, Kumbhalgarh & Ranakpur stops, and a 100% private AC cab."
+      },
+      {
+        "question": "Are Kumbhalgarh Fort and Ranakpur Jain Temples easy to cover on the drive from Udaipur to Jodhpur?",
+        "answer": "Yes! Both sit right along the scenic Aravalli corridor between Udaipur and Jodhpur, making Day 3 an iconic architectural drive with manageable walking times."
+      },
+      {
+        "question": "What is the best time to visit Udaipur and Jodhpur?",
+        "answer": "October to March offers pleasant daytime sightseeing weather (12°C–26°C). Monsoon (July–August) makes Udaipur's lakes and Aravalli hills wonderfully lush."
+      },
+      {
+        "question": "Can this trip be upgraded with palace stays or a Jaisalmer desert extension?",
+        "answer": "Yes. You can add 2 nights in Jaisalmer Sam Sand Dunes or upgrade to 5-star heritage palaces like Taj/Oberoi/WelcomHeritage properties."
+      }
+    ],
+    "season": "All Season (October to March Peak Season)",
+    "seoTitle": "Udaipur & Jodhpur Tour Package (5D/4N) – Heritage Havelis",
+    "seoDescription": "Book 5D/4N Udaipur & Jodhpur heritage tour from ₹16,999. Includes Lake Pichola, City Palace, Kumbhalgarh, Ranakpur, Mehrangarh Fort & private AC cab.",
+    "isFeatured": true,
+    "isPopular": true
+  },
+  {
     "id": "pkg-uttarakhand-rishikesh-corbett",
     "slug": "uttarakhand-rishikesh-mussoorie-corbett",
     "title": "Uttarakhand Tour Package",
@@ -6364,6 +7078,169 @@ export const packagesData: Package[] = [
     "season": "Year-round (March to June & September to November Pleasant)",
     "seoTitle": "Uttarakhand Tour Package (9N/10D) – Explore the Himalayas | Safar Trails",
     "seoDescription": "Book the 9N/10D Uttarakhand Tour Package with Safar Trails from Kathgodam. Discover Nainital, Kumaon lakes, Ranikhet, Kausani, Chopta, Auli & Jim Corbett.",
+    "isFeatured": true,
+    "isPopular": true
+  },
+  {
+    "id": "pkg-varanasi-ayodhya-prayagraj-5d4n",
+    "slug": "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
+    "title": "Kashi, Prayagraj & Ayodhya Spiritual Tour (5D/4N)",
+    "destination": "Varanasi, Prayagraj & Ayodhya, UP",
+    "destinationSlug": "varanasi",
+    "state": "Uttar Pradesh",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 14999,
+    "originalPrice": 18500,
+    "tripType": [
+      "Spiritual",
+      "Family",
+      "Group",
+      "Heritage",
+      "Cultural"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.9,
+    "reviewCount": 118,
+    "startingCity": "Varanasi (Pickup) & Ayodhya / Varanasi (Drop)",
+    "bestFor": "Families, Senior Citizens & Spiritual Pilgrims",
+    "heroImage": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/hero.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/hero.jpg",
+        "caption": "Sacred Dawn Ghats of Kashi along the Ganga"
+      },
+      {
+        "src": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/ganga-aarti.jpg",
+        "caption": "Evening Ganga Aarti at Dashashwamedh Ghat, Varanasi"
+      }
+    ],
+    "overview": "Complete North India’s sacred golden triangle in comfort with Safar Trails' 5 Days / 4 Nights Varanasi, Prayagraj & Ayodhya Spiritual Tour. Thoughtfully paced for senior citizens and multi-generational families, this private cab pilgrimage connects Kashi Vishwanath Corridor, evening Ganga Aarti, Sarnath, Prayagraj’s holy Triveni Sangam, and Shri Ram Janmabhoomi Mandir in Ayodhya.\n\nWe handle clean elevator-equipped hotels, morning and evening boat arrangements on the Ganga and Sangam, and flexible drop-off at either Ayodhya Airport/Station or back in Varanasi.",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "4 Nights / 5 Days"
+      },
+      {
+        "label": "Sacred Route",
+        "value": "Varanasi (2N) → Prayagraj (Day Visit) → Ayodhya (2N or 1N+Varanasi)"
+      },
+      {
+        "label": "Accommodation",
+        "value": "Clean 3★ / Deluxe 4★ Hotels with lift access for elders"
+      },
+      {
+        "label": "Transfers",
+        "value": "100% Private AC Sedan / Innova Crysta / Tempo Traveller"
+      },
+      {
+        "label": "Meals Included",
+        "value": "Daily Pure-Veg Breakfast (Dinner option available on request)"
+      }
+    ],
+    "highlights": [
+      "Kashi Vishwanath Jyotirlinga Corridor, Kal Bhairav & Sankat Mochan darshan",
+      "Sunrise rowing boat cruise & evening Dashashwamedh Ghat Ganga Aarti",
+      "Sarnath Dhamek Stupa & Buddhist heritage excursion",
+      "Triveni Sangam boat visit, Bade Hanuman Ji & Anand Bhawan in Prayagraj",
+      "Shri Ram Janmabhoomi Mandir, Hanuman Garhi, Kanak Bhawan & Saryu Aarti in Ayodhya",
+      "Senior-citizen friendly pacing with private cab & elevator-equipped stays"
+    ],
+    "inclusions": [
+      "4 Nights accommodation in vetted 3★/4★ hotels (2N Varanasi, 1N Prayagraj/Ayodhya & 1N Ayodhya/Varanasi as chosen).",
+      "Daily Breakfast (pure vegetarian options available).",
+      "100% Private AC vehicle for all airport/station transfers and intercity highway runs.",
+      "One sunrise Ganga boat ride in Varanasi and Sangam boat assistance coordination.",
+      "All fuel, driver allowances, highway tolls, and parking fees."
+    ],
+    "exclusions": [
+      "Flight or train tickets to Varanasi / Ayodhya.",
+      "Official VIP / Sugam Darshan passes (guided free online registration provided; charges if applicable paid directly).",
+      "E-rickshaw / auto shuttle fares inside pedestrianized temple zones.",
+      "Lunches, dinners, monument entry tickets, and 5% GST."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Varanasi – Evening Ganga Aarti",
+        "location": "Varanasi",
+        "description": "Arrive at Varanasi Airport or Railway Station and transfer to your hotel. Rest and refresh before heading toward Dashashwamedh Ghat in the evening for the mesmerizing Ganga Aarti ritual accompanied by temple bells and brass lamps.",
+        "morningActivity": "Varanasi Airport / Station pickup & hotel check-in",
+        "afternoonActivity": "Relax and enjoy authentic Banarasi snacks",
+        "eveningActivity": "Witness evening Ganga Aarti at Dashashwamedh Ghat",
+        "stay": "Hotel in Varanasi",
+        "mealsIncluded": "No meals Day 1",
+        "transfers": "Private AC pickup"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Sunrise Ganga Boat Ride, Kashi Vishwanath & Sarnath",
+        "location": "Varanasi & Sarnath",
+        "description": "Begin at dawn with a peaceful boat cruise along the ghats from Assi to Manikarnika, followed by darshan at Kashi Vishwanath Corridor and Annapurna Temple. Afternoon visit to Sarnath’s Dhamek Stupa and museum, plus Sankat Mochan and Tulsi Manas temples.",
+        "morningActivity": "Sunrise Ganga boat cruise & Kashi Vishwanath Jyotirlinga darshan",
+        "afternoonActivity": "Excursion to Sarnath Buddhist Stupa & Museum",
+        "eveningActivity": "Visit Sankat Mochan & local Banarasi silk market",
+        "stay": "Hotel in Varanasi",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private AC sightseeing cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Varanasi to Prayagraj Triveni Sangam – Onward to Ayodhya",
+        "location": "Prayagraj → Ayodhya",
+        "description": "Drive 2.5 hours to Prayagraj for a sacred boat visit to Triveni Sangam (confluence of Ganga, Yamuna & Saraswati), Bade Hanuman Mandir, and Anand Bhawan. Continue roughly 3.5–4 hours north to Ayodhya for overnight check-in.",
+        "morningActivity": "Drive Varanasi to Prayagraj & boat ride to Triveni Sangam",
+        "afternoonActivity": "Visit Bade Hanuman Temple & Anand Bhawan museum; drive to Ayodhya",
+        "eveningActivity": "Evening check-in & rest in Ayodhya",
+        "stay": "Hotel in Ayodhya",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private intercity AC vehicle"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Ayodhya Darshan – Shri Ram Mandir, Hanuman Garhi & Saryu Aarti",
+        "location": "Ayodhya",
+        "description": "Experience morning darshan at the grand Shri Ram Janmabhoomi Mandir, followed by hilltop Hanuman Garhi, Kanak Bhawan, and Dashrath Mahal. At dusk, attend the peaceful Saryu River Aarti at Ram Ki Paidi.",
+        "morningActivity": "Morning darshan at Shri Ram Janmabhoomi Mandir & Hanuman Garhi",
+        "afternoonActivity": "Visit Kanak Bhawan & Dashrath Mahal; lunch rest at hotel",
+        "eveningActivity": "Illuminated Saryu River Aarti at Ram Ki Paidi ghats",
+        "stay": "Hotel in Ayodhya (or return drive to Varanasi overnight)",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private local vehicle (e-cart where restricted)"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Departure from Ayodhya or Varanasi",
+        "location": "Ayodhya / Varanasi Departure",
+        "description": "After breakfast, check out for private drop-off at Maharishi Valmiki International Airport / Ayodhya Dham Junction (or return 4-hour drive to Varanasi Airport/Station depending on your return booking).",
+        "morningActivity": "Breakfast & check-out",
+        "afternoonActivity": "Drop at Ayodhya or Varanasi Airport / Railway Station",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private departure transfer"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 5-day Varanasi, Prayagraj and Ayodhya package cost?",
+        "answer": "Our 5D/4N Kashi–Prayagraj–Ayodhya Spiritual Tour starts at ₹14,999 per person on twin sharing, covering 4 nights in clean 3★/4★ hotels, daily breakfast, sunrise Ganga boat ride, and a 100% private AC cab."
+      },
+      {
+        "question": "Can we start in Varanasi and fly out directly from Ayodhya Airport?",
+        "answer": "Yes! Arriving at Varanasi Airport (VNS) and departing from Ayodhya Airport (AYJ)—or vice versa—saves a 4-hour return drive and is included at no extra routing hassle."
+      },
+      {
+        "question": "Is this pilgrimage tour comfortable for elderly parents and senior citizens?",
+        "answer": "Yes. We select elevator-equipped hotels, schedule unhurried morning darshans, and arrange private AC Innova Crystas or Tempo Travellers with minimal highway fatigue."
+      },
+      {
+        "question": "Are Ram Mandir and Kashi Vishwanath VIP darshan passes included?",
+        "answer": "Temple entry at both shrines is free. Paid Sugam Darshan or official Aarti slots are booked directly with devotee Aadhaar ID on official trust portals, and our team guides you through securing them early."
+      }
+    ],
+    "season": "All Season (October to March Most Pleasant)",
+    "seoTitle": "Varanasi Ayodhya Prayagraj Tour (5D/4N) – Kashi Package",
+    "seoDescription": "Book 5D/4N Kashi, Prayagraj Triveni Sangam & Ayodhya Ram Mandir tour from ₹14,999. Private AC cab, elevator-equipped stays & Ganga boat included.",
     "isFeatured": true,
     "isPopular": true
   }

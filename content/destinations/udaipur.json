@@ -1,0 +1,92 @@
+{
+  "slug": "udaipur",
+  "name": "Udaipur",
+  "tagline": "The City of Lakes — Palaces, Sunset Ghats & Romantic Mewar Heritage",
+  "state": "Rajasthan",
+  "heroImage": "/content/destinations/udaipur/1.jpg",
+  "cardImage": "/content/destinations/udaipur/1.jpg",
+  "shortDescription": "Marble palaces floating on Lake Pichola, golden-hour rooftops in the Old City, Sajjangarh Monsoon Palace hills, and heritage Mewar hospitality.",
+  "fullOverview": "Framed by the misty Aravalli hills and shimmering lakes, Udaipur is India's premier romantic and heritage escape. Whether you spend a quick 3-day weekend gliding past Jag Mandir on Lake Pichola and exploring the grand City Palace Museum, or pair Udaipur with Kumbhalgarh Fort, Ranakpur Jain Temples, and Jodhpur on a 5-day Mewar–Marwar circuit, Safar Trails pairs boutique lake-facing stays with private chauffeur transfers.",
+  "bestTime": "September to March (Crisp evenings, glowing lakes & wedding/honeymoon season) | July to August (Lush monsoon Aravalli greenery)",
+  "temperatureRange": "Winter: 9°C - 25°C | Summer: 25°C - 40°C",
+  "startingPrice": 7999,
+  "idealDays": "3 to 5 Days",
+  "highlights": [
+    "City Palace Museum complex overlooking Lake Pichola and Jagdish Temple",
+    "Sunset boat cruise on Lake Pichola past Jag Mandir and Taj Lake Palace",
+    "360-degree Aravalli sunset panorama from Sajjangarh (Monsoon Palace)",
+    "Morning walks at Fateh Sagar Lake, Saheliyon Ki Bari & Gangaur Ghat",
+    "Bagore Ki Haveli traditional Rajasthani folk dance & puppet evening show",
+    "Easy day trips or onward extensions to Kumbhalgarh Fort, Ranakpur & Jodhpur"
+  ],
+  "howToReach": {
+    "air": "Maharana Pratap Airport (UDR), Dabok sits 22 km east of the city with direct daily flights from Delhi, Mumbai, Bengaluru, Jaipur, and Hyderabad.",
+    "rail": "Udaipur City (UDZ) connects comfortably via overnight Mewar Express from Delhi, Vande Bharat from Jaipur/Ajmer, and direct trains from Ahmedabad.",
+    "road": "Smooth 6-lane highways link Udaipur with Ahmedabad (4.5 hrs), Jodhpur via Ranakpur (4.5–5 hrs), Jaipur (6 hrs), and Delhi NCR (9–10 hrs)."
+  },
+  "topAttractions": [
+    {
+      "name": "City Palace & Crystal Gallery",
+      "description": "Rajasthan's largest royal palace complex featuring mosaic courtyards, peacock alcoves, and sweeping balconies over Lake Pichola.",
+      "image": "/content/destinations/udaipur/1.jpg"
+    },
+    {
+      "name": "Lake Pichola & Gangaur Ghat",
+      "description": "The soul of Udaipur—lined with illuminated havelis, arched stone ghats, and sunset boat cruises around Jag Mandir Island.",
+      "image": "/content/destinations/rajasthan/2.jpg"
+    },
+    {
+      "name": "Sajjangarh (Monsoon Palace) & Fateh Sagar",
+      "description": "Hilltop 19th-century marble palace offering dramatic sunset silhouettes over Udaipur's interconnected lake network.",
+      "image": "/content/destinations/rajasthan/4.avif"
+    },
+    {
+      "name": "Kumbhalgarh Fort & Ranakpur (Day Excursion)",
+      "description": "UNESCO hill fort boasting the world's second-longest continuous wall (36 km), paired with Ranakpur's 1,444 carved marble pillars.",
+      "image": "/content/destinations/rajasthan/1.jpg"
+    }
+  ],
+  "stayCategories": [
+    {
+      "category": "Standard 3★ City Hotels",
+      "priceRange": "₹2,500 – ₹4,500 / night",
+      "recommendation": "Ideal for 3D/2N budget & weekend packages near Fateh Sagar or City Station with clean family rooms."
+    },
+    {
+      "category": "Old City Heritage Havelis & Lake-View Boutique Stays",
+      "priceRange": "₹5,500 – ₹14,000 / night",
+      "recommendation": "Restored Mewari courtyards with rooftop candlelight dining overlooking Lake Pichola."
+    },
+    {
+      "category": "5★ Palace & Aravalli Pool Resorts",
+      "priceRange": "₹18,000 – ₹45,000+ / night",
+      "recommendation": "Luxury suites with private plunge pools for milestone anniversaries and honeymoons."
+    }
+  ],
+  "travelTips": [
+    "Old City lanes around Lal Ghat and Gangaur Ghat are narrow; pick boutique hotels with tuk-tuk drop coordination or stays along Fateh Sagar.",
+    "Arrive at City Palace at 9:30 AM opening to avoid peak midday tour groups and capture sunlit courtyard photos.",
+    "Book the 4:30 PM or 5:00 PM Lake Pichola boat slot to watch palaces light up at golden hour.",
+    "Arrive at Bagore Ki Haveli by 6:15 PM for the 7:00 PM Dharohar folk dance show, as seats are limited."
+  ],
+  "faqs": [
+    {
+      "question": "How much does an Udaipur tour package cost?",
+      "answer": "A 3 Days / 2 Nights Udaipur weekend tour with a 3-star hotel, breakfast, dinner, and private sightseeing cab starts at ₹7,999 per person. A 5-day Udaipur & Jodhpur heritage package with boutique stays starts at ₹16,999 per person."
+    },
+    {
+      "question": "How many days are enough for Udaipur?",
+      "answer": "Three days (2 nights) covers all core city lakes, City Palace, Saheliyon Ki Bari, and Monsoon Palace. Plan 4 to 5 days if adding a Kumbhalgarh–Ranakpur excursion or connecting onwards to Jodhpur."
+    },
+    {
+      "question": "What is the best time to visit Udaipur for couples?",
+      "answer": "October to March offers cool 10°C–24°C weather ideal for rooftop dinners and boat rides. July and August are lush and scenic during monsoon showers, with lower hotel rates."
+    },
+    {
+      "question": "Can we book an Udaipur trip with private cab from Delhi or Ahmedabad?",
+      "answer": "Yes. Safar Trails operates Udaipur packages both with airport/railway pickup in Udaipur and with door-to-door private AC cabs from Delhi NCR, Jaipur, or Ahmedabad."
+    }
+  ],
+  "seoTitle": "Udaipur Travel Guide 2027 – Lake Pichola, Palaces & Cost",
+  "seoDescription": "Plan an Udaipur trip — City Palace, Lake Pichola sunset boat rides, Monsoon Palace, Kumbhalgarh excursion, best season and tour costs from ₹7,999."
+}

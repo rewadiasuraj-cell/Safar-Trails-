@@ -2,35 +2,50 @@
   "slug": "rishikesh-mussoorie-corbett-weekend-guide",
   "destinationSlug": "uttarakhand",
   "destinationName": "Uttarakhand",
-  "title": "Rishikesh, Mussoorie & Corbett: A Weekend Guide to Uttarakhand",
-  "subtitle": "Uttarakhand balances rejuvenation with thrilling mountain wilderness — ideal for a quick escape from Delhi NCR.",
-  "readTime": "1 min read",
+  "title": "Rishikesh, Mussoorie & Jim Corbett: Complete Circuit, Safari & Cost Guide",
+  "subtitle": "How to combine Ganga rafting, Mussoorie's Camel's Back hills, and Bengal tiger safaris in one seamless road trip from Delhi NCR.",
+  "readTime": "7 min read",
   "author": {
-    "name": "SafarTrails Editorial Team",
-    "role": "Destination Specialist",
+    "name": "Aditi Sharma",
+    "role": "Head of Travel Planning, SafarTrails",
     "avatar": "/favicon.svg"
   },
-  "publishedDate": "2026-03-18T00:00:00Z",
+  "publishedDate": "November 2026",
   "heroImage": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/1.jpg",
   "category": "Itinerary",
-  "excerpt": "Uttarakhand balances rejuvenation with thrilling mountain wilderness — ideal for a quick escape from Delhi NCR.",
+  "excerpt": "Planning a weekend or 6-day getaway from Delhi to Uttarakhand? Compare Rishikesh river rafting grades, Mussoorie hill viewpoints, and Jim Corbett jeep safari zones (Bijrani, Jhirna, Dhikala) with realistic costs.",
+  "seoTitle": "Rishikesh, Mussoorie & Corbett Guide 2027 – Route & Safari",
+  "seoDescription": "Plan Rishikesh, Mussoorie & Jim Corbett from Delhi NCR: rafting season, best Corbett safari zones, Nainital add-ons, driving hours & package cost.",
   "contentSections": [
     {
-      "heading": "Rishikesh, Mussoorie & Corbett: A Weekend Guide to Uttarakhand",
-      "content": "Uttarakhand balances rejuvenation with thrilling mountain wilderness — ideal for a quick escape from Delhi NCR."
-    },
-    {
-      "heading": "Top Experiences",
-      "content": "Rishikesh, the global capital of Yoga, is known for its iconic suspension bridges and white water rafting. Jim Corbett National Park, India’s oldest national park, is famed for Royal Bengal Tigers and rich birdlife."
-    },
-    {
-      "heading": "Travel Tips",
-      "content": "",
+      "heading": "Quick Answer: Ideal Route & Driving Distances from Delhi",
+      "content": "The smartest Uttarakhand circuit runs Delhi → Jim Corbett (245 km, ~5.5 hrs) → Rishikesh (140 km, ~4 hrs) → Mussoorie (80 km, ~2.5 hrs) → Delhi (290 km, ~6.5 hrs). For a short 3-day weekend, pick either Rishikesh + Mussoorie OR Nainital + Jim Corbett rather than cramming all three.",
       "bulletPoints": [
-        "Corbett safari permits for Dhikala and Bijrani zones open 45 days in advance and sell out rapidly.",
-        "River rafting is closed during peak monsoon months (July to mid-September) for safety."
+        "Best Season Overall: October to June (rafting closes July–mid Sept for monsoon safety).",
+        "Tiger Safari Zones Open Year-Round vs Seasonal: Jhirna & Garjiya stay open most months; Dhikala & Bijrani open Nov 15 – Jun 15.",
+        "Package Cost (6D/5N Circuit): ₹13,999 – ₹18,500 per person including 3★/4★ stays, meals, and private cab from Delhi."
       ]
+    },
+    {
+      "heading": "Rishikesh Adventure & Spiritual Essentials",
+      "content": "Split your time between Tapovan/Laxman Jhula for river rafting, bungee jumping (Mohanchatti), and riverside cafés, and Parmarth Niketan or Triveni Ghat for serene evening Ganga Aarti. A 16 km Shivpuri-to-NIM Beach rafting stretch takes roughly 2.5–3 hours with Grade II–III rapids suitable for beginners.",
+      "bulletPoints": [
+        "Morning Tip: Beat weekend Dehradun highway congestion by leaving Delhi by 5:30 AM.",
+        "Avoid Monsoon Rafting: Ganga water levels restrict rafting from July 1 to mid-September each year."
+      ]
+    },
+    {
+      "heading": "Mussoorie Hills vs Jim Corbett Jeep Safari Zones",
+      "content": "In Mussoorie, pair Kempty Falls (go before 9 AM) with tranquil Landour—Sister's Bazaar, Lal Tibba, and Char Dukan cafés. In Jim Corbett National Park, book official Ramnagar government portal permits 45 days early: Bijrani and Dhikala offer classic grassland tiger sightings, while Jhirna and Dhela offer reliable morning drives.",
+      "bulletPoints": [
+        "Corbett Permit Rule: Carry the exact original Government Photo ID submitted during online safari booking.",
+        "Family & Honeymoon Pairing: Upgrade Corbett nights to Kosi riverbank pool resorts for relaxed evenings."
+      ],
+      "highlightQuote": "Leave Delhi by 5:30 AM on Fridays and book Jim Corbett Dhikala or Bijrani jeep permits at least 45 days in advance."
     }
   ],
-  "relatedPackageSlugs": []
+  "relatedPackageSlugs": [
+    "uttarakhand-rishikesh-mussoorie-corbett",
+    "nainital-tour-package-naini-lake-mall-road-3d2n"
+  ]
 }

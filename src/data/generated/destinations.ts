@@ -204,6 +204,93 @@ export const destinationsData: Destination[] = [
     "seoDescription": "Book your Chardham Yatra with Safar Trails — customized 9N/10D pilgrimage packages covering Yamunotri, Gangotri, Kedarnath and Badrinath with comfortable stays and private transport."
   },
   {
+    "slug": "coorg-chikmagalur",
+    "name": "Coorg & Chikmagalur",
+    "tagline": "Karnataka’s Coffee Highlands — Mist Peaks, Waterfalls & Rainforest Estates",
+    "state": "Karnataka",
+    "heroImage": "/content/destinations/kerala/3.jpg",
+    "cardImage": "/content/destinations/kerala/3.jpg",
+    "shortDescription": "Aromatic Arabica coffee estates in Chikmagalur, cascading Abbey & Hebbe waterfalls, Mullayanagiri sunrise treks, and Coorg's Dubare riverside camp.",
+    "fullOverview": "Nestled across Karnataka’s lush Western Ghats just a scenic 5-to-6 hour drive from Bengaluru and Mysuru, Coorg (Kodagu) and Chikmagalur form South India’s ultimate hill-station and coffee-estate circuit. Ideal for romantic couples, Bengaluru weekenders, and families seeking cool weather year-round, Safar Trails curates private plantation bungalows, misty peak drives up Mullayanagiri, elephant interactions at Dubare, and optional Mysuru Palace stops.",
+    "bestTime": "September to May (Crisp coffee-blossom & misty morning weather) | July to August (Dramatic monsoon waterfalls & rainforest greenery)",
+    "temperatureRange": "Winter: 11°C - 24°C | Summer: 17°C - 29°C",
+    "startingPrice": 13999,
+    "idealDays": "4 to 5 Days",
+    "highlights": [
+      "Stay inside private heritage coffee plantations amidst Western Ghats forests",
+      "Sunrise drive & short summit walk to Mullayanagiri (Karnataka's highest peak at 6,330 ft)",
+      "Abbey Falls, Raja’s Seat golden sunset viewpoint & Mandalpatti 4x4 jeep ridge in Coorg",
+      "Morning riverside visit to Dubare Elephant Camp & Bylakuppe Namdroling Tibetan Monastery",
+      "Baba Budangiri hills, Hebbe Falls 4x4 jungle trail & Hirekolale Lake sunset",
+      "Authentic Kodava cuisine & fresh estate-brewed filter coffee tastings"
+    ],
+    "howToReach": {
+      "air": "Kempegowda International Airport (BLR), Bengaluru (~250 km to Chikmagalur / ~270 km to Coorg) and Mangalore Airport (IXE, ~140 km to Coorg) offer daily flights nationwide.",
+      "rail": "Bengaluru (SBC), Mysuru (MYS, ~115 km from Coorg), and Kadur/Hassan junctions connect cleanly from Chennai, Hyderabad, and Mumbai.",
+      "road": "Smooth expressways from Bengaluru (via Hassan for Chikmagalur in 4.5 hrs; via Mysuru for Coorg in 5 hrs), easily combined into a 5-day loop."
+    },
+    "topAttractions": [
+      {
+        "name": "Mullayanagiri Peak & Baba Budangiri (Chikmagalur)",
+        "description": "Misty grass-covered ridges rising to 1,930 m—Karnataka's tallest summit—paired with scenic coffee-estate hairpins.",
+        "image": "/content/destinations/kerala/1.jpg"
+      },
+      {
+        "name": "Abbey Falls, Raja’s Seat & Mandalpatti (Coorg)",
+        "description": "Suspension-bridge waterfall views surrounded by spice vines, followed by panoramic Kodagu valley sunsets and cloud-top jeep ridges.",
+        "image": "/content/destinations/kerala/3.jpg"
+      },
+      {
+        "name": "Dubare Elephant Camp & Namdroling Golden Temple",
+        "description": "Riverside forest camp along the Kaveri plus India's second-largest Tibetan settlement housing soaring golden Buddha statues in Bylakuppe.",
+        "image": "/content/destinations/kerala/2.avif"
+      },
+      {
+        "name": "Hebbe Falls & Coffee Estate Guided Walks",
+        "description": "Two-tiered rainforest cascade reachable via 4x4 estate track alongside guided Arabica and pepper plantation tours.",
+        "image": "/content/destinations/kerala/4.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Private Coffee Plantation Homestays & Cottages",
+        "priceRange": "₹3,500 – ₹7,000 / night",
+        "recommendation": "Verandah cottages tucked inside working Arabica estates with bonfires and authentic Kodava breakfast."
+      },
+      {
+        "category": "Luxury 4★ & 5★ Rainforest Pool Resorts",
+        "priceRange": "₹10,000 – ₹28,000 / night",
+        "recommendation": "Spa villas and infinity valley pools in Madikeri and Chikmagalur ideal for honeymooners."
+      }
+    ],
+    "travelTips": [
+      "Start early (before 7:30 AM) for Mullayanagiri and Mandalpatti on weekends to beat local traffic and catch low clouds.",
+      "Jeep rides to Mandalpatti (Coorg) and Hebbe Falls (Chikmagalur) require local 4x4 vehicles booked at the base entry gate.",
+      "Monsoon months (July–August) offer roaring waterfalls and empty trails; carry rain ponchos and anti-leech socks if walking forest paths.",
+      "Pair Coorg and Chikmagalur on a 5-day Bengaluru loop with Belur & Halebidu Hoysala temples en route."
+    ],
+    "faqs": [
+      {
+        "question": "How many days are ideal for a Coorg and Chikmagalur combined trip?",
+        "answer": "Five days (4 nights) from Bengaluru allows two unhurried nights in Chikmagalur and two nights in Coorg without rushing mountain drives. For a 3-day weekend, pick either Coorg or Chikmagalur."
+      },
+      {
+        "question": "What is the starting cost of a Coorg & Chikmagalur package from Bengaluru?",
+        "answer": "Safar Trails' 5D/4N Coorg & Chikmagalur package starts at ₹13,999 per person on twin sharing, including private AC sedan/SUV from Bengaluru Airport or Railway Station, coffee-estate stays, and daily breakfast."
+      },
+      {
+        "question": "Which is better for couples: Coorg or Chikmagalur?",
+        "answer": "Coorg offers larger luxury spa resorts, Tibetan monasteries, and gentle waterfalls, while Chikmagalur appeals to couples who love sunrise mountain viewpoints, misty treks, and secluded coffee bungalows. Visiting both gives you the best of each."
+      },
+      {
+        "question": "What is the best time to visit Coorg and Chikmagalur?",
+        "answer": "September to May is best for sightseeing, jeep trails, and coffee harvest season (November–January). July to August is ideal for lush monsoon getaways."
+      }
+    ],
+    "seoTitle": "Coorg & Chikmagalur Tour Packages 2027 – Coffee Hills | Safar Trails",
+    "seoDescription": "Book 5D/4N Coorg & Chikmagalur packages from ₹13,999 ex-Bengaluru. Coffee plantation stays, Mullayanagiri peak, Abbey Falls & private AC cab."
+  },
+  {
     "slug": "goa",
     "name": "Goa",
     "tagline": "Sun-Kissed Beaches, Portuguese Quarters & River Cruises",
@@ -1040,6 +1127,185 @@ export const destinationsData: Destination[] = [
     "seoDescription": "Plan a Shimla trip — The Ridge, Mall Road, Kufri, Jakhoo and Green Valley, how to reach, best time to visit and what a package costs. Packages from ₹7,500 per person."
   },
   {
+    "slug": "spiti-valley",
+    "name": "Spiti Valley",
+    "tagline": "The Middle Land — High-Altitude Monasteries, Chandratal Lake & Fossil Villages",
+    "state": "Himachal Pradesh",
+    "heroImage": "/content/destinations/himachal-pradesh/4.avif",
+    "cardImage": "/content/destinations/himachal-pradesh/4.avif",
+    "shortDescription": "Centuries-old cliffside Key Monastery, stargazing camps beside crescent-shaped Chandratal Lake, Hikkim's highest post office, and stark trans-Himalayan passes.",
+    "fullOverview": "Tucked above 12,500 feet between India and Tibet in Himachal Pradesh, Spiti Valley ('The Middle Land') is one of Asia’s most dramatic high-altitude road trips. Whether you drive the full circular route from Shimla through Kinnaur into Kaza and exit via Kunzum Pass and Manali (June to early October), or take an adventurous winter expedition via the Shimla–Kinnaur highway, Safar Trails arranges experienced mountain SUVs, oxygen backup, and verified heated homestays.",
+    "bestTime": "Mid-May to October (Full Shimla–Kaza–Chandratal–Manali circuit open) | January to March (Winter snow leopard & white Spiti via Shimla only)",
+    "temperatureRange": "Summer: 5°C - 22°C | Winter: -20°C - 2°C",
+    "startingPrice": 18999,
+    "idealDays": "7 to 9 Days",
+    "highlights": [
+      "Key Monastery perched dramatically above the turquoise Spiti River",
+      "World's highest villages: Komic (monastery), Hikkim (highest post office) & Langza (Buddha statue)",
+      "Crescent-shaped alpine Chandratal Lake camping under Milky Way skies (summer)",
+      "Pin Valley National Park, Dhankar cliff monastery & 1,000-year-old Tabo mud monastery",
+      "Crossing Chicham Bridge (Asia's highest suspension bridge) & Kunzum La (14,931 ft)",
+      "Gradual Shimla–Kalpa–Nako acclimatization route engineered to minimize altitude sickness"
+    ],
+    "howToReach": {
+      "air": "Chandigarh Airport (IXC) is the primary gateway for the safer Shimla–Kinnaur gradual ascent; Bhuntar (KUU) serves the Manali exit side in summer.",
+      "rail": "Kalka (KLK) or Chandigarh (CDG) railway stations connect from Delhi NCR before continuing by private mountain SUV/Tempo Traveller.",
+      "road": "Two routes connect Kaza: the all-weather Shimla–Reckong Peo–Nako–Tabo highway (gradual ascent, open year-round) and the seasonal Manali–Atal Tunnel–Kunzum Pass–Kaza route (open roughly June to mid-October)."
+    },
+    "topAttractions": [
+      {
+        "name": "Key Monastery & Kibber / Chicham Bridge",
+        "description": "An iconic 1,000-year-old Tibetan Buddhist monastery overlooking Spiti River, minutes from Asia's highest suspension bridge at Chicham.",
+        "image": "/content/destinations/ladakh/2.jpg"
+      },
+      {
+        "name": "Langza, Hikkim & Komic Loop",
+        "description": "High-altitude fossil villages above 14,000 ft featuring a towering golden Buddha statue, the world's highest post office, and monastic views.",
+        "image": "/content/destinations/himachal-pradesh/4.avif"
+      },
+      {
+        "name": "Chandratal Lake (Moon Lake)",
+        "description": "A vivid cobalt alpine lake at 14,100 ft near Kunzum Pass, famous for mirror mountain reflections and summer tented camps.",
+        "image": "/content/destinations/ladakh/1.jpg"
+      },
+      {
+        "name": "Tabo & Dhankar Monasteries",
+        "description": "Tabo's UNESCO-recognized 996 AD mud murals ('Ajanta of the Himalayas') and Dhankar's dramatic cliff-edge fortress monastery.",
+        "image": "/content/destinations/himachal-pradesh/2.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Authentic Spitian Homestays & Guesthouses",
+        "priceRange": "₹1,800 – ₹3,500 / night",
+        "recommendation": "Warm mud-brick family homes in Kaza, Langza, or Tabo serving fresh home-cooked meals and hot bukhari heating."
+      },
+      {
+        "category": "Boutique Mountain Hotels & Chandratal Swiss Camps",
+        "priceRange": "₹4,000 – ₹8,500 / night",
+        "recommendation": "Attached modern baths and heated rooms in Kaza/Kalpa plus comfortable dome/Swiss tents near Chandratal."
+      }
+    ],
+    "travelTips": [
+      "Always enter Spiti via Shimla–Kinnaur–Tabo rather than direct Manali–Kunzum Pass if travelling with first-timers, so your body acclimatizes gradually.",
+      "BSNL and Jio postpaid SIMs work best in Kaza; carry cash as ATMs in Kaza frequently run dry in peak season.",
+      "Non-Indian citizens require an Inner Line Permit (ILP) at Reckong Peo or Shimla to cross Pooh–Khab–Sumdo; Indian nationals need valid photo ID.",
+      "Chandratal Lake campsites operate strictly from mid-June to late September/early October before Kunzum Pass snow closures."
+    ],
+    "faqs": [
+      {
+        "question": "Which route is best for a Spiti Valley trip: Shimla side or Manali side?",
+        "answer": "Entering via Shimla–Kalpa–Tabo and exiting via Chandratal–Atal Tunnel–Manali is the safest, most scenic full circuit because altitude rises gradually over 4 days, reducing Acute Mountain Sickness (AMS)."
+      },
+      {
+        "question": "How many days and budget are needed for a Spiti Valley road trip?",
+        "answer": "A complete circuit from Delhi or Chandigarh needs 7 to 9 days. Safar Trails' 7D/6N Shimla–Spiti–Manali private SUV/Tempo Traveller packages start at ₹18,999 per person including stays, breakfast, dinner, and mountain driver."
+      },
+      {
+        "question": "When is Chandratal Lake open for Spiti Valley visitors?",
+        "answer": "Chandratal Lake and Kunzum Pass are typically accessible from mid-June to early October, depending on Border Roads Organisation (BRO) snow clearance."
+      },
+      {
+        "question": "Is Spiti Valley suitable for families and solo travellers?",
+        "answer": "Fit families, couples, and friends travel comfortably via private Innova/Scorpio/Tempo Traveller on the Shimla route. Very young children and travellers with severe respiratory or heart conditions should consult a doctor before travelling above 12,500 ft."
+      }
+    ],
+    "seoTitle": "Spiti Valley Tour Packages 2027 – Kaza & Lakes | Safar Trails",
+    "seoDescription": "Book 7D/6N Spiti Valley road trips from ₹18,999. Shimla–Kalpa–Kaza–Key Monastery–Chandratal Lake–Manali circuit in mountain SUVs with acclimatized routing."
+  },
+  {
+    "slug": "udaipur",
+    "name": "Udaipur",
+    "tagline": "The City of Lakes — Palaces, Sunset Ghats & Romantic Mewar Heritage",
+    "state": "Rajasthan",
+    "heroImage": "/content/destinations/udaipur/1.jpg",
+    "cardImage": "/content/destinations/udaipur/1.jpg",
+    "shortDescription": "Marble palaces floating on Lake Pichola, golden-hour rooftops in the Old City, Sajjangarh Monsoon Palace hills, and heritage Mewar hospitality.",
+    "fullOverview": "Framed by the misty Aravalli hills and shimmering lakes, Udaipur is India's premier romantic and heritage escape. Whether you spend a quick 3-day weekend gliding past Jag Mandir on Lake Pichola and exploring the grand City Palace Museum, or pair Udaipur with Kumbhalgarh Fort, Ranakpur Jain Temples, and Jodhpur on a 5-day Mewar–Marwar circuit, Safar Trails pairs boutique lake-facing stays with private chauffeur transfers.",
+    "bestTime": "September to March (Crisp evenings, glowing lakes & wedding/honeymoon season) | July to August (Lush monsoon Aravalli greenery)",
+    "temperatureRange": "Winter: 9°C - 25°C | Summer: 25°C - 40°C",
+    "startingPrice": 7999,
+    "idealDays": "3 to 5 Days",
+    "highlights": [
+      "City Palace Museum complex overlooking Lake Pichola and Jagdish Temple",
+      "Sunset boat cruise on Lake Pichola past Jag Mandir and Taj Lake Palace",
+      "360-degree Aravalli sunset panorama from Sajjangarh (Monsoon Palace)",
+      "Morning walks at Fateh Sagar Lake, Saheliyon Ki Bari & Gangaur Ghat",
+      "Bagore Ki Haveli traditional Rajasthani folk dance & puppet evening show",
+      "Easy day trips or onward extensions to Kumbhalgarh Fort, Ranakpur & Jodhpur"
+    ],
+    "howToReach": {
+      "air": "Maharana Pratap Airport (UDR), Dabok sits 22 km east of the city with direct daily flights from Delhi, Mumbai, Bengaluru, Jaipur, and Hyderabad.",
+      "rail": "Udaipur City (UDZ) connects comfortably via overnight Mewar Express from Delhi, Vande Bharat from Jaipur/Ajmer, and direct trains from Ahmedabad.",
+      "road": "Smooth 6-lane highways link Udaipur with Ahmedabad (4.5 hrs), Jodhpur via Ranakpur (4.5–5 hrs), Jaipur (6 hrs), and Delhi NCR (9–10 hrs)."
+    },
+    "topAttractions": [
+      {
+        "name": "City Palace & Crystal Gallery",
+        "description": "Rajasthan's largest royal palace complex featuring mosaic courtyards, peacock alcoves, and sweeping balconies over Lake Pichola.",
+        "image": "/content/destinations/udaipur/1.jpg"
+      },
+      {
+        "name": "Lake Pichola & Gangaur Ghat",
+        "description": "The soul of Udaipur—lined with illuminated havelis, arched stone ghats, and sunset boat cruises around Jag Mandir Island.",
+        "image": "/content/destinations/rajasthan/2.jpg"
+      },
+      {
+        "name": "Sajjangarh (Monsoon Palace) & Fateh Sagar",
+        "description": "Hilltop 19th-century marble palace offering dramatic sunset silhouettes over Udaipur's interconnected lake network.",
+        "image": "/content/destinations/rajasthan/4.avif"
+      },
+      {
+        "name": "Kumbhalgarh Fort & Ranakpur (Day Excursion)",
+        "description": "UNESCO hill fort boasting the world's second-longest continuous wall (36 km), paired with Ranakpur's 1,444 carved marble pillars.",
+        "image": "/content/destinations/rajasthan/1.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Standard 3★ City Hotels",
+        "priceRange": "₹2,500 – ₹4,500 / night",
+        "recommendation": "Ideal for 3D/2N budget & weekend packages near Fateh Sagar or City Station with clean family rooms."
+      },
+      {
+        "category": "Old City Heritage Havelis & Lake-View Boutique Stays",
+        "priceRange": "₹5,500 – ₹14,000 / night",
+        "recommendation": "Restored Mewari courtyards with rooftop candlelight dining overlooking Lake Pichola."
+      },
+      {
+        "category": "5★ Palace & Aravalli Pool Resorts",
+        "priceRange": "₹18,000 – ₹45,000+ / night",
+        "recommendation": "Luxury suites with private plunge pools for milestone anniversaries and honeymoons."
+      }
+    ],
+    "travelTips": [
+      "Old City lanes around Lal Ghat and Gangaur Ghat are narrow; pick boutique hotels with tuk-tuk drop coordination or stays along Fateh Sagar.",
+      "Arrive at City Palace at 9:30 AM opening to avoid peak midday tour groups and capture sunlit courtyard photos.",
+      "Book the 4:30 PM or 5:00 PM Lake Pichola boat slot to watch palaces light up at golden hour.",
+      "Arrive at Bagore Ki Haveli by 6:15 PM for the 7:00 PM Dharohar folk dance show, as seats are limited."
+    ],
+    "faqs": [
+      {
+        "question": "How much does an Udaipur tour package cost?",
+        "answer": "A 3 Days / 2 Nights Udaipur weekend tour with a 3-star hotel, breakfast, dinner, and private sightseeing cab starts at ₹7,999 per person. A 5-day Udaipur & Jodhpur heritage package with boutique stays starts at ₹16,999 per person."
+      },
+      {
+        "question": "How many days are enough for Udaipur?",
+        "answer": "Three days (2 nights) covers all core city lakes, City Palace, Saheliyon Ki Bari, and Monsoon Palace. Plan 4 to 5 days if adding a Kumbhalgarh–Ranakpur excursion or connecting onwards to Jodhpur."
+      },
+      {
+        "question": "What is the best time to visit Udaipur for couples?",
+        "answer": "October to March offers cool 10°C–24°C weather ideal for rooftop dinners and boat rides. July and August are lush and scenic during monsoon showers, with lower hotel rates."
+      },
+      {
+        "question": "Can we book an Udaipur trip with private cab from Delhi or Ahmedabad?",
+        "answer": "Yes. Safar Trails operates Udaipur packages both with airport/railway pickup in Udaipur and with door-to-door private AC cabs from Delhi NCR, Jaipur, or Ahmedabad."
+      }
+    ],
+    "seoTitle": "Udaipur Travel Guide 2027 – Lake Pichola, Palaces & Cost",
+    "seoDescription": "Plan an Udaipur trip — City Palace, Lake Pichola sunset boat rides, Monsoon Palace, Kumbhalgarh excursion, best season and tour costs from ₹7,999."
+  },
+  {
     "slug": "uttarakhand",
     "name": "Uttarakhand",
     "tagline": "Devbhoomi — Ganga Aarti, Clifftop Hill Stations & Tiger Safaris",
@@ -1103,5 +1369,92 @@ export const destinationsData: Destination[] = [
     ],
     "seoTitle": "Uttarakhand Tour Packages 2027 | Rishikesh Rafting, Mussoorie & Corbett Safaris",
     "seoDescription": "Book Uttarakhand holiday packages with river rafting in Rishikesh, luxury jungle safaris in Corbett, and hill station stays in Mussoorie & Nainital."
+  },
+  {
+    "slug": "varanasi",
+    "name": "Varanasi",
+    "tagline": "Ancient Kashi — Sacred Ganga Aarti, Sarnath & Spiritual Circuits",
+    "state": "Uttar Pradesh",
+    "heroImage": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/hero.jpg",
+    "cardImage": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/hero.jpg",
+    "shortDescription": "Sunrise boat rides past 84 river ghats, evening Ganga Aarti at Dashashwamedh Ghat, Kashi Vishwanath Corridor darshan, and Buddhist stupas at Sarnath.",
+    "fullOverview": "Varanasi (Kashi), one of the world’s oldest continuously inhabited cities, offers an extraordinary spiritual journey along the crescent bend of the sacred Ganga. From quiet dawn boat cruises as temple bells echo across Assi and Manikarnika Ghats to the grand evening Ganga Aarti at Dashashwamedh Ghat and easy pilgrimage extensions to Prayagraj Triveni Sangam and Ayodhya Ram Mandir, Safar Trails designs unhurried, vetted spiritual holidays with hotels near the ghats and local guides.",
+    "bestTime": "October to March (Pleasant winter weather & Dev Deepawali in November) | April to June (Warm days, quieter ghats)",
+    "temperatureRange": "Winter: 7°C - 22°C | Summer: 26°C - 42°C",
+    "startingPrice": 11999,
+    "idealDays": "3 to 5 Days",
+    "highlights": [
+      "Evening Ganga Aarti spectacle at Dashashwamedh Ghat from reserved boat or VIP balcony",
+      "Sunrise rowing boat ride past Assi Ghat, Manikarnika & historic riverfront palaces",
+      "Darshan at the revitalized Kashi Vishwanath Corridor & Annapurna Temple",
+      "Dhamek Stupa & Archaeological Museum at Sarnath (Buddha's first sermon site)",
+      "Seamless road extensions to Prayagraj Triveni Sangam & Ayodhya Shri Ram Janmabhoomi",
+      "Banarasi heritage walks, kachori-jalebi breakfasts & authentic silk weaving quarters"
+    ],
+    "howToReach": {
+      "air": "Lal Bahadur Shastri International Airport (VNS), Babatpur has direct daily flights from Delhi, Mumbai, Bengaluru, Hyderabad, and Kolkata (approx. 45–60 mins drive to ghats).",
+      "rail": "Varanasi Junction (BSB), Banaras (BSBS), and Pt. Deen Dayal Upadhyaya Junction (DDU) connect Kashi via Vande Bharat Express and overnight superfast trains across India.",
+      "road": "Well-connected via Purvanchal Expressway and NH-19 from Lucknow (5.5 hrs), Prayagraj (2.5 hrs), and Ayodhya (4 hrs)."
+    },
+    "topAttractions": [
+      {
+        "name": "Dashashwamedh Ghat & Ganga Aarti",
+        "description": "Kashi's most vibrant riverfront ghat where priests perform synchronized brass-lamp Ganga Aarti every evening at dusk.",
+        "image": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/ganga-aarti.jpg"
+      },
+      {
+        "name": "Kashi Vishwanath Temple Corridor",
+        "description": "One of India's twelve revered Jyotirlingas, now connected directly to Lalita Ghat via an expansive stone promenade.",
+        "image": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/hero.jpg"
+      },
+      {
+        "name": "Sarnath Buddhist Heritage Park",
+        "description": "Located 10 km northeast of Varanasi, featuring the 5th-century Dhamek Stupa, Ashokan Pillar Lion Capital site, and Mulagandha Kuti Vihar.",
+        "image": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/hero.jpg"
+      },
+      {
+        "name": "Assi Ghat Morning Subah-e-Banaras",
+        "description": "Peaceful southern ghat hosting dawn Vedic chanting, classical ragas, and sunrise wooden boat departures.",
+        "image": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/ganga-aarti.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Ghat-Side Heritage & Boutique Stays",
+        "priceRange": "₹5,500 – ₹15,000 / night",
+        "recommendation": "Walking distance to Dashashwamedh or Assi Ghat with rooftop river views; book months ahead for Dev Deepawali."
+      },
+      {
+        "category": "Standard 3★ & 4★ City Hotels (Cantonment / Godowlia)",
+        "priceRange": "₹2,800 – ₹5,500 / night",
+        "recommendation": "Clean AC rooms with easy cab parking, elevator access for senior citizens, and quick corridor access."
+      }
+    ],
+    "travelTips": [
+      "Ghats and old-city lanes around Godowlia are pedestrianized; Safar Trails arranges e-rickshaws or drops at the nearest vehicle point.",
+      "For Kashi Vishwanath Mandir, carry minimal belongings—mobile phones, smartwatches, and leather belts must be deposited in lockers outside.",
+      "Book sunrise boats (5:30 AM–6:00 AM) rather than midday for calm photography and soft golden light over the ghats.",
+      "Combine Varanasi with Prayagraj (2.5 hrs) and Ayodhya (4 hrs) on a 5-day Kashi–Prayagraj–Ayodhya spiritual loop."
+    ],
+    "faqs": [
+      {
+        "question": "How many days are enough for a Varanasi tour package?",
+        "answer": "Three days (2 nights) comfortably covers Varanasi's Kashi Vishwanath Temple, evening Ganga Aarti, sunrise boat ride, Sarnath, and local temple circuit. Add 2 extra days (5D/4N total) to include Prayagraj Triveni Sangam and Ayodhya Ram Mandir."
+      },
+      {
+        "question": "What does a Varanasi tour package cost per person?",
+        "answer": "A 3D/2N Varanasi package with hotel stay near the ghats, breakfast, private cab, Ganga Aarti, and boat ride starts around ₹11,999 per person on twin sharing. A 5D/4N Varanasi–Prayagraj–Ayodhya circuit starts at ₹14,999 per person."
+      },
+      {
+        "question": "What is the best time to visit Varanasi and attend Dev Deepawali?",
+        "answer": "October to March offers the best weather (10°C–25°C). Dev Deepawali falls annually on Kartik Purnima (mid-to-late November), when over a million earthen diyas illuminate all 84 ghats."
+      },
+      {
+        "question": "Is Varanasi suitable for senior citizens travelling with family?",
+        "answer": "Yes. With elevator-equipped hotels, pre-booked battery carts/e-rickshaws near Kashi Vishwanath Corridor, and private boats for Ganga Aarti, elderly pilgrims can experience Kashi comfortably without tiring walks."
+      }
+    ],
+    "seoTitle": "Varanasi Tour Packages 2027 – Kashi & Ganga Aarti | Safar Trails",
+    "seoDescription": "Book custom Varanasi & Kashi tour packages from ₹11,999. Includes Kashi Vishwanath darshan, sunrise Ganga boat ride, Sarnath & Ayodhya extensions."
   }
 ];

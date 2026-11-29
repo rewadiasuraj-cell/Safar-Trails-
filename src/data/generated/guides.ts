@@ -349,10 +349,61 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "best-time-to-visit-ladakh-leh-pangong-guide",
+    "destinationSlug": "ladakh",
+    "destinationName": "Ladakh",
+    "title": "Best Time to Visit Ladakh: Month-by-Month Guide for Pangong, Nubra & Khardung La",
+    "subtitle": "Compare May–June snow walls, July–August emerald lakes, September golden valleys, and winter frozen Pangong.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "/content/destinations/ladakh/1.jpg",
+    "category": "Best Time",
+    "excerpt": "When should you book Leh Ladakh? See exact monthly weather, Manali–Leh & Srinagar–Leh highway opening schedules, Pangong Tso color shifts, and when to visit for snow vs smooth riding.",
+    "seoTitle": "Best Time to Visit Ladakh 2027 – Month-by-Month & Passes",
+    "seoDescription": "Month-by-month Leh Ladakh travel guide: highway opening dates, Khardung La & Chang La snow, Pangong Tso weather & best season for families or bikers.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: When is the Best Time to Visit Leh Ladakh?",
+        "content": "The best overall season for Leh Ladakh is May to September, when both the Manali–Leh and Srinagar–Leh highways stay open, Khardung La and Chang La passes remain motorable, and Pangong Tso reflects vivid cobalt blues under sunny 12°C–24°C skies.",
+        "bulletPoints": [
+          "Best for First-Timers, Families & Photographers: Late May, June, and September (sunny skies, lower rain risk, active camps).",
+          "Best for Bikers & Full Highway Road Trips: Mid-June to mid-September (all mountain passes clear).",
+          "Best for Snow Walls at Passes: May to early June (high passes framed by freshly cleared snow).",
+          "Best for Winter Frozen Pangong & Snow Leopards: January to February (flights only; -15°C nights)."
+        ]
+      },
+      {
+        "heading": "May to June vs July to August: Choosing Your Summer Window",
+        "content": "May and June are peak family months with crisp blue skies and 6-foot snow walls still lining Khardung La (17,582 ft) and Chang La. July and August bring slightly warmer days (up to 26°C in Leh) and blooming apricot orchards, though occasional Himachal monsoon landslides can delay the Manali highway—flying directly into Leh (IXL) bypasses highway rain altogether.",
+        "bulletPoints": [
+          "April & Early May Bonus: Sham Valley apricot blossoms paint Indus river villages pink and white.",
+          "Monsoon Safety Note: Srinagar–Leh and Manali–Leh approaches see rain delays in July–August; Leh town itself sits in a rain shadow."
+        ]
+      },
+      {
+        "heading": "September to October: Golden Poplar Valleys & Clear Skies",
+        "content": "September is arguably photographers' favorite month in Ladakh. Crowds thin out, poplar trees along the Indus turn brilliant gold, skies stay razor-sharp for Milky Way astrophotography at Hanle and Pangong, and passes remain comfortably open through early October before winter snow returns.",
+        "bulletPoints": [
+          "Daytime Leh Temps (Sept): 10°C to 19°C; Pangong lakeside nights drop near 0°C.",
+          "Book Early: October sees camps around Pangong Tso begin shutting down for winter."
+        ],
+        "highlightQuote": "For clear skies, vivid Pangong reflections, and manageable crowds, late May–June and September are Ladakh's sweet spots."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "ladakh-pangong-nubra-khardungla"
+    ]
+  },
+  {
     "slug": "chardham-yatra-package-cost-guide-2026",
     "destinationSlug": "chardham-yatra",
     "destinationName": "Chardham Yatra",
-    "title": "Chardham Yatra Package Cost 2026: What Affects Pricing & What’s Included",
+    "title": "Chardham Yatra Package Cost 2027: Helicopter vs Road & What’s Included",
     "subtitle": "A transparent breakdown of what drives your Chardham Yatra package cost, plus exactly what’s included and excluded.",
     "readTime": "7 min read",
     "author": {
@@ -360,7 +411,7 @@ export const guidesData: TravelGuide[] = [
       "role": "Head of Travel Planning, SafarTrails",
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
-    "publishedDate": "August 2026",
+    "publishedDate": "November 2026",
     "heroImage": "https://images.unsplash.com/photo-1724432799555-6414c4a669b9?q=80&w=1200&auto=format&fit=crop",
     "category": "Cost Breakdown",
     "excerpt": "The cost of a Chardham Yatra package depends on the itinerary, travel dates, number of travellers and the level of services selected. Here is exactly what drives the price, and what’s included in your package.",
@@ -402,7 +453,8 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
-      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n"
+      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
+      "chardham-yatra-premium"
     ]
   },
   {
@@ -571,34 +623,52 @@ export const guidesData: TravelGuide[] = [
     "slug": "goa-beyond-beaches-offbeat-secrets",
     "destinationSlug": "goa",
     "destinationName": "Goa",
-    "title": "Goa Beyond Beaches: 9 Offbeat Heritage & Backwater Secrets",
-    "subtitle": "Step away from crowded shacks into island ferry rides, Latin villas, and hidden mangrove kayaking.",
-    "readTime": "5 min read",
+    "title": "Goa Beyond Beaches: 9 Offbeat Islands, Spice Farms & Heritage Secrets",
+    "subtitle": "Step away from crowded shacks into free Mandovi island ferries, Portuguese mansions, freshwater springs, and quiet mangrove kayaking.",
+    "readTime": "7 min read",
     "author": {
       "name": "Rohan Deshmukh",
       "role": "Coastal Travel Curator",
       "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
     },
-    "publishedDate": "February 2026",
+    "publishedDate": "November 2026",
     "heroImage": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1200&auto=format&fit=crop",
     "category": "Offbeat",
-    "excerpt": "Think Goa is just Baga beach and clubs? Discover the untouched soul of Goa — from the car ferry to Divar Island to kayaking with otters in Chorao mangroves.",
+    "excerpt": "Think Goa is only Baga Beach and nightclubs? Explore 9 quiet heritage and nature gems—from Divar Island ferry rides and Chorao mangrove kayaking to South Goa Portuguese mansions and hidden cliff viewpoints.",
+    "seoTitle": "Offbeat Goa Guide: 9 Hidden Islands, Backwaters & Heritage",
+    "seoDescription": "Discover Goa beyond party beaches: Divar Island car ferry, Chorao mangrove kayaking, Chandor Braganza House, Cabo de Rama Fort & South Goa secret beaches.",
     "contentSections": [
       {
-        "heading": "1. Divar Island: Timeless Villages & Ancient Susegad",
-        "content": "Take the free vehicle ferry from Old Goa across the Mandovi River onto Divar Island. Drive past emerald paddy fields, crumbling Portuguese mansions, and the baroque Church of Our Lady of Compassion perched on the highest hill."
+        "heading": "Quick Answer: Best Offbeat Goa Spots by Region",
+        "content": "Even during peak December–January season, half of Goa remains wonderfully calm if you step 15 minutes inland or cross into South Goa and the Mandovi river islands.",
+        "bulletPoints": [
+          "North & Central Islands: Divar Island, Chorao Bird Sanctuary, Fontainhas Latin Quarter.",
+          "East & Hinterland: Ponda Spice Plantations, Netravali Bubble Lake, Tambdi Surla 12th-century temple.",
+          "South Goa Coast & Heritage: Chandor Braganza Mansion, Cabo de Rama Cliff Fort, Kakolem & Butterfly Beach."
+        ]
       },
       {
-        "heading": "2. Sunrise Kayaking in the Chorao Bird Sanctuary Mangroves",
-        "content": "Glide silently through narrow brackish water canals in Dr. Salim Ali Bird Sanctuary. Spot migratory kingfishers, mudskippers, and smooth-coated otters in peaceful tranquility."
+        "heading": "1–5: River Islands, Mangroves & Latin Lanes",
+        "content": "Take the free vehicle ferry from Ribandar or Old Goa onto Divar Island to cycle past emerald paddy fields and hilltop Our Lady of Compassion Church. Next door on Chorao Island, book a 6:30 AM guided kayak paddle into Dr. Salim Ali Bird Sanctuary where kingfishers and otters glide silently under mangrove tunnels.",
+        "bulletPoints": [
+          "Fontainhas (Panjim): Walk pastel-yellow Portuguese lanes early morning before bakeries open.",
+          "Netravali Budbudyachi Tali: Natural bubbling freshwater pond tucked deep inside South Goa forests.",
+          "Tambdi Surla Mahadev Temple: Goa's oldest surviving basalt Shiva temple inside Bhagwan Mahaveer Sanctuary."
+        ]
       },
       {
-        "heading": "3. Secret Springs of Pilerne and Heritage Mansions of Chandor",
-        "content": "Visit the 400-year-old Braganza House in South Goa featuring crystal chandeliers, Italian marble, and priceless antique teak furniture."
+        "heading": "6–9: South Goa Mansions & Secret Coves",
+        "content": "South Goa rewards slow travellers with 400-year-old Indo-Portuguese aristocratic homes like Menezes Braganza House in Chandor, dramatic coastal sunsets from Cabo de Rama Fort, and peaceful kayak trips out from Palolem to secluded Butterfly Beach.",
+        "bulletPoints": [
+          "Getting Around: Pre-book a private chauffeur cab for full-day South/Hinterland loops since app taxis do not operate freely across Goa.",
+          "Best Offbeat Months: October to March for calm coastal kayaks; July to September for lush spice farms and Dudhsagar forest drives."
+        ],
+        "highlightQuote": "Cross the Mandovi River by ferry to Divar Island at sunrise for the quietest Portuguese village roads in Goa."
       }
     ],
     "relatedPackageSlugs": [
-      "romantic-goa-boutique-beach-backwater"
+      "romantic-goa-boutique-beach-backwater",
+      "goa-premium-holiday"
     ]
   },
   {
@@ -711,7 +781,7 @@ export const guidesData: TravelGuide[] = [
     "slug": "kashmir-trip-cost-guide-2026",
     "destinationSlug": "kashmir",
     "destinationName": "Kashmir",
-    "title": "How Much Does a Kashmir Trip Actually Cost? (2026 Budget Breakdown)",
+    "title": "How Much Does a Kashmir Trip Actually Cost? (2027 Budget Breakdown)",
     "subtitle": "Transparent realistic costs for flights, hotels, cabs, houseboat stays, gondola tickets & food.",
     "readTime": "8 min read",
     "author": {
@@ -719,10 +789,10 @@ export const guidesData: TravelGuide[] = [
       "role": "Head of Travel Planning, SafarTrails",
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
-    "publishedDate": "February 2026",
+    "publishedDate": "November 2026",
     "heroImage": "/content/guides/kashmir-trip-cost-guide-2026/0.avif",
     "category": "Cost Breakdown",
-    "excerpt": "Planning a trip to Kashmir but confused by wild online quotes? Here is the exact, honest budget breakdown for Budget, Mid-Range, and Luxury travelers for a 6-day holiday.",
+    "excerpt": "Planning a trip to Kashmir in 2027 but confused by wild online quotes? Here is the exact, honest budget breakdown for Budget, Mid-Range, and Luxury travelers for a 6-day holiday.",
     "contentSections": [
       {
         "heading": "Cost Component 1: Flights to Srinagar (SXR)",
@@ -757,41 +827,113 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
-      "kashmir-escape-houseboat-bliss"
+      "kashmir-escape-houseboat-bliss",
+      "kashmir-honeymoon-package-luxury-houseboat",
+      "kashmir-premium-escape"
     ]
   },
   {
     "slug": "kerala-5-day-itinerary-munnar-alleppey",
     "destinationSlug": "kerala",
     "destinationName": "Kerala",
-    "title": "The Perfect 5-Day Kerala Itinerary: Munnar Tea Hills to Alleppey Houseboat",
-    "subtitle": "A seamlessly timed travel plan that balances scenic mountain mornings with relaxing backwaters.",
+    "title": "The Perfect 5-Day & 6-Day Kerala Itinerary: Munnar Tea Hills to Alleppey Houseboat",
+    "subtitle": "Hour-by-hour Western Ghats waterfall stops, Munnar sightseeing timings, Thekkady optional loop, and private Alleppey houseboat boarding rules.",
     "readTime": "7 min read",
     "author": {
       "name": "Dr. Priya Nair",
       "role": "Heritage & Wellness Specialist, Kochi",
       "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop"
     },
-    "publishedDate": "January 2026",
+    "publishedDate": "November 2026",
     "heroImage": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=1200&auto=format&fit=crop",
     "category": "Itinerary",
-    "excerpt": "Detailed hour-by-hour route planning from Kochi arrival, Cheeyappara waterfalls, tea factory tours, spice tasting in Thekkady, to sleeping under the stars on an Alleppey houseboat.",
+    "excerpt": "Detailed day-by-day Kerala route planning from Kochi Airport through Cheeyappara Waterfalls, Munnar tea gardens, and Thekkady spice estates to sleeping aboard a private Alleppey houseboat.",
+    "seoTitle": "5-Day & 6-Day Kerala Itinerary – Munnar to Alleppey Guide",
+    "seoDescription": "Day-by-day Kerala itinerary from Kochi to Munnar tea hills, Thekkady & Alleppey private houseboat cruise. Timings, AC rules, driving hours & trip cost.",
     "contentSections": [
       {
-        "heading": "Day 1 & 2: Misty Valleys of Munnar",
-        "content": "Ascend the Western Ghats into Munnar. Spend two leisurely nights admiring the Anayirangal Dam, walking through Eravikulam National Park, and visiting century-old tea factories."
+        "heading": "Quick Answer: Best Way to Pace 5–6 Days in Kerala",
+        "content": "Fly into Kochi Airport (COK) before 11:00 AM so you reach Munnar by late afternoon (130 km, ~4 hrs). Spend 2 nights in Munnar, 1 night in Thekkady (if doing a 6D/5N loop) or drive directly to Alleppey for 1 overnight private houseboat night, and finish near Fort Kochi before your return flight.",
+        "bulletPoints": [
+          "Day 1: Kochi Airport → Athirappilly (optional morning flight) or Cheeyappara & Valara Falls → Munnar.",
+          "Day 2: Eravikulam National Park (Rajamalai) → Tea Museum → Mattupetty Dam & Echo Point.",
+          "Day 3: Scenic cardamom-hills drive Munnar → Thekkady (Periyar Lake boat safari & spice walk).",
+          "Day 4: Thekkady → Alleppey boarding at 12:00 PM sharp for backwater cruise & overnight houseboat stay.",
+          "Day 5/6: 9:00 AM disembarkation → Fort Kochi Chinese Fishing Nets & Jew Town → COK Departure."
+        ]
       },
       {
-        "heading": "Day 3: Cardamom Hills & Wildlife at Thekkady",
-        "content": "Drive through fragrant spice estates to Periyar. Enjoy an evening bamboo boat safari where wild elephants and bison often graze by the water’s edge."
+        "heading": "Alleppey Houseboat Timings, Meals & AC Rules Explained",
+        "content": "Unlike hotels, traditional Kerala Kettuvallam houseboats run strictly on backwater navigation timings. Boarding begins between 12:00 PM and 12:30 PM, cruising Vembanad canals until 5:30 PM when boats anchor along calm village banks (per Kerala Inland Vessel law, motors pause overnight so fishermen can cast nets).",
+        "bulletPoints": [
+          "Meals Included: Fresh welcome drink, traditional Kerala lunch (rice, sambar, avial, thoran, Karimeen fish fry on request), evening banana fritters + tea, dinner, and breakfast.",
+          "Deluxe vs Premium AC: Deluxe boats run bedroom AC from 9:00 PM to 6:00 AM; Premium/Luxury boats provide full 24-hour AC including glass-walled dining lounges."
+        ]
       },
       {
-        "heading": "Day 4: Private Houseboat Cruise in Alleppey",
-        "content": "Board your private Kettuvallam at 12:30 PM. Relish fresh Karimeen fry lunch, watch peaceful village life from your private deck, and anchor at sunset."
+        "heading": "Realistic Kerala Trip Cost (5D/4N & 6D/5N)",
+        "content": "A 6D/5N Kochi–Munnar–Thekkady–Alleppey trip with 4★ hotels, 1 night private houseboat with all meals, and a dedicated private AC sedan starts around ₹15,999 per person on twin sharing.",
+        "bulletPoints": [
+          "Eravikulam Booking Tip: Book Nilgiri Tahr park slots online 7 days early during weekends and December holidays.",
+          "Motion Sickness Note: Keep mild motion-sickness tablets handy for winding Kochi–Munnar ghat hairpins."
+        ],
+        "highlightQuote": "Land at Kochi before 11:00 AM and board your Alleppey houseboat by 12:00 PM sharp to get all 5.5 hours of daytime canal cruising."
       }
     ],
     "relatedPackageSlugs": [
-      "kerala-nature-munnar-alleppey-houseboat"
+      "kerala-nature-munnar-alleppey-houseboat",
+      "kerala-complete-holiday"
+    ]
+  },
+  {
+    "slug": "kerala-honeymoon-guide-houseboat-munnar-pool-villa",
+    "destinationSlug": "kerala",
+    "destinationName": "Kerala",
+    "title": "Kerala Honeymoon Guide: Private Pool Villas, Houseboats & Best Months",
+    "subtitle": "How to pick between Munnar mist resorts, Alleppey vs Kumarakom houseboats, and Marari beach villas for your honeymoon.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Dr. Priya Nair",
+      "role": "Heritage & Wellness Specialist, Kochi",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "/content/destinations/kerala/2.avif",
+    "category": "Honeymoon",
+    "excerpt": "Planning a Kerala honeymoon? Compare Alleppey vs Kumarakom backwaters, private pool villas in Munnar, candlelight houseboat upgrades, and couple budget breakdowns.",
+    "seoTitle": "Kerala Honeymoon Guide 2027 – Pool Villas & Houseboats",
+    "seoDescription": "Complete Kerala honeymoon guide: Munnar pool villas, Alleppey vs Kumarakom private houseboat comparison, romantic beaches & 6-day to 10-day costs.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: Ideal Kerala Honeymoon Route & Cost",
+        "content": "For a 6-day honeymoon, spend 2 nights in a Munnar tea-estate or private pool villa, 1 night in Thekkady spice hills, 1 romantic night aboard a 1-bedroom private Alleppey/Kumarakom houseboat, and 1 night by Fort Kochi or Marari Beach. For 8–10 days, extend south to Kovalam and Varkala cliffs.",
+        "bulletPoints": [
+          "Standard Couple Budget (6D/5N 4★ + Private Houseboat): ₹32,000 – ₹45,000 per couple excluding flights.",
+          "Luxury Honeymoon Budget (Pool Villas + Premium Full-AC Houseboat): ₹65,000 – ₹1,20,000 per couple.",
+          "Best Honeymoon Months: September to March (crisp 12°C–24°C Munnar mornings & sunny beaches)."
+        ]
+      },
+      {
+        "heading": "Alleppey vs Kumarakom: Which Backwater Base Suits Couples?",
+        "content": "Alleppey offers winding narrow village canals lined with toddy palms and paddy fields, making daytime cruising lively and scenic. Kumarakom sits along wider, ultra-quiet stretches of Vembanad Lake bordered by 5-star lakefront resorts—ideal if privacy and spa luxury top your wishlist.",
+        "bulletPoints": [
+          "Tip for Couples: Always specify a PRIVATE 1-bedroom Premium houseboat with full-time AC and private sundeck rather than shared houseboats.",
+          "Honeymoon Add-Ons: Floral bed decoration, honeymoon cake, and candlelit dinner on deck."
+        ]
+      },
+      {
+        "heading": "Romantic Stays: Munnar Pool Villas & Marari / Kovalam Coast",
+        "content": "Instead of staying inside crowded Munnar town, choose resorts around Chinnakanal, Suryanelli, or Pallivasal where valleys plunge dramatically beneath misty balconies. End with quiet coastal breezes at Marari Beach (just 30 mins from Alleppey) or Kovalam lighthouse coves.",
+        "bulletPoints": [
+          "Monsoon Honeymoon Secret (June–August): Luxury pool villas drop 30–40% in tariff while waterfalls roar.",
+          "Packing Note: Carry light woolens for chilly Munnar evenings even in winter/spring."
+        ],
+        "highlightQuote": "Book a 1-bedroom Premium full-AC houseboat in Alleppey or Kumarakom and pair it with a valley-view cottage in Chinnakanal, Munnar."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kerala-nature-munnar-alleppey-houseboat",
+      "kerala-complete-holiday"
     ]
   },
   {
@@ -901,6 +1043,57 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "ladakh-trip-cost-permits-packing-guide",
+    "destinationSlug": "ladakh",
+    "destinationName": "Ladakh",
+    "title": "Ladakh Trip Cost, Inner Line Permits & AMS Acclimatization Guide",
+    "subtitle": "Transparent budget breakdown for Leh flights, SUV/Innova vs bike packages, Ladakh Environment Fees, and high-altitude safety.",
+    "readTime": "8 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "/content/destinations/ladakh/2.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "How much does a 6-day Leh Ladakh package cost in 2027? Get itemized SUV, stay, flight, and permit fees—plus the essential 48-hour Leh acclimatization protocol.",
+    "seoTitle": "Ladakh Trip Cost & Permits Guide 2027 – Flights, Cab & AMS",
+    "seoDescription": "Complete Leh Ladakh budget breakdown for 2027: package prices from ₹22,999, Inner Line Permit & Environment Fee rules, oxygen safety & packing list.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: What Does a 6-Day Ladakh Trip Cost?",
+        "content": "Excluding flights, a comfortable 6 Days / 5 Nights Leh–Nubra–Pangong land package with 3★/4★ Leh hotels, Nubra boutique Swiss camps, Pangong cottages, breakfast & dinner, and a private SUV (Innova/Xylo/Scorpio) costs roughly ₹22,999 to ₹29,500 per person on twin sharing.",
+        "bulletPoints": [
+          "Round-Trip Flights (Delhi–Leh–Delhi): ₹8,500 – ₹17,000 if booked 45–60 days early.",
+          "Private Ladakh Union SUV (6 Days Leh–Nubra–Pangong–Leh): Included inside curated packages (otherwise ₹26,000–₹32,000 total vehicle charter).",
+          "Bike Rental Option (Himalayan 450 / RE 350): ₹1,800 – ₹2,500/day excluding fuel & backup van."
+        ]
+      },
+      {
+        "heading": "Ladakh Permits, Environment Fee & Postpaid SIM Rules",
+        "content": "Indian nationals need the Ladakh Environment & Wildlife Protection Fee (ILP clearance) to cross Khardung La into Nubra Valley, Pangong Tso, Turtuk, and Hanle. Foreign nationals require a Protected Area Permit (PAP) issued via a registered agency for groups of 2 or more.",
+        "bulletPoints": [
+          "Valid ID: Carry physical Aadhaar, Passport, or Voter ID with photocopies for Tangste, South Pullu & Khalsar checkpoints.",
+          "SIM Cards: Only POSTPAID Airtel, Jio, and BSNL connections work in Ladakh; prepaid SIMs from outside J&K/Ladakh have zero network.",
+          "Cash Availability: Withdraw sufficient cash in Leh Market before driving to Nubra or Pangong where card machines fail."
+        ]
+      },
+      {
+        "heading": "48-Hour Acclimatization & Essential Packing Checklist",
+        "content": "Leh Airport sits at 11,500 ft. Never drive straight up to Khardung La or Pangong Tso on Day 1. Follow a strict Day 1 complete rest rule in Leh, hydrate 4+ liters daily, and keep Day 2 light around Sangam and Hall of Fame before sleeping in lower-altitude Nubra Valley (10,000 ft) on Day 3.",
+        "bulletPoints": [
+          "Mandatory Layers: Thermal innerwear, fleece jacket, windproof outer shell, woolen cap, UV-400 sunglasses, SPF 50+ lip balm & sunscreen.",
+          "Medical Prep: Consult your physician regarding Diamox (Acetazolamide) dosage and pack portable oxygen cans for high passes."
+        ],
+        "highlightQuote": "Always fly into Leh, rest 24–36 hours at 11,500 ft, and visit Nubra Valley BEFORE sleeping at 14,270 ft Pangong Lake."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "ladakh-pangong-nubra-khardungla"
+    ]
+  },
+  {
     "slug": "manali-shimla-first-timer-guide-himachal",
     "destinationSlug": "himachal-pradesh",
     "destinationName": "Himachal Pradesh",
@@ -954,72 +1147,257 @@ export const guidesData: TravelGuide[] = [
     "slug": "meghalaya-assam-first-timer-guide-northeast",
     "destinationSlug": "northeast-india",
     "destinationName": "Northeast India",
-    "title": "Meghalaya & Assam: A First-Timer’s Guide to Northeast India",
-    "subtitle": "Northeast India is a mystical expanse of untouched natural wonders, indigenous tribal cultures, and dramatic landscapes.",
-    "readTime": "1 min read",
+    "title": "Meghalaya & Assam Travel Guide: Cherrapunjee, Dawki, Kaziranga & Permits",
+    "subtitle": "Complete route timing, Shillong–Dawki–Kaziranga logistics, cost breakdown, and seasonal tips for first-time Northeast travellers.",
+    "readTime": "7 min read",
     "author": {
-      "name": "SafarTrails Editorial Team",
-      "role": "Destination Specialist",
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
       "avatar": "/favicon.svg"
     },
-    "publishedDate": "2026-03-28T00:00:00Z",
+    "publishedDate": "November 2026",
     "heroImage": "/content/guides/meghalaya-assam-first-timer-guide-northeast/0.jpg",
     "category": "Itinerary",
-    "excerpt": "Northeast India is a mystical expanse of untouched natural wonders, indigenous tribal cultures, and dramatic landscapes.",
+    "excerpt": "Planning Meghalaya and Assam for the first time? Get the exact 6-day Guwahati–Shillong–Cherrapunjee–Dawki–Kaziranga route, Inner Line Permit rules, Umngot River crystal-water season, and realistic cab-plus-stay costs.",
+    "seoTitle": "Meghalaya & Assam Guide 2027 – Shillong, Dawki & Kaziranga",
+    "seoDescription": "First-timer Meghalaya & Assam travel guide: best months for crystal Dawki river, Kaziranga jeep safaris, Cherrapunjee waterfalls, ILP rules & trip cost.",
     "contentSections": [
       {
-        "heading": "Meghalaya & Assam: A First-Timer’s Guide to Northeast India",
-        "content": "Northeast India is a mystical expanse of untouched natural wonders, indigenous tribal cultures, and dramatic landscapes."
-      },
-      {
-        "heading": "Top Experiences",
-        "content": "Cherrapunji is one of the wettest places on Earth, with soaring waterfalls like Nohkalikai Falls. In Dawki, boats appear to float in mid-air over the crystal-clear Umngot River."
-      },
-      {
-        "heading": "Travel Tips",
-        "content": "",
+        "heading": "Quick Answer: Best Route & Season for Meghalaya + Assam",
+        "content": "Fly into Guwahati Airport (GAU), spend 1 night in Shillong, 2 nights in Cherrapunjee (Sohra), 1 night near Dawki/Mawlynnong, and add 2 nights at Kaziranga National Park (open November to April). Visit October to April for crystal-clear emerald waters on the Umngot River in Dawki and comfortable waterfall trails; visit June to September if you want roaring monsoon waterfalls in Sohra.",
         "bulletPoints": [
-          "Wear sturdy non-slip trekking shoes for the root bridge walks in Meghalaya.",
-          "Visitors to Arunachal Pradesh or certain Sikkim border areas require an Inner Line Permit (ILP)."
+          "Best Months for Clear Dawki River: November to March (calm water, glass-bottom boat visibility).",
+          "Best Months for Kaziranga Rhino Safari: November to April (park closes May–October).",
+          "Ideal Trip Duration: 6 Days / 5 Nights for Meghalaya alone; 8 Days / 7 Nights with Kaziranga.",
+          "Estimated Ground Package Cost: ₹18,999 – ₹24,500 per person including private SUV, stays & breakfast."
         ]
+      },
+      {
+        "heading": "Stop-by-Stop Breakdown: Shillong, Cherrapunjee, Dawki & Kaziranga",
+        "content": "Guwahati sits just 3 hours uphill from Shillong, with Umiam Lake greeting you along the pine-fringed highway. From Shillong, base yourself in Sohra (Cherrapunjee) to cover Nohkalikai Falls, Seven Sisters Falls, Mawsmai Caves, Wei Sawdong, and the Nongriat Double Decker Living Root Bridge trek (3,500 steps round trip—start before 7:30 AM).",
+        "bulletPoints": [
+          "Laitlum Canyons & Krang Suri Falls: Combine Krang Suri's turquoise plunge pool with clean village Mawlynnong.",
+          "Dawki (Umngot River): Morning 8 AM–11 AM boating offers the clearest reflection photography before midday breeze.",
+          "Kaziranga National Park: Book Central (Kohora) or Western (Bagori) zone early-morning jeep safaris 3 weeks ahead."
+        ]
+      },
+      {
+        "heading": "Permits, Cash & Practical Tips for Northeast First-Timers",
+        "content": "Indian nationals do NOT require an Inner Line Permit (ILP) for Assam or Meghalaya. You only need an ILP when extending into Arunachal Pradesh (Tawang/Ziro), Nagaland, Mizoram, or Manipur, or a Protected Area Permit (PAP) for high-altitude border zones like Nathula and Gurudongmar in Sikkim.",
+        "bulletPoints": [
+          "Footwear: Carry high-grip waterproof trekking shoes for mossy root-bridge stone steps.",
+          "Timing Note: Sun rises around 4:45–5:30 AM and sets early (4:30–5:15 PM) across Northeast India; start sightseeing by 8:00 AM.",
+          "Cash & Network: Jio and Airtel work across Shillong and Sohra, while Dawki/border villages lose signal—carry ₹3,000–₹5,000 cash for boating and local entry fees."
+        ],
+        "highlightQuote": "Start Nongriat Double Decker trek before 7:30 AM and visit Dawki between November and March for floating-boat clarity."
       }
     ],
-    "relatedPackageSlugs": []
+    "relatedPackageSlugs": [
+      "meghalaya-living-root-bridges-dawki-shillong",
+      "sikkim-explorer"
+    ]
   },
   {
     "slug": "rishikesh-mussoorie-corbett-weekend-guide",
     "destinationSlug": "uttarakhand",
     "destinationName": "Uttarakhand",
-    "title": "Rishikesh, Mussoorie & Corbett: A Weekend Guide to Uttarakhand",
-    "subtitle": "Uttarakhand balances rejuvenation with thrilling mountain wilderness — ideal for a quick escape from Delhi NCR.",
-    "readTime": "1 min read",
+    "title": "Rishikesh, Mussoorie & Jim Corbett: Complete Circuit, Safari & Cost Guide",
+    "subtitle": "How to combine Ganga rafting, Mussoorie's Camel's Back hills, and Bengal tiger safaris in one seamless road trip from Delhi NCR.",
+    "readTime": "7 min read",
     "author": {
-      "name": "SafarTrails Editorial Team",
-      "role": "Destination Specialist",
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
       "avatar": "/favicon.svg"
     },
-    "publishedDate": "2026-03-18T00:00:00Z",
+    "publishedDate": "November 2026",
     "heroImage": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/1.jpg",
     "category": "Itinerary",
-    "excerpt": "Uttarakhand balances rejuvenation with thrilling mountain wilderness — ideal for a quick escape from Delhi NCR.",
+    "excerpt": "Planning a weekend or 6-day getaway from Delhi to Uttarakhand? Compare Rishikesh river rafting grades, Mussoorie hill viewpoints, and Jim Corbett jeep safari zones (Bijrani, Jhirna, Dhikala) with realistic costs.",
+    "seoTitle": "Rishikesh, Mussoorie & Corbett Guide 2027 – Route & Safari",
+    "seoDescription": "Plan Rishikesh, Mussoorie & Jim Corbett from Delhi NCR: rafting season, best Corbett safari zones, Nainital add-ons, driving hours & package cost.",
     "contentSections": [
       {
-        "heading": "Rishikesh, Mussoorie & Corbett: A Weekend Guide to Uttarakhand",
-        "content": "Uttarakhand balances rejuvenation with thrilling mountain wilderness — ideal for a quick escape from Delhi NCR."
-      },
-      {
-        "heading": "Top Experiences",
-        "content": "Rishikesh, the global capital of Yoga, is known for its iconic suspension bridges and white water rafting. Jim Corbett National Park, India’s oldest national park, is famed for Royal Bengal Tigers and rich birdlife."
-      },
-      {
-        "heading": "Travel Tips",
-        "content": "",
+        "heading": "Quick Answer: Ideal Route & Driving Distances from Delhi",
+        "content": "The smartest Uttarakhand circuit runs Delhi → Jim Corbett (245 km, ~5.5 hrs) → Rishikesh (140 km, ~4 hrs) → Mussoorie (80 km, ~2.5 hrs) → Delhi (290 km, ~6.5 hrs). For a short 3-day weekend, pick either Rishikesh + Mussoorie OR Nainital + Jim Corbett rather than cramming all three.",
         "bulletPoints": [
-          "Corbett safari permits for Dhikala and Bijrani zones open 45 days in advance and sell out rapidly.",
-          "River rafting is closed during peak monsoon months (July to mid-September) for safety."
+          "Best Season Overall: October to June (rafting closes July–mid Sept for monsoon safety).",
+          "Tiger Safari Zones Open Year-Round vs Seasonal: Jhirna & Garjiya stay open most months; Dhikala & Bijrani open Nov 15 – Jun 15.",
+          "Package Cost (6D/5N Circuit): ₹13,999 – ₹18,500 per person including 3★/4★ stays, meals, and private cab from Delhi."
         ]
+      },
+      {
+        "heading": "Rishikesh Adventure & Spiritual Essentials",
+        "content": "Split your time between Tapovan/Laxman Jhula for river rafting, bungee jumping (Mohanchatti), and riverside cafés, and Parmarth Niketan or Triveni Ghat for serene evening Ganga Aarti. A 16 km Shivpuri-to-NIM Beach rafting stretch takes roughly 2.5–3 hours with Grade II–III rapids suitable for beginners.",
+        "bulletPoints": [
+          "Morning Tip: Beat weekend Dehradun highway congestion by leaving Delhi by 5:30 AM.",
+          "Avoid Monsoon Rafting: Ganga water levels restrict rafting from July 1 to mid-September each year."
+        ]
+      },
+      {
+        "heading": "Mussoorie Hills vs Jim Corbett Jeep Safari Zones",
+        "content": "In Mussoorie, pair Kempty Falls (go before 9 AM) with tranquil Landour—Sister's Bazaar, Lal Tibba, and Char Dukan cafés. In Jim Corbett National Park, book official Ramnagar government portal permits 45 days early: Bijrani and Dhikala offer classic grassland tiger sightings, while Jhirna and Dhela offer reliable morning drives.",
+        "bulletPoints": [
+          "Corbett Permit Rule: Carry the exact original Government Photo ID submitted during online safari booking.",
+          "Family & Honeymoon Pairing: Upgrade Corbett nights to Kosi riverbank pool resorts for relaxed evenings."
+        ],
+        "highlightQuote": "Leave Delhi by 5:30 AM on Fridays and book Jim Corbett Dhikala or Bijrani jeep permits at least 45 days in advance."
       }
     ],
-    "relatedPackageSlugs": []
+    "relatedPackageSlugs": [
+      "uttarakhand-rishikesh-mussoorie-corbett",
+      "nainital-tour-package-naini-lake-mall-road-3d2n"
+    ]
+  },
+  {
+    "slug": "spiti-valley-road-trip-itinerary-permits-cost-guide",
+    "destinationSlug": "spiti-valley",
+    "destinationName": "Spiti Valley",
+    "title": "Spiti Valley Road Trip Guide: Shimla vs Manali Route, Permits & Budget",
+    "subtitle": "Complete high-altitude route planner covering Kalpa, Tabo, Key Monastery, Hikkim, Chandratal Lake, AMS safety, and SUV costs.",
+    "readTime": "8 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "/favicon.svg"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "/content/destinations/himachal-pradesh/4.avif",
+    "category": "Itinerary",
+    "excerpt": "Should you enter Spiti Valley from Shimla or Manali? Learn how gradual Kinnaur acclimatization prevents AMS, when Kunzum Pass and Chandratal open, and what a 7-day SUV tour costs.",
+    "seoTitle": "Spiti Valley Road Trip Guide 2027 – Route, Permits & Cost",
+    "seoDescription": "Plan your Spiti Valley circuit: Shimla vs Manali entry, Kunzum Pass & Chandratal opening months, AMS safety tips, permits & 7D/6N trip cost from ₹18,999.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: Shimla-to-Manali Circuit vs Manali-to-Manali",
+        "content": "Always choose the Shimla → Kalpa → Nako → Tabo → Kaza → Chandratal → Manali direction if travelling between mid-June and early October. Entering from Shimla climbs gradually over 4 days so your body adjusts cleanly to 12,500+ ft, whereas entering straight from Manali rockets from 6,700 ft to 14,931 ft Kunzum Pass in hours.",
+        "bulletPoints": [
+          "Full Circuit Season: Mid-June to early October (when Kunzum Pass & Chandratal stay snow-free).",
+          "Winter White Spiti Season: November to April (enter & exit via Shimla–Kinnaur highway only; -15°C nights).",
+          "7D/6N Circuit Budget: ₹18,999 – ₹24,500 per person for private mountain SUV/Tempo Traveller, stays & MAP meals."
+        ]
+      },
+      {
+        "heading": "Must-Visit Spiti Stops & Altitude Highlights",
+        "content": "Base two full nights in Kaza (12,500 ft) so you can cover Key Monastery, Chicham Suspension Bridge (13,596 ft), Kibber Village, Komic (world's highest motorable village with a monastery), Hikkim (send a postcard from the highest post office), and Langza's giant Buddha overlooking Chau Chau Kang Nilda peak.",
+        "bulletPoints": [
+          "Tabo Monastery: Founded in 996 AD, famous for ancient mud frescoes.",
+          "Chandratal Lake: Crescent alpine lake at 14,100 ft; camps pitch ~2 km short of the shore to protect fragile ecology."
+        ]
+      },
+      {
+        "heading": "Permits, Mobile Network, Cash & Vehicle Choice",
+        "content": "Indian citizens require no Inner Line Permit for Spiti—simply carry original Aadhaar or Driving License for police registration at Sumdo/Losar checkpoints. Foreign passport holders must obtain an Inner Line Permit at Reckong Peo or Shimla.",
+        "bulletPoints": [
+          "Network Reality: Jio and BSNL postpaid provide reliable 4G/calls in Kaza; Airtel works intermittently; outer villages have zero signal.",
+          "Vehicle Matters: Choose high-clearance mountain SUVs (Innova, Scorpio, Bolero) or experienced Tempo Travellers—avoid low-slung sedans across Kunzum/Batal river crossings."
+        ],
+        "highlightQuote": "Enter Spiti via Shimla–Kinnaur–Tabo for safe acclimatization and exit via Chandratal–Atal Tunnel–Manali."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "spiti-valley-kaza-chandratal-road-trip-7d6n"
+    ]
+  },
+  {
+    "slug": "udaipur-romantic-weekend-guide-lakes-palaces-cost",
+    "destinationSlug": "udaipur",
+    "destinationName": "Udaipur",
+    "title": "Udaipur Romantic & Weekend Travel Guide: Lakes, Palaces, Rooftops & Cost",
+    "subtitle": "How to spend 3 to 5 unforgettable days in the City of Lakes—from City Palace and sunset boats to Kumbhalgarh and Jodhpur.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "/favicon.svg"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "/content/destinations/udaipur/1.jpg",
+    "category": "Honeymoon",
+    "excerpt": "Planning a romantic Udaipur weekend or 5-day Udaipur–Jodhpur honeymoon? Discover best sunset boat timings, rooftop cafes, heritage haveli costs, and monsoon vs winter weather.",
+    "seoTitle": "Udaipur Romantic & Weekend Guide 2027 – Boats, Stays & Cost",
+    "seoDescription": "Plan a romantic Udaipur trip: Lake Pichola boat slots, City Palace timings, Sajjangarh sunset, Old City heritage havelis, Kumbhalgarh & weekend cost.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: Ideal Udaipur Trip Length & Cost",
+        "content": "Three days (2 nights) comfortably covers Udaipur’s City Palace, Lake Pichola, Gangaur Ghat, Bagore Ki Haveli, Fateh Sagar, Saheliyon Ki Bari, and Sajjangarh Monsoon Palace. Extend to 5 days to add Kumbhalgarh Fort, Ranakpur Marble Temple, and Jodhpur’s Mehrangarh Fort.",
+        "bulletPoints": [
+          "3D/2N Weekend Package Cost: From ₹7,999/person (3★ city stay, breakfast, dinner & private sightseeing cab).",
+          "5D/4N Udaipur + Jodhpur Heritage Cost: From ₹16,999/person with boutique heritage havelis.",
+          "Best Season: October to March (crisp 10°C–25°C weather); July–August for lush monsoon lakes."
+        ]
+      },
+      {
+        "heading": "Golden-Hour Timing: City Palace, Lake Pichola & Monsoon Palace",
+        "content": "Enter City Palace right at 9:30 AM before bus tours arrive, take a midday break around Fateh Sagar Lake cafes, and pick either a 4:30 PM Lake Pichola boat ride past Jag Mandir OR drive up to Sajjangarh Monsoon Palace for dramatic 360-degree Aravalli sunsets on Day 2.",
+        "bulletPoints": [
+          "Evening Must-Do: Bagore Ki Haveli's 7:00 PM Dharohar folk dance show—arrive by 6:15 PM for front courtyard seating.",
+          "Romantic Dining: Reserve lakefront tables near Ambrai Ghat or Lal Ghat a day prior during peak Nov–Jan weekends."
+        ]
+      },
+      {
+        "heading": "Where to Stay: Old City Havelis vs Fateh Sagar Resorts",
+        "content": "Couples love heritage havelis around Lal Ghat and Gangaur Ghat for walkable ghat access and palace views, whereas families and road-trippers appreciate Fateh Sagar or New Bhopalpura hotels with direct SUV parking and wider streets.",
+        "bulletPoints": [
+          "Getting Around Old City: Because heritage lanes forbid heavy cars, Safar Trails coordinates smooth tuk-tuk transfers right to your haveli doorstep.",
+          "Day Trip Winner: Add Kumbhalgarh Fort & Ranakpur Jain Temples (~2 hrs north) if staying 4+ days."
+        ],
+        "highlightQuote": "Split sunset evenings between a Lake Pichola boat ride on Day 1 and hilltop Sajjangarh Monsoon Palace on Day 2."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "udaipur-tour-package-city-palace-lake-pichola-3d2n",
+      "udaipur-jodhpur-romantic-heritage-5d4n"
+    ]
+  },
+  {
+    "slug": "varanasi-ayodhya-kashi-vishwanath-travel-guide",
+    "destinationSlug": "varanasi",
+    "destinationName": "Varanasi",
+    "title": "Varanasi, Prayagraj & Ayodhya Travel Guide: Ganga Aarti, Darshan & Route Tips",
+    "subtitle": "Everything families and senior pilgrims need to plan Kashi Vishwanath Corridor, sunrise ghat boats, Sangam snan, and Ayodhya Ram Mandir.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "/favicon.svg"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/hero.jpg",
+    "category": "Itinerary",
+    "excerpt": "How to plan a smooth spiritual trip covering Varanasi, Prayagraj, and Ayodhya? Learn Ganga Aarti viewing spots, Kashi Vishwanath locker rules, Ram Mandir darshan slots, and ideal 5-day routing.",
+    "seoTitle": "Varanasi & Ayodhya Travel Guide – Darshan, Aarti & Route",
+    "seoDescription": "Practical Kashi, Prayagraj & Ayodhya travel guide: Ganga Aarti boat timings, Kashi Vishwanath Corridor tips, Ram Mandir pass rules & senior-friendly stays.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: Smartest 5-Day Kashi–Prayagraj–Ayodhya Circuit",
+        "content": "Fly or train into Varanasi (VNS/BSB), spend 2 nights covering Dashashwamedh Ganga Aarti, sunrise river boating, Kashi Vishwanath Corridor, and Sarnath, drive 2.5 hours to Prayagraj Triveni Sangam en route to Ayodhya (another 3.5–4 hours), spend 2 nights in Ayodhya, and depart directly from Ayodhya Airport (AYJ) or return to Varanasi.",
+        "bulletPoints": [
+          "Best Season: October to March (cool 10°C–25°C days; November Kartik Purnima for Dev Deepawali).",
+          "Ganga Aarti Timing: ~6:00 PM in winter, ~6:45–7:00 PM in summer; reach ghats or board your boat 45 mins early.",
+          "Package Cost: 3D/2N Varanasi starts ₹11,999/person; 5D/4N Varanasi–Prayagraj–Ayodhya starts ₹14,999/person."
+        ]
+      },
+      {
+        "heading": "Kashi Vishwanath & Ram Mandir Darshan Logistics",
+        "content": "Both temples have strict security perimeters with free locker counters outside the main gates. Mobile phones, smartwatches, cameras, power banks, and leather items are not allowed inside the sanctum zones.",
+        "bulletPoints": [
+          "Kashi Vishwanath Corridor: Entering via Lalita Ghat from the Ganga or Gate 4 (Gyanvapi side) avoids narrow traffic alleys; Sugam Darshan passes can be reserved online with valid photo ID.",
+          "Ayodhya Ram Mandir: General darshan runs smoothly early morning (7:00–9:30 AM) and late evening; free wheelchair assistance is available for senior citizens at the trust facilitation desk."
+        ]
+      },
+      {
+        "heading": "Senior-Citizen Comfort & Dev Deepawali Boat Booking",
+        "content": "Varanasi’s riverside lanes near Godowlia ban four-wheelers during evening Aarti hours. Booking a hotel with elevator access near Sigra/Cantonment or Assi Ghat—paired with pre-arranged e-rickshaws and private river boats—eliminates stress for elderly parents.",
+        "bulletPoints": [
+          "Dev Deepawali Caution: Hotel rates spike 3x–4x and ghat boats sell out weeks ahead around Kartik Purnima in November.",
+          "Must-Eat Local Classics: Kachori-sabzi breakfast, Tamatar Chaat, Banarasi Malaiyyo (winter mornings), and Thandai."
+        ],
+        "highlightQuote": "Arrive in Varanasi and depart from Ayodhya Airport (AYJ) to skip 4 hours of return highway driving on a 5-day pilgrimage."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
+      "dev-deepawali-kashi-package-varanasi-3d2n"
+    ]
   }
 ];

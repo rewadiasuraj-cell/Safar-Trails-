@@ -2,35 +2,53 @@
   "slug": "meghalaya-assam-first-timer-guide-northeast",
   "destinationSlug": "northeast-india",
   "destinationName": "Northeast India",
-  "title": "Meghalaya & Assam: A First-Timer’s Guide to Northeast India",
-  "subtitle": "Northeast India is a mystical expanse of untouched natural wonders, indigenous tribal cultures, and dramatic landscapes.",
-  "readTime": "1 min read",
+  "title": "Meghalaya & Assam Travel Guide: Cherrapunjee, Dawki, Kaziranga & Permits",
+  "subtitle": "Complete route timing, Shillong–Dawki–Kaziranga logistics, cost breakdown, and seasonal tips for first-time Northeast travellers.",
+  "readTime": "7 min read",
   "author": {
-    "name": "SafarTrails Editorial Team",
-    "role": "Destination Specialist",
+    "name": "Aditi Sharma",
+    "role": "Head of Travel Planning, SafarTrails",
     "avatar": "/favicon.svg"
   },
-  "publishedDate": "2026-03-28T00:00:00Z",
+  "publishedDate": "November 2026",
   "heroImage": "/content/guides/meghalaya-assam-first-timer-guide-northeast/0.jpg",
   "category": "Itinerary",
-  "excerpt": "Northeast India is a mystical expanse of untouched natural wonders, indigenous tribal cultures, and dramatic landscapes.",
+  "excerpt": "Planning Meghalaya and Assam for the first time? Get the exact 6-day Guwahati–Shillong–Cherrapunjee–Dawki–Kaziranga route, Inner Line Permit rules, Umngot River crystal-water season, and realistic cab-plus-stay costs.",
+  "seoTitle": "Meghalaya & Assam Guide 2027 – Shillong, Dawki & Kaziranga",
+  "seoDescription": "First-timer Meghalaya & Assam travel guide: best months for crystal Dawki river, Kaziranga jeep safaris, Cherrapunjee waterfalls, ILP rules & trip cost.",
   "contentSections": [
     {
-      "heading": "Meghalaya & Assam: A First-Timer’s Guide to Northeast India",
-      "content": "Northeast India is a mystical expanse of untouched natural wonders, indigenous tribal cultures, and dramatic landscapes."
-    },
-    {
-      "heading": "Top Experiences",
-      "content": "Cherrapunji is one of the wettest places on Earth, with soaring waterfalls like Nohkalikai Falls. In Dawki, boats appear to float in mid-air over the crystal-clear Umngot River."
-    },
-    {
-      "heading": "Travel Tips",
-      "content": "",
+      "heading": "Quick Answer: Best Route & Season for Meghalaya + Assam",
+      "content": "Fly into Guwahati Airport (GAU), spend 1 night in Shillong, 2 nights in Cherrapunjee (Sohra), 1 night near Dawki/Mawlynnong, and add 2 nights at Kaziranga National Park (open November to April). Visit October to April for crystal-clear emerald waters on the Umngot River in Dawki and comfortable waterfall trails; visit June to September if you want roaring monsoon waterfalls in Sohra.",
       "bulletPoints": [
-        "Wear sturdy non-slip trekking shoes for the root bridge walks in Meghalaya.",
-        "Visitors to Arunachal Pradesh or certain Sikkim border areas require an Inner Line Permit (ILP)."
+        "Best Months for Clear Dawki River: November to March (calm water, glass-bottom boat visibility).",
+        "Best Months for Kaziranga Rhino Safari: November to April (park closes May–October).",
+        "Ideal Trip Duration: 6 Days / 5 Nights for Meghalaya alone; 8 Days / 7 Nights with Kaziranga.",
+        "Estimated Ground Package Cost: ₹18,999 – ₹24,500 per person including private SUV, stays & breakfast."
       ]
+    },
+    {
+      "heading": "Stop-by-Stop Breakdown: Shillong, Cherrapunjee, Dawki & Kaziranga",
+      "content": "Guwahati sits just 3 hours uphill from Shillong, with Umiam Lake greeting you along the pine-fringed highway. From Shillong, base yourself in Sohra (Cherrapunjee) to cover Nohkalikai Falls, Seven Sisters Falls, Mawsmai Caves, Wei Sawdong, and the Nongriat Double Decker Living Root Bridge trek (3,500 steps round trip—start before 7:30 AM).",
+      "bulletPoints": [
+        "Laitlum Canyons & Krang Suri Falls: Combine Krang Suri's turquoise plunge pool with clean village Mawlynnong.",
+        "Dawki (Umngot River): Morning 8 AM–11 AM boating offers the clearest reflection photography before midday breeze.",
+        "Kaziranga National Park: Book Central (Kohora) or Western (Bagori) zone early-morning jeep safaris 3 weeks ahead."
+      ]
+    },
+    {
+      "heading": "Permits, Cash & Practical Tips for Northeast First-Timers",
+      "content": "Indian nationals do NOT require an Inner Line Permit (ILP) for Assam or Meghalaya. You only need an ILP when extending into Arunachal Pradesh (Tawang/Ziro), Nagaland, Mizoram, or Manipur, or a Protected Area Permit (PAP) for high-altitude border zones like Nathula and Gurudongmar in Sikkim.",
+      "bulletPoints": [
+        "Footwear: Carry high-grip waterproof trekking shoes for mossy root-bridge stone steps.",
+        "Timing Note: Sun rises around 4:45–5:30 AM and sets early (4:30–5:15 PM) across Northeast India; start sightseeing by 8:00 AM.",
+        "Cash & Network: Jio and Airtel work across Shillong and Sohra, while Dawki/border villages lose signal—carry ₹3,000–₹5,000 cash for boating and local entry fees."
+      ],
+      "highlightQuote": "Start Nongriat Double Decker trek before 7:30 AM and visit Dawki between November and March for floating-boat clarity."
     }
   ],
-  "relatedPackageSlugs": []
+  "relatedPackageSlugs": [
+    "meghalaya-living-root-bridges-dawki-shillong",
+    "sikkim-explorer"
+  ]
 }

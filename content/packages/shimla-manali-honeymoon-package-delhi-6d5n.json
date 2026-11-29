@@ -1,0 +1,184 @@
+{
+  "id": "pkg-shimla-manali-honeymoon-6d5n",
+  "slug": "shimla-manali-honeymoon-package-delhi-6d5n",
+  "title": "Shimla & Manali Honeymoon Special from Delhi (6D/5N)",
+  "destination": "Shimla & Manali, Himachal Pradesh",
+  "destinationSlug": "himachal-pradesh",
+  "state": "Himachal Pradesh",
+  "durationDays": 6,
+  "durationNights": 5,
+  "startingPrice": 15499,
+  "originalPrice": 19999,
+  "tripType": [
+    "Honeymoon",
+    "Couple",
+    "Relaxation",
+    "Nature",
+    "Luxury"
+  ],
+  "hotelCategory": "Deluxe 4★",
+  "ratings": 4.9,
+  "reviewCount": 146,
+  "startingCity": "Delhi / Chandigarh (Private Cab or Volvo + Cab)",
+  "bestFor": "Honeymooners & Romantic Couples",
+  "heroImage": "/content/destinations/manali/2.avif",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/manali/2.avif",
+      "caption": "Snow-Capped Himalayan Peaks & Pine Ridges of Manali"
+    },
+    {
+      "src": "/content/destinations/shimla/1.jpg",
+      "caption": "Colonial Charm & Himalayan Ridge Views in Shimla"
+    },
+    {
+      "src": "/content/destinations/himachal-pradesh/1.jpg",
+      "caption": "Apple Orchards & Romantic Mountain Drives"
+    }
+  ],
+  "overview": "Begin married life amidst cedar forests and snow-draped peaks on Safar Trails' 6 Days / 5 Nights Shimla & Manali Honeymoon Package from Delhi or Chandigarh. Crafted exclusively for couples with zero shared buses, this private sedan itinerary features cozy hill-view stays, Kufri meadows, scenic Kullu river drives, Solang Valley, and snow views through the 9.02 km Atal Tunnel into Sissu.\n\nEvery honeymoon booking includes complimentary flower bed decoration, a honeymoon cake, two glasses of hot badam milk, and an intimate candlelit dinner at your Manali orchard resort.",
+  "packageDetails": [
+    {
+      "label": "Duration",
+      "value": "5 Nights / 6 Days"
+    },
+    {
+      "label": "Route",
+      "value": "Delhi / Chandigarh → Shimla (2N) → Manali (3N) → Delhi / Chandigarh"
+    },
+    {
+      "label": "Accommodation",
+      "value": "Deluxe 4★ Honeymoon Suites & Apple Orchard Cottages"
+    },
+    {
+      "label": "Honeymoon Freebies",
+      "value": "Candlelit dinner, flower bed decoration, honeymoon cake & saffron badam milk"
+    },
+    {
+      "label": "Transfers",
+      "value": "100% Private AC Sedan (Etios/Dzire) for couples; AC off on steep climbs"
+    },
+    {
+      "label": "Meals Included",
+      "value": "5 Breakfasts & 5 Dinners (including 1 Candlelit Dinner)"
+    }
+  ],
+  "highlights": [
+    "Complimentary honeymoon inclusions in Manali: floral bed setup, cake & candlelit dinner",
+    "Kufri Himalayan viewpoints, Christ Church, Scandal Point & Mall Road strolls in Shimla",
+    "Scenic Pandoh Dam, Hanogi Mata Temple & Kullu Beas valley river views en route",
+    "Solang Valley ropeway & snow adventures plus Atal Tunnel drive into Sissu (Lahaul)",
+    "Hadimba Devi cedar forest temple, Vashisht hot springs & Old Manali riverside cafés",
+    "Door-to-door private couple cab from Delhi NCR or Chandigarh Airport/Station"
+  ],
+  "inclusions": [
+    "5 Nights stay in cozy double rooms (2 Nights Shimla, 3 Nights Manali).",
+    "Daily Breakfast and Dinner (5 Breakfasts, 5 Dinners) including 1 Candlelit Honeymoon Dinner.",
+    "One-time Honeymoon Flower Bed Decoration, Honeymoon Cake & Saffron Badam Milk.",
+    "100% Private dedicated cab (Dzire/Etios) from Delhi/Chandigarh pickup to drop-off.",
+    "All driver allowances, fuel, tolls, parking, and Himachal interstate permits."
+  ],
+  "exclusions": [
+    "Airfare or train fare to Delhi / Chandigarh.",
+    "Rohtang Pass NGT Permit & local snow-season 4x4 vehicles (if Rohtang open & opted).",
+    "Solang adventure activities (paragliding, zorbing, ATV, skiing, ropeway tickets).",
+    "Heater charges if levied by hotel directly, lunches, entry tickets & 5% GST."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Delhi / Chandigarh to Shimla – Colonial Hill Arrival",
+      "location": "Shimla",
+      "description": "Your private chauffeur meets you in Delhi or Chandigarh for the scenic climb into pine-scented Shimla. Check in to your hill-view hotel and take a romantic evening stroll past Christ Church along The Ridge and Lakkar Bazaar.",
+      "morningActivity": "Private pickup from Delhi / Chandigarh and scenic Shivalik foothills climb",
+      "afternoonActivity": "Check in to Shimla hotel and unwind",
+      "eveningActivity": "Walk hand-in-hand on Mall Road & The Ridge; dinner at hotel",
+      "stay": "4★ Hill Hotel, Shimla",
+      "mealsIncluded": "Dinner",
+      "transfers": "Private Sedan pickup"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Kufri Snow Ridges, Green Valley & Jakhoo Sunset",
+      "location": "Kufri & Shimla",
+      "description": "After breakfast, drive past Green Valley pines to Kufri for panoramic Himalayan views and optional adventure park fun. Return in the afternoon to explore Viceregal Lodge or Jakhoo Temple sunset viewpoints.",
+      "morningActivity": "Breakfast & scenic drive to Green Valley and Kufri highlands",
+      "afternoonActivity": "Visit Viceregal Lodge / Jakhoo Ropeway & sunset views",
+      "eveningActivity": "Cozy café evening on Mall Road & dinner at hotel",
+      "stay": "4★ Hill Hotel, Shimla",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private sightseeing cab"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Shimla to Manali via Kullu Valley & River Rafting Stop",
+      "location": "Shimla → Kullu → Manali",
+      "description": "Embark on one of Himachal's prettiest mountain drives past Sundernagar Lake, Pandoh Dam, and the roaring Beas River in Kullu (optional white-water rafting or Pashmina shawl factory stop). Check into your Manali orchard resort to floral bed decoration and a candlelit dinner.",
+      "morningActivity": "Drive from Shimla past Pandoh Dam & Beas gorge",
+      "afternoonActivity": "Optional Kullu river rafting / local shawl weavers visit; arrive Manali",
+      "eveningActivity": "Floral bed welcome, honeymoon cake & candlelit dinner",
+      "stay": "4★ Orchard Resort / Cottage, Manali",
+      "mealsIncluded": "Breakfast & Candlelit Dinner",
+      "transfers": "Private intercity cab"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Solang Valley Snow Adventure & Atal Tunnel to Sissu",
+      "location": "Solang & Sissu (Lahaul)",
+      "description": "Head up to Solang Valley for scenic ropeway views, zorbing, or snow play in winter, then drive through the engineering marvel of the 9.02 km Atal Tunnel into dramatic Lahaul Valley and Sissu Waterfall (weather/road permitting).",
+      "morningActivity": "Drive to Solang Valley for meadows, snow & ropeway options",
+      "afternoonActivity": "Cross Atal Tunnel into Sissu Village & riverside photography",
+      "eveningActivity": "Return to Manali resort for hot Kahwa/tea and dinner",
+      "stay": "4★ Orchard Resort / Cottage, Manali",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private excursion cab"
+    },
+    {
+      "dayNumber": 5,
+      "title": "Old Manali Cafés, Hadimba Forest & Vashisht Springs",
+      "location": "Manali Local",
+      "description": "Keep Day 5 unhurried for couples. Walk beneath giant deodars at 1553 Hadimba Devi Temple, visit Vashisht hot sulphur springs, spend a relaxed afternoon at river-facing cafés in Old Manali, and shop at Mall Road.",
+      "morningActivity": "Quiet morning walk at Hadimba Devi Temple & Van Vihar pines",
+      "afternoonActivity": "Vashisht Temple hot springs & riverside coffee in Old Manali",
+      "eveningActivity": "Souvenir shopping at Manali Mall Road & farewell dinner",
+      "stay": "4★ Orchard Resort / Cottage, Manali",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private local cab"
+    },
+    {
+      "dayNumber": 6,
+      "title": "Manali to Delhi / Chandigarh Departure",
+      "location": "Manali → Delhi / Chandigarh",
+      "description": "After breakfast, check out and begin the scenic descent back to Chandigarh (approx. 8 hrs) or Delhi NCR (approx. 12 hrs) with timeless Himachal honeymoon memories.",
+      "morningActivity": "Breakfast & check-out from Manali resort",
+      "afternoonActivity": "Scenic highway drive along the Beas Valley",
+      "eveningActivity": "Drop-off at Chandigarh / Delhi Airport or Railway Station",
+      "stay": "Tour Concludes",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private return cab"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a Shimla Manali honeymoon package from Delhi cost?",
+      "answer": "Our 6 Days / 5 Nights Shimla & Manali Honeymoon Package starts at ₹15,499 per person (₹30,998 per couple), including 4-star hill stays, daily breakfast & dinner, candlelit dinner, flower bed decoration, cake, and a 100% private sedan from Delhi or Chandigarh."
+    },
+    {
+      "question": "Can we take an overnight Volvo from Delhi instead of a private cab all the way?",
+      "answer": "Yes. You can opt for semi-sleeper Volvo tickets from Delhi to Shimla/Manali with a private local cab for sightseeing, which reduces long highway sitting time and cuts total cost."
+    },
+    {
+      "question": "When is the best time for snowfall on a Shimla Manali honeymoon?",
+      "answer": "Late December through February brings the highest snowfall around Shimla, Kufri, Solang Valley, and Sissu via the Atal Tunnel. March to June is ideal for lush apple blossoms and pleasant weather."
+    },
+    {
+      "question": "Is Atal Tunnel to Sissu included in the private cab package?",
+      "answer": "Yes, a day excursion to Solang Valley and through the Atal Tunnel to Sissu (Lahaul) is included in the standard itinerary, subject to local snow clearance and highway opening."
+    }
+  ],
+  "season": "All Season (Dec–Feb Snowfall & Mar–Jun Pleasant)",
+  "seoTitle": "Shimla Manali Honeymoon Package Delhi (6D/5N) – ₹15,499",
+  "seoDescription": "Book 6D/5N Shimla Manali honeymoon package from Delhi at ₹15,499/person. Includes 4-star stays, candlelit dinner, flower bed, Solang & Atal Tunnel cab.",
+  "isFeatured": true,
+  "isPopular": true
+}

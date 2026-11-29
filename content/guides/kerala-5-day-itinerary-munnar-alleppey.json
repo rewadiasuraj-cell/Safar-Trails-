@@ -2,33 +2,52 @@
   "slug": "kerala-5-day-itinerary-munnar-alleppey",
   "destinationSlug": "kerala",
   "destinationName": "Kerala",
-  "title": "The Perfect 5-Day Kerala Itinerary: Munnar Tea Hills to Alleppey Houseboat",
-  "subtitle": "A seamlessly timed travel plan that balances scenic mountain mornings with relaxing backwaters.",
+  "title": "The Perfect 5-Day & 6-Day Kerala Itinerary: Munnar Tea Hills to Alleppey Houseboat",
+  "subtitle": "Hour-by-hour Western Ghats waterfall stops, Munnar sightseeing timings, Thekkady optional loop, and private Alleppey houseboat boarding rules.",
   "readTime": "7 min read",
   "author": {
     "name": "Dr. Priya Nair",
     "role": "Heritage & Wellness Specialist, Kochi",
     "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop"
   },
-  "publishedDate": "January 2026",
+  "publishedDate": "November 2026",
   "heroImage": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=1200&auto=format&fit=crop",
   "category": "Itinerary",
-  "excerpt": "Detailed hour-by-hour route planning from Kochi arrival, Cheeyappara waterfalls, tea factory tours, spice tasting in Thekkady, to sleeping under the stars on an Alleppey houseboat.",
+  "excerpt": "Detailed day-by-day Kerala route planning from Kochi Airport through Cheeyappara Waterfalls, Munnar tea gardens, and Thekkady spice estates to sleeping aboard a private Alleppey houseboat.",
+  "seoTitle": "5-Day & 6-Day Kerala Itinerary – Munnar to Alleppey Guide",
+  "seoDescription": "Day-by-day Kerala itinerary from Kochi to Munnar tea hills, Thekkady & Alleppey private houseboat cruise. Timings, AC rules, driving hours & trip cost.",
   "contentSections": [
     {
-      "heading": "Day 1 & 2: Misty Valleys of Munnar",
-      "content": "Ascend the Western Ghats into Munnar. Spend two leisurely nights admiring the Anayirangal Dam, walking through Eravikulam National Park, and visiting century-old tea factories."
+      "heading": "Quick Answer: Best Way to Pace 5–6 Days in Kerala",
+      "content": "Fly into Kochi Airport (COK) before 11:00 AM so you reach Munnar by late afternoon (130 km, ~4 hrs). Spend 2 nights in Munnar, 1 night in Thekkady (if doing a 6D/5N loop) or drive directly to Alleppey for 1 overnight private houseboat night, and finish near Fort Kochi before your return flight.",
+      "bulletPoints": [
+        "Day 1: Kochi Airport → Athirappilly (optional morning flight) or Cheeyappara & Valara Falls → Munnar.",
+        "Day 2: Eravikulam National Park (Rajamalai) → Tea Museum → Mattupetty Dam & Echo Point.",
+        "Day 3: Scenic cardamom-hills drive Munnar → Thekkady (Periyar Lake boat safari & spice walk).",
+        "Day 4: Thekkady → Alleppey boarding at 12:00 PM sharp for backwater cruise & overnight houseboat stay.",
+        "Day 5/6: 9:00 AM disembarkation → Fort Kochi Chinese Fishing Nets & Jew Town → COK Departure."
+      ]
     },
     {
-      "heading": "Day 3: Cardamom Hills & Wildlife at Thekkady",
-      "content": "Drive through fragrant spice estates to Periyar. Enjoy an evening bamboo boat safari where wild elephants and bison often graze by the water’s edge."
+      "heading": "Alleppey Houseboat Timings, Meals & AC Rules Explained",
+      "content": "Unlike hotels, traditional Kerala Kettuvallam houseboats run strictly on backwater navigation timings. Boarding begins between 12:00 PM and 12:30 PM, cruising Vembanad canals until 5:30 PM when boats anchor along calm village banks (per Kerala Inland Vessel law, motors pause overnight so fishermen can cast nets).",
+      "bulletPoints": [
+        "Meals Included: Fresh welcome drink, traditional Kerala lunch (rice, sambar, avial, thoran, Karimeen fish fry on request), evening banana fritters + tea, dinner, and breakfast.",
+        "Deluxe vs Premium AC: Deluxe boats run bedroom AC from 9:00 PM to 6:00 AM; Premium/Luxury boats provide full 24-hour AC including glass-walled dining lounges."
+      ]
     },
     {
-      "heading": "Day 4: Private Houseboat Cruise in Alleppey",
-      "content": "Board your private Kettuvallam at 12:30 PM. Relish fresh Karimeen fry lunch, watch peaceful village life from your private deck, and anchor at sunset."
+      "heading": "Realistic Kerala Trip Cost (5D/4N & 6D/5N)",
+      "content": "A 6D/5N Kochi–Munnar–Thekkady–Alleppey trip with 4★ hotels, 1 night private houseboat with all meals, and a dedicated private AC sedan starts around ₹15,999 per person on twin sharing.",
+      "bulletPoints": [
+        "Eravikulam Booking Tip: Book Nilgiri Tahr park slots online 7 days early during weekends and December holidays.",
+        "Motion Sickness Note: Keep mild motion-sickness tablets handy for winding Kochi–Munnar ghat hairpins."
+      ],
+      "highlightQuote": "Land at Kochi before 11:00 AM and board your Alleppey houseboat by 12:00 PM sharp to get all 5.5 hours of daytime canal cruising."
     }
   ],
   "relatedPackageSlugs": [
-    "kerala-nature-munnar-alleppey-houseboat"
+    "kerala-nature-munnar-alleppey-houseboat",
+    "kerala-complete-holiday"
   ]
 }

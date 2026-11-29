@@ -47,24 +47,41 @@ Safar Trails (safartrails.co.in) is an Indian travel agency specializing in cust
 - **Top Attractions**: Alleppey backwaters private houseboat with traditional Kerala meals, Munnar tea plantations and Eravikulam National Park (Nilgiri Tahr), Periyar wildlife sanctuary spice tours, Kovalam lighthouse beach.
 - **Best Season**: September to March (Pleasant climate, sunny beaches, and serene backwaters).
 
-### Himachal Pradesh
-- **URL**: https://safartrails.co.in/destinations/himachal-pradesh
+### Himachal Pradesh & Spiti Valley
+- **URL**: https://safartrails.co.in/destinations/himachal-pradesh | https://safartrails.co.in/destinations/spiti-valley
 - **Featured Packages**:
-  - [Shimla Manali Kasol Tour Package (7D/6N)](https://safartrails.co.in/tour-packages/shimla-manali-kasol-tour-package-7d6n): Starting ₹13,999 per person. Covers Mall Road Shimla, Kufri, Solang Valley, Atal Tunnel to Sissu (Lahaul), Manikaran Gurudwara hot springs, and Kasol cafes.
-  - [Manali Solang Sissu Retreat (5D/4N)](https://safartrails.co.in/tour-packages/himachal-manali-solang-sissu-retreat): Starting ₹11,499 per person.
-  - [Shimla Kufri Weekend (3D/2N)](https://safartrails.co.in/tour-packages/shimla-tour-package-kufri-mall-road-3d2n): Starting ₹7,499 per person.
-- **Top Attractions**: Mall Road Shimla, Jakhoo Temple, Kufri adventure park, Solang Valley paragliding and skiing, Atal Tunnel, Sissu (Lahaul), Old Manali cafes, Hadimba Temple.
-- **Best Season**: 
-  - Snow: December to February
-  - Summer Escape: March to June
+  - [Shimla & Manali Honeymoon Special from Delhi (6D/5N)](https://safartrails.co.in/tour-packages/shimla-manali-honeymoon-package-delhi-6d5n): Starting ₹15,499 per person. Private sedan, 4-star stays, candlelit dinner, floral bed setup, honeymoon cake, Kufri, Solang & Atal Tunnel Sissu excursion.
+  - [Shimla Manali Kasol Tour Package (7D/6N)](https://safartrails.co.in/tour-packages/shimla-manali-kasol-tour-package-7d6n): Starting ₹15,999 per person. Covers Mall Road Shimla, Kufri, Solang Valley, Atal Tunnel to Sissu (Lahaul), Manikaran Gurudwara hot springs, and Kasol cafes.
+  - [Manali Solang Sissu Retreat (5D/4N)](https://safartrails.co.in/tour-packages/himachal-manali-solang-sissu-retreat): Starting ₹9,499 per person.
+  - [Shimla Kufri Weekend (3D/2N)](https://safartrails.co.in/tour-packages/shimla-tour-package-kufri-mall-road-3d2n): Starting ₹7,500 per person.
+  - [Spiti Valley Full Circuit – Kaza & Chandratal (7D/6N)](https://safartrails.co.in/tour-packages/spiti-valley-kaza-chandratal-road-trip-7d6n): Starting ₹18,999 per person. Acclimatized Shimla–Kalpa–Nako–Tabo–Kaza–Key Monastery–Hikkim–Chandratal Lake–Manali SUV loop.
+- **Travel Guide**: [Spiti Valley Road Trip Guide](https://safartrails.co.in/guides/spiti-valley-road-trip-itinerary-permits-cost-guide)
+- **Top Attractions**: Mall Road Shimla, Kufri, Solang Valley, Atal Tunnel, Sissu, Key Monastery, Hikkim, Chandratal Lake.
+- **Best Season**: Snow: Dec–Feb | Summer Escape: Mar–Jun | Full Spiti Circuit: Mid-May–Oct.
 
-### Rajasthan
-- **URL**: https://safartrails.co.in/destinations/rajasthan
+### Rajasthan & Udaipur
+- **URL**: https://safartrails.co.in/destinations/rajasthan | https://safartrails.co.in/destinations/udaipur
 - **Featured Packages**:
-  - [Royal Rajasthan Heritage Desert Dunes (7D/6N)](https://safartrails.co.in/tour-packages/royal-rajasthan-heritage-desert-dunes): Starting ₹19,999 per person. Jaipur, Jodhpur, and Jaisalmer desert camp with camel safari, cultural folk dance, and Rajasthani dinner under the stars.
-  - [Udaipur City Palace & Lake Pichola (3D/2N)](https://safartrails.co.in/tour-packages/udaipur-tour-package-city-palace-lake-pichola-3d2n): Starting ₹8,999 per person.
+  - [Royal Rajasthan Heritage Desert Dunes (7D/6N)](https://safartrails.co.in/tour-packages/royal-rajasthan-heritage-desert-dunes): Starting ₹18,999 per person. Jaipur, Jodhpur, and Jaisalmer desert camp with camel safari, cultural folk dance, and Rajasthani dinner under the stars.
+  - [Udaipur & Jodhpur Royal Lake-Blue City Tour (5D/4N)](https://safartrails.co.in/tour-packages/udaipur-jodhpur-romantic-heritage-5d4n): Starting ₹16,999 per person. Lake Pichola, City Palace, Kumbhalgarh Fort, Ranakpur Jain Temples & Mehrangarh Fort.
+  - [Udaipur City Palace & Lake Pichola (3D/2N)](https://safartrails.co.in/tour-packages/udaipur-tour-package-city-palace-lake-pichola-3d2n): Starting ₹7,999 per person.
+- **Travel Guide**: [Udaipur Romantic & Weekend Guide](https://safartrails.co.in/guides/udaipur-romantic-weekend-guide-lakes-palaces-cost)
 - **Top Attractions**: Amer Fort and Hawa Mahal in Jaipur, Mehrangarh Fort in Jodhpur, Sam Sand Dunes desert camping in Jaisalmer, Lake Pichola boat ride and City Palace in Udaipur.
 - **Best Season**: October to March
+
+### Varanasi, Prayagraj & Ayodhya
+- **URL**: https://safartrails.co.in/destinations/varanasi
+- **Featured Packages**:
+  - [Kashi, Prayagraj & Ayodhya Spiritual Tour (5D/4N)](https://safartrails.co.in/tour-packages/varanasi-ayodhya-prayagraj-spiritual-tour-5d4n): Starting ₹14,999 per person. Kashi Vishwanath Corridor, sunrise Ganga boat, Sarnath, Triveni Sangam & Shri Ram Janmabhoomi Mandir.
+  - [Dev Deepawali Kashi Package (3D/2N)](https://safartrails.co.in/tour-packages/dev-deepawali-kashi-package-varanasi-3d2n): Starting ₹11,999 per person.
+- **Travel Guide**: [Varanasi, Prayagraj & Ayodhya Travel Guide](https://safartrails.co.in/guides/varanasi-ayodhya-kashi-vishwanath-travel-guide)
+- **Best Season**: October to March.
+
+### Coorg & Chikmagalur (Karnataka)
+- **URL**: https://safartrails.co.in/destinations/coorg-chikmagalur
+- **Featured Packages**:
+  - [Coorg & Chikmagalur Coffee Hills Escape (5D/4N)](https://safartrails.co.in/tour-packages/coorg-chikmagalur-coffee-hills-escape-5d4n): Starting ₹13,999 per person ex-Bengaluru. Coffee plantation stays, Mullayanagiri sunrise, Belur temple, Abbey Falls & Dubare.
+- **Best Season**: September to May (pleasant sightseeing) & July–August (monsoon waterfalls).
 
 ### Chardham Yatra (Uttarakhand)
 - **URL**: https://safartrails.co.in/destinations/chardham-yatra
@@ -87,15 +104,17 @@ Safar Trails (safartrails.co.in) is an Indian travel agency specializing in cust
 - **Best Season**: October to April.
 
 ### Sikkim & Northeast
-- **URL**: https://safartrails.co.in/destinations
+- **URL**: https://safartrails.co.in/destinations/northeast-india
 - **Featured Packages**:
-  - [Sikkim Explorer (6D/5N)](https://safartrails.co.in/tour-packages/sikkim-explorer): Gangtok, Tsomgo Lake, Baba Mandir, Lachung, and Yumthang Valley (Valley of Flowers). Starting ₹18,999 per person.
-  - [Meghalaya Living Root Bridges (6D/5N)](https://safartrails.co.in/tour-packages/meghalaya-living-root-bridges-dawki-shillong): Shillong, Cherrapunjee waterfalls, Double Decker Living Root Bridge trek, Dawki crystal clear Umngot river, and Mawlynnong clean village. Starting ₹19,500 per person.
+  - [Sikkim Explorer (6D/5N)](https://safartrails.co.in/tour-packages/sikkim-explorer): Gangtok, Tsomgo Lake, Baba Mandir, Lachung, and Yumthang Valley (Valley of Flowers). Starting ₹16,999 per person.
+  - [Meghalaya Living Root Bridges (6D/5N)](https://safartrails.co.in/tour-packages/meghalaya-living-root-bridges-dawki-shillong): Shillong, Cherrapunjee waterfalls, Double Decker Living Root Bridge trek, Dawki crystal clear Umngot river, and Mawlynnong clean village. Starting ₹18,999 per person.
+- **Travel Guide**: [Meghalaya & Assam First-Timer Guide](https://safartrails.co.in/guides/meghalaya-assam-first-timer-guide-northeast)
 
 ### Ladakh
 - **URL**: https://safartrails.co.in/destinations/ladakh
 - **Featured Packages**:
-  - [Ladakh Pangong Nubra Khardungla (6D/5N)](https://safartrails.co.in/tour-packages/ladakh-pangong-nubra-khardungla): Starting ₹24,999 per person. Acclimatization in Leh, crossing Khardung La pass (17,582 ft), Nubra Valley Hunder sand dunes double-humped camel ride, and overnight stay at Pangong Tso Lake.
+  - [Ladakh Pangong Nubra Khardungla (6D/5N)](https://safartrails.co.in/tour-packages/ladakh-pangong-nubra-khardungla): Starting ₹22,999 per person. Acclimatization in Leh, crossing Khardung La pass (17,582 ft), Nubra Valley Hunder sand dunes double-humped camel ride, and overnight stay at Pangong Tso Lake.
+- **Travel Guides**: [Best Time to Visit Ladakh](https://safartrails.co.in/guides/best-time-to-visit-ladakh-leh-pangong-guide) | [Ladakh Trip Cost, Permits & AMS Guide](https://safartrails.co.in/guides/ladakh-trip-cost-permits-packing-guide)
 - **Best Season**: May to September.
 
 ---
