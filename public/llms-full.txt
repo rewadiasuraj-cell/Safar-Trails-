@@ -30,8 +30,10 @@ Safar Trails (safartrails.co.in) is an Indian travel agency specializing in cust
 ### Kashmir
 - **URL**: https://safartrails.co.in/destinations/kashmir
 - **Featured Packages**:
-  - [Kashmir Escape Houseboat Bliss (6D/5N)](https://safartrails.co.in/tour-packages/kashmir-escape-houseboat-bliss): Starting ₹17,499 per person. Includes luxury Dal Lake cedarwood houseboat, Srinagar city hotels, Gulmarg Gondola transfers, Pahalgam Betaab Valley excursion, private sedan/SUV, daily breakfast and dinner.
-  - [Kashmir Premium Escape (6D/5N)](https://safartrails.co.in/tour-packages/kashmir-premium-escape): Deluxe 4-star boutique stays, heated rooms, private Shikara ride.
+  - [Kashmir Escape Houseboat Bliss (6D/5N)](https://safartrails.co.in/tour-packages/kashmir-escape-houseboat-bliss): Starting ₹17,499 per person. Includes Dal Lake cedarwood houseboat, Srinagar city hotels, Gulmarg Gondola transfers, Pahalgam Betaab Valley excursion, private sedan/SUV, daily breakfast and dinner.
+  - [Kashmir Honeymoon Package – Luxury Houseboat & Gulmarg (6D/5N)](https://safartrails.co.in/tour-packages/kashmir-honeymoon-package-luxury-houseboat): Starting ₹21,999 per person. Designed for couples with 1 night luxury Dal/Nigeen Lake houseboat, 1 night Pahalgam resort, 3 nights Srinagar 4-star stay, private sunset Shikara ride, floral bed setup, honeymoon cake, candlelit dinner, Gulmarg Gondola & Sonamarg transfers.
+  - [Kashmir Premium Luxury Escape (7D/6N)](https://safartrails.co.in/tour-packages/kashmir-premium-escape): Starting ₹24,999 per person. Luxury 5-star boutique stays or houseboat, heated rooms, private Shikara ride, Gulmarg, Pahalgam & Sonamarg excursions.
+- **Travel Guide**: [Best Time to Visit Kashmir (2027 Guide)](https://safartrails.co.in/guides/best-time-to-visit-kashmir)
 - **Top Attractions**: Dal Lake & Nigeen Lake shikara rides, luxury cedarwood houseboat stay, Gulmarg Gondola Phase 1 & 2 (13,780 ft), Apharwat Peak skiing, Betaab Valley, Aru Valley, Baisaran ("Mini Switzerland") pony rides, Thajiwas Glacier.
 - **Best Season**: 
   - Snow & Skiing: December to February
@@ -40,8 +42,8 @@ Safar Trails (safartrails.co.in) is an Indian travel agency specializing in cust
 ### Kerala
 - **URL**: https://safartrails.co.in/destinations/kerala
 - **Featured Packages**:
-  - [Kerala Nature Munnar & Houseboat (5D/4N)](https://safartrails.co.in/tour-packages/kerala-nature-munnar-alleppey-houseboat): Starting ₹14,999 per person. Covers Cochin, Munnar tea gardens, Mattupetty dam, and an overnight private Alleppey backwater houseboat cruise with authentic Kerala meals.
-  - [Kerala Complete Holiday (7D/6N)](https://safartrails.co.in/tour-packages/kerala-complete-holiday): Starting ₹19,999 per person. Covers Cochin, Munnar, Thekkady Periyar wildlife sanctuary, Alleppey houseboat, and Kovalam lighthouse beach.
+  - [Kerala Tour Package – Munnar, Thekkady & Houseboat (6D/5N)](https://safartrails.co.in/tour-packages/kerala-nature-munnar-alleppey-houseboat): Starting ₹15,999 per person. Covers Cochin, Munnar tea gardens, Mattupetty dam, Thekkady spice gardens, and an overnight private Alleppey backwater houseboat cruise with authentic Kerala meals.
+  - [Kerala Complete Grand Tour (10D/9N)](https://safartrails.co.in/tour-packages/kerala-complete-holiday): Starting ₹22,499 per person. Covers Kochi, Munnar, Thekkady Periyar wildlife sanctuary, private Alleppey houseboat, Kovalam lighthouse beach & Trivandrum, with honeymoon pool villa upgrades available.
 - **Top Attractions**: Alleppey backwaters private houseboat with traditional Kerala meals, Munnar tea plantations and Eravikulam National Park (Nilgiri Tahr), Periyar wildlife sanctuary spice tours, Kovalam lighthouse beach.
 - **Best Season**: September to March (Pleasant climate, sunny beaches, and serene backwaters).
 
@@ -67,7 +69,8 @@ Safar Trails (safartrails.co.in) is an Indian travel agency specializing in cust
 ### Chardham Yatra (Uttarakhand)
 - **URL**: https://safartrails.co.in/destinations/chardham-yatra
 - **Featured Packages**:
-  - [Chardham Yatra 10D/9N Package](https://safartrails.co.in/tour-packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n): Starting ₹28,500 per person. Haridwar, Barkot, Yamunotri, Uttarkashi, Gangotri, Guptkashi, Kedarnath (trek/helicopter assistance), Badrinath, Joshimath, and Rishikesh.
+  - [Chardham Yatra 10D/9N Package](https://safartrails.co.in/tour-packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n): Starting ₹24,999 per person. Haridwar, Barkot, Yamunotri, Uttarkashi, Gangotri, Guptkashi, Kedarnath (trek/helicopter assistance), Badrinath, Joshimath, and Rishikesh.
+  - [Luxury Chardham Yatra with Helicopter & VIP Darshan (10D/9N)](https://safartrails.co.in/tour-packages/chardham-yatra-premium): Starting ₹39,999 per person. Private Innova Crysta, 4★/5★ heritage stays, VIP Darshan passes at Kedarnath & Badrinath, and Kedarnath helicopter shuttle coordination from Phata/Sersi.
 - **Options**: Road Packages (Tempo Traveler / Private SUV) and Helicopter packages.
 - **Best Season**: May to June, September to October (Temples open on Akshaya Tritiya and close around Diwali).
 

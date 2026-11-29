@@ -200,7 +200,7 @@ export const destinationsData: Destination[] = [
         "answer": "Yes, Safar Trails assists with Kedarnath helicopter shuttle tickets from Phata, Guptkashi, or Sersi helipads, as well as complete VIP Chardham by helicopter packages from Dehradun."
       }
     ],
-    "seoTitle": "Chardham Yatra Packages 2026 | Yamunotri, Gangotri, Kedarnath & Badrinath",
+    "seoTitle": "Chardham Yatra Packages 2027 | Yamunotri, Gangotri, Kedarnath & Badrinath",
     "seoDescription": "Book your Chardham Yatra with Safar Trails — customized 9N/10D pilgrimage packages covering Yamunotri, Gangotri, Kedarnath and Badrinath with comfortable stays and private transport."
   },
   {
@@ -275,7 +275,7 @@ export const destinationsData: Destination[] = [
         "answer": "Yes! SafarTrails curates private 2-hour sunset cruises on Mandovi river or off Morjim beach for birthdays, anniversaries, and couple celebrations."
       }
     ],
-    "seoTitle": "Goa Tour Packages 2026 | Beach Resorts, Water Sports & Heritage Stays",
+    "seoTitle": "Goa Tour Packages 2027 | Beach Resorts, Water Sports & Heritage Stays",
     "seoDescription": "Book customized Goa holiday packages with private transfers, South Goa luxury resorts, North Goa beach trips, and water sports."
   },
   {
@@ -495,7 +495,7 @@ export const destinationsData: Destination[] = [
         "answer": "A comfortable 6D/5N package with 3-4 star stays, private sanitized cab, breakfast, dinner, and houseboat stay starts around ₹16,999 to ₹24,500 per person on twin sharing."
       }
     ],
-    "seoTitle": "Kashmir Tour Packages 2026 | Custom Itineraries with Houseboat & Cab",
+    "seoTitle": "Kashmir Tour Packages 2027 | Custom Itineraries with Houseboat & Cab",
     "seoDescription": "Handcrafted Kashmir holiday packages with Dal Lake houseboats, Gulmarg gondola, Pahalgam valleys, and 24/7 concierge assistance."
   },
   {
@@ -578,7 +578,7 @@ export const destinationsData: Destination[] = [
         "answer": "Safar Trails books 100% private houseboats equipped with private bedrooms, ensuite bathrooms, dedicated chef, captain, and sundeck. All meals (lunch, evening tea/snacks, dinner, breakfast) are prepared fresh on board."
       }
     ],
-    "seoTitle": "Kerala Tour Packages 2026 | Munnar Hills, Alleppey Houseboat & Spice Tours",
+    "seoTitle": "Kerala Tour Packages 2027 | Munnar Hills, Alleppey Houseboat & Spice Tours",
     "seoDescription": "Explore Kerala holiday packages with private houseboat cruises, Munnar tea plantation stays, Periyar wildlife tours, and customized transfers."
   },
   {
@@ -647,7 +647,7 @@ export const destinationsData: Destination[] = [
         "answer": "Yes! All SafarTrails private vehicles touring Nubra and Pangong carry emergency medical portable oxygen cans and first aid kits."
       }
     ],
-    "seoTitle": "Ladakh Tour Packages 2026 | Pangong Lake, Nubra Valley & Leh Monasteries",
+    "seoTitle": "Ladakh Tour Packages 2027 | Pangong Lake, Nubra Valley & Leh Monasteries",
     "seoDescription": "Handcrafted Leh Ladakh tour packages. Complete with acclimatization care, Nubra luxury camps, Pangong Tso stay, and Khardung La pass drive."
   },
   {
@@ -832,7 +832,7 @@ export const destinationsData: Destination[] = [
         "answer": "The trek involves descending and ascending approx. 3,500 stone steps. Travelers with moderate fitness can complete it with trekking poles and adequate hydration stops."
       }
     ],
-    "seoTitle": "Meghalaya & Northeast Tour Packages 2026 | Dawki, Cherrapunji & Kaziranga",
+    "seoTitle": "Meghalaya & Northeast Tour Packages 2027 | Dawki, Cherrapunji & Kaziranga",
     "seoDescription": "Handcrafted Northeast India holidays with Shillong cloud hills, Dawki crystal boating, living root bridges, and Kaziranga wildlife safaris."
   },
   {
@@ -915,7 +915,7 @@ export const destinationsData: Destination[] = [
         "answer": "Safar Trails desert packages at Sam Sand Dunes include private luxury Swiss tent with attached bathroom, evening camel / jeep dune safari, sunset photography, traditional Rajasthani folk dance, bonfire, and authentic buffet dinner."
       }
     ],
-    "seoTitle": "Rajasthan Tour Packages 2026 | Jaipur, Udaipur, Jaisalmer Desert Camps",
+    "seoTitle": "Rajasthan Tour Packages 2027 | Jaipur, Udaipur, Jaisalmer Desert Camps",
     "seoDescription": "Experience royal Rajasthan with curated tour packages. Heritage stays, desert safaris, private chauffeur cabs, and customized family/honeymoon itineraries."
   },
   {
@@ -1101,7 +1101,7 @@ export const destinationsData: Destination[] = [
         "answer": "Yes, destinations like Rishikesh, Mussoorie, Jim Corbett, and Nainital are accessible in a 4 to 6-hour drive from Delhi NCR, making them ideal 3D/2N weekend breaks."
       }
     ],
-    "seoTitle": "Uttarakhand Tour Packages 2026 | Rishikesh Rafting, Mussoorie & Corbett Safaris",
+    "seoTitle": "Uttarakhand Tour Packages 2027 | Rishikesh Rafting, Mussoorie & Corbett Safaris",
     "seoDescription": "Book Uttarakhand holiday packages with river rafting in Rishikesh, luxury jungle safaris in Corbett, and hill station stays in Mussoorie & Nainital."
   }
 ];

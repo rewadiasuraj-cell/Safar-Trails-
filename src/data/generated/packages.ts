@@ -1496,8 +1496,8 @@ export const packagesData: Package[] = [
       }
     ],
     "season": "October to March",
-    "seoTitle": "Rajasthan Tour Package | Explore Royal Rajasthan",
-    "seoDescription": "Book 6N/7D Royal Rajasthan Tour Package covering Jaipur, Jodhpur, Jaisalmer desert dunes & Bikaner. Includes private AC car, heritage stays & daily breakfast.",
+    "seoTitle": "Rajasthan Tour Package (7D/6N): Jaipur, Jodhpur & Jaisalmer Desert Price",
+    "seoDescription": "Book complete 7D/6N Royal Rajasthan tour package starting ₹18,999/person. Includes heritage palace stays, Jaisalmer desert camp safari & private AC cab.",
     "isFeatured": true,
     "isPopular": true
   },
@@ -1919,9 +1919,33 @@ export const packagesData: Package[] = [
         "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=600&auto=format&fit=crop"
       }
     ],
-    "season": "Summer",
+    "season": "May to June & September to November",
     "isFeatured": true,
-    "isPopular": true
+    "isPopular": true,
+    "seoTitle": "Chardham Yatra Tour Package 2027 (10D/9N) – Haridwar to Kedarnath & Badrinath",
+    "seoDescription": "Book complete 10D/9N Chardham Yatra package from Haridwar/Delhi starting ₹24,999/person. Covers Yamunotri, Gangotri, Kedarnath & Badrinath with verified stays & private cab.",
+    "faqs": [
+      {
+        "question": "What is the recommended route for the 10-day Chardham Yatra?",
+        "answer": "The traditional and spiritually auspicious clockwise route is: Haridwar → Barkot (base for Yamunotri) → Uttarkashi (base for Gangotri) → Guptkashi/Sitapur (base for Kedarnath) → Badrinath → Rishikesh → Haridwar. This ensures gradual altitude acclimatization and adheres to Vedic pilgrimage traditions."
+      },
+      {
+        "question": "How can pilgrims and senior citizens reach Kedarnath Temple?",
+        "answer": "Pilgrims can reach Kedarnath via a 16 km trek from Gaurikund, on ponies/mules, in palkis/dolis carried by porters, or via helicopter shuttle services operating from Phata, Sersi, or Guptkashi. Safar Trails assists in booking confirmed helicopter slot tickets and palki arrangements."
+      },
+      {
+        "question": "When does Chardham Yatra open and close each year?",
+        "answer": "The Chardham temple portals (Kapat) traditionally open on Akshaya Tritiya (late April or early May) and close shortly after Diwali on Bhai Dooj (early November) as severe Himalayan winter sets in. The best weather windows are May to June and September to late October."
+      },
+      {
+        "question": "Is biometric registration mandatory for Uttarakhand Chardham Yatra?",
+        "answer": "Yes. Every pilgrim must register on the official Uttarakhand Government tourism portal (registrationandtouristcare.uk.gov.in) and obtain a Yatra Registration Slip or QR code before entering the pilgrimage check-posts. Safar Trails provides end-to-end registration assistance for all travelers."
+      },
+      {
+        "question": "What is the starting price of a 10-day Chardham Yatra package?",
+        "answer": "The standard 10 Days / 9 Nights Chardham Yatra package starts at ₹24,999 per person for groups in Tempo Travelers, and ₹32,000 to ₹42,000 per person for private sedan or Innova Crysta family bookings, including 9 nights accommodation, private vehicle, driver allowances, daily breakfast and dinner."
+      }
+    ]
   },
   {
     "id": "pkg-himachal-highs",
@@ -3199,8 +3223,8 @@ export const packagesData: Package[] = [
     "season": "October to May",
     "isFeatured": true,
     "isPopular": true,
-    "seoTitle": "Andaman Tour Package | Best Deals & Affordable Holidays",
-    "seoDescription": "Book an Andaman Tour Package with Safar Trails and enjoy the best deals on family holidays, island tours, stays, sightseeing, transfers, and exciting activities.",
+    "seoTitle": "Andaman Tour Package (6D/5N): Havelock, Scuba & Radhanagar Beach Price",
+    "seoDescription": "Book 6D/5N Andaman tour package covering Port Blair, Havelock Island & Neil Island starting ₹22,999/person. Includes beach resorts, Makruzz ferry, scuba & private cabs.",
     "faqs": [
       {
         "question": "What is included in an Andaman tour package?",
@@ -3483,7 +3507,7 @@ export const packagesData: Package[] = [
   {
     "id": "pkg-chardham-yatra-premium",
     "slug": "chardham-yatra-premium",
-    "title": "Chardham Yatra Premium with Helicopter Options",
+    "title": "Luxury Chardham Yatra with Helicopter & VIP Darshan (10D/9N)",
     "destination": "Chardham Yatra, Uttarakhand",
     "destinationSlug": "chardham-yatra",
     "state": "Uttarakhand",
@@ -3498,47 +3522,162 @@ export const packagesData: Package[] = [
     ],
     "hotelCategory": "Luxury 5★",
     "ratings": 4.9,
-    "reviewCount": 54,
+    "reviewCount": 78,
     "startingCity": "Delhi / Dehradun",
     "bestFor": "Senior Citizens & Premium Pilgrims",
     "heroImage": "https://images.unsplash.com/photo-1698574996391-73f103113f60?q=80&w=1200&auto=format&fit=crop",
     "galleryImages": [
-      "https://images.unsplash.com/photo-1698574996391-73f103113f60?q=80&w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1601821139366-eb14f3628e26?q=80&w=800&auto=format&fit=crop"
+      {
+        "src": "https://images.unsplash.com/photo-1698574996391-73f103113f60?q=80&w=800&auto=format&fit=crop",
+        "caption": "Kedarnath Temple surrounded by majestic snow-clad Garhwal peaks"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1601821139366-eb14f3628e26?q=80&w=800&auto=format&fit=crop",
+        "caption": "Badrinath Temple and Neelkanth peak backdrop"
+      }
     ],
-    "overview": "Premium 10-day Chardham Yatra experience with luxury stays, priority VIP darshan assistance, dedicated Innova Crysta transfers, and optional helicopter booking for Kedarnath.",
+    "overview": "Experience the sacred Uttarakhand Chardham Yatra with unmatched comfort, luxury, and spiritual serenity. Crafted specifically for senior citizens and discerning families, this 10-day luxury pilgrimage features handpicked 4-star and 5-star heritage hotels, heated luxury cottages, private Toyota Innova Crysta transfers, priority VIP Darshan passes at Kedarnath and Badrinath, and seamless Kedarnath helicopter shuttle coordination from Phata or Sersi.",
     "highlights": [
-      "VIP Darshan assistance at Kedarnath & Badrinath",
-      "Priority Helicopter ticket assistance for Phata/Sersi to Kedarnath",
-      "Luxury 4★/5★ hotel & luxury cottage accommodations",
-      "Dedicated Innova Crysta vehicle throughout the pilgrimage"
+      "Priority VIP Darshan passes at Kedarnath and Badrinath temples with dedicated priest coordination",
+      "Helicopter shuttle assistance for Kedarnath from Phata, Sersi, or Guptkashi",
+      "Premium 4★/5★ heritage hotels and luxury Himalayan glamping cottages with room heating",
+      "Dedicated Toyota Innova Crysta with a courteous, hill-experienced senior chauffeur",
+      "Complimentary oxygen cylinders and 24x7 medical emergency on-call support",
+      "Visit all four holy dhams: Yamunotri, Gangotri, Kedarnath, and Badrinath, plus Mana (first Indian village)",
+      "VIP reserved seating for the sacred Ganga Aarti at Har Ki Pauri, Haridwar"
     ],
     "inclusions": [
-      "9 Nights stay in premium hotels and luxury resort camps",
-      "Daily breakfast & dinner at all properties",
-      "Private Innova Crysta with experienced mountain driver",
-      "Special VIP Yatra registration and priest coordination"
+      "9 Nights accommodation in handpicked luxury hotels and premium cottages",
+      "Daily buffet breakfast and wholesome vegetarian/sattvic dinners",
+      "Dedicated Toyota Innova Crysta for all 10 days including airport/station pickup and drop",
+      "All toll fees, green taxes, interstate permits, parking, and driver allowances",
+      "End-to-end Uttarakhand biometric pilgrimage registration and verification",
+      "VIP Darshan coordination at Kedarnath and Badrinath shrines",
+      "Emergency portable oxygen cylinder in vehicle for high-altitude comfort"
     ],
     "exclusions": [
-      "Helicopter ticket cost (unless added as optional package add-on)",
-      "Pony and palki charges"
+      "Helicopter flight ticket costs (arranged at actuals per government pricing)",
+      "Pony, mule, or palki/doli charges for Yamunotri or Kedarnath",
+      "Personal expenses, laundry, and temple special puja donations",
+      "Airfare or train fare to Delhi/Dehradun"
     ],
     "itinerary": [
       {
         "dayNumber": 1,
-        "title": "Delhi/Dehradun to Haridwar",
+        "title": "Delhi / Dehradun to Haridwar | VIP Ganga Aarti",
         "location": "Haridwar",
-        "description": "Luxury transfer to Haridwar with evening VIP seating for Ganga Aarti at Har Ki Pauri.",
-        "morningActivity": "Pickup in private Innova Crysta",
-        "eveningActivity": "VIP Ganga Aarti experience",
-        "stay": "Haveli Hari Ganga / Radisson Blu Haridwar 5★",
+        "description": "Chauffeured pickup from Delhi or Dehradun Airport in a private Innova Crysta. Arrive in Haridwar, check in to your luxury riverside hotel, and experience the world-famous evening Ganga Aarti at Har Ki Pauri from reserved priority seating.",
+        "morningActivity": "Comfortable private transfer to Haridwar",
+        "eveningActivity": "Reserved VIP seating at Har Ki Pauri for evening Ganga Aarti",
+        "stay": "Haveli Hari Ganga / Radisson Blu Haridwar (5★)",
         "mealsIncluded": "Dinner",
+        "transfers": "Private Innova Crysta"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Haridwar to Barkot / Kharsali (Yamuna Valley)",
+        "location": "Barkot",
+        "description": "Scenic morning drive past Mussoorie and Kempty Falls to Barkot. Check in to your luxury valley-view cottage, surrounded by apple orchards and pine forests. Acclimatize and prepare for the Yamunotri pilgrimage.",
+        "stay": "The Chardham Camp / Camp Nirvana Luxury Cottages, Barkot",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Innova Crysta"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Barkot to Yamunotri Dham Darshan & Return",
+        "location": "Yamunotri",
+        "description": "Early morning drive to Janki Chatti. Ascend to Yamunotri Temple via trek, pony, or palki. Take a holy dip in Surya Kund, cook sacred rice, and offer prayers at Divya Shila before receiving darshan of Goddess Yamuna. Return to Barkot for dinner and overnight rest.",
+        "stay": "The Chardham Camp, Barkot",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Innova Crysta"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Barkot to Uttarkashi (Bhagirathi Valley)",
+        "location": "Uttarkashi",
+        "description": "Drive alongside the turquoise Bhagirathi River to Uttarkashi. Visit the ancient Kashi Vishwanath Temple and Shakti Temple (housing the sacred 26-foot bronze trident). Relax at your premium riverside resort.",
+        "stay": "Shikhar Nature Resort / Kashi Heritage, Uttarkashi",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Innova Crysta"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Uttarkashi to Gangotri Dham Darshan & Return",
+        "location": "Gangotri",
+        "description": "Excursion to Gangotri Dham through Harsil Valley, renowned for its crystal streams and deodar forests. Take a holy dip in the Bhagirathi River, visit the sacred Gangotri Temple dedicated to Goddess Ganga, and witness the submerged natural Shivling. Return to Uttarkashi.",
+        "stay": "Shikhar Nature Resort, Uttarkashi",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Innova Crysta"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Uttarkashi to Guptkashi / Phata (Mandakini Valley)",
+        "location": "Guptkashi",
+        "description": "Scenic transfer to Guptkashi/Phata, the operational base for Kedarnath helipads. Visit the ancient Ardh Narishwar Temple. Check in to your luxury resort, verify your helicopter slots or pony/palki coordination, and rest.",
+        "stay": "Kedar River Retreat / Villa Kedar Valley Resort, Guptkashi",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Innova Crysta"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Guptkashi/Phata to Kedarnath Dham (Helicopter VIP Darshan)",
+        "location": "Kedarnath",
+        "description": "Board your pre-arranged helicopter shuttle from Phata/Sersi to Kedarnath helipad (approx. 8 minutes flight with stunning aerial Himalayan views). Walk to Kedarnath Temple for priority VIP Darshan of the sacred Jyotirlinga. Perform evening puja amidst chanting and divine energy. Overnight stay near the temple or return to Guptkashi based on package choice.",
+        "stay": "GMVN Executive Rooms Kedarnath or Luxury Helipad Resort in Guptkashi",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Helicopter Flight & Private Cab"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Kedarnath to Guptkashi & Chopta Valley Relaxation",
+        "location": "Chopta / Guptkashi",
+        "description": "Morning darshan and return helicopter flight to Guptkashi. Spend the afternoon resting or enjoy a relaxed excursion to scenic Chopta (known as the Switzerland of Uttarakhand). Relish an evening bonfire and sattvic dinner.",
+        "stay": "Kedar River Retreat, Guptkashi",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Innova Crysta"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Guptkashi to Badrinath Dham | VIP Darshan & Mana Village",
+        "location": "Badrinath",
+        "description": "Drive through Joshimath and Vishnuprayag to Badrinath Dham. Take a holy bath in the hot sulphur waters of Tapt Kund, followed by evening VIP Darshan at Badrinath Temple. Visit Mana, the first Indian village on the Indo-Tibetan border, Vyas Gufa, and the roaring Bhim Pul over Saraswati River.",
+        "stay": "Sarovar Portico / Hotel Narayan Palace (4★ Deluxe), Badrinath",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Innova Crysta"
+      },
+      {
+        "dayNumber": 10,
+        "title": "Badrinath to Rishikesh / Dehradun Departure",
+        "location": "Rishikesh & Dehradun",
+        "description": "Morning Maha Abhishek Darshan (optional). Proceed towards Rishikesh, visiting Devprayag (confluence of Alaknanda and Bhagirathi to form the holy Ganga). Transfer to Dehradun Airport or Haridwar Railway Station for your departure journey with divine blessings.",
+        "stay": "Trip concludes with luxury drop at Dehradun / Delhi",
+        "mealsIncluded": "Breakfast",
         "transfers": "Private Innova Crysta"
       }
     ],
-    "season": "Summer",
+    "season": "May to June & September to November",
     "isFeatured": true,
-    "isPopular": true
+    "isPopular": true,
+    "seoTitle": "Luxury Chardham Yatra by Helicopter & Innova (10D/9N) | Safar Trails",
+    "seoDescription": "Book luxury 10D/9N Chardham Yatra with 5-star hotel stays, private Innova Crysta, VIP Darshan & Kedarnath helicopter booking assistance from ₹39,999/person.",
+    "faqs": [
+      {
+        "question": "How does the luxury Chardham package differ from standard road packages?",
+        "answer": "The luxury package includes top-tier 4★/5★ heritage properties and luxury Swiss tents with room heating and electric blankets, dedicated Toyota Innova Crysta transfers, priority VIP darshan passes (avoiding hours in pilgrim queues), dedicated on-ground temple priests, and pre-booked Kedarnath helicopter tickets."
+      },
+      {
+        "question": "Is this package suitable for senior citizens with walking difficulties?",
+        "answer": "Yes. This itinerary is specifically optimized for elderly travelers: it minimizes long walking distances by utilizing helicopter shuttles for Kedarnath, arranging dollies/palkis for Yamunotri, maintaining a gradual pace for altitude adjustment, and carrying emergency oxygen cylinders in the vehicle."
+      },
+      {
+        "question": "From where do the Kedarnath helicopters fly?",
+        "answer": "Kedarnath helicopter shuttle flights operate from authorized government helipads located in Phata, Sersi, and Guptkashi. Flight time to Kedarnath base helipad is approximately 7 to 10 minutes."
+      },
+      {
+        "question": "What medical preparations are required for high-altitude Chardham pilgrimage?",
+        "answer": "Pilgrims, especially those over 50, should consult their physician for general cardiovascular fitness. We advise carrying personal routine medications, keeping warm thermal innerwear, drinking warm water throughout, and allowing gradual acclimatization as designed in our itinerary."
+      }
+    ]
   },
   {
     "id": "pkg-goa-premium-holiday",
@@ -4161,6 +4300,268 @@ export const packagesData: Package[] = [
     "isPopular": true
   },
   {
+    "id": "pkg-kashmir-honeymoon-luxury-houseboat",
+    "slug": "kashmir-honeymoon-package-luxury-houseboat",
+    "title": "Kashmir Honeymoon Package – Luxury Houseboat & Gulmarg",
+    "destination": "Kashmir",
+    "destinationSlug": "kashmir",
+    "state": "Jammu & Kashmir",
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 21999,
+    "originalPrice": 27500,
+    "tripType": [
+      "Honeymoon",
+      "Couple",
+      "Luxury",
+      "Relaxation",
+      "Nature"
+    ],
+    "hotelCategory": "Houseboat & Resort",
+    "ratings": 4.9,
+    "reviewCount": 198,
+    "startingCity": "Srinagar (Airport Pickup)",
+    "bestFor": "Honeymooners & Romantic Couples",
+    "heroImage": "/content/destinations/kashmir/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/kashmir/1.jpg",
+        "caption": "Private Dal Lake Luxury Cedarwood Houseboat & Shikara Cruise"
+      },
+      {
+        "src": "/content/destinations/kashmir/3.jpg",
+        "caption": "Gulmarg Gondola Cable Car & Snow-Covered Apharwat Slopes"
+      },
+      {
+        "src": "/content/destinations/kashmir/5.jpg",
+        "caption": "Romantic Lidder River & Pine Valleys in Pahalgam"
+      },
+      {
+        "src": "/content/destinations/kashmir/2.jpg",
+        "caption": "Cozy Heated Himalayan Resort Stays in Kashmir"
+      },
+      {
+        "src": "/content/destinations/kashmir/4.jpg",
+        "caption": "Panoramic Alpine Snow Landscapes of Gulmarg"
+      }
+    ],
+    "overview": "Celebrate your new beginning in Paradise on Earth with Safar Trails' dedicated 6 Days / 5 Nights Kashmir Honeymoon Package. Thoughtfully paced for couples who prefer unhurried mornings, scenic mountain drives, and intimate romantic moments over rushed group schedules, this itinerary pairs 1 night in a handcrafted luxury Dal Lake or Nigeen Lake cedarwood houseboat with 4 nights across boutique heated resorts in Pahalgam and Srinagar.\n\nFrom gliding hand-in-hand across Dal Lake on a private sunset Shikara ride and enjoying a candlelit dinner with honeymoon cake and floral bed decoration, to soaring above snow-draped pine forests on the Gulmarg Gondola and strolling beside the Lidder River in Pahalgam, every detail is handled by a dedicated chauffeur and 24x7 WhatsApp concierge.\n\nWondering which month offers the best weather for your honeymoon? Read our seasonal guide on the [Best Time to Visit Kashmir](/guides/best-time-to-visit-kashmir) or explore our [Kashmir Trip Cost Guide](/guides/kashmir-trip-cost-guide-2026) before locking in your dates.",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "5 Nights / 6 Days"
+      },
+      {
+        "label": "Destinations Covered",
+        "value": "Srinagar (Dal Lake Houseboat), Pahalgam, Gulmarg & Sonamarg"
+      },
+      {
+        "label": "Starting & Ending Point",
+        "value": "Sheikh ul-Alam International Airport (SXR), Srinagar"
+      },
+      {
+        "label": "Accommodation",
+        "value": "1 Night Luxury Houseboat + 4 Nights Deluxe/4★ Heated Couple Resorts"
+      },
+      {
+        "label": "Honeymoon Special Inclusions",
+        "value": "Flower bed decoration, honeymoon cake, candlelit dinner & private sunset Shikara ride"
+      },
+      {
+        "label": "Transfers & Sightseeing",
+        "value": "100% Private sanitized Sedan/SUV with vetted local chauffeur"
+      },
+      {
+        "label": "Meals Included",
+        "value": "Daily breakfast and dinner (MAP plan), including warm Kashmiri Kahwa"
+      },
+      {
+        "label": "Ideal For",
+        "value": "Newlyweds, honeymoon couples & anniversary getaways"
+      }
+    ],
+    "highlights": [
+      "Luxury Cedarwood Houseboat Stay: 1 romantic night on Dal Lake or serene Nigeen Lake with walnut-wood interiors and room heating.",
+      "Honeymoon Complimentary Touches: Floral bed decoration, fresh honeymoon celebration cake, and an intimate candlelit dinner.",
+      "Private Sunset Shikara Ride: 1-hour private Shikara cruise past floating lotus gardens and Char Chinar on Dal Lake.",
+      "Pahalgam Valley Overnight Stay: Spend a peaceful night beside the Lidder River with excursions to Betaab Valley and Aru Valley.",
+      "Gulmarg Gondola Day Excursion: Private transfer to Gulmarg meadows with assistance for Gondola Phase 1 & Phase 2 cable car access.",
+      "Sonamarg Golden Meadow Drive: Scenic excursion along the Sindh River with optional access to the Thajiwas Glacier.",
+      "Srinagar Mughal Gardens: Guided visit to Nishat Bagh, Shalimar Bagh, Chashme Shahi, and Pari Mahal overlooking the valley.",
+      "100% Private Couple Cab & Concierge: Dedicated chauffeur-driven vehicle and 24x7 WhatsApp trip manager."
+    ],
+    "inclusions": [
+      "5 Nights accommodation on twin-sharing basis (1 night Luxury Dal/Nigeen Lake Houseboat, 1 night Pahalgam resort, 3 nights Srinagar boutique hotel).",
+      "Complimentary honeymoon inclusions once during stay: fresh flower bed decoration, celebration cake, and private candlelit dinner.",
+      "Daily Breakfast and Dinner (5 Breakfasts & 5 Dinners) including warm Kashmiri Kahwa welcome.",
+      "1-Hour Private Romantic Shikara Ride on Dal Lake.",
+      "100% Private sanitized Sedan (Dzire/Etios) or SUV upgrade from Srinagar Airport pickup to drop-off.",
+      "All driver allowances, fuel, parking charges, toll taxes, and state permits."
+    ],
+    "exclusions": [
+      "Domestic airfare or train tickets to and from Srinagar (can be added on request).",
+      "Gulmarg Gondola Phase 1 & Phase 2 cable car tickets (we assist with online JK Cable Car slot booking).",
+      "Local Union Cab charges in Pahalgam (for Aru, Betaab & Chandanwari valleys) and Sonamarg (Thajiwas Glacier / Zero Point), as mandated by local unions.",
+      "Monuments, Mughal Gardens entry tickets, pony rides, sledging, or ski equipment rentals.",
+      "Lunches, personal shopping, tips, laundry, and 5% GST."
+    ],
+    "importantTravelInfo": [
+      "Gulmarg Gondola Phase 1 and Phase 2 tickets operate on strict time slots and often sell out 2–4 weeks ahead; share your preferred dates early so Safar Trails can guide your slot booking.",
+      "Prepaid SIM cards registered outside Jammu & Kashmir do not work in Kashmir. Carry an active postpaid SIM (Airtel, Jio, or BSNL) for uninterrupted connectivity.",
+      "For maximum privacy and quiet waters, couples can request a Nigeen Lake heritage houseboat upgrade at no route change.",
+      "Local union regulations in Pahalgam and Sonamarg require outside private cabs to pause at the stand while local union vehicles cover interior valleys."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Srinagar – Private Sunset Shikara & Luxury Houseboat",
+        "location": "Srinagar & Dal Lake",
+        "description": "Arrive at Srinagar Airport where your Safar Trails chauffeur greets you and transfers you to the lakeside jetty. Step aboard a private Shikara to reach your luxury handcrafted cedarwood houseboat on Dal Lake or tranquil Nigeen Lake.\n\nSettle into your heated walnut-wood suite and enjoy warm Kashmiri Kahwa on the deck. In the late afternoon, embark on a 1-hour private romantic Shikara cruise past floating gardens and wooden heritage bridges as the sun dips behind the Zabarwan hills.\n\nReturn to your houseboat for a romantic candlelit dinner accompanied by flower-bed decoration and a honeymoon cake.",
+        "morningActivity": "Srinagar Airport pickup and private transfer to Dal Lake / Nigeen Lake jetty",
+        "afternoonActivity": "Check-in to luxury cedarwood houseboat & welcome Kashmiri Kahwa",
+        "eveningActivity": "1-hour private sunset Shikara ride, floral bed setup, honeymoon cake & candlelit dinner",
+        "stay": "Luxury Houseboat, Dal Lake / Nigeen Lake (Srinagar)",
+        "mealsIncluded": "Dinner (Candlelit Honeymoon Dinner)",
+        "transfers": "Private Srinagar Airport transfer & Shikara crossing"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Srinagar to Pahalgam – Saffron Fields & Lidder River Evening",
+        "location": "Srinagar to Pahalgam",
+        "description": "Wake up to tranquil lake reflections and enjoy breakfast aboard the houseboat before driving south toward Pahalgam (approx. 2.5–3 hours). En route, pause at the Pampore saffron fields (famous in autumn) and Awantipora temple ruins.\n\nCheck into a cozy riverside or pine-view resort in Pahalgam. Spend a relaxed afternoon exploring the scenic Lidder River promenade, visiting Betaab Valley and Aru Valley (via local union cab), or sipping coffee together on your balcony surrounded by towering deodars.\n\nEnjoy dinner and an unhurried overnight stay in Pahalgam.",
+        "morningActivity": "Houseboat breakfast & scenic drive to Pahalgam via Pampore saffron fields",
+        "afternoonActivity": "Check-in at Pahalgam resort & optional local excursion to Betaab and Aru Valleys",
+        "eveningActivity": "Stroll by the Lidder River and romantic dinner at the resort",
+        "stay": "Boutique Heated Resort in Pahalgam",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private sedan/SUV from Srinagar to Pahalgam"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Pahalgam Leisure Morning & Drive Back to Srinagar Mughal Gardens",
+        "location": "Pahalgam to Srinagar",
+        "description": "Enjoy an unhurried breakfast overlooking the pine slopes of Pahalgam. Optional pony ride up to Baisaran meadow ('Mini Switzerland') before driving back to Srinagar by early afternoon.\n\nExplore Srinagar's terraced Mughal Gardens—Nishat Bagh (Garden of Pleasure) and Shalimar Bagh (Abode of Love)—built along Dal Lake with panoramic mountain backdrops, followed by Chashme Shahi and Pari Mahal at sunset.\n\nCheck into your 4-star Srinagar hotel for dinner and overnight rest.",
+        "morningActivity": "Pahalgam breakfast, optional Baisaran meadow pony ride & drive to Srinagar",
+        "afternoonActivity": "Guided visit to Nishat Bagh, Shalimar Bagh, and Chashme Shahi Mughal Gardens",
+        "eveningActivity": "Sunset panoramic views from Pari Mahal, dinner & check-in at Srinagar hotel",
+        "stay": "4★ Boutique Hotel in Srinagar",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private cab transfer & Srinagar local sightseeing"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Gulmarg Day Excursion – Gondola Ride & Apharwat Snow Peaks",
+        "location": "Gulmarg",
+        "description": "After an early breakfast, drive to Gulmarg ('Meadow of Flowers'), roughly 2 hours from Srinagar along winding pine-lined mountain roads.\n\nBoard the famous Gulmarg Gondola cable car up to Kongdoori (Phase 1) and onward to Apharwat Peak at 13,780 ft (Phase 2, subject to pre-booked tickets and weather). Enjoy snow activities, playful snow walks, or hot Maggi and tea overlooking the Pir Panjal range.\n\nReturn to Srinagar in the late afternoon for shopping in Lal Chowk or Residency Road and dinner at your hotel.",
+        "morningActivity": "Early breakfast & scenic mountain drive from Srinagar to Gulmarg",
+        "afternoonActivity": "Gulmarg Gondola Phase 1 & 2 cable car ride, meadows & snow activities",
+        "eveningActivity": "Drive back to Srinagar, local handicraft browsing & dinner",
+        "stay": "4★ Boutique Hotel in Srinagar",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private full-day excursion cab to Gulmarg"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Sonamarg Excursion – Golden Meadow & Thajiwas Glacier",
+        "location": "Sonamarg",
+        "description": "After breakfast, set out for a breathtaking day trip to Sonamarg ('Meadow of Gold') situated along the turquoise Sindh River (open April to November; winter itineraries substitute Doodhpathri or Yousmarg).\n\nTake a pony ride or local union vehicle to the Thajiwas Glacier base surrounded by towering snow peaks and silver birch trees. Capture unforgettable couple portraits beside glacial streams before returning to Srinagar by evening for your farewell dinner.",
+        "morningActivity": "Breakfast & drive along the Sindh River to Sonamarg (or winter Doodhpathri route)",
+        "afternoonActivity": "Excursion toward Thajiwas Glacier base & scenic riverside picnic",
+        "eveningActivity": "Return to Srinagar for Kashmiri Pashmina/dry-fruit shopping & farewell dinner",
+        "stay": "4★ Boutique Hotel in Srinagar",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private full-day excursion cab to Sonamarg"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Srinagar Departure – Memories to Cherish",
+        "location": "Srinagar Airport",
+        "description": "Enjoy a final Kashmiri breakfast at your hotel and pack your souvenirs—authentic saffron, walnut woodcrafts, and dry fruits.\n\nYour private chauffeur will drop you at Srinagar International Airport at least 2.5 hours prior to your flight departure. Depart with timeless honeymoon memories crafted by Safar Trails.",
+        "morningActivity": "Hotel breakfast, check-out & souvenir packing",
+        "afternoonActivity": "Private drop-off at Srinagar International Airport (SXR)",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private airport departure drop-off"
+      }
+    ],
+    "topPlacesToVisit": [
+      {
+        "name": "Dal Lake & Nigeen Lake",
+        "description": "Stay overnight in a handcrafted walnut-wood houseboat and glide silently past floating lotus gardens at sunset on a private Shikara."
+      },
+      {
+        "name": "Gulmarg Gondola & Apharwat Peak",
+        "description": "Ride Asia's highest cable car up to 13,780 ft for year-round snow panoramas, alpine skiing in winter, and wildflower meadows in summer."
+      },
+      {
+        "name": "Pahalgam, Betaab Valley & Aru Valley",
+        "description": "Spend a romantic night beside the gushing Lidder River surrounded by emerald deodar forests and tranquil valley viewpoints."
+      },
+      {
+        "name": "Pari Mahal & Mughal Gardens",
+        "description": "Walk through Nishat Bagh and Shalimar Bagh terraces before watching golden hour unfold over Dal Lake from Pari Mahal."
+      },
+      {
+        "name": "Sonamarg & Thajiwas Glacier",
+        "description": "Follow the roaring Sindh River up to the Golden Meadow for dramatic glacier trails and unforgettable couple photography."
+      }
+    ],
+    "thingsToDo": [
+      "Spend a romantic night aboard a heated Dal Lake or Nigeen Lake luxury houseboat",
+      "Take a private sunset Shikara ride with Kahwa and lakeside photography",
+      "Enjoy a complimentary candlelit dinner, honeymoon cake, and floral bed setup",
+      "Ride the Gulmarg Gondola Phase 1 & Phase 2 up to snow-capped Apharwat Peak",
+      "Walk hand-in-hand along the Lidder River and Betaab Valley in Pahalgam",
+      "Watch sunset over Srinagar city from historic Pari Mahal",
+      "Shop for genuine Pampore saffron, Kani Pashmina shawls, and Kashmiri walnuts"
+    ],
+    "hotelsAndStays": "Accommodation: 5 Nights across vetted romantic stays — 1 Night Luxury Cedarwood Houseboat (Dal Lake or quieter Nigeen Lake), 1 Night Deluxe Heated Resort in Pahalgam, and 3 Nights 4★ Boutique Hotel in Srinagar.\n\n• Honeymoon Rooms: Guaranteed double-bed rooms with central heating/electric blankets during winter and romantic floral decoration + celebration cake once during your stay.\n• Upgrade Options: Upgrade to 5★ luxury properties (such as Khyber Himalayan Resort in Gulmarg or Vivanta Dal View in Srinagar) on request.",
+    "faqs": [
+      {
+        "question": "How much does a 6-day Kashmir honeymoon package cost per couple?",
+        "answer": "Our 6 Days / 5 Nights Kashmir Honeymoon Package starts at ₹21,999 per person (₹43,998 per couple) on twin sharing, including 4-star heated stays, 1 luxury Dal/Nigeen Lake houseboat night, daily breakfast & dinner, private Shikara ride, candlelit dinner, and a 100% private cab."
+      },
+      {
+        "question": "What romantic inclusions are provided in this Kashmir honeymoon package?",
+        "answer": "Every booking includes a 1-hour private sunset Shikara ride on Dal Lake, fresh flower bed decoration, a complimentary honeymoon cake, and an intimate candlelit dinner with warm Kashmiri Kahwa."
+      },
+      {
+        "question": "Which month is best for a honeymoon in Kashmir?",
+        "answer": "April to June offers blooming tulip gardens, pleasant 15°C–25°C days, and green Pahalgam meadows, while December to February is ideal for couples wanting fresh snowfall, skiing, and cozy heated houseboats. September to November brings golden Chinar autumn foliage."
+      },
+      {
+        "question": "Should couples choose Dal Lake or Nigeen Lake for a houseboat stay?",
+        "answer": "Dal Lake is iconic and close to Boulevard Road markets, while Nigeen Lake is quieter, less crowded, and preferred by honeymooners seeking serene views. Safar Trails lets you choose either at no route change."
+      },
+      {
+        "question": "Are Gulmarg Gondola tickets included in the Kashmir honeymoon package?",
+        "answer": "Private road transfers to Gulmarg are included, while Gondola Phase 1 & 2 tickets are booked directly on the official J&K Cable Car portal per government rules (roughly ₹740–₹1,700 per person). Our team assists you with securing exact time slots early."
+      },
+      {
+        "question": "Can we customize this itinerary to add an overnight stay in Gulmarg?",
+        "answer": "Yes. You can easily swap one Srinagar night for an overnight stay in Gulmarg (such as Khyber Himalayan Resort or Pine Spring) or extend to 7 days. Message our specialist for an instant updated quote."
+      }
+    ],
+    "whyChooseSafarTrails": [
+      "Couple-Paced Itinerary: Includes an overnight stay in Pahalgam instead of tiring back-to-back day trips.",
+      "Handpicked Heated Stays: Every houseboat and hotel is inspected for heating, cleanliness, and privacy.",
+      "Complimentary Honeymoon Surprises: Candlelit dinner, floral bed setup, celebration cake, and private Shikara cruise included.",
+      "100% Private Transfers: Dedicated chauffeur-driven sedan or SUV—never shared with other groups.",
+      "24x7 WhatsApp Concierge: Instant human assistance for Gondola tickets, flight changes, or weather routing."
+    ],
+    "finalCta": {
+      "title": "Plan Your Dream Kashmir Honeymoon with Safar Trails",
+      "subtitle": "5 Nights / 6 Days • Luxury Houseboat, Pahalgam, Gulmarg & Sonamarg",
+      "description": "Ready for candlelit evenings on Dal Lake and snowy mornings in Gulmarg? Share your wedding dates and preferred departure city with our Kashmir honeymoon specialists for a custom quote with confirmed hotel names.",
+      "actionLabel": "Get Your Honeymoon Quote"
+    },
+    "season": "All Season (April–June Blooms, Sept–Nov Autumn & Dec–Feb Snow)",
+    "seoTitle": "Kashmir Honeymoon Package (6D/5N) – Houseboat & Gulmarg",
+    "seoDescription": "Book a romantic 6D/5N Kashmir honeymoon package from ₹21,999. Includes luxury Dal Lake houseboat, candlelit dinner, shikara ride, Gulmarg & Pahalgam cab.",
+    "isFeatured": true,
+    "isPopular": true
+  },
+  {
     "id": "pkg-kashmir-premium-escape",
     "slug": "kashmir-premium-escape",
     "title": "Kashmir Premium Luxury Escape",
@@ -4448,8 +4849,8 @@ export const packagesData: Package[] = [
       "actionLabel": "Get Your Personalised Quote Today"
     },
     "season": "All Season (April to October Greenery & Winter Snow)",
-    "seoTitle": "Kashmir Premium Luxury Escape (6N/7D) | Safar Trails",
-    "seoDescription": "Book the 6N/7D Kashmir Premium Luxury Escape with Safar Trails. Explore Srinagar, Dal Lake Shikara ride, Gulmarg, Pahalgam, and Sonamarg with luxury stays.",
+    "seoTitle": "Kashmir Honeymoon & Luxury Tour Package (7D/6N) – Houseboat & Gulmarg Price",
+    "seoDescription": "Book 7D/6N luxury Kashmir tour package for couples & families. Includes 5-star Dal Lake houseboat, Gulmarg Gondola transfers, Pahalgam valleys & private sedan from ₹24,999.",
     "isFeatured": true,
     "isPopular": true
   },
@@ -4495,7 +4896,7 @@ export const packagesData: Package[] = [
         "caption": "Lighthouse Beach & Coastal Palm Groves of Kovalam"
       }
     ],
-    "overview": "Explore the Best of Kerala in 9 Nights / 10 Days.\n\nExplore Kerala with Safar Trails on a 9 nights / 10 days Kerala Complete Grand Tour. Discover Kochi’s cultural heritage, Munnar’s tea plantations, Thekkady’s spice gardens, Alleppey’s backwaters and houseboat experience, Kovalam’s beaches, and Trivandrum’s attractions. Perfect for families, friends, and travellers seeking a memorable South India holiday.",
+    "overview": "Explore the Best of Kerala in 9 Nights / 10 Days.\n\nExplore Kerala with Safar Trails on our 9 nights / 10 days Kerala Complete Grand Tour—ideal for families and honeymooners seeking hills, wildlife, backwaters, and beaches in one seamless route. Discover Kochi’s cultural heritage, Munnar’s misty tea plantations, Thekkady’s spice gardens, an overnight private Alleppey backwater houseboat cruise, Kovalam’s golden beaches, and Trivandrum’s landmarks.\n\nHoneymoon couples can request private pool villa upgrades in Munnar, floral bed decoration, and candlelit houseboat dining. Planning your seasonal route? Check our [Kerala Tour Package Guide](/guides/kerala-tour-package-guide-routes-cost-best-time) for monthly weather and route advice.",
     "packageDetails": [
       {
         "label": "Duration",
@@ -4727,44 +5128,28 @@ export const packagesData: Package[] = [
     "hotelsAndStays": "Accommodation: Hotel stays and one overnight houseboat stay for 9 nights as per the confirmed package.\n\n• Kochi (Night 1): Comfortable hotel in Kochi for initial arrival, waterfront walks, and heritage exploration.\n• Munnar (Nights 2 & 3): Hill resort situated amidst the tea-covered slopes and mountain viewpoints of Munnar.\n• Thekkady (Nights 4 & 5): Nature resort or boutique stay convenient for Periyar Lake and spice plantations.\n• Alleppey (Night 6): Traditional Kerala backwater houseboat with private bedrooms, sundeck, and dedicated crew.\n• Kovalam / Trivandrum (Nights 7, 8 & 9): Coastal beach resort in Kovalam or city stay in Trivandrum convenient for departure.\n\n• Customisation: Request your preferred travel dates, accommodation category and trip requirements from Safar Trails before booking.",
     "faqs": [
       {
-        "question": "How many days are needed for the Kerala Complete Grand Tour?",
-        "answer": "This package is planned for 9 nights and 10 days, allowing you to visit Kochi, Munnar, Thekkady, Alleppey, Kovalam and Trivandrum."
+        "question": "How much does a 10-day Kerala family or honeymoon tour cost?",
+        "answer": "Our 9 Nights / 10 Days Kerala Complete Grand Tour starts at ₹22,499 per person on twin/double sharing, covering 4-star hotels, 1 night in a private Alleppey backwater houseboat with all meals, Kochi pickup, Trivandrum drop, and a 100% private AC cab."
       },
       {
-        "question": "Which destinations are covered in this Kerala tour package?",
-        "answer": "The route covers Kochi, Munnar, Thekkady, Alleppey, Kovalam and Trivandrum, with sightseeing and optional activities as outlined in the itinerary."
+        "question": "How many days are needed for a complete Kerala tour?",
+        "answer": "A 9 Nights / 10 Days itinerary is ideal to cover Kerala's full circuit—Kochi, Munnar, Thekkady, Alleppey backwaters, Kovalam beaches, and Trivandrum—without long rushed drives."
       },
       {
-        "question": "Does the Kerala package include an Alleppey houseboat stay?",
-        "answer": "Yes, the itinerary includes an overnight houseboat stay in Alleppey. The selected boat, meal arrangements, cruise timings and any additional inclusions should be confirmed when booking."
+        "question": "Does the Kerala package include a private Alleppey houseboat stay with AC?",
+        "answer": "Yes, Day 6 includes an overnight stay aboard a private Alleppey houseboat with lunch, evening tea/snacks, dinner, and breakfast. Deluxe houseboats operate bedroom AC from 9 PM to 6 AM, while Premium & Luxury categories offer full-day AC."
       },
       {
-        "question": "Is this Kerala tour package suitable for families?",
-        "answer": "The itinerary offers a mix of scenic drives, sightseeing, nature, backwaters and beaches, which may suit families. Share the ages and needs of your travellers with Safar Trails to check suitability and customise the arrangements."
+        "question": "Can couples upgrade this Kerala package with a private pool villa and honeymoon inclusions?",
+        "answer": "Yes. Honeymoon couples can upgrade Munnar or Kovalam stays to private pool villas and add floral bed decoration, honeymoon cake, and candlelit dining on the Alleppey houseboat."
       },
       {
-        "question": "Can couples book the Kerala Complete Grand Tour?",
-        "answer": "Yes. Couples can enquire about this itinerary and request suitable accommodation and travel arrangements according to their preferences and budget."
+        "question": "What is the best time to book this Kerala holiday package?",
+        "answer": "September to March offers the most pleasant weather for Munnar hills, Thekkady wildlife safaris, Alleppey cruises, and Kovalam beaches. June to August is lush and popular for monsoon Ayurveda retreats."
       },
       {
-        "question": "Are all sightseeing tickets and activities included?",
-        "answer": "Not necessarily. The itinerary lists certain optional activities and attractions subject to availability. Confirm entry fees, permits, boating, cultural shows and other activity costs in your final quotation."
-      },
-      {
-        "question": "Can I customise the Kerala tour itinerary?",
-        "answer": "You can contact Safar Trails to discuss preferred travel dates, accommodation options and sightseeing preferences. Any changes will depend on feasibility, availability and the final package quotation."
-      },
-      {
-        "question": "Where does the Kerala tour start and end?",
-        "answer": "The planned arrival transfer is from Kochi Airport or Railway Station. The tour concludes with a transfer to Trivandrum Airport or Railway Station."
-      },
-      {
-        "question": "Is the Poovar backwater excursion included?",
-        "answer": "The supplied itinerary lists Poovar as an optional excursion. Its availability and cost should be confirmed before booking."
-      },
-      {
-        "question": "What should I confirm before booking this Kerala holiday package?",
-        "answer": "Confirm the total price, accommodation details, meal plan, transport, sightseeing schedule, entry tickets, optional activities, cancellation terms and any additional charges."
+        "question": "Where does the Kerala Grand Tour start and end?",
+        "answer": "Your private chauffeur meets you at Kochi Airport (COK) or Ernakulam Railway Station and drops you at Trivandrum International Airport (TRV) or Railway Station on Day 10, minimizing backtracking."
       }
     ],
     "whyChooseSafarTrails": [
@@ -4780,9 +5165,9 @@ export const packagesData: Package[] = [
       "description": "Your Kerala Holiday Starts Here\n\nExplore God’s Own Country with Safar Trails’ Kerala Complete Grand Tour (9 Nights / 10 Days). Discover Munnar’s tea gardens, Alleppey’s backwaters, Thekkady’s natural beauty and Kovalam’s scenic beaches.\n\nContact our team for a personalised quote. Share your travel dates, group size and accommodation preferences to customise your Kerala holiday.\n\nPlan your Kerala getaway with Safar Trails!",
       "actionLabel": "Get Your Personalised Quote Today"
     },
-    "season": "All Season (October to March Peak Season)",
-    "seoTitle": "Kerala Complete Grand Tour (9N/10D) – Explore God’s Own Country | Safar Trails",
-    "seoDescription": "Book the 9N/10D Kerala Complete Grand Tour with Safar Trails. Explore Kochi, Munnar, Thekkady, Alleppey houseboat, Kovalam beaches & Trivandrum with custom options.",
+    "season": "All Season (September to March Peak Season)",
+    "seoTitle": "Kerala Complete Tour (10D/9N) – Houseboat, Munnar & Kovalam",
+    "seoDescription": "Book 10D/9N Kerala family & honeymoon package from ₹22,499. Includes Munnar tea hills, Thekkady, private Alleppey houseboat, Kovalam beach & AC cab.",
     "isFeatured": true,
     "isPopular": true
   },

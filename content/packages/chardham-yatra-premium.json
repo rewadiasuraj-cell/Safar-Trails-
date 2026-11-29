@@ -1,7 +1,7 @@
 {
   "id": "pkg-chardham-yatra-premium",
   "slug": "chardham-yatra-premium",
-  "title": "Chardham Yatra Premium with Helicopter Options",
+  "title": "Luxury Chardham Yatra with Helicopter & VIP Darshan (10D/9N)",
   "destination": "Chardham Yatra, Uttarakhand",
   "destinationSlug": "chardham-yatra",
   "state": "Uttarakhand",
@@ -16,45 +16,160 @@
   ],
   "hotelCategory": "Luxury 5★",
   "ratings": 4.9,
-  "reviewCount": 54,
+  "reviewCount": 78,
   "startingCity": "Delhi / Dehradun",
   "bestFor": "Senior Citizens & Premium Pilgrims",
   "heroImage": "https://images.unsplash.com/photo-1698574996391-73f103113f60?q=80&w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://images.unsplash.com/photo-1698574996391-73f103113f60?q=80&w=800&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1601821139366-eb14f3628e26?q=80&w=800&auto=format&fit=crop"
+    {
+      "src": "https://images.unsplash.com/photo-1698574996391-73f103113f60?q=80&w=800&auto=format&fit=crop",
+      "caption": "Kedarnath Temple surrounded by majestic snow-clad Garhwal peaks"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1601821139366-eb14f3628e26?q=80&w=800&auto=format&fit=crop",
+      "caption": "Badrinath Temple and Neelkanth peak backdrop"
+    }
   ],
-  "overview": "Premium 10-day Chardham Yatra experience with luxury stays, priority VIP darshan assistance, dedicated Innova Crysta transfers, and optional helicopter booking for Kedarnath.",
+  "overview": "Experience the sacred Uttarakhand Chardham Yatra with unmatched comfort, luxury, and spiritual serenity. Crafted specifically for senior citizens and discerning families, this 10-day luxury pilgrimage features handpicked 4-star and 5-star heritage hotels, heated luxury cottages, private Toyota Innova Crysta transfers, priority VIP Darshan passes at Kedarnath and Badrinath, and seamless Kedarnath helicopter shuttle coordination from Phata or Sersi.",
   "highlights": [
-    "VIP Darshan assistance at Kedarnath & Badrinath",
-    "Priority Helicopter ticket assistance for Phata/Sersi to Kedarnath",
-    "Luxury 4★/5★ hotel & luxury cottage accommodations",
-    "Dedicated Innova Crysta vehicle throughout the pilgrimage"
+    "Priority VIP Darshan passes at Kedarnath and Badrinath temples with dedicated priest coordination",
+    "Helicopter shuttle assistance for Kedarnath from Phata, Sersi, or Guptkashi",
+    "Premium 4★/5★ heritage hotels and luxury Himalayan glamping cottages with room heating",
+    "Dedicated Toyota Innova Crysta with a courteous, hill-experienced senior chauffeur",
+    "Complimentary oxygen cylinders and 24x7 medical emergency on-call support",
+    "Visit all four holy dhams: Yamunotri, Gangotri, Kedarnath, and Badrinath, plus Mana (first Indian village)",
+    "VIP reserved seating for the sacred Ganga Aarti at Har Ki Pauri, Haridwar"
   ],
   "inclusions": [
-    "9 Nights stay in premium hotels and luxury resort camps",
-    "Daily breakfast & dinner at all properties",
-    "Private Innova Crysta with experienced mountain driver",
-    "Special VIP Yatra registration and priest coordination"
+    "9 Nights accommodation in handpicked luxury hotels and premium cottages",
+    "Daily buffet breakfast and wholesome vegetarian/sattvic dinners",
+    "Dedicated Toyota Innova Crysta for all 10 days including airport/station pickup and drop",
+    "All toll fees, green taxes, interstate permits, parking, and driver allowances",
+    "End-to-end Uttarakhand biometric pilgrimage registration and verification",
+    "VIP Darshan coordination at Kedarnath and Badrinath shrines",
+    "Emergency portable oxygen cylinder in vehicle for high-altitude comfort"
   ],
   "exclusions": [
-    "Helicopter ticket cost (unless added as optional package add-on)",
-    "Pony and palki charges"
+    "Helicopter flight ticket costs (arranged at actuals per government pricing)",
+    "Pony, mule, or palki/doli charges for Yamunotri or Kedarnath",
+    "Personal expenses, laundry, and temple special puja donations",
+    "Airfare or train fare to Delhi/Dehradun"
   ],
   "itinerary": [
     {
       "dayNumber": 1,
-      "title": "Delhi/Dehradun to Haridwar",
+      "title": "Delhi / Dehradun to Haridwar | VIP Ganga Aarti",
       "location": "Haridwar",
-      "description": "Luxury transfer to Haridwar with evening VIP seating for Ganga Aarti at Har Ki Pauri.",
-      "morningActivity": "Pickup in private Innova Crysta",
-      "eveningActivity": "VIP Ganga Aarti experience",
-      "stay": "Haveli Hari Ganga / Radisson Blu Haridwar 5★",
+      "description": "Chauffeured pickup from Delhi or Dehradun Airport in a private Innova Crysta. Arrive in Haridwar, check in to your luxury riverside hotel, and experience the world-famous evening Ganga Aarti at Har Ki Pauri from reserved priority seating.",
+      "morningActivity": "Comfortable private transfer to Haridwar",
+      "eveningActivity": "Reserved VIP seating at Har Ki Pauri for evening Ganga Aarti",
+      "stay": "Haveli Hari Ganga / Radisson Blu Haridwar (5★)",
       "mealsIncluded": "Dinner",
+      "transfers": "Private Innova Crysta"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Haridwar to Barkot / Kharsali (Yamuna Valley)",
+      "location": "Barkot",
+      "description": "Scenic morning drive past Mussoorie and Kempty Falls to Barkot. Check in to your luxury valley-view cottage, surrounded by apple orchards and pine forests. Acclimatize and prepare for the Yamunotri pilgrimage.",
+      "stay": "The Chardham Camp / Camp Nirvana Luxury Cottages, Barkot",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private Innova Crysta"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Barkot to Yamunotri Dham Darshan & Return",
+      "location": "Yamunotri",
+      "description": "Early morning drive to Janki Chatti. Ascend to Yamunotri Temple via trek, pony, or palki. Take a holy dip in Surya Kund, cook sacred rice, and offer prayers at Divya Shila before receiving darshan of Goddess Yamuna. Return to Barkot for dinner and overnight rest.",
+      "stay": "The Chardham Camp, Barkot",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private Innova Crysta"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Barkot to Uttarkashi (Bhagirathi Valley)",
+      "location": "Uttarkashi",
+      "description": "Drive alongside the turquoise Bhagirathi River to Uttarkashi. Visit the ancient Kashi Vishwanath Temple and Shakti Temple (housing the sacred 26-foot bronze trident). Relax at your premium riverside resort.",
+      "stay": "Shikhar Nature Resort / Kashi Heritage, Uttarkashi",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private Innova Crysta"
+    },
+    {
+      "dayNumber": 5,
+      "title": "Uttarkashi to Gangotri Dham Darshan & Return",
+      "location": "Gangotri",
+      "description": "Excursion to Gangotri Dham through Harsil Valley, renowned for its crystal streams and deodar forests. Take a holy dip in the Bhagirathi River, visit the sacred Gangotri Temple dedicated to Goddess Ganga, and witness the submerged natural Shivling. Return to Uttarkashi.",
+      "stay": "Shikhar Nature Resort, Uttarkashi",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private Innova Crysta"
+    },
+    {
+      "dayNumber": 6,
+      "title": "Uttarkashi to Guptkashi / Phata (Mandakini Valley)",
+      "location": "Guptkashi",
+      "description": "Scenic transfer to Guptkashi/Phata, the operational base for Kedarnath helipads. Visit the ancient Ardh Narishwar Temple. Check in to your luxury resort, verify your helicopter slots or pony/palki coordination, and rest.",
+      "stay": "Kedar River Retreat / Villa Kedar Valley Resort, Guptkashi",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private Innova Crysta"
+    },
+    {
+      "dayNumber": 7,
+      "title": "Guptkashi/Phata to Kedarnath Dham (Helicopter VIP Darshan)",
+      "location": "Kedarnath",
+      "description": "Board your pre-arranged helicopter shuttle from Phata/Sersi to Kedarnath helipad (approx. 8 minutes flight with stunning aerial Himalayan views). Walk to Kedarnath Temple for priority VIP Darshan of the sacred Jyotirlinga. Perform evening puja amidst chanting and divine energy. Overnight stay near the temple or return to Guptkashi based on package choice.",
+      "stay": "GMVN Executive Rooms Kedarnath or Luxury Helipad Resort in Guptkashi",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Helicopter Flight & Private Cab"
+    },
+    {
+      "dayNumber": 8,
+      "title": "Kedarnath to Guptkashi & Chopta Valley Relaxation",
+      "location": "Chopta / Guptkashi",
+      "description": "Morning darshan and return helicopter flight to Guptkashi. Spend the afternoon resting or enjoy a relaxed excursion to scenic Chopta (known as the Switzerland of Uttarakhand). Relish an evening bonfire and sattvic dinner.",
+      "stay": "Kedar River Retreat, Guptkashi",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private Innova Crysta"
+    },
+    {
+      "dayNumber": 9,
+      "title": "Guptkashi to Badrinath Dham | VIP Darshan & Mana Village",
+      "location": "Badrinath",
+      "description": "Drive through Joshimath and Vishnuprayag to Badrinath Dham. Take a holy bath in the hot sulphur waters of Tapt Kund, followed by evening VIP Darshan at Badrinath Temple. Visit Mana, the first Indian village on the Indo-Tibetan border, Vyas Gufa, and the roaring Bhim Pul over Saraswati River.",
+      "stay": "Sarovar Portico / Hotel Narayan Palace (4★ Deluxe), Badrinath",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private Innova Crysta"
+    },
+    {
+      "dayNumber": 10,
+      "title": "Badrinath to Rishikesh / Dehradun Departure",
+      "location": "Rishikesh & Dehradun",
+      "description": "Morning Maha Abhishek Darshan (optional). Proceed towards Rishikesh, visiting Devprayag (confluence of Alaknanda and Bhagirathi to form the holy Ganga). Transfer to Dehradun Airport or Haridwar Railway Station for your departure journey with divine blessings.",
+      "stay": "Trip concludes with luxury drop at Dehradun / Delhi",
+      "mealsIncluded": "Breakfast",
       "transfers": "Private Innova Crysta"
     }
   ],
-  "season": "Summer",
+  "season": "May to June & September to November",
   "isFeatured": true,
-  "isPopular": true
+  "isPopular": true,
+  "seoTitle": "Luxury Chardham Yatra by Helicopter & Innova (10D/9N) | Safar Trails",
+  "seoDescription": "Book luxury 10D/9N Chardham Yatra with 5-star hotel stays, private Innova Crysta, VIP Darshan & Kedarnath helicopter booking assistance from ₹39,999/person.",
+  "faqs": [
+    {
+      "question": "How does the luxury Chardham package differ from standard road packages?",
+      "answer": "The luxury package includes top-tier 4★/5★ heritage properties and luxury Swiss tents with room heating and electric blankets, dedicated Toyota Innova Crysta transfers, priority VIP darshan passes (avoiding hours in pilgrim queues), dedicated on-ground temple priests, and pre-booked Kedarnath helicopter tickets."
+    },
+    {
+      "question": "Is this package suitable for senior citizens with walking difficulties?",
+      "answer": "Yes. This itinerary is specifically optimized for elderly travelers: it minimizes long walking distances by utilizing helicopter shuttles for Kedarnath, arranging dollies/palkis for Yamunotri, maintaining a gradual pace for altitude adjustment, and carrying emergency oxygen cylinders in the vehicle."
+    },
+    {
+      "question": "From where do the Kedarnath helicopters fly?",
+      "answer": "Kedarnath helicopter shuttle flights operate from authorized government helipads located in Phata, Sersi, and Guptkashi. Flight time to Kedarnath base helipad is approximately 7 to 10 minutes."
+    },
+    {
+      "question": "What medical preparations are required for high-altitude Chardham pilgrimage?",
+      "answer": "Pilgrims, especially those over 50, should consult their physician for general cardiovascular fitness. We advise carrying personal routine medications, keeping warm thermal innerwear, drinking warm water throughout, and allowing gradual acclimatization as designed in our itinerary."
+    }
+  ]
 }
