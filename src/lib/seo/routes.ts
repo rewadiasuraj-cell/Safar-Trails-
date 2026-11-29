@@ -312,7 +312,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
 const DESTINATION_TITLE_OVERRIDES: Record<string, string> = {
   kashmir: 'Kashmir Tour Packages – Houseboat & Gulmarg | Safar Trails',
   kerala: 'Kerala Tour Packages – Munnar & Alleppey | Safar Trails',
-  'chardham-yatra': 'Chardham Yatra Package 2026 – Custom & Group | Safar Trails',
+  'chardham-yatra': 'Chardham Yatra Package 2027 – Custom & Group | Safar Trails',
   goa: 'Goa Tour Packages – Beaches & Boutique Stays | Safar Trails',
   rajasthan: 'Rajasthan Tour Packages – Forts & Desert | Safar Trails',
   // Was "Himachal Tour Packages – Manali & Shimla". Manali and Shimla now have
