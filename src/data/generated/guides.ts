@@ -29,6 +29,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/andaman/1.jpg",
     "category": "Itinerary",
     "excerpt": "Planning an island holiday is easy with an Andaman Tour Package combining beach resorts, ferry transfers, scuba diving, and historical sightseeing across Port Blair, Havelock, and Neil.",
+    "seoTitle": "Andaman Travel Guide 2027 – Islands, Scuba & Ferry",
+    "seoDescription": "Complete Andaman tour guide: Port Blair, Havelock Radhanagar Beach, Neil Island, Makruzz ferry timings, scuba diving & 6D/5N costs from ₹22,999.",
     "contentSections": [
       {
         "heading": "Why Choose an Andaman Tour Package?",
@@ -118,7 +120,7 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/bali/1.jpg",
     "category": "Honeymoon",
     "excerpt": "Planning a Bali honeymoon from India? Learn the ideal 3N Beach + 2N Ubud Pool Villa split, Visa on Arrival + LoveBali levy steps, and exact 6-day couple budget.",
-    "seoTitle": "Bali Honeymoon Guide for Indians 2027 – Villas, Visa & Cost",
+    "seoTitle": "Bali Honeymoon Guide 2027 – Villas, Visa & Cost",
     "seoDescription": "Complete Bali honeymoon guide for Indians: 6D/5N itinerary, Ubud private pool villas, Nusa Penida fast boat, VOA cost, floating breakfast & best months.",
     "contentSections": [
       {
@@ -318,7 +320,7 @@ export const guidesData: TravelGuide[] = [
     "slug": "best-time-for-chardham-yatra",
     "destinationSlug": "chardham-yatra",
     "destinationName": "Chardham Yatra",
-    "title": "Best Time for Chardham Yatra: Season-by-Season Guide (2026)",
+    "title": "Best Time for Chardham Yatra: Season-by-Season Guide (2027)",
     "subtitle": "From peak summer darshan crowds to golden post-monsoon skies — find the ideal window for your Yamunotri, Gangotri, Kedarnath & Badrinath pilgrimage.",
     "readTime": "5 min read",
     "author": {
@@ -326,10 +328,12 @@ export const guidesData: TravelGuide[] = [
       "role": "Senior Pilgrimage Travel Specialist, Uttarakhand",
       "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
     },
-    "publishedDate": "August 2026",
+    "publishedDate": "November 2026",
     "heroImage": "https://images.unsplash.com/photo-1601821139366-eb14f3628e26?q=80&w=1200&auto=format&fit=crop",
     "category": "Best Time",
     "excerpt": "The ideal time for the Chardham Yatra depends on temple opening dates, weather conditions, road accessibility, crowd levels and official travel advisories. Here is a season-by-season breakdown to help you plan.",
+    "seoTitle": "Best Time for Chardham Yatra 2027 – Season & Weather Guide",
+    "seoDescription": "When to plan Yamunotri, Gangotri, Kedarnath & Badrinath in 2027: compare May–June summer crowds, monsoon advisories & Sept–Oct clear mountain skies.",
     "contentSections": [
       {
         "heading": "Summer Season (May–June): Peak Pilgrimage Window",
@@ -360,7 +364,8 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
-      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n"
+      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
+      "chardham-yatra-premium"
     ]
   },
   {
@@ -379,6 +384,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=1200&auto=format&fit=crop",
     "category": "Best Time",
     "excerpt": "The best time to visit Kashmir depends on your travel goals: March to May offers blooming flowers and the Indira Gandhi Tulip Garden, June to August provides cool summer weather for families, September to November showcases golden Chinar leaves, and December to February brings heavy snowfall and Gulmarg skiing.",
+    "seoTitle": "Best Time to Visit Kashmir 2027 – Snow, Tulips & Months",
+    "seoDescription": "Month-by-month Kashmir travel guide: Dec–Feb Gulmarg snowfall, late Mar–Apr Tulip Festival, Jun–Aug meadows & Sept–Nov golden Chinar leaves.",
     "contentSections": [
       {
         "heading": "Quick Answer: When is the Best Time to Visit Kashmir?",
@@ -428,7 +435,9 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
-      "kashmir-escape-houseboat-bliss"
+      "kashmir-escape-houseboat-bliss",
+      "kashmir-honeymoon-package-luxury-houseboat",
+      "kashmir-premium-escape"
     ]
   },
   {
@@ -498,6 +507,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "https://images.unsplash.com/photo-1724432799555-6414c4a669b9?q=80&w=1200&auto=format&fit=crop",
     "category": "Cost Breakdown",
     "excerpt": "The cost of a Chardham Yatra package depends on the itinerary, travel dates, number of travellers and the level of services selected. Here is exactly what drives the price, and what’s included in your package.",
+    "seoTitle": "Chardham Yatra Package Cost 2027 – Road vs Helicopter",
+    "seoDescription": "Transparent 2027 Chardham Yatra budget guide: Haridwar road packages from ₹24,999 vs helicopter & VIP darshan options, hotel tiers & inclusions.",
     "contentSections": [
       {
         "heading": "What Affects Your Chardham Yatra Package Cost",
@@ -556,6 +567,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/darjeeling/1.jpg",
     "category": "Itinerary",
     "excerpt": "When to go, what to see, how to reach Darjeeling, and what a tour package should really include — Tiger Hill, the toy train, Batasia Loop and the tea gardens.",
+    "seoTitle": "Darjeeling Travel Guide 2027 – Tiger Hill, Cost & Time",
+    "seoDescription": "Plan a Darjeeling trip: Tiger Hill Kanchenjunga sunrise, Batasia Loop, Toy Train, tea estates, Bagdogra cab transfers & package costs from ₹12,500.",
     "contentSections": [
       {
         "heading": "Why plan Darjeeling as a package rather than piece by piece",
@@ -663,7 +676,7 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/dubai/1.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning your first Dubai trip from India? Check 2027 UAE tourist e-visa fees, total 5-day cost with flights, prime vs non-prime Burj Khalifa prices, and best months to visit.",
-    "seoTitle": "Dubai Travel Guide for Indians 2027 – Visa, Cost & Best Time",
+    "seoTitle": "Dubai Guide for Indians 2027 – Visa, Cost & Best Time",
     "seoDescription": "Complete Dubai trip guide for Indians: UAE 30-day visa fees, 5-day budget with flights & Burj Khalifa, Indian veg food spots & Nov–Mar best season.",
     "contentSections": [
       {
@@ -705,6 +718,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/guides/first-time-rajasthan-guide-forts-deserts/1.jpg",
     "category": "Itinerary",
     "excerpt": "If you're looking for a Rajasthan tour package, the state rewards travelers who plan around its distances and its climate — how to connect forts, lakes, and desert towns without wasting days on the road.",
+    "seoTitle": "Rajasthan First-Timer Guide 2027 – Forts, Deserts & Cost",
+    "seoDescription": "Plan your Rajasthan tour circuit across Jaipur, Jodhpur, Jaisalmer Thar Desert & Udaipur lakes—ideal route order, Oct–Mar weather & package prices.",
     "contentSections": [
       {
         "heading": "Why plan Rajasthan with a structured itinerary",
@@ -812,6 +827,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/goa/1.jpg",
     "category": "Cost Breakdown",
     "excerpt": "North Goa or South, how many days you actually need, what a package includes and what it leaves out, and when to go — before you compare two quotes.",
+    "seoTitle": "Goa Travel Guide 2027 – North vs South, Cost & Best Time",
+    "seoDescription": "North Goa nightlife vs South Goa beaches: compare resort areas, how many days you need, Oct–Mar season & 4D–5D package costs from ₹12,999.",
     "contentSections": [
       {
         "heading": "The one decision that shapes a Goa package: North or South",
@@ -918,6 +935,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/guides/kashmir-trip-cost-guide-2026/0.avif",
     "category": "Cost Breakdown",
     "excerpt": "Planning a trip to Kashmir in 2027 but confused by wild online quotes? Here is the exact, honest budget breakdown for Budget, Mid-Range, and Luxury travelers for a 6-day holiday.",
+    "seoTitle": "Kashmir Trip Cost Breakdown 2027 – Flights, Stays & Cab",
+    "seoDescription": "How much does a 6-day Kashmir trip cost in 2027? Itemized budget for Srinagar flights, 3★–5★ hotels, Dal Lake houseboat & private cab from ₹17,499.",
     "contentSections": [
       {
         "heading": "Cost Component 1: Flights to Srinagar (SXR)",
@@ -1077,6 +1096,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/kerala/1.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Kochi, Munnar, Thekkady and Alleppey — what a Kerala tour package covers, what it costs, when to go, and how to shape the route around your own dates.",
+    "seoTitle": "Kerala Travel Guide 2027 – Routes, Houseboat & Cost",
+    "seoDescription": "Plan Kochi, Munnar, Thekkady & Alleppey backwater houseboats: ideal route order, Sept–Mar peak season, private AC cab options & trip budget.",
     "contentSections": [
       {
         "heading": "What a Kerala tour package actually covers",
@@ -1234,6 +1255,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=1200&auto=format&fit=crop",
     "category": "Itinerary",
     "excerpt": "Planning a holiday in Himachal Pradesh? A Shimla Manali Kasol tour package gives you a mix of colonial charm, snowy valleys, adventure sports, and riverside tranquility in one seamless trip.",
+    "seoTitle": "Shimla, Manali & Kasol Guide 2027 – Routes, Snow & Stays",
+    "seoDescription": "Plan a Himachal road trip from Delhi or Chandigarh covering Shimla, Kufri, Solang Valley, Atal Tunnel Sissu & Kasol—best months, stays & package cost.",
     "contentSections": [
       {
         "heading": "Why Choose a Combined Shimla, Manali & Kasol Tour",
@@ -1523,7 +1546,7 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/thailand/1.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Torn between Thailand and Vietnam? Compare 6-day package prices, visa rules for Indians, vegetarian food options, nightlife vs culture, and best months for both.",
-    "seoTitle": "Thailand vs Vietnam for Indians 2027 – Cost, Visa & Weather",
+    "seoTitle": "Thailand vs Vietnam 2027 – Cost, Visa & Best Season",
     "seoDescription": "Side-by-side Thailand vs Vietnam guide for Indian travellers: 6-day package costs, e-Visa vs visa exemption, veg food, beaches, cruises & best season.",
     "contentSections": [
       {
@@ -1566,7 +1589,7 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/udaipur/1.jpg",
     "category": "Honeymoon",
     "excerpt": "Planning a romantic Udaipur weekend or 5-day Udaipur–Jodhpur honeymoon? Discover best sunset boat timings, rooftop cafes, heritage haveli costs, and monsoon vs winter weather.",
-    "seoTitle": "Udaipur Romantic & Weekend Guide 2027 – Boats, Stays & Cost",
+    "seoTitle": "Udaipur Romantic Guide 2027 – Lake Boats, Stays & Cost",
     "seoDescription": "Plan a romantic Udaipur trip: Lake Pichola boat slots, City Palace timings, Sajjangarh sunset, Old City heritage havelis, Kumbhalgarh & weekend cost.",
     "contentSections": [
       {

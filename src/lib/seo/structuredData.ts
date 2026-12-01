@@ -106,8 +106,16 @@ export function faqSchema(faqs: { question: string; answer: string }[]): JsonLd 
  *
  * No aggregateRating — see the note above touristTripSchema.
  */
+const COUNTRY_CODE_BY_STATE: Record<string, string> = {
+  uae: 'AE',
+  indonesia: 'ID',
+  thailand: 'TH',
+  vietnam: 'VN',
+};
+
 export function touristDestinationSchema(destination: Destination): JsonLd {
   const url = absoluteUrl(`/destinations/${destination.slug}`);
+  const countryCode = COUNTRY_CODE_BY_STATE[destination.state.toLowerCase()] ?? 'IN';
   const schema: JsonLd = {
     '@type': 'TouristDestination',
     '@id': `${url}#destination`,
@@ -115,7 +123,10 @@ export function touristDestinationSchema(destination: Destination): JsonLd {
     description: destination.shortDescription,
     url,
     image: absoluteUrl(destination.heroImage),
-    touristType: 'Leisure and pilgrimage travellers from India',
+    touristType:
+      countryCode === 'IN'
+        ? 'Leisure and pilgrimage travellers from India'
+        : 'International holiday and honeymoon travellers from India',
     includesAttraction: destination.topAttractions.map((attraction) => ({
       '@type': 'TouristAttraction',
       name: attraction.name,
@@ -125,7 +136,7 @@ export function touristDestinationSchema(destination: Destination): JsonLd {
     address: {
       '@type': 'PostalAddress',
       addressRegion: destination.state,
-      addressCountry: 'IN',
+      addressCountry: countryCode,
     },
   };
 

@@ -203,7 +203,7 @@ export const packagesData: Package[] = [
       "Transparent package quotations tailored to your exact group requirements"
     ],
     "season": "March to June & September to February",
-    "seoTitle": "Nainital Escape Tour Package 4D/3N | Delhi to Nainital | Safar Trails",
+    "seoTitle": "Nainital Escape Tour (4D/3N) – Delhi Cab & Lake Views",
     "seoDescription": "Book your 4D/3N Nainital Escape tour package with Safar Trails. Covers Naini Lake, Mall Road, Snow View Point, Bhimtal, Sattal, private cab & hotel stay.",
     "faqs": [
       {
@@ -330,7 +330,7 @@ export const packagesData: Package[] = [
       }
     ],
     "season": "Dev Deepawali — Kartik Purnima, 24 November 2026",
-    "seoTitle": "Dev Deepawali Kashi Package 2026 ★ 3D/2N ₹11,999 | Safar Trails",
+    "seoTitle": "Dev Deepawali Kashi Package 2027 (3D/2N) – Ganga Boat",
     "seoDescription": "Witness Dev Deepawali in Varanasi with Safar Trails — 3 Days 2 Nights from ₹11,999, including hotel, private cab and a Ganga boat ride on the big night.",
     "faqs": [
       {
@@ -488,8 +488,8 @@ export const packagesData: Package[] = [
     "season": "All Season",
     "isFeatured": true,
     "isPopular": true,
-    "seoTitle": "Shimla Manali Kasol Tour Package (7D/6N) – Delhi to Himachal Itinerary & Price",
-    "seoDescription": "Book complete 7D/6N Shimla Manali Kasol tour package from Delhi starting ₹15,999/person. Includes 6 nights hotel, private cab, Atal Tunnel, Sissu, Kasol cafes & meals.",
+    "seoTitle": "Shimla Manali Kasol Tour (7D/6N) – Atal Tunnel & Price",
+    "seoDescription": "Book 7D/6N Shimla, Manali & Kasol tour from Delhi at ₹15,999/person. Covers Kufri, Solang, Atal Tunnel Sissu, Kasol cafés, hotels, meals & private cab.",
     "faqs": [
       {
         "question": "What is the best time to visit Shimla, Manali and Kasol?",
@@ -1110,7 +1110,7 @@ export const packagesData: Package[] = [
       "description": "Kashmir is a destination where beautiful landscapes, memorable local experiences, and peaceful stays come together. With the right itinerary, you can explore its famous attractions without making every day feel rushed. Compare the available packages, choose your preferred hotels, and tell us which places you want to visit. Contact our team with your travel dates, number of travelers, preferred hotel category, and trip duration to receive a package proposal with clear inclusions and pricing."
     },
     "season": "All Seasons (Spring, Summer, Autumn & Winter)",
-    "seoTitle": "Kashmir Tour Package: Explore Paradise with Exclusive Deals | Safar Trails",
+    "seoTitle": "Kashmir Tour Package (6D/5N) – Houseboat, Gulmarg & Cab",
     "seoDescription": "Discover Kashmir with Safar Trails. 5 Nights / 6 Days covering Srinagar, Gulmarg, Pahalgam & Sonamarg with houseboat stay, private cab & meals.",
     "faqs": [
       {
@@ -1497,7 +1497,7 @@ export const packagesData: Package[] = [
       }
     ],
     "season": "October to March",
-    "seoTitle": "Rajasthan Tour Package (7D/6N): Jaipur, Jodhpur & Jaisalmer Desert Price",
+    "seoTitle": "Royal Rajasthan Tour (7D/6N) – Jaipur, Jodhpur & Desert",
     "seoDescription": "Book complete 7D/6N Royal Rajasthan tour package starting ₹18,999/person. Includes heritage palace stays, Jaisalmer desert camp safari & private AC cab.",
     "isFeatured": true,
     "isPopular": true
@@ -1608,7 +1608,7 @@ export const packagesData: Package[] = [
     "isFeatured": true,
     "isPopular": true,
     "seoTitle": "Darjeeling Tour Packages | Best Darjeeling Holiday Packages",
-    "seoDescription": "Explore Darjeeling with our exciting tour packages. Enjoy stunning Himalayan views, Tiger Hill sunrise, tea gardens, scenic toy train rides, and unforgettable experiences. Book your Darjeeling tour today!",
+    "seoDescription": "Explore Darjeeling in 5D/4N from ₹12,500/person—Tiger Hill Kanchenjunga sunrise, tea gardens, Batasia Loop, Toy Train & Bagdogra transfers.",
     "faqs": [
       {
         "question": "How many days are enough for a Darjeeling trip?",
@@ -1719,7 +1719,7 @@ export const packagesData: Package[] = [
     "isFeatured": true,
     "isPopular": true,
     "seoTitle": "Shimla Tour Package | Explore Shimla With Best Deal",
-    "seoDescription": "Book the best Shimla tour package with Safar Trails. Explore Shimla, Kufri, Mall Road and scenic Himalayan attractions with comfortable stays and hassle-free travel.",
+    "seoDescription": "Book 3D/2N Shimla & Kufri tour from ₹7,500/person—explore Mall Road, Jakhoo Temple, Green Valley & colonial heritage with verified stays & private cab.",
     "faqs": [
       {
         "question": "How many days are enough for a Shimla trip?",
@@ -1923,8 +1923,8 @@ export const packagesData: Package[] = [
     "season": "May to June & September to November",
     "isFeatured": true,
     "isPopular": true,
-    "seoTitle": "Chardham Yatra Tour Package 2027 (10D/9N) – Haridwar to Kedarnath & Badrinath",
-    "seoDescription": "Book complete 10D/9N Chardham Yatra package from Haridwar/Delhi starting ₹24,999/person. Covers Yamunotri, Gangotri, Kedarnath & Badrinath with verified stays & private cab.",
+    "seoTitle": "Chardham Yatra Package 2027 (10D/9N) – Haridwar Cab",
+    "seoDescription": "Book 10D/9N Chardham Yatra from Haridwar or Delhi at ₹24,999/person. Covers Yamunotri, Gangotri, Kedarnath & Badrinath with vetted stays & private cab.",
     "faqs": [
       {
         "question": "What is the recommended route for the 10-day Chardham Yatra?",
@@ -2517,7 +2517,7 @@ export const packagesData: Package[] = [
     ],
     "season": "March to May (Spring) & October to December (Autumn)",
     "seoTitle": "Sikkim Tour Package (5N/6D) | Safar Trails",
-    "seoDescription": "Book 5N/6D Sikkim Tour Package covering Gangtok, Tsomgo Lake, Pelling & Siliguri. Includes private vehicle transfers, comfortable hotel stays and daily breakfast.",
+    "seoDescription": "Book 5N/6D Sikkim Tour Package from ₹16,999 covering Gangtok, Tsomgo Lake, Lachung & Yumthang Valley—private mountain vehicle, stays & breakfast included.",
     "isFeatured": true,
     "isPopular": true,
     "displayOrder": 11
@@ -3224,8 +3224,8 @@ export const packagesData: Package[] = [
     "season": "October to May",
     "isFeatured": true,
     "isPopular": true,
-    "seoTitle": "Andaman Tour Package (6D/5N): Havelock, Scuba & Radhanagar Beach Price",
-    "seoDescription": "Book 6D/5N Andaman tour package covering Port Blair, Havelock Island & Neil Island starting ₹22,999/person. Includes beach resorts, Makruzz ferry, scuba & private cabs.",
+    "seoTitle": "Andaman Tour Package (6D/5N) – Havelock, Scuba & Ferries",
+    "seoDescription": "Book 6D/5N Andaman package covering Port Blair, Havelock & Neil Island from ₹22,999/person. Includes beach resorts, Makruzz ferry, scuba & private cabs.",
     "faqs": [
       {
         "question": "What is included in an Andaman tour package?",
@@ -3830,8 +3830,8 @@ export const packagesData: Package[] = [
     "season": "May to June & September to November",
     "isFeatured": true,
     "isPopular": true,
-    "seoTitle": "Luxury Chardham Yatra by Helicopter & Innova (10D/9N) | Safar Trails",
-    "seoDescription": "Book luxury 10D/9N Chardham Yatra with 5-star hotel stays, private Innova Crysta, VIP Darshan & Kedarnath helicopter booking assistance from ₹39,999/person.",
+    "seoTitle": "Luxury Chardham Yatra (10D/9N) – Helicopter & VIP Darshan",
+    "seoDescription": "Book luxury 10D/9N Chardham Yatra with 5-star stays, private Innova Crysta, VIP Darshan & Kedarnath helicopter coordination from ₹39,999/person.",
     "faqs": [
       {
         "question": "How does the luxury Chardham package differ from standard road packages?",
@@ -4663,7 +4663,7 @@ export const packagesData: Package[] = [
     ],
     "season": "October to February (Best for Beach Holidays) & Year-round",
     "seoTitle": "Goa Premium Beach Resort Retreat (4N/5D) | Safar Trails",
-    "seoDescription": "Book the Goa Premium Beach Resort Retreat Tour Package (4N/5D). Includes premium beach resort stay, North & South Goa sightseeing, leisure day, and private transfers.",
+    "seoDescription": "Book the 5D/4N Goa Premium Beach Resort Retreat from ₹18,500. Includes beach resort stay, North & South Goa sightseeing, cruise & private transfers.",
     "isFeatured": true,
     "isPopular": true
   },
@@ -5664,8 +5664,8 @@ export const packagesData: Package[] = [
       "actionLabel": "Get Your Personalised Quote Today"
     },
     "season": "All Season (April to October Greenery & Winter Snow)",
-    "seoTitle": "Kashmir Honeymoon & Luxury Tour Package (7D/6N) – Houseboat & Gulmarg Price",
-    "seoDescription": "Book 7D/6N luxury Kashmir tour package for couples & families. Includes 5-star Dal Lake houseboat, Gulmarg Gondola transfers, Pahalgam valleys & private sedan from ₹24,999.",
+    "seoTitle": "Kashmir Luxury Escape (7D/6N) – 5★ Stays & Houseboat",
+    "seoDescription": "Book 7D/6N luxury Kashmir tour for couples & families from ₹24,999. Includes 5-star Dal Lake houseboat, Gulmarg Gondola transfers, Pahalgam & private cab.",
     "isFeatured": true,
     "isPopular": true
   },
@@ -5981,7 +5981,7 @@ export const packagesData: Package[] = [
       "actionLabel": "Get Your Personalised Quote Today"
     },
     "season": "All Season (September to March Peak Season)",
-    "seoTitle": "Kerala Complete Tour (10D/9N) – Houseboat, Munnar & Kovalam",
+    "seoTitle": "Kerala Grand Tour (10D/9N) – Houseboat, Munnar & Beach",
     "seoDescription": "Book 10D/9N Kerala family & honeymoon package from ₹22,499. Includes Munnar tea hills, Thekkady, private Alleppey houseboat, Kovalam beach & AC cab.",
     "isFeatured": true,
     "isPopular": true
@@ -6254,7 +6254,7 @@ export const packagesData: Package[] = [
       "actionLabel": "Get Your Personalised Tour Quote"
     },
     "season": "September to March (Pleasant) & All Season",
-    "seoTitle": "Kerala Tour Package: Munnar Hills & Alleppey Houseboat Booking | Safar Trails",
+    "seoTitle": "Kerala Tour Package (6D/5N) – Munnar & Alleppey Houseboat",
     "seoDescription": "Book 5N/6D Kerala tour package featuring Munnar tea hills, Thekkady spice plantations & luxury private Alleppey houseboat booking starting ₹15,999/person.",
     "isFeatured": true,
     "isPopular": true
@@ -6556,8 +6556,8 @@ export const packagesData: Package[] = [
       "actionLabel": "Get Your Personalised Tour Quote"
     },
     "season": "May to October (Peak Season for High Passes & Lakes)",
-    "seoTitle": "Ladakh Tour Package (6N/7D) – Best Deals & Offers | Safar Trails",
-    "seoDescription": "Book the 6N/7D Ladakh Tour Package with Safar Trails. Explore Leh, Khardung La, Nubra Valley, Turtuk Village & Pangong Lake with transfers, stays & sightseeing.",
+    "seoTitle": "Ladakh Tour Package (6N/7D) – Leh, Pangong & Nubra",
+    "seoDescription": "Book 6N/7D Leh Ladakh package from ₹22,999/person. Explore Khardung La, Nubra Valley camel safari, Turtuk & Pangong Tso with stays & private SUV.",
     "isFeatured": true,
     "isPopular": true
   },
@@ -6992,7 +6992,7 @@ export const packagesData: Package[] = [
       "actionLabel": "Request Your Tour Quote"
     },
     "seoTitle": "Grand Rajasthan Heritage Tour Package – 7 Days",
-    "seoDescription": "Explore Jaipur, Jodhpur, Jaisalmer and Udaipur with the Grand Rajasthan Heritage Tour Package by Safar Trails. Discover royal forts, desert camps and cultural attractions.",
+    "seoDescription": "Book 7-day Rajasthan Heritage Tour from ₹24,500—Jaipur palaces, Jodhpur Mehrangarh, Jaisalmer desert camps & Lake Pichola Udaipur with private cab.",
     "season": "October to March",
     "isFeatured": true,
     "isPopular": true
@@ -7371,7 +7371,7 @@ export const packagesData: Package[] = [
       }
     ],
     "season": "May to October (Full Circuit) | Winter Spiti Nov to April",
-    "seoTitle": "Spiti Valley Tour Package (7D/6N) – Kaza & Chandratal Price",
+    "seoTitle": "Spiti Valley Tour (7D/6N) – Kaza & Chandratal Lake",
     "seoDescription": "Book 7D/6N Spiti Valley road trip from ₹18,999 ex-Shimla/Chandigarh. Acclimatized Kalpa–Tabo–Key Monastery–Hikkim–Chandratal Lake–Manali SUV tour.",
     "isFeatured": true,
     "isPopular": true
@@ -7538,7 +7538,7 @@ export const packagesData: Package[] = [
     ],
     "season": "All Season (November to April Best Beach Seas)",
     "seoTitle": "Thailand Package (6D/5N) – Phuket, Krabi & Bangkok Price",
-    "seoDescription": "Book 6D/5N Phuket, Krabi & Bangkok package from ₹27,999. Includes Phi Phi speedboat, Krabi 4-Island tour, Chao Phraya dinner cruise, 4★ hotels & transfers.",
+    "seoDescription": "Book 6D/5N Phuket, Krabi & Bangkok tour from ₹27,999. Includes Phi Phi speedboat, Krabi 4-Island cruise, Chao Phraya dinner cruise, 4★ hotels & transfers.",
     "isFeatured": true,
     "isPopular": true
   },
@@ -8036,7 +8036,7 @@ export const packagesData: Package[] = [
       "actionLabel": "Get Your Personalised Quote Today"
     },
     "season": "Year-round (March to June & September to November Pleasant)",
-    "seoTitle": "Uttarakhand Tour Package (9N/10D) – Explore the Himalayas | Safar Trails",
+    "seoTitle": "Uttarakhand Tour (9N/10D) – Nainital, Auli & Corbett",
     "seoDescription": "Book the 9N/10D Uttarakhand Tour Package with Safar Trails from Kathgodam. Discover Nainital, Kumaon lakes, Ranikhet, Kausani, Chopta, Auli & Jim Corbett.",
     "isFeatured": true,
     "isPopular": true
@@ -8369,7 +8369,7 @@ export const packagesData: Package[] = [
       }
     ],
     "season": "All Season (Feb–Apr & Sept–Nov Most Pleasant)",
-    "seoTitle": "Vietnam Tour Package (6D/5N) – Ha Long Cruise & Golden Bridge",
+    "seoTitle": "Vietnam Package (6D/5N) – Ha Long Cruise & Golden Bridge",
     "seoDescription": "Book 6D/5N Vietnam package from ₹34,999. Includes overnight Ha Long Bay cruise, Hanoi, Da Nang Ba Na Hills Golden Bridge, Hoi An lanterns & transfers.",
     "isFeatured": true,
     "isPopular": true
