@@ -9,7 +9,7 @@
  * and call volume are measurable before any Ads budget is spent.
  */
 
-import { trackPhoneCallClick, trackWhatsAppClick } from './analytics';
+import { formatAttributionNote, trackPhoneCallClick, trackWhatsAppClick } from './analytics';
 import { PRIMARY_PHONE, WHATSAPP_NUMBER } from './seo/siteConfig';
 
 /**
@@ -22,7 +22,9 @@ import { PRIMARY_PHONE, WHATSAPP_NUMBER } from './seo/siteConfig';
  */
 export function openWhatsApp(message: string, source: string, destination?: string): void {
   trackWhatsAppClick(source, destination);
-  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  const attrNote = formatAttributionNote();
+  const fullMessage = attrNote ? `${message}\n\n${attrNote}` : message;
+  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(fullMessage)}`;
   window.open(url, '_blank', 'noopener,noreferrer');
 }
 

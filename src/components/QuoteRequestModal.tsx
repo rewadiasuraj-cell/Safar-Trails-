@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { WhatsAppIcon } from './WhatsAppIcon';
-import { trackQuoteFormSubmit, trackQuoteFormSuccess, trackWhatsAppClick } from '../lib/analytics';
+import { formatAttributionNote, trackQuoteFormSubmit, trackQuoteFormSuccess, trackWhatsAppClick } from '../lib/analytics';
 import { WHATSAPP_NUMBER } from '../lib/seo/siteConfig';
 import { 
   X, 
@@ -80,6 +80,12 @@ export const QuoteRequestModal: React.FC<QuoteRequestModalProps> = ({
 
   if (!isOpen) return null;
 
+  const buildAttributedNotes = () => {
+    const attrNote = formatAttributionNote();
+    if (!attrNote) return notes;
+    return notes ? `${notes}\n\n${attrNote}` : attrNote;
+  };
+
   // Fire-and-forget: notifies LEAD_NOTIFICATION_EMAIL (siteConfig) via the Resend-backed
   // /api/send-quote-email function. Never awaited and never throws into the
   // caller, so a failure here can't block the enquiry or the WhatsApp flow.
@@ -96,7 +102,7 @@ export const QuoteRequestModal: React.FC<QuoteRequestModalProps> = ({
         travelDates: travelDates || 'Flexible',
         travellers,
         budget,
-        specialNotes: notes,
+        specialNotes: buildAttributedNotes(),
         itinerarySummary: initialSummary,
         website_hp: honeypot
       })
@@ -129,7 +135,7 @@ export const QuoteRequestModal: React.FC<QuoteRequestModalProps> = ({
           travellers,
           budget,
           itinerarySummary: initialSummary,
-          specialNotes: notes,
+          specialNotes: buildAttributedNotes(),
           website_hp: honeypot
         })
       });
@@ -327,17 +333,32 @@ export const QuoteRequestModal: React.FC<QuoteRequestModalProps> = ({
                   onChange={(e) => setDestination(e.target.value)}
                   className="w-full px-3 py-2.5 rounded-xl border border-stone-200 text-xs sm:text-sm text-stone-900 font-bold bg-white focus:border-black focus:outline-none"
                 >
-                  <option value="Kashmir">Kashmir</option>
-                  <option value="Goa">Goa</option>
-                  <option value="Kerala">Kerala</option>
-                  <option value="Rajasthan">Rajasthan</option>
-                  <option value="Himachal Pradesh">Himachal Pradesh</option>
-                  <option value="Ladakh">Ladakh</option>
-                  <option value="Uttarakhand">Uttarakhand</option>
-                  <option value="Andaman">Andaman & Nicobar</option>
-                  <option value="Meghalaya">Meghalaya / Northeast</option>
-                  <option value="Northeast India">Northeast India</option>
-                  {destination && !['Kashmir', 'Goa', 'Kerala', 'Rajasthan', 'Himachal Pradesh', 'Ladakh', 'Uttarakhand', 'Andaman', 'Meghalaya', 'Northeast India', 'Custom Multi-City'].includes(destination) && (
+                  <optgroup label="India Destinations">
+                    <option value="Kashmir">Kashmir</option>
+                    <option value="Goa">Goa</option>
+                    <option value="Kerala">Kerala</option>
+                    <option value="Rajasthan">Rajasthan</option>
+                    <option value="Udaipur">Udaipur</option>
+                    <option value="Jaipur & Ranthambore">Jaipur &amp; Ranthambore</option>
+                    <option value="Himachal Pradesh">Himachal Pradesh</option>
+                    <option value="Spiti Valley">Spiti Valley</option>
+                    <option value="Ladakh">Ladakh</option>
+                    <option value="Uttarakhand">Uttarakhand</option>
+                    <option value="Chardham Yatra">Chardham Yatra</option>
+                    <option value="Varanasi">Varanasi &amp; Ayodhya</option>
+                    <option value="Andaman">Andaman &amp; Nicobar</option>
+                    <option value="Sikkim">Sikkim &amp; Darjeeling</option>
+                    <option value="Meghalaya">Meghalaya / Northeast</option>
+                    <option value="Coorg & Chikmagalur">Coorg &amp; Chikmagalur</option>
+                    <option value="Ooty & Kodaikanal">Ooty &amp; Kodaikanal</option>
+                  </optgroup>
+                  <optgroup label="International Destinations">
+                    <option value="Dubai">Dubai (UAE)</option>
+                    <option value="Bali">Bali (Indonesia)</option>
+                    <option value="Thailand">Thailand (Phuket &amp; Krabi)</option>
+                    <option value="Vietnam">Vietnam (Hanoi, Ha Long &amp; Da Nang)</option>
+                  </optgroup>
+                  {destination && !['Kashmir', 'Goa', 'Kerala', 'Rajasthan', 'Udaipur', 'Jaipur & Ranthambore', 'Himachal Pradesh', 'Spiti Valley', 'Ladakh', 'Uttarakhand', 'Chardham Yatra', 'Varanasi', 'Andaman', 'Sikkim', 'Meghalaya', 'Coorg & Chikmagalur', 'Ooty & Kodaikanal', 'Dubai', 'Bali', 'Thailand', 'Vietnam', 'Custom Multi-City'].includes(destination) && (
                     <option value={destination}>{destination}</option>
                   )}
                   <option value="Custom Multi-City">Other Custom Tour</option>

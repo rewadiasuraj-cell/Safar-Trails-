@@ -91,12 +91,22 @@ export const AITripPlanner: React.FC<AITripPlannerProps> = ({
     'Goa',
     'Kerala',
     'Rajasthan',
+    'Udaipur',
     'Himachal Pradesh',
+    'Spiti Valley',
     'Uttarakhand',
     'Chardham Yatra',
     'Ladakh',
     'Andaman & Nicobar',
-    'Northeast India'
+    'Sikkim',
+    'Northeast India',
+    'Varanasi',
+    'Coorg & Chikmagalur',
+    'Ooty & Kodaikanal',
+    'Dubai',
+    'Bali',
+    'Thailand',
+    'Vietnam'
   ];
 
   // All trip types with authentic SVG / minimal icons
@@ -468,7 +478,7 @@ export const AITripPlanner: React.FC<AITripPlannerProps> = ({
                     rows={3}
                     value={naturalPrompt}
                     onChange={(e) => setNaturalPrompt(e.target.value)}
-                    placeholder="e.g. Couple honeymoon in Goa, 5 days, beach resort, private cab & candlelight dinner"
+                    placeholder="e.g. Honeymoon in Bali or Kashmir, 6 days, pool villa/houseboat & candlelight dinner"
                     className="w-full p-3.5 rounded-xl border border-stone-200 text-stone-900 focus:border-[#041D33] focus:outline-none text-sm resize-none bg-[#F2F8FC]"
                   />
                 </div>

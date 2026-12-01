@@ -66,7 +66,7 @@ const DESTINATION_DICTIONARY: { [key: string]: string } = {
   chittorgarh: 'Rajasthan',
   ranthambore: 'Rajasthan',
 
-  // Himachal Pradesh
+  // Himachal Pradesh & Spiti Valley
   himachal: 'Himachal Pradesh',
   'himachal pradesh': 'Himachal Pradesh',
   manali: 'Himachal Pradesh',
@@ -75,8 +75,10 @@ const DESTINATION_DICTIONARY: { [key: string]: string } = {
   dharamsala: 'Himachal Pradesh',
   mcleodganj: 'Himachal Pradesh',
   kasol: 'Himachal Pradesh',
-  spiti: 'Himachal Pradesh',
-  'spiti valley': 'Himachal Pradesh',
+  spiti: 'Spiti Valley',
+  'spiti valley': 'Spiti Valley',
+  kaza: 'Spiti Valley',
+  chandratal: 'Spiti Valley',
   jibhi: 'Himachal Pradesh',
   dalhousie: 'Himachal Pradesh',
   'bir billing': 'Himachal Pradesh',
@@ -124,7 +126,7 @@ const DESTINATION_DICTIONARY: { [key: string]: string } = {
   'port blair': 'Andaman & Nicobar',
   'neil island': 'Andaman & Nicobar',
 
-  // Northeast India
+  // Sikkim & Northeast India
   meghalaya: 'Northeast India',
   shillong: 'Northeast India',
   cherrapunji: 'Northeast India',
@@ -132,24 +134,54 @@ const DESTINATION_DICTIONARY: { [key: string]: string } = {
   dawki: 'Northeast India',
   kaziranga: 'Northeast India',
   assam: 'Northeast India',
-  sikkim: 'Northeast India',
-  gangtok: 'Northeast India',
-  darjeeling: 'Northeast India',
+  sikkim: 'Sikkim',
+  gangtok: 'Sikkim',
+  lachung: 'Sikkim',
+  nathula: 'Sikkim',
+  darjeeling: 'Sikkim',
   arunachal: 'Northeast India',
   tawang: 'Northeast India',
   northeast: 'Northeast India',
 
-  // Other popular destinations
-  coorg: 'Coorg (Karnataka)',
-  ooty: 'Ooty (Tamil Nadu)',
-  kodaikanal: 'Kodaikanal (Tamil Nadu)',
+  // South India Hills & Heritage
+  coorg: 'Coorg & Chikmagalur',
+  chikmagalur: 'Coorg & Chikmagalur',
+  ooty: 'Ooty & Kodaikanal',
+  kodaikanal: 'Ooty & Kodaikanal',
   hampi: 'Hampi (Karnataka)',
   mysore: 'Mysore (Karnataka)',
   gokarna: 'Gokarna (Karnataka)',
-  chikmagalur: 'Chikmagalur (Karnataka)',
   pondicherry: 'Puducherry (Pondicherry)',
   varanasi: 'Varanasi',
-  agra: 'Agra (Golden Triangle)'
+  kashi: 'Varanasi',
+  ayodhya: 'Varanasi',
+  agra: 'Agra (Golden Triangle)',
+
+  // International Outbound
+  dubai: 'Dubai',
+  'abu dhabi': 'Dubai',
+  uae: 'Dubai',
+  'burj khalifa': 'Dubai',
+  bali: 'Bali',
+  ubud: 'Bali',
+  seminyak: 'Bali',
+  kuta: 'Bali',
+  'nusa penida': 'Bali',
+  indonesia: 'Bali',
+  thailand: 'Thailand',
+  phuket: 'Thailand',
+  krabi: 'Thailand',
+  bangkok: 'Thailand',
+  'phi phi': 'Thailand',
+  pattaya: 'Thailand',
+  vietnam: 'Vietnam',
+  hanoi: 'Vietnam',
+  'ha long': 'Vietnam',
+  halong: 'Vietnam',
+  'da nang': 'Vietnam',
+  danang: 'Vietnam',
+  'hoi an': 'Vietnam',
+  'ba na hills': 'Vietnam'
 };
 
 const NUMBER_WORDS: { [key: string]: number } = {

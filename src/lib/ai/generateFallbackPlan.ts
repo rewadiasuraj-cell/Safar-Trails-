@@ -15,19 +15,33 @@ export function generateFallbackPlan(params: any) {
   const isLadakh = dLower.includes('ladakh') || dLower.includes('leh') || dLower.includes('nubra') || dLower.includes('pangong');
   const isUttarakhand = dLower.includes('uttarakhand') || dLower.includes('rishikesh') || dLower.includes('nainital') || dLower.includes('mussoorie') || dLower.includes('corbett');
   const isChardham = dLower.includes('chardham') || dLower.includes('char dham') || dLower.includes('kedarnath') || dLower.includes('badrinath') || dLower.includes('gangotri') || dLower.includes('yamunotri');
-  const isNortheast = dLower.includes('meghalaya') || dLower.includes('shillong') || dLower.includes('northeast') || dLower.includes('sikkim') || dLower.includes('gangtok') || dLower.includes('darjeeling');
+  const isSpiti = dLower.includes('spiti') || dLower.includes('kaza') || dLower.includes('chandratal');
+  const isSikkim = dLower.includes('sikkim') || dLower.includes('gangtok') || dLower.includes('lachung') || dLower.includes('darjeeling');
+  const isNortheast = !isSikkim && (dLower.includes('meghalaya') || dLower.includes('shillong') || dLower.includes('northeast'));
+  const isVaranasi = dLower.includes('varanasi') || dLower.includes('kashi') || dLower.includes('ayodhya');
+  const isDubai = dLower.includes('dubai') || dLower.includes('abu dhabi') || dLower.includes('uae');
+  const isBali = dLower.includes('bali') || dLower.includes('ubud') || dLower.includes('nusa penida');
+  const isThailand = dLower.includes('thailand') || dLower.includes('phuket') || dLower.includes('krabi') || dLower.includes('bangkok');
+  const isVietnam = dLower.includes('vietnam') || dLower.includes('hanoi') || dLower.includes('ha long') || dLower.includes('da nang') || dLower.includes('hoi an');
 
   let baseRatePerPerson = 16500;
   if (isKashmir) baseRatePerPerson = 17500;
   else if (isGoa) baseRatePerPerson = 13500;
   else if (isKerala) baseRatePerPerson = 16000;
-  else if (isRajasthan) baseRatePerPerson = 18000;
+  else if (isRajasthan) baseRatePerPerson = 17500;
   else if (isAndaman) baseRatePerPerson = 23000;
+  else if (isSpiti) baseRatePerPerson = 18999;
   else if (isHimachal) baseRatePerPerson = 15000;
-  else if (isLadakh) baseRatePerPerson = 22000;
+  else if (isLadakh) baseRatePerPerson = 22999;
   else if (isUttarakhand) baseRatePerPerson = 14500;
-  else if (isChardham) baseRatePerPerson = 15999;
-  else if (isNortheast) baseRatePerPerson = 19000;
+  else if (isChardham) baseRatePerPerson = 24999;
+  else if (isSikkim) baseRatePerPerson = 16999;
+  else if (isNortheast) baseRatePerPerson = 18999;
+  else if (isVaranasi) baseRatePerPerson = 14999;
+  else if (isDubai) baseRatePerPerson = 38999;
+  else if (isBali) baseRatePerPerson = 32999;
+  else if (isThailand) baseRatePerPerson = 27999;
+  else if (isVietnam) baseRatePerPerson = 34999;
 
   // Calculate pricing
   let totalMin = Math.round(baseRatePerPerson * travellers * (durationDays / 6) * 0.95);
@@ -373,6 +387,292 @@ export function generateFallbackPlan(params: any) {
         eve = 'Departure flight';
         stay = 'Departure';
         tip = 'Do not collect or carry coral or seashells in baggage as it is prohibited by forest laws.';
+      }
+    } else if (isDubai) {
+      if (i === 1) {
+        dayTitle = 'Dubai Arrival & Marina Dhow Cruise Dinner';
+        loc = 'Dubai Marina';
+        desc = 'Arrive at Dubai International Airport (DXB) and transfer privately to your city hotel. Sail aboard an evening illuminated Dhow Cruise along Dubai Marina.';
+        morn = 'DXB Airport pickup and hotel check-in';
+        aft = 'Rest and unwind after your flight';
+        eve = 'Dubai Marina 2-hour Dhow Cruise with live Tanoura & buffet dinner';
+        stay = `${hotelCategory} Hotel, Dubai`;
+        tip = 'Keep Tourism Dirham AED cash/card ready at hotel check-in (~AED 15/room/night).';
+      } else if (i === 2) {
+        dayTitle = 'Dubai City Tour & Burj Khalifa 124th Floor';
+        loc = 'Downtown Dubai & Palm Jumeirah';
+        desc = 'Explore Jumeirah Beach, Burj Al Arab photo stop, and Palm Jumeirah Atlantis vistas before heading up Burj Khalifa At The Top for Dubai Fountain views.';
+        morn = 'Guided Dubai City Tour (Old Dubai, Jumeirah & Palm Crescent)';
+        aft = 'Dubai Mall Aquarium area & Burj Khalifa 124th/125th floor';
+        eve = 'Choreographed Dubai Fountain lake show & Downtown dining';
+        stay = `${hotelCategory} Hotel, Dubai`;
+        tip = 'Book 5:00 PM–6:30 PM Burj Khalifa sunset slots 3–4 weeks ahead.';
+      } else if (i === 3) {
+        dayTitle = 'Lahbab Red Dunes 4x4 Desert Safari & BBQ Dinner';
+        loc = 'Lahbab Desert';
+        desc = 'Relax in the morning (or add Museum of the Future), then head out in a 4x4 Land Cruiser for dune bashing, camel rides, sunset dunes, and camp BBQ dinner.';
+        morn = 'Leisure morning or Museum of the Future visit';
+        aft = '3:00 PM 4x4 Desert Safari pickup & red-dune bashing';
+        eve = 'Sunset photos, belly dance, fire show & veg/non-veg BBQ buffet';
+        stay = `${hotelCategory} Hotel, Dubai`;
+        tip = 'Carry light shawl/sunglasses; skip heavy lunch right before dune bashing.';
+      } else if (i === durationDays) {
+        dayTitle = 'Meena Bazaar Shopping & DXB Airport Departure';
+        loc = 'Dubai Departure';
+        desc = 'Enjoy final buffet breakfast, pick up dates and Gold Souk souvenirs, and take your private transfer to DXB Airport.';
+        morn = 'Hotel breakfast & duty-free souvenir shopping';
+        aft = 'Private transfer to Dubai International Airport (DXB)';
+        eve = 'Return flight home';
+        stay = 'Departure';
+        tip = 'Reach DXB Terminal 3 hours prior for duty-free and tax refund counters.';
+      } else {
+        dayTitle = 'Abu Dhabi Sheikh Zayed Grand Mosque & Yas Island';
+        loc = 'Abu Dhabi';
+        desc = 'Full-day coastal highway excursion to Abu Dhabi featuring the white-marble Sheikh Zayed Grand Mosque, Corniche promenade, and Yas Island Ferrari World photo stop.';
+        morn = 'Drive to Abu Dhabi & Sheikh Zayed Grand Mosque tour';
+        aft = 'Abu Dhabi Dates Market, Corniche & Ferrari World Yas Island';
+        eve = 'Return to Dubai for Dubai Frame or Global Village evening';
+        stay = `${hotelCategory} Hotel, Dubai`;
+        tip = 'Women must carry full-length modest attire and a headscarf for the Grand Mosque.';
+      }
+    } else if (isBali) {
+      if (i === 1) {
+        dayTitle = 'Bali Arrival & Seminyak / Kuta Beach Sunset';
+        loc = 'Seminyak / Kuta';
+        desc = 'Land at Denpasar Airport (DPS), meet your Balinese chauffeur, check into your beach resort, and watch golden sunset surf.';
+        morn = 'Denpasar Airport (DPS) greeting & private transfer';
+        aft = 'Resort check-in & pool relaxation';
+        eve = 'Seminyak / Kuta beach walk & dinner';
+        stay = `${hotelCategory} Beach Resort, Seminyak/Kuta`;
+        tip = 'Keep e-VOA & LoveBali tourist levy QR codes saved offline on your phone.';
+      } else if (i === 2) {
+        dayTitle = 'West Nusa Penida Fast Boat – Kelingking & Crystal Bay';
+        loc = 'Nusa Penida Island';
+        desc = 'Catch a morning speedboat from Sanur Harbour to photograph T-Rex-shaped Kelingking Cliff, Broken Beach, Angel’s Billabong, and Crystal Bay.';
+        morn = 'Sanur fast boat crossing to Nusa Penida';
+        aft = 'Kelingking Cliff, Broken Beach, Angel’s Billabong & lunch';
+        eve = 'Return fast boat & rest at Bali resort';
+        stay = `${hotelCategory} Beach Resort, Seminyak/Kuta`;
+        tip = 'Wear sturdy sandals/water shoes for boarding boats and cliff pathways.';
+      } else if (i === 3) {
+        dayTitle = 'Uluwatu Cliff Temple Kecak Dance & Jimbaran Sunset';
+        loc = 'Nusa Dua & Uluwatu';
+        desc = 'Enjoy Tanjung Benoa water sports in the morning, followed by Uluwatu clifftop ocean views and the traditional sunset Kecak Fire Dance.';
+        morn = 'Tanjung Benoa banana boat & marine water sports';
+        aft = 'Padang Padang cove & southern cliff drive';
+        eve = isHoneymoon ? 'Uluwatu Kecak Dance & romantic Jimbaran beachfront candlelight dinner' : 'Uluwatu Temple Kecak Dance & beachfront dinner';
+        stay = `${hotelCategory} Beach Resort, Seminyak/Kuta`;
+        tip = 'Keep sunglasses and loose items tucked away around Uluwatu cliff monkeys.';
+      } else if (i === durationDays) {
+        dayTitle = 'Ubud Morning Relaxation & DPS Departure';
+        loc = 'Bali Departure';
+        desc = 'Enjoy breakfast (or floating tray breakfast in a pool villa!) before private airport drop-off at Denpasar International Airport.';
+        morn = 'Resort breakfast & Krishna Souvenir shopping';
+        aft = 'Private transfer to Ngurah Rai Airport (DPS)';
+        eve = 'Departure flight';
+        stay = 'Departure';
+        tip = 'Allow 90 mins road buffer for Bali airport traffic from Ubud.';
+      } else {
+        dayTitle = 'Ubud Rice Terraces, Bali Swing, Kintamani & Waterfall';
+        loc = 'Ubud Heartland';
+        desc = 'Move into lush Ubud jungles, swing over emerald Tegalalang Rice Terraces, view Mount Batur caldera at Kintamani, and refresh beside Tegenungan Waterfall.';
+        morn = 'Tegalalang Rice Terraces & Bali Swing experience';
+        aft = 'Kintamani Mount Batur lunch viewpoint & Luwak coffee estate';
+        eve = 'Tegenungan Waterfall & Ubud market evening';
+        stay = `${hotelCategory} Resort / Private Pool Villa, Ubud`;
+        tip = 'Start by 8:30 AM for crisp morning light on rice terraces and swings.';
+      }
+    } else if (isThailand) {
+      if (i === 1) {
+        dayTitle = 'Phuket Arrival & Patong Sunset Promenade';
+        loc = 'Phuket';
+        desc = 'Land at Phuket Airport (HKT) and transfer privately to your 4-star beach resort near Patong or Kata.';
+        morn = 'Phuket Airport pickup & beach resort check-in';
+        aft = 'Pool relaxation & beach walk';
+        eve = 'Patong coastal promenade & local night food stalls';
+        stay = `${hotelCategory} Beach Resort, Phuket`;
+        tip = 'Carry THB cash for street markets and island national park fees.';
+      } else if (i === 2) {
+        dayTitle = 'Phi Phi Islands, Maya Bay & Pileh Lagoon Speedboat';
+        loc = 'Phi Phi Islands';
+        desc = 'Speedboat excursion to iconic Maya Bay, turquoise Pileh Lagoon swimming, Viking Cave, buffet island lunch, and coral snorkeling.';
+        morn = 'Speedboat cruise to Maya Bay & Pileh Lagoon';
+        aft = 'Buffet lunch at Phi Phi Don & snorkeling off Khai Island';
+        eve = 'Return to Phuket for evening leisure';
+        stay = `${hotelCategory} Beach Resort, Phuket`;
+        tip = 'Keep THB 400 cash per adult handy for Marine National Park jetty fees.';
+      } else if (i === 3) {
+        dayTitle = 'Coastal Drive to Krabi Ao Nang Cliffs';
+        loc = 'Krabi';
+        desc = 'Scenic 2.5-hour coastal drive around Phang Nga Bay into serene Ao Nang limestone cliff beaches in Krabi.';
+        morn = 'Phuket viewpoints & transfer to Krabi';
+        aft = 'Ao Nang beach resort check-in';
+        eve = 'Sunset seaside walk & night market snacks';
+        stay = `${hotelCategory} Resort, Krabi`;
+        tip = 'Rent beach towels from your hotel before island boat days.';
+      } else if (i === durationDays) {
+        dayTitle = 'Bangkok Shopping & Return Departure';
+        loc = 'Bangkok Departure';
+        desc = 'Morning visit to Golden Buddha / Indra Square / Siam malls before private airport transfer to BKK or DMK.';
+        morn = 'Hotel breakfast & Pratunam / Siam shopping';
+        aft = 'Private drop-off at Bangkok Airport';
+        eve = 'Departure flight';
+        stay = 'Departure';
+        tip = 'Take BTS Skytrain if travelling around central Bangkok during rush hour.';
+      } else if (i === durationDays - 1) {
+        dayTitle = 'Krabi to Bangkok – Chao Phraya River Dinner Cruise';
+        loc = 'Bangkok';
+        desc = 'Fly from Krabi to Bangkok and sail past illuminated Wat Arun and Grand Palace aboard the Chao Phraya Princess Dinner Cruise.';
+        morn = 'Krabi Airport transfer & 75-min flight to Bangkok';
+        aft = 'Bangkok hotel check-in & market browse';
+        eve = 'Chao Phraya River Dinner Cruise with live entertainment';
+        stay = `${hotelCategory} City Hotel, Bangkok`;
+        tip = 'Request upper open-deck cruise seats for riverfront temple views.';
+      } else {
+        dayTitle = 'Krabi 4-Island Longtail Boat Tour – Railay & Poda';
+        loc = 'Krabi Islands';
+        desc = 'Cruise by traditional Thai longtail boat to Phra Nang Cave Beach at Railay, Tup Island sandbar, Chicken Island & Poda Island.';
+        morn = 'Longtail cruise to Railay Phra Nang Cave & Tup sandbar';
+        aft = 'Snorkeling off Chicken Island & Poda beach lunch';
+        eve = 'Ao Nang sunset beach dinner';
+        stay = `${hotelCategory} Resort, Krabi`;
+        tip = 'Use waterproof phone pouches when stepping onto sandy shore landings.';
+      }
+    } else if (isVietnam) {
+      if (i === 1) {
+        dayTitle = 'Hanoi Arrival & Old Quarter Hoan Kiem Stroll';
+        loc = 'Hanoi';
+        desc = 'Arrive at Noi Bai Airport (HAN), check into your boutique Old Quarter hotel, and enjoy lakeside egg coffee and Hanoi Train Street.';
+        morn = 'HAN Airport pickup & hotel check-in';
+        aft = 'Rest & Hanoi Old Quarter orientation';
+        eve = 'Hoan Kiem Lake & atmospheric street food walk';
+        stay = `${hotelCategory} Boutique Hotel, Hanoi`;
+        tip = 'Verify passport name & port of entry match your printed Vietnam e-Visa exactly.';
+      } else if (i === 2) {
+        dayTitle = 'Hanoi to UNESCO Ha Long Bay Overnight Cruise';
+        loc = 'Ha Long Bay';
+        desc = 'Drive 2.5 hours to Ha Long Marina and sail between towering emerald limestone karsts with Sung Sot Cave exploration and sea kayaking.';
+        morn = 'Expressway drive Hanoi → Ha Long cruise terminal';
+        aft = 'Onboard seafood/veg lunch, Sung Sot Cave & bay kayaking';
+        eve = 'Sunset deck Tai Chi, squid fishing & cruise cabin dinner';
+        stay = 'Deluxe Balcony Cabin Cruise, Ha Long Bay';
+        tip = 'Pack a light jacket for sunset cruise deck breezes between Nov and Mar.';
+      } else if (i === 3) {
+        dayTitle = 'Ha Long Morning Brunch → Fly Hanoi to Da Nang';
+        loc = 'Ha Long → Da Nang';
+        desc = 'Enjoy sunrise bay cruising and brunch before transferring to Hanoi Airport for an afternoon flight south to coastal Da Nang.';
+        morn = 'Sunrise Tai Chi on bay deck & brunch disembarkation';
+        aft = 'Transfer to HAN Airport & flight to Da Nang (DAD)';
+        eve = 'My Khe Beach stroll & Dragon Bridge waterfront';
+        stay = `${hotelCategory} Coastal Hotel, Da Nang`;
+        tip = 'Check Dragon Bridge fire-show timings (weekend nights 9:00 PM).';
+      } else if (i === durationDays) {
+        dayTitle = 'Da Nang Departure';
+        loc = 'Da Nang Airport (DAD)';
+        desc = 'Enjoy Vietnamese drip coffee and breakfast before private transfer to Da Nang Airport for your return flight.';
+        morn = 'Breakfast & Han Market coffee/cashew souvenirs';
+        aft = 'Private drop-off at Da Nang Airport';
+        eve = 'Departure flight';
+        stay = 'Departure';
+        tip = 'Pick up freshly roasted Vietnamese Arabica/Robusta coffee beans at local markets.';
+      } else if (i === 4) {
+        dayTitle = 'Ba Na Hills Cable Car & Giant Golden Hand Bridge';
+        loc = 'Ba Na Hills, Da Nang';
+        desc = 'Ride the record-breaking cable car to walk across the Golden Hand Bridge held by giant stone hands, plus French Village and buffet lunch.';
+        morn = 'Early 8:00 AM cable car ascent to Golden Bridge';
+        aft = 'French Village, Le Jardin gardens & buffet lunch';
+        eve = 'Return to Da Nang beachfront';
+        stay = `${hotelCategory} Coastal Hotel, Da Nang`;
+        tip = 'Take the earliest 8 AM gondola to photograph the Golden Bridge with minimal crowds.';
+      } else {
+        dayTitle = 'Marble Mountains, Basket Boats & Hoi An Lanterns';
+        loc = 'Hoi An Ancient Town';
+        desc = 'Explore Marble Mountain cave shrines, spin in Cam Thanh coconut palm basket boats, and drift down lantern-lit Hoi An canals.';
+        morn = 'Marble Mountains caves & stone sculpture village';
+        aft = 'Cam Thanh Bamboo Basket Boat ride';
+        eve = 'Evening lantern river boat & Hoi An Ancient Town walk';
+        stay = `${hotelCategory} Coastal Hotel, Da Nang`;
+        tip = 'Stay past 6:30 PM in Hoi An when glowing silk lanterns transform the riverfront.';
+      }
+    } else if (isSpiti) {
+      if (i === 1) {
+        dayTitle = 'Shimla / Chandigarh to Kalpa (Acclimatized Kinnaur Ascent)';
+        loc = 'Kalpa, Kinnaur';
+        desc = 'Ascend gradually along the Hindustan–Tibet highway beside the Sutlej Gorge to reach Kalpa facing snow-capped Kinner Kailash peaks.';
+        morn = 'Chandigarh/Shimla pickup & drive via Narkanda';
+        aft = 'Scenic Sutlej river cliff highway into Kinnaur';
+        eve = 'Kinner Kailash sunset views & warm hotel dinner';
+        stay = 'Mountain Resort, Kalpa';
+        tip = 'Avoid entering Spiti straight via Manali if first-time above 12,000 ft; Shimla side prevents AMS.';
+      } else if (i === 2) {
+        dayTitle = 'Kalpa to Tabo via Nako Lake & Gue Mummy Monastery';
+        loc = 'Tabo, Spiti';
+        desc = 'Stop at Khab confluence, photograph reflective Nako Lake, visit Gue Village monk mummy, and sleep at historic Tabo (10,760 ft).';
+        morn = 'Drive past Roghi cliff & Khab Sangam';
+        aft = 'Nako Lake break & Gue Monastery detour';
+        eve = 'Check-in at Tabo heritage guesthouse';
+        stay = 'Heritage Guesthouse, Tabo';
+        tip = 'Drink 3–4 liters of water today as altitude crosses 10,000 ft.';
+      } else if (i === durationDays) {
+        dayTitle = 'Manali to Chandigarh Return';
+        loc = 'Chandigarh Departure';
+        desc = 'Descend the scenic Beas River valley past Kullu and Mandi back to Chandigarh Airport or Railway Station.';
+        morn = 'Breakfast in Manali & Beas highway descent';
+        aft = 'Drop at Chandigarh Airport / Station';
+        eve = 'Onward journey';
+        stay = 'Departure';
+        tip = 'Keep flight departures after 5:00 PM on Day ' + durationDays + '.';
+      } else {
+        dayTitle = i === 3 ? 'Dhankar Cliff Monastery to Kaza' : i === 4 ? 'Key Monastery, Chicham Bridge, Hikkim & Langza Loop' : 'Kunzum Pass & Chandratal Lake to Manali';
+        loc = i >= 5 ? 'Chandratal & Manali' : 'Kaza, Spiti Valley';
+        desc = i >= 5
+          ? 'Cross prayer-flag-draped Kunzum Pass (14,931 ft), visit crescent Chandratal Moon Lake (seasonal), and pass through Atal Tunnel into Manali.'
+          : 'Explore 1,000-year-old monasteries, cross Asia’s highest suspension bridge at Chicham, mail postcards from Hikkim, and photograph Langza Buddha.';
+        morn = 'High-altitude Spitian monastery & fossil village circuit';
+        aft = 'Scenic Himalayan passes & glacial stream valleys';
+        eve = 'Hot local dinner & stargazing under crisp trans-Himalayan skies';
+        stay = i >= 5 ? 'Camp / 3★ Hotel' : 'Heated Boutique Stay, Kaza';
+        tip = 'Carry BSNL/Jio postpaid SIM and sufficient cash since Kaza ATMs often run empty.';
+      }
+    } else if (isVaranasi) {
+      if (i === 1) {
+        dayTitle = 'Arrival in Varanasi & Evening Dashashwamedh Ganga Aarti';
+        loc = 'Varanasi (Kashi)';
+        desc = 'Pickup from Varanasi Airport or Junction, check into your hotel, and witness the grand synchronized brass-lamp Ganga Aarti at Dashashwamedh Ghat.';
+        morn = 'VNS Airport / BSB Station pickup & check-in';
+        aft = 'Rest & Banarasi kachori/lassi walk';
+        eve = 'Evening Ganga Aarti along Dashashwamedh Ghat';
+        stay = `${hotelCategory} Hotel, Varanasi`;
+        tip = 'Reach the ghat or board your viewing boat by 5:30 PM for prime seats.';
+      } else if (i === 2) {
+        dayTitle = 'Sunrise Ganga Boat, Kashi Vishwanath Corridor & Sarnath';
+        loc = 'Varanasi & Sarnath';
+        desc = 'Dawn boat cruise past 84 river ghats, darshan inside Kashi Vishwanath Jyotirlinga Corridor, and afternoon visit to Sarnath’s Buddhist Dhamek Stupa.';
+        morn = '5:30 AM Sunrise Ganga boat & Kashi Vishwanath darshan';
+        aft = 'Sarnath Dhamek Stupa & Archaeological Museum';
+        eve = 'Sankat Mochan Hanuman Temple & Banarasi silk market';
+        stay = `${hotelCategory} Hotel, Varanasi`;
+        tip = 'Deposit mobile phones, watches, and leather belts in temple corridor lockers.';
+      } else if (i === durationDays) {
+        dayTitle = 'Morning Darshan & Ayodhya / Varanasi Airport Departure';
+        loc = 'Ayodhya / Varanasi';
+        desc = 'Final pure-veg breakfast and private transfer to Ayodhya Airport (AYJ) or Varanasi Airport/Station.';
+        morn = 'Breakfast & final local temple visit';
+        aft = 'Private drop-off at Airport / Railway Station';
+        eve = 'Departure';
+        stay = 'Departure';
+        tip = 'Arriving in Varanasi and flying out of Ayodhya Airport (AYJ) saves a 4-hour return drive.';
+      } else {
+        dayTitle = i === 3 ? 'Prayagraj Triveni Sangam & Drive to Ayodhya' : 'Ayodhya Ram Mandir, Hanuman Garhi & Saryu Aarti';
+        loc = i === 3 ? 'Prayagraj → Ayodhya' : 'Ayodhya';
+        desc = i === 3
+          ? 'Drive 2.5 hrs to Prayagraj for a sacred boat visit to Triveni Sangam and Bade Hanuman Ji, then continue north to Ayodhya.'
+          : 'Morning darshan at Shri Ram Janmabhoomi Mandir, hilltop Hanuman Garhi, Kanak Bhawan, and evening illuminated Saryu River Aarti at Ram Ki Paidi.';
+        morn = i === 3 ? 'Drive to Prayagraj & Triveni Sangam boat' : 'Shri Ram Mandir & Hanuman Garhi darshan';
+        aft = i === 3 ? 'Highway transfer to Ayodhya' : 'Kanak Bhawan & Dashrath Mahal';
+        eve = i === 3 ? 'Check-in & rest in Ayodhya' : 'Evening Saryu Aarti at Ram Ki Paidi';
+        stay = `${hotelCategory} Hotel, Ayodhya`;
+        tip = 'Free wheelchair assistance is available for elders inside Ram Mandir corridor.';
       }
     } else {
       // Universal Smart Dynamic Day-by-Day Generator for ANY Indian city / region (Uttarakhand, Ladakh, Northeast, Coorg, Ooty, Varanasi, etc.)
