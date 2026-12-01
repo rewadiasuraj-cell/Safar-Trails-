@@ -193,21 +193,21 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/destinations',
-    title: 'India Tour Packages by Destination | Safar Trails',
+    title: 'India & Global Tour Packages by Destination | Safar Trails',
     description:
-      'Browse Safar Trails destinations across India — Kashmir, Kerala, Goa, Rajasthan, Himachal, Uttarakhand, Northeast & Andaman. Costs, best seasons and custom itineraries.',
-    h1: 'India Travel Destinations',
+      'Browse Safar Trails destinations across India and abroad — Kashmir, Kerala, Goa, Rajasthan, Himachal, Spiti, Sikkim, Dubai, Bali, Thailand & Vietnam.',
+    h1: 'India & International Destinations',
     intro:
-      'Every Safar Trails destination page carries the same practical detail: when to go, what a trip actually costs, where to stay, how to reach, and the attractions worth the detour. Pick a destination to see its full guide and ready-to-customise packages.',
+      'Every Safar Trails destination page carries practical detail: when to go, what a trip actually costs, visa & permit rules, where to stay, how to reach, and customisable packages.',
     priority: 0.9,
     changefreq: 'weekly',
   },
   {
     path: '/packages',
-    title: 'India Holiday Packages – Curated Tours | Safar Trails',
+    title: 'India & Global Holiday Packages – Curated Tours | Safar Trails',
     description:
-      'Curated India holiday packages with day-wise itineraries, verified stays and clear inclusions. Customise any package to your dates and budget with Safar Trails.',
-    h1: 'India Holiday Packages',
+      'Curated domestic and international holiday packages with day-wise itineraries, verified stays and clear inclusions. Customise any trip to your dates with Safar Trails.',
+    h1: 'India & Global Holiday Packages',
     intro:
       'Each package below is a starting point, not a fixed menu. Day counts, hotel categories, transport and add-ons can all be adjusted — tell us your dates and we will send a revised itinerary with pricing.',
     // A hub page that lists none of the things it is a hub for is not a hub. This
@@ -340,6 +340,13 @@ const DESTINATION_TITLE_OVERRIDES: Record<string, string> = {
   udaipur: 'Udaipur Travel Guide – Lake Pichola & Cost | Safar Trails',
   'spiti-valley': 'Spiti Valley Tour Packages – Kaza & Lakes | Safar Trails',
   'coorg-chikmagalur': 'Coorg & Chikmagalur Tours – Coffee Hills | Safar Trails',
+  sikkim: 'Sikkim Tour Packages – Gangtok & Nathula | Safar Trails',
+  jaipur: 'Jaipur & Ranthambore Tours – Forts & Safari | Safar Trails',
+  'ooty-kodaikanal': 'Ooty & Kodaikanal Tours – Nilgiri Hills | Safar Trails',
+  dubai: 'Dubai Tour Packages – Burj Khalifa & Safari | Safar Trails',
+  bali: 'Bali Honeymoon & Tour Packages – Villas | Safar Trails',
+  thailand: 'Thailand Tour Packages – Phuket, Krabi | Safar Trails',
+  vietnam: 'Vietnam Tour Packages – Ha Long & Da Nang | Safar Trails',
 };
 
 /* ------------------------------------------------------------------ *

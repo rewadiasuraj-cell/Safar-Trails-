@@ -1,0 +1,88 @@
+{
+  "slug": "vietnam",
+  "name": "Vietnam",
+  "category": "International",
+  "tagline": "Ha Long Bay Cruises, Da Nang Golden Bridge & Hoi An Lantern Nights",
+  "state": "Vietnam",
+  "heroImage": "/content/destinations/vietnam/1.jpg",
+  "cardImage": "/content/destinations/vietnam/1.jpg",
+  "shortDescription": "Overnight luxury cruises across Ha Long Bay limestone karsts, Ba Na Hills Golden Hand Bridge in Da Nang, lantern-lit Hoi An Old Town, and Hanoi heritage streets.",
+  "fullOverview": "Vietnam has become one of India’s fastest-growing international destinations thanks to affordable direct flights from Delhi, Mumbai, Ahmedabad, and Kolkata, quick online Vietnam e-Visa approvals, and breathtaking diversity from north to center. From sailing between towering emerald cliffs in UNESCO-listed Ha Long Bay and sipping egg coffee in Hanoi’s Old Quarter to walking the iconic Golden Hand Bridge at Ba Na Hills and floating lanterns down Hoi An’s river, Safar Trails curates effortless 6-to-8 day Vietnam journeys.",
+  "bestTime": "February to April & September to November (Pleasant weather across Hanoi, Ha Long & Da Nang) | December to January (Cool misty North & sunny beaches)",
+  "temperatureRange": "North Winter: 12°C - 22°C | Central/South: 22°C - 33°C",
+  "startingPrice": 34999,
+  "idealDays": "6 to 8 Days",
+  "highlights": [
+    "Overnight 4★/5★ balcony-cabin cruise in UNESCO Ha Long Bay with kayaking & Sung Sot Cave",
+    "Ba Na Hills cable car & iconic Giant Golden Hand Bridge above Da Nang clouds",
+    "Lantern-lit evening boat ride & UNESCO walking heritage in Hoi An Ancient Town",
+    "Coconut Basket Boat spin in Cam Thanh water palm forest",
+    "Hanoi Train Street, Hoan Kiem Lake, Temple of Literature & Cyclo Old Quarter tour",
+    "Complete Vietnam online e-Visa guidance & domestic flight coordination"
+  ],
+  "howToReach": {
+    "air": "Direct flights (4.5–5.5 hrs) link Delhi, Mumbai, Bengaluru, Kolkata & Ahmedabad directly to Hanoi (HAN), Da Nang (DAD), and Ho Chi Minh City (SGN).",
+    "rail": "Short 1-hour 15-minute domestic flights connect Hanoi to Da Nang seamlessly inside multi-city itineraries.",
+    "road": "Private AC vans cover Hanoi–Ha Long Bay (2.5 hrs via expressway) and Da Nang–Hoi An (40 mins)."
+  },
+  "topAttractions": [
+    {
+      "name": "Ha Long Bay Overnight Cruise",
+      "description": "Sail past 1,600 limestone pillars on an overnight boutique cruise featuring sunset tai chi, sea kayaking, and fresh coastal dining.",
+      "image": "/content/destinations/vietnam/1.jpg"
+    },
+    {
+      "name": "Ba Na Hills & Golden Hand Bridge (Da Nang)",
+      "description": "Hold your breath on the record-breaking cable car ascending to the giant stone hands supporting a golden skywalk.",
+      "image": "/content/destinations/vietnam/1.jpg"
+    },
+    {
+      "name": "Hoi An Ancient Town & Cam Thanh",
+      "description": "16th-century merchant town glowing nightly with thousands of silk lanterns beside tranquil riverside cafes.",
+      "image": "/content/destinations/vietnam/1.jpg"
+    },
+    {
+      "name": "Hanoi Old Quarter & Ninh Binh (Optional)",
+      "description": "Atmospheric lakes, French-colonial boulevards, and dramatic limestone river valleys just 2 hours south of Hanoi.",
+      "image": "/content/destinations/vietnam/1.jpg"
+    }
+  ],
+  "stayCategories": [
+    {
+      "category": "4★ Boutique City & Beach Hotels + Ha Long Cruise",
+      "priceRange": "₹4,500 – ₹9,000 / night",
+      "recommendation": "Includes 1 night aboard an overnight Ha Long Bay balcony cabin cruise."
+    },
+    {
+      "category": "5★ Coastal Resorts & Luxury Cruises (Da Nang / Hoi An)",
+      "priceRange": "₹12,000 – ₹28,000 / night",
+      "recommendation": "Beachfront suites overlooking My Khe Beach and Lan Ha Bay luxury yachts."
+    }
+  ],
+  "travelTips": [
+    "Apply for the official Vietnam e-Visa (90-day single entry, ~USD 25) at least 10 working days before flying; ensure passport has 6+ months validity.",
+    "Avoid booking a rushed 1-day bus trip to Ha Long Bay—staying 1 night aboard a cruise lets you enjoy quiet sunrise Tai Chi and sunset calm.",
+    "Take the earliest cable car up Ba Na Hills (8:00 AM) to photograph the Golden Hand Bridge before midday crowds arrive.",
+    "Indian vegetarian and Indian-spice restaurants are widely available in Hanoi Old Quarter, Da Nang, and Hoi An."
+  ],
+  "faqs": [
+    {
+      "question": "How much does a 6-day Vietnam tour package from India cost?",
+      "answer": "Our 6D/5N Hanoi, Ha Long Bay & Da Nang–Hoi An land package starts at ₹34,999 per person on twin sharing, including 4-star hotels, 1 night overnight Ha Long Bay cruise with all meals, Ba Na Hills cable car & Golden Bridge, Hoi An lantern boat, and private transfers."
+    },
+    {
+      "question": "How do Indians get a Vietnam visa?",
+      "answer": "Indian citizens easily obtain an online Vietnam e-Visa via the official immigration portal in 3–5 working days (~USD 25 government fee). Safar Trails checks your e-visa form for zero spelling/airport-code errors."
+    },
+    {
+      "question": "Which cities should first-timers cover in 6 days in Vietnam?",
+      "answer": "Hanoi + Ha Long Bay overnight cruise (North) paired with Da Nang + Ba Na Hills + Hoi An (Central) delivers the sharpest highlights without tiring bus hours. Add Ho Chi Minh City & Phu Quoc on 8–10 day trips."
+    },
+    {
+      "question": "Is Vietnam good for Indian vegetarians and families?",
+      "answer": "Yes. Major hubs like Hanoi, Da Nang, Hoi An, and Saigon have dedicated Indian veg/Jain kitchens alongside customizable cruise vegetarian menus."
+    }
+  ],
+  "seoTitle": "Vietnam Tour Packages 2027 – Ha Long Cruise & Golden Bridge",
+  "seoDescription": "Book 6D/5N Vietnam packages from ₹34,999. Includes overnight Ha Long Bay cruise, Hanoi, Da Nang Ba Na Hills Golden Bridge, Hoi An & private transfers."
+}

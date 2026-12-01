@@ -1,0 +1,76 @@
+{
+  "slug": "ooty-kodaikanal",
+  "name": "Ooty & Kodaikanal",
+  "tagline": "Queen of Nilgiris & Princess of Hill Stations — Toy Train, Pine Forests & Tea Hills",
+  "state": "Tamil Nadu",
+  "heroImage": "/content/destinations/ooty-kodaikanal/1.jpg",
+  "cardImage": "/content/destinations/ooty-kodaikanal/1.jpg",
+  "shortDescription": "UNESCO Nilgiri Mountain Railway Toy Train rides, Coonoor Sim's Park tea slopes, Ooty Doddabetta Peak, and misty Coaker's Walk & Pillar Rocks in Kodaikanal.",
+  "fullOverview": "Twin classics of South India’s Western Ghats, Ooty (Udhagamandalam) and Kodaikanal offer emerald tea gardens, fragrant eucalyptus forests, cascading waterfalls, and brisk hill weather when plains heat up. Easily paired in a 5-day loop starting in Coimbatore (with optional Bengaluru or Mysuru pickup), Safar Trails includes Nilgiri hillside stays, Toy Train joyride coordination between Coonoor and Ooty, Doddabetta Peak, Kodaikanal Lake boating, and Coaker’s Walk.",
+  "bestTime": "October to June (Crisp sunny peaks, tea blooms & summer relief) | July to September (Lush monsoon mist & dramatic falls)",
+  "temperatureRange": "Winter: 6°C - 20°C | Summer: 14°C - 26°C",
+  "startingPrice": 14499,
+  "idealDays": "4 to 6 Days",
+  "highlights": [
+    "UNESCO Nilgiri Mountain Railway Toy Train sector ride (Mettupalayam/Coonoor–Ooty)",
+    "Ooty Botanical Gardens, Doddabetta Peak (8,652 ft), Pykara Falls & Ooty Lake",
+    "Coonoor Dolphin’s Nose, Lamb’s Rock & working Nilgiri tea estate tasting",
+    "Kodaikanal Coaker’s Walk, Bryant Park, Pine Forest, Guna Caves & Pillar Rocks",
+    "Scenic Palani Ghat & Mudumalai/Bandipur forest highway routes (Bengaluru optional)"
+  ],
+  "howToReach": {
+    "air": "Coimbatore International Airport (CJB) sits 88 km from Ooty (~3 hrs) and ~175 km from Kodaikanal (~4.5 hrs); Madurai Airport (IXM) sits 120 km from Kodaikanal.",
+    "rail": "Coimbatore Junction (CBE) and Mettupalayam (MTP) serve the Nilgiri Mountain Railway connection; Kodai Road (KQN) sits 80 km below Kodaikanal.",
+    "road": "Well-paved mountain ghats connect Bengaluru → Bandipur → Ooty (~6.5 hrs) and Ooty → Palani → Kodaikanal (~6.5 hrs)."
+  },
+  "topAttractions": [
+    {
+      "name": "Ooty Lake, Botanical Garden & Doddabetta Peak",
+      "description": "55-acre heritage botanical park, highest Nilgiri viewpoint, and misty boat rides framed by pine hills.",
+      "image": "/content/destinations/ooty-kodaikanal/1.jpg"
+    },
+    {
+      "name": "Coonoor Tea Estates & Nilgiri Toy Train",
+      "description": "Blue-and-cream mountain train chugging past tea valleys, waterfalls, and tunnels into Ooty.",
+      "image": "/content/destinations/ooty-kodaikanal/1.jpg"
+    },
+    {
+      "name": "Kodaikanal Coaker’s Walk, Pillar Rocks & Pine Forest",
+      "description": "Cloud-level ridge walkways overlooking dramatic granite pillars and towering cedar-pine woods.",
+      "image": "/content/destinations/ooty-kodaikanal/1.jpg"
+    }
+  ],
+  "stayCategories": [
+    {
+      "category": "3★ & 4★ Hill Resorts (Ooty & Kodaikanal)",
+      "priceRange": "₹3,200 – ₹7,500 / night",
+      "recommendation": "Warm valley cottages near Charing Cross / Kodaikanal Lake with bonfire options."
+    },
+    {
+      "category": "Heritage Colonial Tea Bungalows",
+      "priceRange": "₹7,500 – ₹18,000 / night",
+      "recommendation": "Restored Nilgiri estate retreats around Coonoor & Lovedale for honeymoon couples."
+    }
+  ],
+  "travelTips": [
+    "Book Nilgiri Mountain Railway Toy Train tickets via IRCTC 60 days ahead (Coonoor → Ooty 1-hour sector is easiest to secure).",
+    "Tamil Nadu e-Pass registration is mandatory during peak summer months (April–June) for outside tourist vehicles entering Ooty and Kodaikanal; Safar Trails handles the permit.",
+    "Carry woolens even in April–May as Ooty and Kodaikanal evenings drop to 10°C–14°C."
+  ],
+  "faqs": [
+    {
+      "question": "How much does an Ooty and Kodaikanal 5-day tour package cost?",
+      "answer": "Our 5D/4N Ooty & Kodaikanal Mist Tour starts at ₹14,499 per person on twin sharing from Coimbatore (or ex-Bengaluru/Mysuru on request), including 4-star stays, daily breakfast, and a private AC cab."
+    },
+    {
+      "question": "How many days are needed to visit both Ooty and Kodaikanal?",
+      "answer": "Five days (4 nights: 2N Ooty + 2N Kodaikanal) lets you enjoy both hill stations comfortably with a 6.5-hour scenic Palani ghat transfer on Day 3."
+    },
+    {
+      "question": "What is the best time to visit Ooty and Kodaikanal?",
+      "answer": "October to June brings clear viewpoints, cozy winter mornings (Dec–Jan), and pleasant summer escape weather (Mar–Jun) when South Indian plains are hot."
+    }
+  ],
+  "seoTitle": "Ooty & Kodaikanal Tour Packages 2027 – Toy Train & Resorts",
+  "seoDescription": "Book 5D/4N Ooty, Coonoor & Kodaikanal packages from ₹14,499 ex-Coimbatore/Bengaluru. Includes hill resorts, Toy Train option, tea gardens & private cab."
+}

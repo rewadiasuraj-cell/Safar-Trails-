@@ -1,0 +1,171 @@
+{
+  "id": "pkg-bali-6d5n",
+  "slug": "bali-ubud-kuta-nusa-penida-honeymoon-6d5n",
+  "title": "Bali Honeymoon & Island Bliss – Ubud & Nusa Penida (6D/5N)",
+  "destination": "Bali, Indonesia",
+  "destinationSlug": "bali",
+  "state": "Indonesia",
+  "durationDays": 6,
+  "durationNights": 5,
+  "startingPrice": 32999,
+  "originalPrice": 39999,
+  "tripType": [
+    "Honeymoon",
+    "Couple",
+    "Luxury",
+    "Nature",
+    "Relaxation"
+  ],
+  "hotelCategory": "Deluxe 4★",
+  "ratings": 4.9,
+  "reviewCount": 148,
+  "startingCity": "Denpasar Ngurah Rai Airport (DPS), Bali",
+  "bestFor": "Honeymoon Couples, Families & Tropical Island Lovers",
+  "heroImage": "/content/destinations/bali/1.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/bali/1.jpg",
+      "caption": "Bali Rice Terraces & Dramatic Turquoise Nusa Penida Cliffs"
+    }
+  ],
+  "overview": "Fall in love with tropical greenery, turquoise cliffs, and serene pool-villa mornings on Safar Trails' 6 Days / 5 Nights Bali Honeymoon & Island Package. Intelligently split between 2 nights in Ubud’s misty jungle heartland and 3 nights near Kuta/Seminyak’s vibrant beaches, this private chauffeur-driven tour includes West Nusa Penida by fast boat (Kelingking, Broken Beach & Angel's Billabong), Tegalalang Rice Terraces + Bali Swing, Kintamani volcano views, and Uluwatu Temple’s sunset Kecak fire dance.\n\nCouples can upgrade their Ubud nights to a Private Pool Villa with complimentary floral bath and floating breakfast!",
+  "packageDetails": [
+    {
+      "label": "Duration",
+      "value": "5 Nights / 6 Days"
+    },
+    {
+      "label": "Stay Split",
+      "value": "3 Nights Kuta/Seminyak 4★ Beach Resort + 2 Nights Ubud Resort / Pool Villa"
+    },
+    {
+      "label": "Island Excursion",
+      "value": "Full-Day West Nusa Penida Speedboat Tour with Local Island Lunch"
+    },
+    {
+      "label": "Transfers",
+      "value": "100% Private AC Car with English-Speaking Balinese Chauffeur"
+    },
+    {
+      "label": "Visa Policy",
+      "value": "Easy 30-Day Indonesian Visa on Arrival / Online e-VOA for Indians"
+    }
+  ],
+  "highlights": [
+    "West Nusa Penida fast-boat island tour: Kelingking Beach, Broken Beach, Angel's Billabong & Crystal Bay",
+    "Ubud adventure: Tegenungan Waterfall, Tegalalang Rice Terrace & single Bali Swing experience",
+    "Scenic Kintamani Mount Batur volcanic viewpoint & Tirta Empul Holy Spring Temple",
+    "Tanjung Benoa water sports (1x Banana Boat included) & Uluwatu Cliff Temple Kecak sunset dance",
+    "Handara Gate / Ulun Danu Beratan Lake Temple & Tanah Lot ocean sunset option",
+    "100% Private airport pickups, hotel transfers & optional floating breakfast pool-villa upgrade"
+  ],
+  "inclusions": [
+    "5 Nights stay in vetted 4★ resorts (3N Seminyak/Kuta + 2N Ubud; Pool Villa upgrade available).",
+    "Daily Breakfast at all resorts + Island Lunch during Nusa Penida tour.",
+    "Return Denpasar Airport (DPS) private transfers + all inter-hotel & sightseeing drives in private AC cab.",
+    "Return Sanur–Nusa Penida fast-boat tickets + private island car on Nusa Penida.",
+    "Uluwatu Temple entry & Kecak Dance tickets, Tegenungan Waterfall & Bali Swing pass."
+  ],
+  "exclusions": [
+    "International flights between India and Denpasar (DPS).",
+    "Indonesian Visa on Arrival (IDR 500,000 ~₹2,700) & Bali Tourist Levy (IDR 150,000 ~₹800).",
+    "Optional Tanjung Benoa jet ski / parasailing / sea-walker upgrades & floating breakfast.",
+    "Lunches/dinners not specified, travel insurance & 5% GST / TCS as applicable."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Arrival in Bali – Transfer to Seminyak / Kuta Beach Resort",
+      "location": "Kuta / Seminyak",
+      "description": "Land at Denpasar Airport, breeze through Visa on Arrival, and meet your English-speaking Balinese chauffeur for a private transfer to your beach hotel. Spend your first evening strolling the surf at Seminyak or Kuta Beach.",
+      "morningActivity": "DPS Airport meet-and-greet & private hotel transfer",
+      "afternoonActivity": "Check-in & relax beside resort pool",
+      "eveningActivity": "Sunset beach walk & dinner along Seminyak / Kuta cafes",
+      "stay": "4★ Beach Resort, Kuta / Seminyak",
+      "mealsIncluded": "No meals Day 1",
+      "transfers": "Private airport pickup"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Tanjung Benoa Water Sports & Uluwatu Sunset Kecak Dance",
+      "location": "Nusa Dua & Uluwatu",
+      "description": "Begin at Tanjung Benoa beach for complimentary Banana Boat fun (optional parasailing/jet ski on spot). Late afternoon, visit dramatic 70-meter Uluwatu sea cliffs for the fiery traditional Kecak Dance at sunset, with optional Jimbaran beachfront candlelight dinner.",
+      "morningActivity": "Breakfast & Tanjung Benoa marine water sports",
+      "afternoonActivity": "Padang Padang beach & scenic cliff drive",
+      "eveningActivity": "Uluwatu Temple clifftop Kecak Fire Dance at sunset",
+      "stay": "4★ Beach Resort, Kuta / Seminyak",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private sightseeing vehicle"
+    },
+    {
+      "dayNumber": 3,
+      "title": "West Nusa Penida Fast Boat – Kelingking & Crystal Bay",
+      "location": "Nusa Penida Island",
+      "description": "Board an early morning fast boat from Sanur Harbour (45 mins) to rugged Nusa Penida. Explore iconic T-Rex-shaped Kelingking Cliff, natural stone arch at Broken Beach, tidal pool Angel's Billabong, and Crystal Bay before sailing back.",
+      "morningActivity": "Sanur Harbour transfer & fast boat to Nusa Penida",
+      "afternoonActivity": "Kelingking Cliff, Angel's Billabong, Broken Beach & island lunch",
+      "eveningActivity": "Return boat to Bali mainland & rest at hotel",
+      "stay": "4★ Beach Resort, Kuta / Seminyak",
+      "mealsIncluded": "Breakfast & Island Lunch",
+      "transfers": "Private mainland & Penida island cabs + Fast Boat"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Transfer to Ubud via Tanah Lot or Ulun Danu & Handara Gate",
+      "location": "Bedugul → Ubud",
+      "description": "Check out and travel north into Bali's misty central highlands. Photograph iconic Handara Gate, visit serene lakeside Ulun Danu Beratan Temple (or Tanah Lot sea shrine), and check into your lush Ubud resort or private pool villa.",
+      "morningActivity": "Check-out & highland drive past emerald lakes",
+      "afternoonActivity": "Handara Gate & Ulun Danu Beratan Temple sightseeing",
+      "eveningActivity": "Check-in to Ubud resort/pool villa & Ubud Market walk",
+      "stay": "4★ Ubud Jungle Resort (or Pool Villa upgrade)",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private inter-hotel sightseeing cab"
+    },
+    {
+      "dayNumber": 5,
+      "title": "Ubud Highlights – Kintamani, Rice Terraces, Bali Swing & Waterfall",
+      "location": "Ubud & Kintamani",
+      "description": "Take a magical morning over Tegalalang Rice Terraces with a thrilling Bali Swing photo session, enjoy Luwak coffee tasting overlooking Mount Batur caldera in Kintamani, and cool off beside cascading Tegenungan Waterfall.",
+      "morningActivity": "Tegalalang Rice Terraces & Bali Swing + Coffee plantation",
+      "afternoonActivity": "Kintamani Mount Batur volcano views & Tirta Empul",
+      "eveningActivity": "Tegenungan Waterfall & optional Balinese couple spa",
+      "stay": "4★ Ubud Jungle Resort (or Pool Villa upgrade)",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private sightseeing vehicle"
+    },
+    {
+      "dayNumber": 6,
+      "title": "Departure from Bali",
+      "location": "Denpasar Airport (DPS)",
+      "description": "Savor breakfast (or floating tray breakfast if booked in a pool villa!) before private airport drop-off at Denpasar Airport for your return flight.",
+      "morningActivity": "Breakfast & Ubud souvenir packing",
+      "afternoonActivity": "Private drop-off at Denpasar Airport (DPS)",
+      "stay": "Tour Concludes",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private airport drop-off"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a 6-day Bali honeymoon package cost with private pool villa?",
+      "answer": "Our 6D/5N Bali land package starts at ₹32,999 per person with 4-star stays (including Nusa Penida boat, Ubud swing & Uluwatu). Upgrading your 2 Ubud nights to a luxury Private Pool Villa with floating breakfast typically adds just ₹4,500–₹7,500 per person."
+    },
+    {
+      "question": "Are return flights from India included?",
+      "answer": "₹32,999 covers all ground arrangements in Bali; we gladly quote bundled Indigo / Air India / Singapore Airlines / Batik Air return flights from your departure city."
+    },
+    {
+      "question": "Is Nusa Penida fast boat safe and included?",
+      "answer": "Yes, return Sanur–Nusa Penida speedboat tickets, port fees, island lunch, and a private AC vehicle on Nusa Penida are all included in this package."
+    },
+    {
+      "question": "What documents do Indians need for Bali Visa on Arrival?",
+      "answer": "Just a passport valid for 6+ months from return date, confirmed return flight tickets, hotel vouchers, and IDR 500,000 (~₹2,700) VOA fee (payable online beforehand or on landing)."
+    }
+  ],
+  "season": "All Season (April–October Best Dry Weather)",
+  "seoTitle": "Bali Honeymoon Package (6D/5N) – Pool Villa & Nusa Penida",
+  "seoDescription": "Book 6D/5N Bali honeymoon & island package from ₹32,999. Includes Ubud resort/pool villa, Nusa Penida fast boat, Bali Swing, Uluwatu & private driver.",
+  "isFeatured": true,
+  "isPopular": true
+}

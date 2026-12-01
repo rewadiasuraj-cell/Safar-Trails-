@@ -1,0 +1,88 @@
+{
+  "slug": "bali",
+  "name": "Bali",
+  "category": "International",
+  "tagline": "Ubud Pool Villas, Nusa Penida Cliffs & Romantic Island Sunsets",
+  "state": "Indonesia",
+  "heroImage": "/content/destinations/bali/1.jpg",
+  "cardImage": "/content/destinations/bali/1.jpg",
+  "shortDescription": "Private tropical pool villas in Ubud, Kelingking T-Rex cliffs on Nusa Penida, Bali Swing over emerald rice terraces, and clifftop Kecak sunsets at Uluwatu.",
+  "fullOverview": "Bali is India’s #1 international honeymoon and boutique leisure island—offering luxury private pool villas, vibrant beaches, sacred cliffside temples, and world-class hospitality at remarkably approachable prices. With Indonesian Visa on Arrival available right at Denpasar Airport (or quick e-VOA online) and convenient flights from Delhi, Mumbai, and Bengaluru, Safar Trails designs unhurried Ubud-plus-Kuta/Seminyak itineraries with English-speaking private chauffeurs.",
+  "bestTime": "April to October (Dry sunny beach & Nusa Penida island-hopping season) | November to March (Tropical green showers & great villa deals)",
+  "temperatureRange": "Year-Round Tropical: 24°C - 32°C",
+  "startingPrice": 32999,
+  "idealDays": "6 to 7 Days",
+  "highlights": [
+    "Private pool villa nights tucked inside Ubud's serene jungle valleys",
+    "Full-day West Nusa Penida fast-boat tour: Kelingking Beach, Broken Beach & Angel's Billabong",
+    "Tegalalang Rice Terrace, Bali Swing, Coffee Luwak tasting & Tegenungan Waterfall",
+    "Handara Iconic Gate, Ulun Danu Beratan Floating Lake Temple & Tanah Lot Sunset",
+    "Uluwatu Temple clifftop Kecak Fire Dance & Jimbaran Bay candlelight seafood/veg beach dinner",
+    "Tanjung Benoa water sports (banana boat, parasailing, jetski) in Nusa Dua"
+  ],
+  "howToReach": {
+    "air": "Ngurah Rai International Airport (DPS), Denpasar offers direct flights from Delhi, Mumbai & Bengaluru (~7–8 hrs) plus 1-stop connections via Singapore, Kuala Lumpur & Bangkok.",
+    "rail": "No rail network; all sightseeing is covered comfortably by private air-conditioned Innova/Avanza MPVs with vetted local drivers.",
+    "road": "Fast speedboats depart daily from Sanur Harbour to Nusa Penida (40–45 minutes crossing)."
+  },
+  "topAttractions": [
+    {
+      "name": "Ubud Rice Terraces & Private Pool Villas",
+      "description": "Cultural heart of Bali famous for Tegalalang terraces, Sacred Monkey Forest, waterfall canyons, and floating breakfasts.",
+      "image": "/content/destinations/bali/1.jpg"
+    },
+    {
+      "name": "Nusa Penida (Kelingking & Crystal Bay)",
+      "description": "Dramatic limestone sea cliffs rising over turquoise Indian Ocean surf—reachable on a smooth morning fast-boat day trip.",
+      "image": "/content/destinations/bali/1.jpg"
+    },
+    {
+      "name": "Uluwatu Temple & Tanah Lot",
+      "description": "Iconic sea temples overlooking crashing surf, hosting traditional Kecak fire dances every sunset.",
+      "image": "/content/destinations/bali/1.jpg"
+    },
+    {
+      "name": "Kintamani Mount Batur & Ulun Danu Temple",
+      "description": "Volcanic caldera highland views paired with Bali's picturesque Bedugul mountain lake shrine.",
+      "image": "/content/destinations/bali/1.jpg"
+    }
+  ],
+  "stayCategories": [
+    {
+      "category": "Seminyak / Kuta 4★ Boutique Beach Resorts",
+      "priceRange": "₹4,500 – ₹9,000 / night",
+      "recommendation": "Walkable beach clubs, sunset cafes, and shopping streets for couples & friends."
+    },
+    {
+      "category": "Ubud Private Pool Villas",
+      "priceRange": "₹10,000 – ₹24,000 / night",
+      "recommendation": "Honeymoon favorite featuring private plunge pools, flower-petal baths & floating breakfasts."
+    }
+  ],
+  "travelTips": [
+    "Apply for Indonesian e-VOA online 5 days prior (or pay IDR 500,000 Visa on Arrival) plus complete the mandatory SatuSehat/LoveBali tourist levy (IDR 150,000) before flying.",
+    "Stay 2–3 nights in Ubud AND 3 nights in Seminyak/Kuta/Nusa Dua so you aren't stuck in Bali traffic commuting cross-island daily.",
+    "Indian vegetarian food and fresh Indian restaurants are plentiful around Kuta, Seminyak, and Ubud main street.",
+    "Carry good grip sandals/water shoes for Nusa Penida boat boarding and waterfall stairs."
+  ],
+  "faqs": [
+    {
+      "question": "How much does a 6-day Bali honeymoon or family package cost from India?",
+      "answer": "Our 6D/5N Bali land package starts at ₹32,999 per person on twin sharing, including 4-star stays + Ubud private pool villa upgrade option, daily breakfast, Nusa Penida day tour with boat & lunch, Ubud waterfall/swing tour, Uluwatu Kecak show, and private airport & sightseeing transfers."
+    },
+    {
+      "question": "Do Indians get Visa on Arrival in Bali?",
+      "answer": "Yes! Indian passport holders get a 30-day Visa on Arrival (IDR 500,000, approx. ₹2,700) either online via Molina e-VOA before travel or right at Denpasar Airport."
+    },
+    {
+      "question": "What is the best time to visit Bali?",
+      "answer": "April to October is the dry season with sunny skies ideal for Nusa Penida boats, beaches, and Ubud swings. May, June, and September offer sweet-spot pricing with low humidity."
+    },
+    {
+      "question": "How many days are ideal for Bali?",
+      "answer": "Six days (5 nights) or seven days (6 nights) allows 2–3 nights in Ubud's jungle villas and 3 nights on the Seminyak/Nusa Dua coast without feeling rushed."
+    }
+  ],
+  "seoTitle": "Bali Tour Packages 2027 – Ubud Villa, Nusa Penida & Visa",
+  "seoDescription": "Book 6D/5N Bali honeymoon & family packages from ₹32,999. Includes Ubud private pool villa, Nusa Penida fast boat, Bali Swing, Uluwatu & private driver."
+}

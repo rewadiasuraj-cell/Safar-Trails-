@@ -41,7 +41,7 @@ export const PackagesSection: React.FC<PackagesSectionProps> = ({
   const [selectedTripType, setSelectedTripType] = useState<string>(styleParam || 'All');
   const [selectedDuration, setSelectedDuration] = useState<string>('All');
 
-  const destinationsList = ['All', 'Kashmir', 'Goa', 'Kerala', 'Rajasthan', 'Himachal Pradesh', 'Andaman', 'Meghalaya', 'Uttarakhand'];
+  const destinationsList = ['All', 'Kashmir', 'Himachal Pradesh', 'Spiti Valley', 'Uttarakhand', 'Rajasthan', 'Kerala', 'Goa', 'Coorg', 'Andaman', 'Varanasi', 'Sikkim', 'Dubai', 'Bali', 'Thailand', 'Vietnam'];
   /* These are the tripType values that actually occur in the content, with the
      count each covers: Couple 16, Family 15, Adventure 9, Honeymoon 8,
      Group 7, Luxury 5, Nature 4. "Solo" and "Friends" used to be listed here
@@ -96,7 +96,7 @@ export const PackagesSection: React.FC<PackagesSectionProps> = ({
             {asPage ? (
               <>
                 <h1 className="text-3xl sm:text-4xl font-serif font-bold text-stone-900 tracking-tight">
-                  India Holiday Packages
+                  India &amp; Global Holiday Packages
                 </h1>
                 <p className="mt-1.5 text-stone-600 text-sm max-w-xl font-normal">
                   Each package is a starting point, not a fixed menu. Tell us your dates and we will

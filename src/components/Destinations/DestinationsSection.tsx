@@ -55,10 +55,29 @@ export const DestinationsSection: React.FC<DestinationsSectionProps> = ({
     }));
   };
 
-  const states = ['All', 'Uttarakhand', 'Jammu & Kashmir', 'Goa', 'Kerala', 'Rajasthan', 'Himachal Pradesh', 'Andaman & Nicobar', 'Meghalaya'];
+  const states = ['All', 'Jammu & Kashmir', 'Himachal Pradesh', 'Uttarakhand', 'Rajasthan', 'Kerala', 'Goa', 'Karnataka', 'Uttar Pradesh', 'Andaman', 'Sikkim', 'Meghalaya', 'International'];
+
+  const INDIAN_REGIONS = new Set([
+    'uttarakhand',
+    'jammu & kashmir',
+    'goa',
+    'kerala',
+    'rajasthan',
+    'himachal pradesh',
+    'andaman & nicobar islands',
+    'ut of ladakh',
+    'meghalaya, assam, sikkim & arunachal',
+    'sikkim',
+    'uttar pradesh',
+    'karnataka',
+  ]);
 
   const filteredDestinations = destinationsData.filter((dest) => {
-    const matchesState = selectedState === 'All' || dest.state.toLowerCase().includes(selectedState.toLowerCase());
+    const matchesState =
+      selectedState === 'All' ||
+      (selectedState === 'International'
+        ? !INDIAN_REGIONS.has(dest.state.toLowerCase())
+        : dest.state.toLowerCase().includes(selectedState.toLowerCase()));
     const matchesSearch = dest.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
       dest.tagline.toLowerCase().includes(searchQuery.toLowerCase()) ||
       dest.state.toLowerCase().includes(searchQuery.toLowerCase());
@@ -73,16 +92,16 @@ export const DestinationsSection: React.FC<DestinationsSectionProps> = ({
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-stone-800 text-xs font-bold uppercase tracking-widest mb-3 shadow-xs">
               <MapPin className="w-3.5 h-3.5 text-gold-ink" aria-hidden="true" />
-              <span>Iconic Indian Destinations</span>
+              <span>India &amp; Global Destinations</span>
             </div>
             {asPage ? (
               <>
                 <h1 className="text-3xl sm:text-4xl font-serif text-black tracking-tight">
-                  India Travel Destinations
+                  India &amp; International Destinations
                 </h1>
                 <p className="mt-2 text-stone-600 text-sm sm:text-base max-w-2xl font-normal">
                   Every destination below has its own guide — the best season to travel, what a trip
-                  really costs, where to stay and how to get there — plus itineraries you can customise.
+                  really costs, visa &amp; permit rules, where to stay and itineraries you can customise.
                 </p>
               </>
             ) : (
@@ -91,7 +110,7 @@ export const DestinationsSection: React.FC<DestinationsSectionProps> = ({
                   Where will your journey take you?
                 </h2>
                 <p className="mt-2 text-stone-600 text-sm sm:text-base max-w-2xl font-normal">
-                  Handpicked domestic holiday hubs crafted with verified stays, expert local chauffeurs, and paced itineraries.
+                  Handpicked India and international holiday hubs crafted with verified stays, private transfers, and paced itineraries.
                 </p>
               </>
             )}

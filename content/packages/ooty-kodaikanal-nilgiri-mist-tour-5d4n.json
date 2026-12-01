@@ -1,0 +1,148 @@
+{
+  "id": "pkg-ooty-kodaikanal-5d4n",
+  "slug": "ooty-kodaikanal-nilgiri-mist-tour-5d4n",
+  "title": "Ooty, Coonoor & Kodaikanal Mist Escape (5D/4N)",
+  "destination": "Ooty & Kodaikanal, Tamil Nadu",
+  "destinationSlug": "ooty-kodaikanal",
+  "state": "Tamil Nadu",
+  "durationDays": 5,
+  "durationNights": 4,
+  "startingPrice": 14499,
+  "originalPrice": 18500,
+  "tripType": [
+    "Couple",
+    "Family",
+    "Honeymoon",
+    "Nature",
+    "Relaxation"
+  ],
+  "hotelCategory": "Deluxe 4★",
+  "ratings": 4.9,
+  "reviewCount": 95,
+  "startingCity": "Coimbatore (CJB) / Bengaluru (BLR optional)",
+  "bestFor": "Families, Honeymoon Couples & South India Summer Escape Travellers",
+  "heroImage": "/content/destinations/ooty-kodaikanal/1.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/ooty-kodaikanal/1.jpg",
+      "caption": "Nilgiri Tea Estates & Heritage Toy Train Hills of Ooty & Kodaikanal"
+    }
+  ],
+  "overview": "Escape the city heat on Safar Trails' 5 Days / 4 Nights Ooty, Coonoor & Kodaikanal Mist Escape. Starting in Coimbatore (or customizable from Bengaluru via Bandipur–Mysuru), spend 2 nights exploring Ooty’s Botanical Gardens, Doddabetta Peak, Pykara Lake, and Coonoor tea slopes (with optional UNESCO Toy Train joyride), followed by 2 nights amidst Kodaikanal’s star-shaped lake, Coaker’s Walk, Pine Forest, and dramatic Pillar Rocks.",
+  "packageDetails": [
+    {
+      "label": "Duration",
+      "value": "4 Nights / 5 Days"
+    },
+    {
+      "label": "Route",
+      "value": "Coimbatore → Ooty & Coonoor (2N) → Kodaikanal (2N) → Coimbatore / Madurai"
+    },
+    {
+      "label": "Accommodation",
+      "value": "4★ Hill Resorts & Valley View Cottages"
+    },
+    {
+      "label": "Transfers",
+      "value": "100% Private AC Sedan / SUV (Coimbatore pickup to drop)"
+    }
+  ],
+  "highlights": [
+    "Ooty Botanical Garden, Rose Garden, Doddabetta Peak (8,652 ft) & Pykara Boat House",
+    "Coonoor Sim’s Park, Lamb’s Rock, Dolphin’s Nose & optional Coonoor–Ooty Toy Train",
+    "Scenic Palani Ghat ascent into serene Kodaikanal",
+    "Coaker’s Walk ridge clouds, Bryant Park, Pine Forest, Guna Caves & Pillar Rocks",
+    "Coimbatore Airport/Station transfers & Tamil Nadu hill e-Pass coordination"
+  ],
+  "inclusions": [
+    "4 Nights stay in vetted 4★ hill hotels (2N Ooty, 2N Kodaikanal).",
+    "Daily Breakfast at hotels.",
+    "100% Private AC Sedan/SUV from Coimbatore arrival to departure.",
+    "All fuel, driver allowances, hill-entry permits, tolls & parking."
+  ],
+  "exclusions": [
+    "Flights or train tickets to Coimbatore / Madurai.",
+    "IRCTC Nilgiri Mountain Railway Toy Train tickets (booked on advance request).",
+    "Park entry tickets, boating fees, lunches, dinners & 5% GST."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Coimbatore to Ooty – Botanical Garden & Ooty Lake",
+      "location": "Ooty",
+      "description": "Meet your chauffeur at Coimbatore Airport or Railway Station and wind uphill through hairpin tea hills into Ooty (~3 hrs). Check in, visit the heritage Botanical Garden, and enjoy peaceful evening pedal-boating on Ooty Lake.",
+      "morningActivity": "Coimbatore pickup & scenic Nilgiri climb",
+      "afternoonActivity": "Check-in & Government Botanical Garden tour",
+      "eveningActivity": "Ooty Lake boating & homemade chocolate shopping",
+      "stay": "4★ Hill Resort, Ooty",
+      "mealsIncluded": "No meals Day 1",
+      "transfers": "Private AC pickup"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Doddabetta Peak, Coonoor Tea Hills & Optional Toy Train",
+      "location": "Ooty & Coonoor",
+      "description": "Morning drive to Doddabetta Peak (highest Nilgiri point) and Tea Factory Museum, then continue to Coonoor’s Sim’s Park, Lamb’s Rock & Dolphin’s Nose (or ride the Coonoor–Ooty heritage Toy Train sector).",
+      "morningActivity": "Doddabetta Peak & Tea Museum visit",
+      "afternoonActivity": "Coonoor Sim’s Park, Dolphin’s Nose & optional Toy Train",
+      "eveningActivity": "Rose Garden walk & bonfire night at resort",
+      "stay": "4★ Hill Resort, Ooty",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private AC sightseeing cab"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Ooty to Kodaikanal – Scenic Palani Hills Drive",
+      "location": "Ooty → Kodaikanal",
+      "description": "Drive past Pykara Waterfalls & Shooting Point before descending and climbing lush Palani hills into Kodaikanal (~6.5 hrs). Unwind by Kodaikanal Lake on arrival.",
+      "morningActivity": "Breakfast & Pykara stop en route down Nilgiris",
+      "afternoonActivity": "Scenic drive across Coimbatore plains up Palani Ghat",
+      "eveningActivity": "Check-in at Kodaikanal & lakeside cycling/stroll",
+      "stay": "4★ Hill Resort, Kodaikanal",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private inter-hill cab"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Kodaikanal – Coaker’s Walk, Pine Forest, Guna Caves & Pillar Rocks",
+      "location": "Kodaikanal",
+      "description": "Spend a misty morning strolling cliff-edge Coaker’s Walk and blooming Bryant Park, then tour Moir Point, towering Kodaikanal Pine Forest, Guna Caves, and dramatic granite Pillar Rocks.",
+      "morningActivity": "Coaker’s Walk, Green Valley View & Bryant Park",
+      "afternoonActivity": "Pine Forest, Guna Caves & Pillar Rocks",
+      "eveningActivity": "Kodaikanal Lake boating & local artisan cheese shopping",
+      "stay": "4★ Hill Resort, Kodaikanal",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private AC sightseeing cab"
+    },
+    {
+      "dayNumber": 5,
+      "title": "Departure to Coimbatore or Madurai",
+      "location": "Coimbatore / Madurai",
+      "description": "Enjoy fresh South Indian filter coffee and breakfast before checking out for drop-off at Coimbatore Airport/Station (~4.5 hrs) or Madurai Airport (~3.5 hrs).",
+      "morningActivity": "Breakfast & check-out",
+      "afternoonActivity": "Private drop-off at Coimbatore / Madurai Airport or Station",
+      "stay": "Tour Concludes",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private departure cab"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a 5-day Ooty and Kodaikanal package cost?",
+      "answer": "Our 5D/4N Ooty, Coonoor & Kodaikanal package starts at ₹14,499 per person on twin sharing ex-Coimbatore, including 4-star stays, daily breakfast, and a private AC cab."
+    },
+    {
+      "question": "Can we start this tour from Bengaluru instead of Coimbatore?",
+      "answer": "Yes! We gladly operate Bengaluru → Mysuru → Bandipur → Ooty → Kodaikanal → Bengaluru or Coimbatore drops on custom quotes."
+    },
+    {
+      "question": "Is the Nilgiri Toy Train included automatically?",
+      "answer": "IRCTC Toy Train seats sell out weeks in advance; let us know your dates early and our team arranges Coonoor–Ooty joyride tickets alongside your cab transfers."
+    }
+  ],
+  "season": "All Season (Oct–Jun Best Clear Views)",
+  "seoTitle": "Ooty & Kodaikanal Tour Package (5D/4N) – Coimbatore Cab",
+  "seoDescription": "Book 5D/4N Ooty, Coonoor & Kodaikanal tour from ₹14,499 ex-Coimbatore. Includes 4★ resorts, Doddabetta Peak, Pillar Rocks, Toy Train help & AC cab.",
+  "isFeatured": true,
+  "isPopular": true
+}

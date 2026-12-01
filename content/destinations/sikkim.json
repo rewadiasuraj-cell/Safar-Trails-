@@ -1,0 +1,80 @@
+{
+  "slug": "sikkim",
+  "name": "Sikkim",
+  "tagline": "Gangtok, Glacial Tsomgo Lake, Nathula Pass & Yumthang Valley of Flowers",
+  "state": "Sikkim",
+  "heroImage": "/content/packages/sikkim-explorer/hero.jpg",
+  "cardImage": "/content/packages/sikkim-explorer/hero.jpg",
+  "shortDescription": "Snow-ringed glacial Tsomgo Lake, Indo-China border pass at Nathula (14,140 ft), alpine rhododendrons in Yumthang Valley, and Buddhist monasteries around Gangtok.",
+  "fullOverview": "Tucked beside mighty Kanchenjunga in India’s Eastern Himalayas, Sikkim combines Buddhist tranquility, pristine snow valleys, and clean hill towns with warm hospitality. From strolling vibrant pedestrian-only MG Marg in Gangtok and driving past frozen Tsomgo Lake up to Nathula Pass, to waking amidst Lachung pine valleys en route to Yumthang and Zero Point, Safar Trails coordinates all Protected Area Permits (PAP), experienced mountain SUVs, and Darjeeling add-ons.",
+  "bestTime": "March to June (Blooming Yumthang rhododendrons & clear Kanchenjunga mornings) | October to December (Crisp golden skies & early high-pass snow)",
+  "temperatureRange": "Winter: -2°C - 12°C | Summer: 10°C - 22°C",
+  "startingPrice": 16999,
+  "idealDays": "5 to 7 Days",
+  "highlights": [
+    "Tsomgo (Changu) Glacial Lake at 12,310 ft & Baba Harbhajan Singh Mandir",
+    "Nathula Pass Indo-China border post excursion (Wed–Sun with permit)",
+    "North Sikkim Lachung stay, Yumthang Valley (Valley of Flowers) & Yumesamdong Zero Point",
+    "Gangtok Rumtek Monastery, Tashi Viewpoint, Bakthang Falls & MG Marg café evenings",
+    "Seamless dual-state Gangtok + Darjeeling (Tiger Hill & Toy Train) circuits from Bagdogra / NJP"
+  ],
+  "howToReach": {
+    "air": "Bagdogra Airport (IXB) receives direct daily flights from Delhi, Mumbai, Bengaluru, Kolkata & Guwahati (~4.5 hours scenic Teesta River drive to Gangtok); Pakyong (PYG) operates seasonal regional flights.",
+    "rail": "New Jalpaiguri (NJP) Junction connects overnight from Kolkata and superfast trains across India (~4.5 hours by cab to Gangtok).",
+    "road": "Well-surfaced NH-10 winds alongside the turquoise Teesta River connecting Siliguri/IXB directly to Gangtok and Darjeeling."
+  },
+  "topAttractions": [
+    {
+      "name": "Tsomgo Lake & Nathula Pass",
+      "description": "High-altitude sacred glacial lake lined with colorful prayer flags and yak rides, leading onward to the 14,140 ft Indo-China border.",
+      "image": "/content/packages/sikkim-explorer/tsomgo-lake-yak.jpg"
+    },
+    {
+      "name": "Lachung & Yumthang Valley",
+      "description": "Picturesque North Sikkim alpine meadow carpeted with colorful Shingba rhododendrons in spring and snow in winter.",
+      "image": "/content/packages/sikkim-explorer/hero.jpg"
+    },
+    {
+      "name": "Gangtok Monasteries & MG Marg",
+      "description": "Enchey and Rumtek monasteries, Namgyal Institute of Tibetology, cable car city views, and litter-free MG Marg evenings.",
+      "image": "/content/destinations/darjeeling/1.jpg"
+    }
+  ],
+  "stayCategories": [
+    {
+      "category": "Gangtok 3★ & 4★ Boutique Ridge Hotels",
+      "priceRange": "₹3,200 – ₹7,500 / night",
+      "recommendation": "Kanchenjunga-facing rooms within walking distance of MG Marg."
+    },
+    {
+      "category": "Lachung / Lachen Cozy Mountain Resorts",
+      "priceRange": "₹3,500 – ₹6,500 / night (with meals)",
+      "recommendation": "All-inclusive MAP/AP heated valley stays required for North Sikkim overnight permits."
+    }
+  ],
+  "travelTips": [
+    "Nathula Pass is open exclusively to Indian citizens Wednesday–Sunday and closes Mondays & Tuesdays; keep 2 passport photos and original Voter ID/Passport/Driving License (Aadhaar alone is often not accepted for Nathula/North Sikkim permits—carry Voter ID/Passport too!).",
+    "Book North Sikkim (Lachung/Lachen) packages at least 10 days ahead so Restricted Area Permits process smoothly.",
+    "Carry woolens and thermal gloves year-round when ascending above 11,500 ft at Tsomgo, Nathula, or Zero Point."
+  ],
+  "faqs": [
+    {
+      "question": "How much does a Sikkim tour package cost per person?",
+      "answer": "Our 6D/5N Sikkim Explorer (Gangtok, Tsomgo Lake, Lachung & Yumthang Valley) starts at ₹16,999 per person on twin sharing from Bagdogra/NJP, including stays, meals, permits, and private mountain vehicle."
+    },
+    {
+      "question": "Which documents are needed for Nathula Pass and Lachung permits?",
+      "answer": "Every Indian adult/child needs 2–4 passport-size photographs plus original Passport, Voter ID, or Driving License (PAN card is NOT valid; many local checkpoints reject Aadhaar alone for North Sikkim/Nathula—carry Voter ID or Passport to be 100% safe)."
+    },
+    {
+      "question": "Can we combine Gangtok with Darjeeling in one trip?",
+      "answer": "Yes! Our 6D/5N Gangtok & Darjeeling Himalayan Duo pairs Gangtok + Tsomgo Lake with Darjeeling's Tiger Hill Kanchenjunga sunrise and Batasia Loop from Bagdogra/NJP."
+    },
+    {
+      "question": "What is the best time to see snow in Sikkim?",
+      "answer": "High-altitude spots like Tsomgo Lake, Nathula Pass, and Zero Point see fresh snow from December through April, while Yumthang blooms vibrantly April–May."
+    }
+  ],
+  "seoTitle": "Sikkim Tour Packages 2027 – Gangtok, Nathula & Lachung",
+  "seoDescription": "Book 6D/5N Sikkim & Gangtok packages from ₹16,999 ex-Bagdogra/NJP. Includes Tsomgo Lake, Nathula permit, Lachung, Yumthang Valley & Darjeeling options."
+}

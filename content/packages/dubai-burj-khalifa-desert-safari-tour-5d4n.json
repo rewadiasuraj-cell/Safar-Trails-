@@ -1,0 +1,159 @@
+{
+  "id": "pkg-dubai-5d4n",
+  "slug": "dubai-burj-khalifa-desert-safari-tour-5d4n",
+  "title": "Dubai Highlights & Desert Safari with Abu Dhabi (5D/4N)",
+  "destination": "Dubai, UAE",
+  "destinationSlug": "dubai",
+  "state": "UAE",
+  "durationDays": 5,
+  "durationNights": 4,
+  "startingPrice": 38999,
+  "originalPrice": 46500,
+  "tripType": [
+    "Family",
+    "Couple",
+    "Luxury",
+    "Honeymoon",
+    "Friends"
+  ],
+  "hotelCategory": "Deluxe 4★",
+  "ratings": 4.9,
+  "reviewCount": 134,
+  "startingCity": "Dubai International Airport (DXB)",
+  "bestFor": "Families, Honeymoon Couples & First-Time International Travellers",
+  "heroImage": "/content/destinations/dubai/1.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/dubai/1.jpg",
+      "caption": "Dubai Marina Skyline, Yachts & Sunset Promenade"
+    }
+  ],
+  "overview": "Experience Dubai’s dazzling skyline, golden Arabian dunes, and Abu Dhabi’s architectural marvels in 5 seamless days curated for Indian families and couples. Staying at centrally located 4-star hotels with daily breakfast, your trip bundles Burj Khalifa 124th-floor At The Top entry, Dubai Marina Dhow Cruise dinner, Red Dunes 4x4 Desert Safari with live Tanoura & BBQ buffet, and a guided Abu Dhabi Sheikh Zayed Grand Mosque excursion.\n\nOur team assists end-to-end with your 30-day UAE Tourist e-Visa, airport meet-and-greet at DXB, and optional add-ons like Museum of the Future or Miracle Garden.",
+  "packageDetails": [
+    {
+      "label": "Duration",
+      "value": "4 Nights / 5 Days"
+    },
+    {
+      "label": "Destinations Covered",
+      "value": "Dubai Downtown, Palm Jumeirah, Lahbab Dunes, Dubai Marina & Abu Dhabi"
+    },
+    {
+      "label": "Accommodation",
+      "value": "4 Nights in vetted 4★ Dubai City / Bur Dubai / Al Barsha hotel"
+    },
+    {
+      "label": "Meals Included",
+      "value": "4 Breakfasts + Dhow Cruise Dinner + Desert Safari BBQ Dinner"
+    },
+    {
+      "label": "Visa Assistance",
+      "value": "Complete UAE 30-Day e-Visa & OK-to-Board filing support available"
+    }
+  ],
+  "highlights": [
+    "Burj Khalifa 124th & 125th Floor At The Top non-prime/prime slot & Dubai Mall Fountain Show",
+    "Dubai Marina Evening Dhow Cruise with international & Indian buffet dinner",
+    "4x4 Red Dunes Desert Safari with dune bashing, camel ride, henna & live BBQ dinner",
+    "Half-Day Dubai City Tour: Jumeirah Mosque, Burj Al Arab photo stop, Palm Jumeirah & Gold Souk",
+    "Abu Dhabi Guided Day Trip: Sheikh Zayed Grand Mosque & Ferrari World outside photo stop",
+    "Private DXB Airport return transfers & transparent Indian Veg/Jain dining guidance"
+  ],
+  "inclusions": [
+    "4 Nights stay in a centrally located 4★ hotel in Dubai.",
+    "Daily Buffet Breakfast at hotel + 2 Special Dinners (Marina Dhow Cruise & Desert Safari BBQ).",
+    "Return Dubai International Airport (DXB) private transfers.",
+    "Half-day Dubai City Sightseeing, Burj Khalifa 124th-floor entry, Desert Safari & Marina Cruise.",
+    "Full-day Abu Dhabi Sheikh Zayed Grand Mosque & city tour."
+  ],
+  "exclusions": [
+    "Return international flights from India to Dubai.",
+    "UAE Tourist e-Visa (~₹6,500–₹7,500 per person) & Tourism Dirham hotel fee (~AED 15/room/night paid at check-in).",
+    "Optional attractions: Museum of the Future, Atlantis Aquaventure, Global Village, Miracle Garden.",
+    "Lunches, personal shopping, travel insurance & 5% GST / TCS as applicable."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Arrival in Dubai – Evening Marina Dhow Cruise Dinner",
+      "location": "Dubai Marina",
+      "description": "Arrive at Dubai International Airport (DXB), transfer privately to your 4-star hotel, and relax. By 7:00 PM, board a traditional illuminated wooden Dhow Cruise along glittering Dubai Marina skyscrapers for music and dinner.",
+      "morningActivity": "DXB Airport pickup & private hotel transfer",
+      "afternoonActivity": "Check-in & rest after flight",
+      "eveningActivity": "Dubai Marina 2-hour Dhow Cruise with Tanoura show & buffet dinner",
+      "stay": "4★ Hotel in Dubai",
+      "mealsIncluded": "Dinner (Dhow Cruise)",
+      "transfers": "Private Airport & SIC/Private Cruise transfers"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Dubai City Tour & Burj Khalifa 124th Floor",
+      "location": "Downtown Dubai & Palm Jumeirah",
+      "description": "Explore Zabeel Palace, Jumeirah Beach, Burj Al Arab photo stop, and Atlantis on Palm Jumeirah crescent. Late afternoon, visit Dubai Mall, ascend to Burj Khalifa’s 124th-floor deck, and watch the illuminated Dubai Fountain show.",
+      "morningActivity": "Guided Dubai City Tour (Old Dubai, Jumeirah, Palm Jumeirah)",
+      "afternoonActivity": "Dubai Mall leisure & Burj Khalifa 124th Floor At The Top",
+      "eveningActivity": "Dubai Fountain choreographed musical water show",
+      "stay": "4★ Hotel in Dubai",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Included sightseeing & attraction transfers"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Free Morning (Optional Future Museum) & Red Dunes Desert Safari",
+      "location": "Lahbab Desert",
+      "description": "Keep morning relaxed for Meena Bazaar shopping or Museum of the Future. Around 3:00 PM, board a 4x4 Land Cruiser for dune bashing across golden Arabian sands, camel ride, sunset photos, belly dance, fire show, and live BBQ dinner.",
+      "morningActivity": "Leisure morning or optional Museum of the Future / Miracle Garden",
+      "afternoonActivity": "4x4 Land Cruiser Desert Safari pickup (3:00 PM)",
+      "eveningActivity": "Desert sunset, camp cultural shows & veg/non-veg BBQ dinner",
+      "stay": "4★ Hotel in Dubai",
+      "mealsIncluded": "Breakfast & BBQ Dinner",
+      "transfers": "4x4 Desert Safari pickup & drop"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Abu Dhabi Sheikh Zayed Grand Mosque & Yas Island",
+      "location": "Abu Dhabi",
+      "description": "Drive 90 minutes down Sheikh Zayed Road to marvel at the white-marble Sheikh Zayed Grand Mosque, Corniche promenade, and Yas Island Ferrari World photo stop (upgradeable with park tickets).",
+      "morningActivity": "Scenic drive to Abu Dhabi & Sheikh Zayed Grand Mosque visit",
+      "afternoonActivity": "Dates market, Corniche drive & Ferrari World photo stop",
+      "eveningActivity": "Return to Dubai for Gold Souk & Spice Souk shopping",
+      "stay": "4★ Hotel in Dubai",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Full-day Abu Dhabi excursion vehicle"
+    },
+    {
+      "dayNumber": 5,
+      "title": "Departure from Dubai",
+      "location": "Dubai Airport (DXB)",
+      "description": "Enjoy final breakfast at the hotel, pick up duty-free souvenirs or dates, and take your private transfer to DXB Airport for your return flight home to India.",
+      "morningActivity": "Breakfast, check-out & last-minute shopping",
+      "afternoonActivity": "Private drop-off at Dubai International Airport",
+      "stay": "Tour Concludes",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private DXB Airport drop-off"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does this ₹38,999 Dubai package include flights and UAE visa?",
+      "answer": "₹38,999 per person covers the 5D/4N land package (4-star hotel, daily breakfast, 2 dinners, Burj Khalifa, Desert Safari, Marina Cruise, Abu Dhabi tour & airport transfers). Safar Trails can bundle return Indian flights and your 30-day UAE Tourist e-Visa (~₹6,500–₹7,500) in one single quote."
+    },
+    {
+      "question": "How long does UAE Tourist Visa processing take for Indians?",
+      "answer": "Standard UAE 30-day single-entry e-visas take 3 to 5 working days once passport scan and white-background photo are submitted. Apply at least 12 days before travel."
+    },
+    {
+      "question": "Can we add Museum of the Future, Atlantis Aquaventure, or Global Village?",
+      "answer": "Yes! Museum of the Future, Miracle Garden (Nov–Apr), Global Village (Oct–Apr), Ski Dubai, and Ferrari World entry tickets can all be pre-booked into your itinerary."
+    },
+    {
+      "question": "Are Indian vegetarian or Jain meals available on the Desert Safari and Dhow Cruise?",
+      "answer": "Yes, both cruises and desert camps serve pure-vegetarian Indian/continental selections alongside dedicated veg counters; Jain requests are noted in advance."
+    }
+  ],
+  "season": "All Season (Nov–Mar Best Weather; May–Sept Value Deals)",
+  "seoTitle": "Dubai Tour Package (5D/4N) – Burj Khalifa & Safari Price",
+  "seoDescription": "Book 5D/4N Dubai package from ₹38,999. Includes 4★ hotel, Burj Khalifa 124th floor, Desert Safari BBQ, Marina Dhow Cruise, Abu Dhabi & UAE visa help.",
+  "isFeatured": true,
+  "isPopular": true
+}

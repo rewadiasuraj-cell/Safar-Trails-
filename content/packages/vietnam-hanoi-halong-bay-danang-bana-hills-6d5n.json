@@ -1,0 +1,170 @@
+{
+  "id": "pkg-vietnam-6d5n",
+  "slug": "vietnam-hanoi-halong-bay-danang-bana-hills-6d5n",
+  "title": "Vietnam Classics – Hanoi, Ha Long Cruise & Golden Bridge (6D/5N)",
+  "destination": "Hanoi, Ha Long Bay, Da Nang & Hoi An, Vietnam",
+  "destinationSlug": "vietnam",
+  "state": "Vietnam",
+  "durationDays": 6,
+  "durationNights": 5,
+  "startingPrice": 34999,
+  "originalPrice": 42500,
+  "tripType": [
+    "Couple",
+    "Family",
+    "Honeymoon",
+    "Cultural",
+    "Nature"
+  ],
+  "hotelCategory": "Deluxe 4★",
+  "ratings": 4.9,
+  "reviewCount": 109,
+  "startingCity": "Hanoi (HAN) & Da Nang (DAD)",
+  "bestFor": "Couples, Families & Cultural Photographers",
+  "heroImage": "/content/destinations/vietnam/1.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/vietnam/1.jpg",
+      "caption": "Emerald Limestone Karsts & Boutique Cruises in Ha Long Bay"
+    }
+  ],
+  "overview": "Discover Vietnam’s greatest highlights in one crisp 6-day North-to-Central itinerary with zero tedious train journeys. Start in Hanoi’s atmospheric Old Quarter, sail overnight aboard a 4-star/5-star boutique cruise through UNESCO Ha Long Bay’s limestone karsts, fly south to coastal Da Nang to walk the giant Golden Hand Bridge at Ba Na Hills, spin in coconut basket boats, and wander lantern-lit Hoi An Ancient Town.",
+  "packageDetails": [
+    {
+      "label": "Duration",
+      "value": "5 Nights / 6 Days"
+    },
+    {
+      "label": "Route",
+      "value": "Hanoi (2N) → Ha Long Bay Overnight Cruise (1N) → Da Nang & Hoi An (2N)"
+    },
+    {
+      "label": "Accommodation",
+      "value": "4★ Boutique Hotels + 1 Night Deluxe Balcony Cabin Ha Long Cruise"
+    },
+    {
+      "label": "Meals Included",
+      "value": "Daily Breakfast + All Meals on Ha Long Cruise + Ba Na Hills Buffet Lunch"
+    },
+    {
+      "label": "Visa Support",
+      "value": "Vietnam 90-Day Online e-Visa filing & review guidance included"
+    }
+  ],
+  "highlights": [
+    "Overnight Ha Long Bay Cruise with limestone cave tour, sea kayaking & sunrise Tai Chi",
+    "Ba Na Hills record-breaking cable car & Giant Golden Hand Bridge above Da Nang",
+    "Hoi An Ancient Town evening lantern walk & Japanese Covered Bridge",
+    "Cam Thanh Coconut Palm Basket Boat ride & Marble Mountains visit",
+    "Hanoi Old Quarter, Hoan Kiem Lake, Temple of Literature & Ho Chi Minh Complex",
+    "Complete private transfers & domestic flight timing coordination"
+  ],
+  "inclusions": [
+    "4 Nights stay in vetted 4★ hotels (2N Hanoi, 2N Da Nang) + 1 Night Ha Long Bay Cruise cabin.",
+    "5 Breakfasts, 1 Ha Long Lunch + Dinner + Brunch, and 1 Ba Na Hills Buffet Lunch.",
+    "Ba Na Hills return cable car ticket + Golden Bridge + Fantasy Park entry.",
+    "Hoi An walking pass, Coconut Basket Boat ticket & Ha Long Bay cruise kayaking.",
+    "Private airport pickups/drop-offs & Hanoi–Ha Long luxury shuttle/limousine transfer."
+  ],
+  "exclusions": [
+    "International flights India–Hanoi / Da Nang–India & domestic Hanoi–Da Nang flight (~₹4,500–₹6,500).",
+    "Vietnam Tourist e-Visa (~USD 25 govt fee).",
+    "Dinners in Hanoi/Da Nang, personal beverages, tips & 5% GST / TCS as applicable."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Arrival in Hanoi – Old Quarter & Hoan Kiem Lake",
+      "location": "Hanoi",
+      "description": "Arrive at Noi Bai International Airport (HAN), meet your guide, and check into your Old Quarter boutique hotel. Stroll around misty Hoan Kiem Lake, Ngoc Son Temple, and watch street life along Hanoi Train Street.",
+      "morningActivity": "HAN Airport pickup & hotel transfer",
+      "afternoonActivity": "Check-in & rest after flight",
+      "eveningActivity": "Hoan Kiem Lake & Old Quarter heritage walk",
+      "stay": "4★ Boutique Hotel, Hanoi",
+      "mealsIncluded": "No meals Day 1",
+      "transfers": "Private HAN airport pickup"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Hanoi to Ha Long Bay – Overnight UNESCO Cruise",
+      "location": "Ha Long Bay",
+      "description": "Drive 2.5 hours along the modern expressway to Tuan Chau Marina and board your deluxe cruise vessel. Dine overlooking emerald limestone pillars, explore Sung Sot Surprise Cave, kayak past floating coves, and sleep under starry bay skies.",
+      "morningActivity": "Expressway transfer Hanoi → Ha Long Bay pier & cruise boarding",
+      "afternoonActivity": "Cruise lunch, Sung Sot Cave & lagoon kayaking",
+      "eveningActivity": "Sunset deck party, squid fishing & cruise dinner",
+      "stay": "Overnight Deluxe Cabin Cruise, Ha Long Bay",
+      "mealsIncluded": "Breakfast, Cruise Lunch & Dinner",
+      "transfers": "Hanoi–Ha Long shuttle & cruise boat"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Ha Long Sunrise Brunch → Return Hanoi → Fly to Da Nang",
+      "location": "Ha Long → Da Nang",
+      "description": "Wake up to morning Tai Chi on the sun deck, cruise past Titop Island, enjoy brunch before disembarking at 11:00 AM, and transfer to Hanoi Airport for an afternoon flight south to coastal Da Nang.",
+      "morningActivity": "Morning Tai Chi, final bay cruising & cruise brunch",
+      "afternoonActivity": "Disembark, transfer to HAN Airport & fly to Da Nang (DAD)",
+      "eveningActivity": "Da Nang hotel check-in & Dragon Bridge evening waterfront",
+      "stay": "4★ Beach/City Hotel, Da Nang",
+      "mealsIncluded": "Cruise Breakfast & Brunch",
+      "transfers": "Ha Long–HAN & DAD Airport private pickup"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Ba Na Hills Cable Car & Iconic Golden Hand Bridge",
+      "location": "Ba Na Hills, Da Nang",
+      "description": "Ascend early via one of the world’s longest single-wire cable cars to 1,487 m Ba Na Hills. Walk the world-famous Golden Hand Bridge held aloft by giant stone hands, explore French Village gardens, Fantasy Park, and enjoy an international buffet lunch.",
+      "morningActivity": "Private cab to Ba Na Hills & cable car ascent to Golden Bridge",
+      "afternoonActivity": "Le Jardin D'Amour gardens, French Village & buffet lunch",
+      "eveningActivity": "Return to Da Nang My Khe Beach for sunset leisure",
+      "stay": "4★ Beach/City Hotel, Da Nang",
+      "mealsIncluded": "Breakfast & Buffet Lunch",
+      "transfers": "Private Da Nang–Ba Na Hills transfers"
+    },
+    {
+      "dayNumber": 5,
+      "title": "Marble Mountains, Coconut Basket Boats & Hoi An Lantern Night",
+      "location": "Hoi An Ancient Town",
+      "description": "Visit Marble Mountains' stone cave shrines, spin through Cam Thanh coconut water palms in traditional round bamboo basket boats, and step into lantern-lit Hoi An Ancient Town at dusk before returning to Da Nang.",
+      "morningActivity": "Marble Mountains caves & Non Nuoc stone village",
+      "afternoonActivity": "Cam Thanh Bamboo Basket Boat ride",
+      "eveningActivity": "Lantern-lit Hoi An Old Town & Japanese Covered Bridge walk",
+      "stay": "4★ Beach/City Hotel, Da Nang",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private Da Nang–Hoi An sightseeing cab"
+    },
+    {
+      "dayNumber": 6,
+      "title": "Departure from Da Nang",
+      "location": "Da Nang Airport (DAD)",
+      "description": "Enjoy final Vietnamese drip coffee and breakfast at your hotel before private transfer to Da Nang International Airport (DAD) for your return journey to India.",
+      "morningActivity": "Breakfast & check-out",
+      "afternoonActivity": "Private drop-off at Da Nang Airport (DAD)",
+      "stay": "Tour Concludes",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private DAD airport drop-off"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a 6-day Vietnam tour package cost from India?",
+      "answer": "Our 6D/5N Hanoi, Ha Long Bay cruise & Da Nang–Hoi An land package starts at ₹34,999 per person on twin sharing, including 4-star hotels, 1 night overnight Ha Long Bay cruise, Ba Na Hills cable car & Golden Bridge, Hoi An basket boat, and private transfers."
+    },
+    {
+      "question": "Is the Ha Long Bay overnight cruise safe and comfortable for families?",
+      "answer": "Yes. Safar Trails books inspected steel-hull boutique vessels featuring private en-suite balcony cabins, calm bay anchorages, and customizable Indian/vegetarian meals."
+    },
+    {
+      "question": "Can we add Ho Chi Minh City (Cu Chi Tunnels & Mekong) or Phu Quoc Island?",
+      "answer": "Yes! Simply add 2–3 extra days and a short Da Nang–Ho Chi Minh or Phu Quoc domestic flight to turn this into an 8-day or 9-day complete Vietnam tour."
+    },
+    {
+      "question": "How does Vietnam e-Visa work for Indian tourists?",
+      "answer": "Indians apply online via Vietnam's official e-Visa portal (evisa.gov.vn) using passport scan and photo (~USD 25). Approval normally arrives via email in 3–5 working days."
+    }
+  ],
+  "season": "All Season (Feb–Apr & Sept–Nov Most Pleasant)",
+  "seoTitle": "Vietnam Tour Package (6D/5N) – Ha Long Cruise & Golden Bridge",
+  "seoDescription": "Book 6D/5N Vietnam package from ₹34,999. Includes overnight Ha Long Bay cruise, Hanoi, Da Nang Ba Na Hills Golden Bridge, Hoi An lanterns & transfers.",
+  "isFeatured": true,
+  "isPopular": true
+}

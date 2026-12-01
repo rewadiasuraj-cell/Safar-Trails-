@@ -115,6 +115,94 @@ export const destinationsData: Destination[] = [
     "seoDescription": "Plan an Andaman trip — Port Blair, Havelock and Neil Island, scuba diving and snorkeling, what a package includes, the best time to go and how to book the right deal."
   },
   {
+    "slug": "bali",
+    "name": "Bali",
+    "category": "International",
+    "tagline": "Ubud Pool Villas, Nusa Penida Cliffs & Romantic Island Sunsets",
+    "state": "Indonesia",
+    "heroImage": "/content/destinations/bali/1.jpg",
+    "cardImage": "/content/destinations/bali/1.jpg",
+    "shortDescription": "Private tropical pool villas in Ubud, Kelingking T-Rex cliffs on Nusa Penida, Bali Swing over emerald rice terraces, and clifftop Kecak sunsets at Uluwatu.",
+    "fullOverview": "Bali is India’s #1 international honeymoon and boutique leisure island—offering luxury private pool villas, vibrant beaches, sacred cliffside temples, and world-class hospitality at remarkably approachable prices. With Indonesian Visa on Arrival available right at Denpasar Airport (or quick e-VOA online) and convenient flights from Delhi, Mumbai, and Bengaluru, Safar Trails designs unhurried Ubud-plus-Kuta/Seminyak itineraries with English-speaking private chauffeurs.",
+    "bestTime": "April to October (Dry sunny beach & Nusa Penida island-hopping season) | November to March (Tropical green showers & great villa deals)",
+    "temperatureRange": "Year-Round Tropical: 24°C - 32°C",
+    "startingPrice": 32999,
+    "idealDays": "6 to 7 Days",
+    "highlights": [
+      "Private pool villa nights tucked inside Ubud's serene jungle valleys",
+      "Full-day West Nusa Penida fast-boat tour: Kelingking Beach, Broken Beach & Angel's Billabong",
+      "Tegalalang Rice Terrace, Bali Swing, Coffee Luwak tasting & Tegenungan Waterfall",
+      "Handara Iconic Gate, Ulun Danu Beratan Floating Lake Temple & Tanah Lot Sunset",
+      "Uluwatu Temple clifftop Kecak Fire Dance & Jimbaran Bay candlelight seafood/veg beach dinner",
+      "Tanjung Benoa water sports (banana boat, parasailing, jetski) in Nusa Dua"
+    ],
+    "howToReach": {
+      "air": "Ngurah Rai International Airport (DPS), Denpasar offers direct flights from Delhi, Mumbai & Bengaluru (~7–8 hrs) plus 1-stop connections via Singapore, Kuala Lumpur & Bangkok.",
+      "rail": "No rail network; all sightseeing is covered comfortably by private air-conditioned Innova/Avanza MPVs with vetted local drivers.",
+      "road": "Fast speedboats depart daily from Sanur Harbour to Nusa Penida (40–45 minutes crossing)."
+    },
+    "topAttractions": [
+      {
+        "name": "Ubud Rice Terraces & Private Pool Villas",
+        "description": "Cultural heart of Bali famous for Tegalalang terraces, Sacred Monkey Forest, waterfall canyons, and floating breakfasts.",
+        "image": "/content/destinations/bali/1.jpg"
+      },
+      {
+        "name": "Nusa Penida (Kelingking & Crystal Bay)",
+        "description": "Dramatic limestone sea cliffs rising over turquoise Indian Ocean surf—reachable on a smooth morning fast-boat day trip.",
+        "image": "/content/destinations/bali/1.jpg"
+      },
+      {
+        "name": "Uluwatu Temple & Tanah Lot",
+        "description": "Iconic sea temples overlooking crashing surf, hosting traditional Kecak fire dances every sunset.",
+        "image": "/content/destinations/bali/1.jpg"
+      },
+      {
+        "name": "Kintamani Mount Batur & Ulun Danu Temple",
+        "description": "Volcanic caldera highland views paired with Bali's picturesque Bedugul mountain lake shrine.",
+        "image": "/content/destinations/bali/1.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Seminyak / Kuta 4★ Boutique Beach Resorts",
+        "priceRange": "₹4,500 – ₹9,000 / night",
+        "recommendation": "Walkable beach clubs, sunset cafes, and shopping streets for couples & friends."
+      },
+      {
+        "category": "Ubud Private Pool Villas",
+        "priceRange": "₹10,000 – ₹24,000 / night",
+        "recommendation": "Honeymoon favorite featuring private plunge pools, flower-petal baths & floating breakfasts."
+      }
+    ],
+    "travelTips": [
+      "Apply for Indonesian e-VOA online 5 days prior (or pay IDR 500,000 Visa on Arrival) plus complete the mandatory SatuSehat/LoveBali tourist levy (IDR 150,000) before flying.",
+      "Stay 2–3 nights in Ubud AND 3 nights in Seminyak/Kuta/Nusa Dua so you aren't stuck in Bali traffic commuting cross-island daily.",
+      "Indian vegetarian food and fresh Indian restaurants are plentiful around Kuta, Seminyak, and Ubud main street.",
+      "Carry good grip sandals/water shoes for Nusa Penida boat boarding and waterfall stairs."
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 6-day Bali honeymoon or family package cost from India?",
+        "answer": "Our 6D/5N Bali land package starts at ₹32,999 per person on twin sharing, including 4-star stays + Ubud private pool villa upgrade option, daily breakfast, Nusa Penida day tour with boat & lunch, Ubud waterfall/swing tour, Uluwatu Kecak show, and private airport & sightseeing transfers."
+      },
+      {
+        "question": "Do Indians get Visa on Arrival in Bali?",
+        "answer": "Yes! Indian passport holders get a 30-day Visa on Arrival (IDR 500,000, approx. ₹2,700) either online via Molina e-VOA before travel or right at Denpasar Airport."
+      },
+      {
+        "question": "What is the best time to visit Bali?",
+        "answer": "April to October is the dry season with sunny skies ideal for Nusa Penida boats, beaches, and Ubud swings. May, June, and September offer sweet-spot pricing with low humidity."
+      },
+      {
+        "question": "How many days are ideal for Bali?",
+        "answer": "Six days (5 nights) or seven days (6 nights) allows 2–3 nights in Ubud's jungle villas and 3 nights on the Seminyak/Nusa Dua coast without feeling rushed."
+      }
+    ],
+    "seoTitle": "Bali Tour Packages 2027 – Ubud Villa, Nusa Penida & Visa",
+    "seoDescription": "Book 6D/5N Bali honeymoon & family packages from ₹32,999. Includes Ubud private pool villa, Nusa Penida fast boat, Bali Swing, Uluwatu & private driver."
+  },
+  {
     "slug": "chardham-yatra",
     "name": "Chardham Yatra",
     "tagline": "Devbhoomi’s Holy Circuit — Yamunotri, Gangotri, Kedarnath & Badrinath",
@@ -289,6 +377,94 @@ export const destinationsData: Destination[] = [
     ],
     "seoTitle": "Coorg & Chikmagalur Tour Packages 2027 – Coffee Hills | Safar Trails",
     "seoDescription": "Book 5D/4N Coorg & Chikmagalur packages from ₹13,999 ex-Bengaluru. Coffee plantation stays, Mullayanagiri peak, Abbey Falls & private AC cab."
+  },
+  {
+    "slug": "dubai",
+    "name": "Dubai",
+    "category": "International",
+    "tagline": "Burj Khalifa Skylines, Desert Safaris & Marina Luxury for Indian Travellers",
+    "state": "UAE",
+    "heroImage": "/content/destinations/dubai/1.jpg",
+    "cardImage": "/content/destinations/dubai/1.jpg",
+    "shortDescription": "Burj Khalifa 124th-floor views, golden-dune BBQ desert safaris, Dubai Marina Dhow cruises, Palm Jumeirah Atlantis vistas, and Abu Dhabi Grand Mosque day trips.",
+    "fullOverview": "Just a 3.5-hour direct flight from Delhi, Mumbai, Bengaluru, and Hyderabad, Dubai is India’s favorite international luxury getaway for families, honeymooners, and first-time flyers. Combining futuristic landmarks like the Burj Khalifa and Museum of the Future with Arabian golden dunes, duty-free malls, Indian-friendly hospitality, and smooth 30-day e-visa processing, Safar Trails handles Dubai visa assistance, airport pickups, verified 4-star Downtown/Bur Dubai hotels, and pre-booked attraction slots.",
+    "bestTime": "November to March (Pleasant 18°C–28°C Global Village & Miracle Garden season) | April to October (Indoor attractions & lower 5★ hotel tariffs)",
+    "temperatureRange": "Winter: 16°C - 26°C | Summer: 30°C - 44°C",
+    "startingPrice": 38999,
+    "idealDays": "5 to 6 Days",
+    "highlights": [
+      "Burj Khalifa 124th & 125th Floor At The Top tickets + Dubai Fountain Lake Show",
+      "Evening Red Dunes Desert Safari with dune bashing, belly dance, Tanoura & BBQ dinner",
+      "Luxury Dubai Marina Dhow Cruise dinner past lit skyscrapers & Ain Dubai",
+      "Abu Dhabi day trip: Sheikh Zayed Grand Mosque, Heritage Village & Ferrari World photo stop",
+      "Miracle Garden, Global Village (winter) & Museum of the Future guided slots",
+      "Full UAE Tourist Visa & OK-to-Board coordination from India"
+    ],
+    "howToReach": {
+      "air": "Dubai International Airport (DXB) connects non-stop in 3–4 hours from Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, Kochi, Ahmedabad, and Jaipur.",
+      "rail": "Not applicable from India; within Dubai, the driverless Dubai Metro Red & Green lines link DXB Airport, Downtown Dubai, Mall of the Emirates, and Dubai Marina effortlessly.",
+      "road": "Private AC transfers connect Dubai to Abu Dhabi (~90 mins via Sheikh Zayed Road) and Sharjah (~35 mins)."
+    },
+    "topAttractions": [
+      {
+        "name": "Burj Khalifa & Dubai Mall",
+        "description": "World's tallest tower rising 828 m above Downtown Dubai, paired with Dubai Aquarium and evening musical fountains.",
+        "image": "/content/destinations/dubai/1.jpg"
+      },
+      {
+        "name": "Lahbab Red Dunes Desert Safari",
+        "description": "4x4 Land Cruiser dune bashing, sandboarding, sunset photography, henna, camel rides, and live entertainment BBQ dinner.",
+        "image": "/content/destinations/dubai/1.jpg"
+      },
+      {
+        "name": "Dubai Marina & Palm Jumeirah",
+        "description": "Skyline yachts, Marina evening dhow cruise, The View at The Palm, and Atlantis Aquaventure waterpark.",
+        "image": "/content/destinations/dubai/1.jpg"
+      },
+      {
+        "name": "Sheikh Zayed Grand Mosque (Abu Dhabi)",
+        "description": "Architecturally stunning white-marble mosque featuring crystal chandeliers and reflective pools on an easy day tour.",
+        "image": "/content/destinations/dubai/1.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Bur Dubai / Al Barsha 4★ City Hotels",
+        "priceRange": "₹5,500 – ₹9,500 / night",
+        "recommendation": "Great value near metro stations and Indian vegetarian restaurants, ideal for families."
+      },
+      {
+        "category": "Downtown Dubai & Dubai Marina 5★ Luxury Hotels",
+        "priceRange": "₹16,000 – ₹35,000+ / night",
+        "recommendation": "Burj Khalifa fountain views or waterfront beach access for honeymoon couples."
+      }
+    ],
+    "travelTips": [
+      "Apply for your UAE 30-day single-entry tourist e-visa 10–14 days before departure; US/UK/Schengen valid visa holders among Indian passport holders qualify for Visa on Arrival.",
+      "Book Museum of the Future and prime sunset (5 PM–6:30 PM) Burj Khalifa slots 3–4 weeks ahead as they sell out first.",
+      "Stay hydrated in summer and schedule outdoor Desert Safaris strictly after 3:30 PM.",
+      "Carry a modest scarf and full-length clothing for women visiting Sheikh Zayed Grand Mosque in Abu Dhabi (abayas are no longer loaned free on-site)."
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 5-day Dubai tour package from India cost?",
+        "answer": "Our 5D/4N Dubai land package starts at ₹38,999 per person on twin sharing, including 4-star hotel, daily breakfast, Dubai Marina Dhow Cruise, Desert Safari with BBQ dinner, half-day city tour, Burj Khalifa 124th-floor ticket, Abu Dhabi tour, and private airport transfers (excluding airfare & visa)."
+      },
+      {
+        "question": "Do Indian citizens need a Dubai visa in advance?",
+        "answer": "Yes, most Indian passport holders require a pre-approved UAE 30-day tourist e-visa before boarding (unless holding a valid US, UK, or Schengen visa/residence permit). Safar Trails handles complete UAE e-visa documentation."
+      },
+      {
+        "question": "What is the best time to visit Dubai with family or on a honeymoon?",
+        "answer": "November to March offers comfortable 18°C–28°C weather when Global Village, Miracle Garden, and outdoor beach clubs are in full swing."
+      },
+      {
+        "question": "Are Indian vegetarian and Jain meals easily available in Dubai?",
+        "answer": "Yes, Bur Dubai, Karama, Downtown, and Marina offer hundreds of pure-vegetarian and Jain restaurants, and our desert safari & dhow cruises serve dedicated veg buffets."
+      }
+    ],
+    "seoTitle": "Dubai Tour Packages 2027 – Burj Khalifa, Visa & Safari",
+    "seoDescription": "Book custom 5D/4N Dubai tour packages from ₹38,999. Includes 4★ stays, Burj Khalifa, Desert Safari, Marina Dhow Cruise, Abu Dhabi & UAE visa help."
   },
   {
     "slug": "goa",
@@ -494,6 +670,82 @@ export const destinationsData: Destination[] = [
     ],
     "seoTitle": "Himachal Tour Packages | Which Region to Pick & What It Costs",
     "seoDescription": "Himachal is not one destination. Compare Shimla, Manali, Dharamshala, Parvati Valley and Spiti — how long each needs, when to go and what a package costs."
+  },
+  {
+    "slug": "jaipur",
+    "name": "Jaipur & Ranthambore",
+    "tagline": "The Pink City — Amer Fort Palaces, Hawa Mahal & Bengal Tiger Safaris",
+    "state": "Rajasthan",
+    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "cardImage": "/content/destinations/rajasthan/1.jpg",
+    "shortDescription": "Amber hill fort courtyards, rose-pink Hawa Mahal facades, Jantar Mantar heritage, and dawn Royal Bengal Tiger jeep safaris in Ranthambore.",
+    "fullOverview": "Just a 4.5-hour expressway drive from Delhi NCR, Jaipur pairs seamlessly with Ranthambore National Park for India’s easiest heritage-and-wildlife getaway. Explore hilltop Amer Fort, Jal Mahal, City Palace, and vibrant Johari Bazaar in the Pink City before heading 3.5 hours south to spot wild Bengal tigers roaming around lakeside Padam Talao ruins in Sawai Madhopur.",
+    "bestTime": "October to March (Cool heritage walks & open Ranthambore tiger safari zones) | April to June (Peak summer wildlife sightings near waterholes)",
+    "temperatureRange": "Winter: 8°C - 25°C | Summer: 25°C - 43°C",
+    "startingPrice": 13999,
+    "idealDays": "3 to 5 Days",
+    "highlights": [
+      "Amer (Amber) Fort Sheesh Mahal & Nahargarh Fort sunset city panorama",
+      "Iconic Hawa Mahal, Jantar Mantar astronomical observatory & Jaipur City Palace",
+      "Morning & afternoon Ranthambore Tiger Reserve safaris across Zones 1–10",
+      "UNESCO-listed 10th-century Ranthambore Fort overlooking Padam Talao lake",
+      "Authentic Rajasthani thali evenings at Chokhi Dhani or heritage havelis"
+    ],
+    "howToReach": {
+      "air": "Jaipur International Airport (JAI) offers frequent daily flights from Delhi, Mumbai, Bengaluru, Hyderabad, Pune & Kolkata.",
+      "rail": "Jaipur Junction (JP) and Sawai Madhopur (SWM, Ranthambore gateway) connect via Vande Bharat, Shatabdi & overnight superfast expresses.",
+      "road": "Delhi–Mumbai Expressway (NE-4) cuts Delhi–Jaipur to ~4 hours and Delhi–Ranthambore to ~5.5 hours."
+    },
+    "topAttractions": [
+      {
+        "name": "Amer Fort & Nahargarh Fort",
+        "description": "Sweeping Rajput sandstone ramparts, Mirror Palace courtyards, and sunset viewpoints overlooking Jaipur city.",
+        "image": "/content/destinations/rajasthan/1.jpg"
+      },
+      {
+        "name": "Hawa Mahal, City Palace & Jantar Mantar",
+        "description": "953-window Palace of Winds, royal museum galleries, and UNESCO solar sundial heritage in Old Jaipur.",
+        "image": "/content/destinations/rajasthan/3.jpg"
+      },
+      {
+        "name": "Ranthambore National Park Safaris",
+        "description": "Renowned former royal hunting grounds offering thrilling open-Gypsy and Canter tiger safaris amidst ancient banyan ruins.",
+        "image": "/content/destinations/rajasthan/2.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Jaipur 4★ Boutique Havelis & Heritage Hotels",
+        "priceRange": "₹4,000 – ₹9,500 / night",
+        "recommendation": "Courtyard properties in Bani Park, C-Scheme, or Amer Road."
+      },
+      {
+        "category": "Ranthambore Wildlife Lodges & Luxury Tents",
+        "priceRange": "₹5,500 – ₹18,000 / night",
+        "recommendation": "All-meals forest lodges along Ranthambore Road within 10 mins of safari gates."
+      }
+    ],
+    "travelTips": [
+      "Ranthambore Gypsy (6-seater) and Canter (20-seater) permits for core Zones 1–5 sell out 60–90 days ahead; send full ID details early to lock permits.",
+      "Carry warm windproof jackets for 6:00 AM open-vehicle winter safaris (Nov–Feb) when morning temperatures dip to 6°C.",
+      "Visit Hawa Mahal from the rooftop cafes opposite the street at 8:00 AM for warm morning light."
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 4-day Jaipur and Ranthambore tiger safari package cost?",
+        "answer": "Our 4D/3N Jaipur & Ranthambore package starts at ₹13,999 per person on twin sharing from Delhi or Jaipur, covering 3 nights in 4-star/heritage stays, breakfast, 1 shared Canter/Gypsy jungle safari booking assistance, and a private AC cab."
+      },
+      {
+        "question": "When is Ranthambore National Park open for tiger safaris?",
+        "answer": "Core Zones 1–5 are open October 1 to June 30 and remain closed July–September for monsoon; Buffer Zones 6–10 operate even during parts of monsoon depending on rainfall."
+      },
+      {
+        "question": "Can we book this trip as a weekend getaway from Delhi NCR?",
+        "answer": "Yes! Thanks to the Delhi–Mumbai Expressway, Jaipur + Ranthambore works cleanly as a 3-night / 4-day weekend road trip from Delhi, Gurgaon, or Noida."
+      }
+    ],
+    "seoTitle": "Jaipur & Ranthambore Tour Packages 2027 – Forts & Tiger Safari",
+    "seoDescription": "Book 4D/3N Jaipur & Ranthambore packages from ₹13,999 ex-Delhi/Jaipur. Includes Amer Fort, Hawa Mahal, tiger safari assistance & private AC cab."
   },
   {
     "slug": "kashmir",
@@ -923,6 +1175,82 @@ export const destinationsData: Destination[] = [
     "seoDescription": "Handcrafted Northeast India holidays with Shillong cloud hills, Dawki crystal boating, living root bridges, and Kaziranga wildlife safaris."
   },
   {
+    "slug": "ooty-kodaikanal",
+    "name": "Ooty & Kodaikanal",
+    "tagline": "Queen of Nilgiris & Princess of Hill Stations — Toy Train, Pine Forests & Tea Hills",
+    "state": "Tamil Nadu",
+    "heroImage": "/content/destinations/ooty-kodaikanal/1.jpg",
+    "cardImage": "/content/destinations/ooty-kodaikanal/1.jpg",
+    "shortDescription": "UNESCO Nilgiri Mountain Railway Toy Train rides, Coonoor Sim's Park tea slopes, Ooty Doddabetta Peak, and misty Coaker's Walk & Pillar Rocks in Kodaikanal.",
+    "fullOverview": "Twin classics of South India’s Western Ghats, Ooty (Udhagamandalam) and Kodaikanal offer emerald tea gardens, fragrant eucalyptus forests, cascading waterfalls, and brisk hill weather when plains heat up. Easily paired in a 5-day loop starting in Coimbatore (with optional Bengaluru or Mysuru pickup), Safar Trails includes Nilgiri hillside stays, Toy Train joyride coordination between Coonoor and Ooty, Doddabetta Peak, Kodaikanal Lake boating, and Coaker’s Walk.",
+    "bestTime": "October to June (Crisp sunny peaks, tea blooms & summer relief) | July to September (Lush monsoon mist & dramatic falls)",
+    "temperatureRange": "Winter: 6°C - 20°C | Summer: 14°C - 26°C",
+    "startingPrice": 14499,
+    "idealDays": "4 to 6 Days",
+    "highlights": [
+      "UNESCO Nilgiri Mountain Railway Toy Train sector ride (Mettupalayam/Coonoor–Ooty)",
+      "Ooty Botanical Gardens, Doddabetta Peak (8,652 ft), Pykara Falls & Ooty Lake",
+      "Coonoor Dolphin’s Nose, Lamb’s Rock & working Nilgiri tea estate tasting",
+      "Kodaikanal Coaker’s Walk, Bryant Park, Pine Forest, Guna Caves & Pillar Rocks",
+      "Scenic Palani Ghat & Mudumalai/Bandipur forest highway routes (Bengaluru optional)"
+    ],
+    "howToReach": {
+      "air": "Coimbatore International Airport (CJB) sits 88 km from Ooty (~3 hrs) and ~175 km from Kodaikanal (~4.5 hrs); Madurai Airport (IXM) sits 120 km from Kodaikanal.",
+      "rail": "Coimbatore Junction (CBE) and Mettupalayam (MTP) serve the Nilgiri Mountain Railway connection; Kodai Road (KQN) sits 80 km below Kodaikanal.",
+      "road": "Well-paved mountain ghats connect Bengaluru → Bandipur → Ooty (~6.5 hrs) and Ooty → Palani → Kodaikanal (~6.5 hrs)."
+    },
+    "topAttractions": [
+      {
+        "name": "Ooty Lake, Botanical Garden & Doddabetta Peak",
+        "description": "55-acre heritage botanical park, highest Nilgiri viewpoint, and misty boat rides framed by pine hills.",
+        "image": "/content/destinations/ooty-kodaikanal/1.jpg"
+      },
+      {
+        "name": "Coonoor Tea Estates & Nilgiri Toy Train",
+        "description": "Blue-and-cream mountain train chugging past tea valleys, waterfalls, and tunnels into Ooty.",
+        "image": "/content/destinations/ooty-kodaikanal/1.jpg"
+      },
+      {
+        "name": "Kodaikanal Coaker’s Walk, Pillar Rocks & Pine Forest",
+        "description": "Cloud-level ridge walkways overlooking dramatic granite pillars and towering cedar-pine woods.",
+        "image": "/content/destinations/ooty-kodaikanal/1.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "3★ & 4★ Hill Resorts (Ooty & Kodaikanal)",
+        "priceRange": "₹3,200 – ₹7,500 / night",
+        "recommendation": "Warm valley cottages near Charing Cross / Kodaikanal Lake with bonfire options."
+      },
+      {
+        "category": "Heritage Colonial Tea Bungalows",
+        "priceRange": "₹7,500 – ₹18,000 / night",
+        "recommendation": "Restored Nilgiri estate retreats around Coonoor & Lovedale for honeymoon couples."
+      }
+    ],
+    "travelTips": [
+      "Book Nilgiri Mountain Railway Toy Train tickets via IRCTC 60 days ahead (Coonoor → Ooty 1-hour sector is easiest to secure).",
+      "Tamil Nadu e-Pass registration is mandatory during peak summer months (April–June) for outside tourist vehicles entering Ooty and Kodaikanal; Safar Trails handles the permit.",
+      "Carry woolens even in April–May as Ooty and Kodaikanal evenings drop to 10°C–14°C."
+    ],
+    "faqs": [
+      {
+        "question": "How much does an Ooty and Kodaikanal 5-day tour package cost?",
+        "answer": "Our 5D/4N Ooty & Kodaikanal Mist Tour starts at ₹14,499 per person on twin sharing from Coimbatore (or ex-Bengaluru/Mysuru on request), including 4-star stays, daily breakfast, and a private AC cab."
+      },
+      {
+        "question": "How many days are needed to visit both Ooty and Kodaikanal?",
+        "answer": "Five days (4 nights: 2N Ooty + 2N Kodaikanal) lets you enjoy both hill stations comfortably with a 6.5-hour scenic Palani ghat transfer on Day 3."
+      },
+      {
+        "question": "What is the best time to visit Ooty and Kodaikanal?",
+        "answer": "October to June brings clear viewpoints, cozy winter mornings (Dec–Jan), and pleasant summer escape weather (Mar–Jun) when South Indian plains are hot."
+      }
+    ],
+    "seoTitle": "Ooty & Kodaikanal Tour Packages 2027 – Toy Train & Resorts",
+    "seoDescription": "Book 5D/4N Ooty, Coonoor & Kodaikanal packages from ₹14,499 ex-Coimbatore/Bengaluru. Includes hill resorts, Toy Train option, tea gardens & private cab."
+  },
+  {
     "slug": "rajasthan",
     "name": "Rajasthan",
     "tagline": "Land of Maharajas — Royal Palaces, Golden Forts & Desert Safaris",
@@ -1127,6 +1455,86 @@ export const destinationsData: Destination[] = [
     "seoDescription": "Plan a Shimla trip — The Ridge, Mall Road, Kufri, Jakhoo and Green Valley, how to reach, best time to visit and what a package costs. Packages from ₹7,500 per person."
   },
   {
+    "slug": "sikkim",
+    "name": "Sikkim",
+    "tagline": "Gangtok, Glacial Tsomgo Lake, Nathula Pass & Yumthang Valley of Flowers",
+    "state": "Sikkim",
+    "heroImage": "/content/packages/sikkim-explorer/hero.jpg",
+    "cardImage": "/content/packages/sikkim-explorer/hero.jpg",
+    "shortDescription": "Snow-ringed glacial Tsomgo Lake, Indo-China border pass at Nathula (14,140 ft), alpine rhododendrons in Yumthang Valley, and Buddhist monasteries around Gangtok.",
+    "fullOverview": "Tucked beside mighty Kanchenjunga in India’s Eastern Himalayas, Sikkim combines Buddhist tranquility, pristine snow valleys, and clean hill towns with warm hospitality. From strolling vibrant pedestrian-only MG Marg in Gangtok and driving past frozen Tsomgo Lake up to Nathula Pass, to waking amidst Lachung pine valleys en route to Yumthang and Zero Point, Safar Trails coordinates all Protected Area Permits (PAP), experienced mountain SUVs, and Darjeeling add-ons.",
+    "bestTime": "March to June (Blooming Yumthang rhododendrons & clear Kanchenjunga mornings) | October to December (Crisp golden skies & early high-pass snow)",
+    "temperatureRange": "Winter: -2°C - 12°C | Summer: 10°C - 22°C",
+    "startingPrice": 16999,
+    "idealDays": "5 to 7 Days",
+    "highlights": [
+      "Tsomgo (Changu) Glacial Lake at 12,310 ft & Baba Harbhajan Singh Mandir",
+      "Nathula Pass Indo-China border post excursion (Wed–Sun with permit)",
+      "North Sikkim Lachung stay, Yumthang Valley (Valley of Flowers) & Yumesamdong Zero Point",
+      "Gangtok Rumtek Monastery, Tashi Viewpoint, Bakthang Falls & MG Marg café evenings",
+      "Seamless dual-state Gangtok + Darjeeling (Tiger Hill & Toy Train) circuits from Bagdogra / NJP"
+    ],
+    "howToReach": {
+      "air": "Bagdogra Airport (IXB) receives direct daily flights from Delhi, Mumbai, Bengaluru, Kolkata & Guwahati (~4.5 hours scenic Teesta River drive to Gangtok); Pakyong (PYG) operates seasonal regional flights.",
+      "rail": "New Jalpaiguri (NJP) Junction connects overnight from Kolkata and superfast trains across India (~4.5 hours by cab to Gangtok).",
+      "road": "Well-surfaced NH-10 winds alongside the turquoise Teesta River connecting Siliguri/IXB directly to Gangtok and Darjeeling."
+    },
+    "topAttractions": [
+      {
+        "name": "Tsomgo Lake & Nathula Pass",
+        "description": "High-altitude sacred glacial lake lined with colorful prayer flags and yak rides, leading onward to the 14,140 ft Indo-China border.",
+        "image": "/content/packages/sikkim-explorer/tsomgo-lake-yak.jpg"
+      },
+      {
+        "name": "Lachung & Yumthang Valley",
+        "description": "Picturesque North Sikkim alpine meadow carpeted with colorful Shingba rhododendrons in spring and snow in winter.",
+        "image": "/content/packages/sikkim-explorer/hero.jpg"
+      },
+      {
+        "name": "Gangtok Monasteries & MG Marg",
+        "description": "Enchey and Rumtek monasteries, Namgyal Institute of Tibetology, cable car city views, and litter-free MG Marg evenings.",
+        "image": "/content/destinations/darjeeling/1.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Gangtok 3★ & 4★ Boutique Ridge Hotels",
+        "priceRange": "₹3,200 – ₹7,500 / night",
+        "recommendation": "Kanchenjunga-facing rooms within walking distance of MG Marg."
+      },
+      {
+        "category": "Lachung / Lachen Cozy Mountain Resorts",
+        "priceRange": "₹3,500 – ₹6,500 / night (with meals)",
+        "recommendation": "All-inclusive MAP/AP heated valley stays required for North Sikkim overnight permits."
+      }
+    ],
+    "travelTips": [
+      "Nathula Pass is open exclusively to Indian citizens Wednesday–Sunday and closes Mondays & Tuesdays; keep 2 passport photos and original Voter ID/Passport/Driving License (Aadhaar alone is often not accepted for Nathula/North Sikkim permits—carry Voter ID/Passport too!).",
+      "Book North Sikkim (Lachung/Lachen) packages at least 10 days ahead so Restricted Area Permits process smoothly.",
+      "Carry woolens and thermal gloves year-round when ascending above 11,500 ft at Tsomgo, Nathula, or Zero Point."
+    ],
+    "faqs": [
+      {
+        "question": "How much does a Sikkim tour package cost per person?",
+        "answer": "Our 6D/5N Sikkim Explorer (Gangtok, Tsomgo Lake, Lachung & Yumthang Valley) starts at ₹16,999 per person on twin sharing from Bagdogra/NJP, including stays, meals, permits, and private mountain vehicle."
+      },
+      {
+        "question": "Which documents are needed for Nathula Pass and Lachung permits?",
+        "answer": "Every Indian adult/child needs 2–4 passport-size photographs plus original Passport, Voter ID, or Driving License (PAN card is NOT valid; many local checkpoints reject Aadhaar alone for North Sikkim/Nathula—carry Voter ID or Passport to be 100% safe)."
+      },
+      {
+        "question": "Can we combine Gangtok with Darjeeling in one trip?",
+        "answer": "Yes! Our 6D/5N Gangtok & Darjeeling Himalayan Duo pairs Gangtok + Tsomgo Lake with Darjeeling's Tiger Hill Kanchenjunga sunrise and Batasia Loop from Bagdogra/NJP."
+      },
+      {
+        "question": "What is the best time to see snow in Sikkim?",
+        "answer": "High-altitude spots like Tsomgo Lake, Nathula Pass, and Zero Point see fresh snow from December through April, while Yumthang blooms vibrantly April–May."
+      }
+    ],
+    "seoTitle": "Sikkim Tour Packages 2027 – Gangtok, Nathula & Lachung",
+    "seoDescription": "Book 6D/5N Sikkim & Gangtok packages from ₹16,999 ex-Bagdogra/NJP. Includes Tsomgo Lake, Nathula permit, Lachung, Yumthang Valley & Darjeeling options."
+  },
+  {
     "slug": "spiti-valley",
     "name": "Spiti Valley",
     "tagline": "The Middle Land — High-Altitude Monasteries, Chandratal Lake & Fossil Villages",
@@ -1212,6 +1620,94 @@ export const destinationsData: Destination[] = [
     ],
     "seoTitle": "Spiti Valley Tour Packages 2027 – Kaza & Lakes | Safar Trails",
     "seoDescription": "Book 7D/6N Spiti Valley road trips from ₹18,999. Shimla–Kalpa–Kaza–Key Monastery–Chandratal Lake–Manali circuit in mountain SUVs with acclimatized routing."
+  },
+  {
+    "slug": "thailand",
+    "name": "Thailand",
+    "category": "International",
+    "tagline": "Phi Phi Turquoise Lagoons, Krabi Limestone Cliffs & Bangkok Nightlife",
+    "state": "Thailand",
+    "heroImage": "/content/destinations/thailand/1.jpg",
+    "cardImage": "/content/destinations/thailand/1.jpg",
+    "shortDescription": "Speedboat island-hopping across Maya Bay & Phi Phi, Krabi's emerald 4-Island lagoons, Bangkok Chao Phraya river cruises, and easy visa-exempt entry for Indians.",
+    "fullOverview": "With direct 4-hour flights from Delhi, Mumbai, Bengaluru, Chennai, and Kolkata—and streamlined visa-free entry policies for Indian passport holders—Thailand remains the easiest, highest-value tropical escape abroad. Pair turquoise Andaman Sea lagoons around Phuket and Krabi with Bangkok’s glittering river temples, rooftop dining, and floating markets in one custom itinerary curated by Safar Trails.",
+    "bestTime": "November to April (Calm turquoise Andaman seas & breezy 24°C–32°C island weather) | May to October (Lush greenery & discounted 5★ beach resorts)",
+    "temperatureRange": "Year-Round Tropical: 24°C - 34°C",
+    "startingPrice": 27999,
+    "idealDays": "5 to 7 Days",
+    "highlights": [
+      "Phuket Phi Phi & Maya Bay speedboat tour with snorkeling & buffet lunch",
+      "Krabi 4-Island longtail boat cruise (Railay Beach, Poda, Chicken & Tup Islands)",
+      "Chao Phraya Princess Sunset/Dinner Cruise past illuminated Wat Arun in Bangkok",
+      "Bangkok City Temples: Grand Palace, Wat Pho Reclining Buddha & Chatuchak / Pratunam markets",
+      "Optional Phuket Big Buddha, Old Town & James Bond Island Phang Nga Bay tour",
+      "Private airport pickups, domestic flight/ferry coordination & Indian-friendly dining guides"
+    ],
+    "howToReach": {
+      "air": "Suvarnabhumi (BKK), Don Mueang (DMK), and Phuket (HKT) receive dozens of daily direct flights (3.5–4.5 hrs) from Delhi, Mumbai, Bengaluru, Chennai, Hyderabad & Kolkata.",
+      "rail": "Within Bangkok, BTS Skytrain and MRT subways skip traffic; short 75-minute domestic flights link Bangkok to Phuket/Krabi.",
+      "road": "Scenic 2.5-hour coastal highways or 2-hour Andaman ferries connect Phuket, Phang Nga, and Krabi seamlessly."
+    },
+    "topAttractions": [
+      {
+        "name": "Phi Phi Islands & Maya Bay (from Phuket / Krabi)",
+        "description": "Emerald coves walled by sheer limestone cliffs—famed for Pileh Lagoon swimming and coral snorkeling.",
+        "image": "/content/destinations/thailand/1.jpg"
+      },
+      {
+        "name": "Krabi Railay Beach & 4-Islands",
+        "description": "Laid-back coastal limestone peninsula only reachable by wooden longtail boat, perfect for couples.",
+        "image": "/content/destinations/thailand/1.jpg"
+      },
+      {
+        "name": "Bangkok Grand Palace, Wat Arun & River Cruise",
+        "description": "Ornate golden spires along the Chao Phraya paired with bustling night street markets and megamalls.",
+        "image": "/content/destinations/thailand/1.jpg"
+      },
+      {
+        "name": "James Bond Island (Phang Nga Bay)",
+        "description": "Sea-cave kayaking amidst towering karsts jutting straight from emerald coastal waters.",
+        "image": "/content/destinations/thailand/1.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "4★ Beachfront Resorts (Patong / Ao Nang / Sukhumvit)",
+        "priceRange": "₹3,800 – ₹8,500 / night",
+        "recommendation": "Central access to boats, Indian restaurants, and night markets for families and groups."
+      },
+      {
+        "category": "5★ Honeymoon Cliff & Lagoon Villas (Krabi / Phuket)",
+        "priceRange": "₹12,000 – ₹30,000 / night",
+        "recommendation": "Sea-facing pools in Kata Noi, Kamala, or Tubkaek Beach for romantic privacy."
+      }
+    ],
+    "travelTips": [
+      "Always verify current Thai Immigration Digital Arrival Card (TDAC) / visa-exemption rules 7 days prior to departure and carry proof of hotel, return flight & minimum THB 10,000–20,000 cash.",
+      "For Phi Phi & 4-Island tours, carry THB 400 cash per adult if national park conservation fees are collected at the jetty.",
+      "Combine Phuket (2N) + Krabi (2N) + Bangkok (1-2N) rather than staying only in Pattaya if beaches & clarity matter most.",
+      "Book a Chao Phraya dinner cruise upper-deck table early for unobstructed views of lit Wat Arun."
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 6-day Phuket, Krabi and Bangkok package cost from India?",
+        "answer": "Our 6D/5N Thailand Phuket–Krabi–Bangkok land package starts at ₹27,999 per person on twin sharing, covering 4-star stays, daily breakfast, Phi Phi Island speedboat tour, Krabi 4-Island cruise, Bangkok dinner cruise, and private airport transfers."
+      },
+      {
+        "question": "Do Indian passport holders need a visa in advance for Thailand?",
+        "answer": "Thailand offers visa-exempt entry / Visa on Arrival schemes for Indian tourists depending on active government gazettes (plus mandatory digital arrival registration before travel). Safar Trails shares exact document checklists before your flight."
+      },
+      {
+        "question": "Which is better for couples: Phuket + Krabi or Bangkok + Pattaya?",
+        "answer": "Phuket and Krabi offer dramatically clearer turquoise beaches, quieter resorts, and iconic island-hopping, making them far better for honeymoons and families; Bangkok adds unbeatable shopping and nightlife."
+      },
+      {
+        "question": "What is the best season to visit Thailand?",
+        "answer": "November to April brings calm seas and sunny beach weather across Phuket and Krabi. May to October sees brief tropical showers with lush landscapes and lower hotel tariffs."
+      }
+    ],
+    "seoTitle": "Thailand Tour Packages 2027 – Phuket, Krabi & Bangkok",
+    "seoDescription": "Book 6D/5N Thailand packages from ₹27,999. Includes Phuket Phi Phi speedboat, Krabi 4-Island tour, Bangkok Chao Phraya cruise, 4★ hotels & transfers."
   },
   {
     "slug": "udaipur",
@@ -1456,5 +1952,93 @@ export const destinationsData: Destination[] = [
     ],
     "seoTitle": "Varanasi Tour Packages 2027 – Kashi & Ganga Aarti | Safar Trails",
     "seoDescription": "Book custom Varanasi & Kashi tour packages from ₹11,999. Includes Kashi Vishwanath darshan, sunrise Ganga boat ride, Sarnath & Ayodhya extensions."
+  },
+  {
+    "slug": "vietnam",
+    "name": "Vietnam",
+    "category": "International",
+    "tagline": "Ha Long Bay Cruises, Da Nang Golden Bridge & Hoi An Lantern Nights",
+    "state": "Vietnam",
+    "heroImage": "/content/destinations/vietnam/1.jpg",
+    "cardImage": "/content/destinations/vietnam/1.jpg",
+    "shortDescription": "Overnight luxury cruises across Ha Long Bay limestone karsts, Ba Na Hills Golden Hand Bridge in Da Nang, lantern-lit Hoi An Old Town, and Hanoi heritage streets.",
+    "fullOverview": "Vietnam has become one of India’s fastest-growing international destinations thanks to affordable direct flights from Delhi, Mumbai, Ahmedabad, and Kolkata, quick online Vietnam e-Visa approvals, and breathtaking diversity from north to center. From sailing between towering emerald cliffs in UNESCO-listed Ha Long Bay and sipping egg coffee in Hanoi’s Old Quarter to walking the iconic Golden Hand Bridge at Ba Na Hills and floating lanterns down Hoi An’s river, Safar Trails curates effortless 6-to-8 day Vietnam journeys.",
+    "bestTime": "February to April & September to November (Pleasant weather across Hanoi, Ha Long & Da Nang) | December to January (Cool misty North & sunny beaches)",
+    "temperatureRange": "North Winter: 12°C - 22°C | Central/South: 22°C - 33°C",
+    "startingPrice": 34999,
+    "idealDays": "6 to 8 Days",
+    "highlights": [
+      "Overnight 4★/5★ balcony-cabin cruise in UNESCO Ha Long Bay with kayaking & Sung Sot Cave",
+      "Ba Na Hills cable car & iconic Giant Golden Hand Bridge above Da Nang clouds",
+      "Lantern-lit evening boat ride & UNESCO walking heritage in Hoi An Ancient Town",
+      "Coconut Basket Boat spin in Cam Thanh water palm forest",
+      "Hanoi Train Street, Hoan Kiem Lake, Temple of Literature & Cyclo Old Quarter tour",
+      "Complete Vietnam online e-Visa guidance & domestic flight coordination"
+    ],
+    "howToReach": {
+      "air": "Direct flights (4.5–5.5 hrs) link Delhi, Mumbai, Bengaluru, Kolkata & Ahmedabad directly to Hanoi (HAN), Da Nang (DAD), and Ho Chi Minh City (SGN).",
+      "rail": "Short 1-hour 15-minute domestic flights connect Hanoi to Da Nang seamlessly inside multi-city itineraries.",
+      "road": "Private AC vans cover Hanoi–Ha Long Bay (2.5 hrs via expressway) and Da Nang–Hoi An (40 mins)."
+    },
+    "topAttractions": [
+      {
+        "name": "Ha Long Bay Overnight Cruise",
+        "description": "Sail past 1,600 limestone pillars on an overnight boutique cruise featuring sunset tai chi, sea kayaking, and fresh coastal dining.",
+        "image": "/content/destinations/vietnam/1.jpg"
+      },
+      {
+        "name": "Ba Na Hills & Golden Hand Bridge (Da Nang)",
+        "description": "Hold your breath on the record-breaking cable car ascending to the giant stone hands supporting a golden skywalk.",
+        "image": "/content/destinations/vietnam/1.jpg"
+      },
+      {
+        "name": "Hoi An Ancient Town & Cam Thanh",
+        "description": "16th-century merchant town glowing nightly with thousands of silk lanterns beside tranquil riverside cafes.",
+        "image": "/content/destinations/vietnam/1.jpg"
+      },
+      {
+        "name": "Hanoi Old Quarter & Ninh Binh (Optional)",
+        "description": "Atmospheric lakes, French-colonial boulevards, and dramatic limestone river valleys just 2 hours south of Hanoi.",
+        "image": "/content/destinations/vietnam/1.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "4★ Boutique City & Beach Hotels + Ha Long Cruise",
+        "priceRange": "₹4,500 – ₹9,000 / night",
+        "recommendation": "Includes 1 night aboard an overnight Ha Long Bay balcony cabin cruise."
+      },
+      {
+        "category": "5★ Coastal Resorts & Luxury Cruises (Da Nang / Hoi An)",
+        "priceRange": "₹12,000 – ₹28,000 / night",
+        "recommendation": "Beachfront suites overlooking My Khe Beach and Lan Ha Bay luxury yachts."
+      }
+    ],
+    "travelTips": [
+      "Apply for the official Vietnam e-Visa (90-day single entry, ~USD 25) at least 10 working days before flying; ensure passport has 6+ months validity.",
+      "Avoid booking a rushed 1-day bus trip to Ha Long Bay—staying 1 night aboard a cruise lets you enjoy quiet sunrise Tai Chi and sunset calm.",
+      "Take the earliest cable car up Ba Na Hills (8:00 AM) to photograph the Golden Hand Bridge before midday crowds arrive.",
+      "Indian vegetarian and Indian-spice restaurants are widely available in Hanoi Old Quarter, Da Nang, and Hoi An."
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 6-day Vietnam tour package from India cost?",
+        "answer": "Our 6D/5N Hanoi, Ha Long Bay & Da Nang–Hoi An land package starts at ₹34,999 per person on twin sharing, including 4-star hotels, 1 night overnight Ha Long Bay cruise with all meals, Ba Na Hills cable car & Golden Bridge, Hoi An lantern boat, and private transfers."
+      },
+      {
+        "question": "How do Indians get a Vietnam visa?",
+        "answer": "Indian citizens easily obtain an online Vietnam e-Visa via the official immigration portal in 3–5 working days (~USD 25 government fee). Safar Trails checks your e-visa form for zero spelling/airport-code errors."
+      },
+      {
+        "question": "Which cities should first-timers cover in 6 days in Vietnam?",
+        "answer": "Hanoi + Ha Long Bay overnight cruise (North) paired with Da Nang + Ba Na Hills + Hoi An (Central) delivers the sharpest highlights without tiring bus hours. Add Ho Chi Minh City & Phu Quoc on 8–10 day trips."
+      },
+      {
+        "question": "Is Vietnam good for Indian vegetarians and families?",
+        "answer": "Yes. Major hubs like Hanoi, Da Nang, Hoi An, and Saigon have dedicated Indian veg/Jain kitchens alongside customizable cruise vegetarian menus."
+      }
+    ],
+    "seoTitle": "Vietnam Tour Packages 2027 – Ha Long Cruise & Golden Bridge",
+    "seoDescription": "Book 6D/5N Vietnam packages from ₹34,999. Includes overnight Ha Long Bay cruise, Hanoi, Da Nang Ba Na Hills Golden Bridge, Hoi An & private transfers."
   }
 ];

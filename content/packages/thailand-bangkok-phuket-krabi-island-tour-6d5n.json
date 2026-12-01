@@ -1,0 +1,166 @@
+{
+  "id": "pkg-thailand-6d5n",
+  "slug": "thailand-bangkok-phuket-krabi-island-tour-6d5n",
+  "title": "Thailand Island Hopper – Phuket, Krabi & Bangkok (6D/5N)",
+  "destination": "Phuket, Krabi & Bangkok, Thailand",
+  "destinationSlug": "thailand",
+  "state": "Thailand",
+  "durationDays": 6,
+  "durationNights": 5,
+  "startingPrice": 27999,
+  "originalPrice": 34500,
+  "tripType": [
+    "Couple",
+    "Friends",
+    "Family",
+    "Honeymoon",
+    "Adventure"
+  ],
+  "hotelCategory": "Deluxe 4★",
+  "ratings": 4.8,
+  "reviewCount": 162,
+  "startingCity": "Phuket (HKT) / Bangkok (BKK)",
+  "bestFor": "Couples, Friends, Honeymooners & Tropical Beach Travellers",
+  "heroImage": "/content/destinations/thailand/1.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/thailand/1.jpg",
+      "caption": "Limestone Karsts, Longtail Boats & Crystal Bays of Krabi & Phi Phi"
+    }
+  ],
+  "overview": "Skip noisy party clichés and explore Thailand’s finest coastal lagoons and river temples on Safar Trails' 6 Days / 5 Nights Phuket, Krabi & Bangkok Island Hopper. Spend 2 nights in Phuket with a speedboat excursion to Phi Phi Islands & Maya Bay, 2 nights in laid-back Krabi cruising the emerald 4-Island lagoons by traditional longtail boat, and 1 night in vibrant Bangkok highlighted by a Chao Phraya Princess dinner cruise.",
+  "packageDetails": [
+    {
+      "label": "Duration",
+      "value": "5 Nights / 6 Days"
+    },
+    {
+      "label": "Route",
+      "value": "Phuket (2N) → Krabi (2N) → Bangkok (1N)"
+    },
+    {
+      "label": "Accommodation",
+      "value": "4★ Beach Resorts in Patong/Ao Nang + 4★ Bangkok City Hotel"
+    },
+    {
+      "label": "Meals Included",
+      "value": "5 Breakfasts + 2 Island Lunches + Chao Phraya Dinner Cruise"
+    }
+  ],
+  "highlights": [
+    "Full-day Phi Phi Islands & Maya Bay speedboat tour from Phuket with lunch & snorkeling",
+    "Scenic coastal drive from Phuket to Krabi + Krabi 4-Island longtail boat cruise",
+    "Emerald Pool & Railay Beach limestone cliff panoramas in Krabi",
+    "Chao Phraya Princess Sunset/Dinner Cruise past illuminated Bangkok temples",
+    "Bangkok Grand Palace / Wat Pho / Pratunam shopping time before departure",
+    "Smooth airport transfers & domestic Krabi–Bangkok flight coordination"
+  ],
+  "inclusions": [
+    "5 Nights stay in vetted 4★ hotels (2N Phuket, 2N Krabi, 1N Bangkok).",
+    "Daily Breakfast (5 Breakfasts) + Island Lunches on Phi Phi & 4-Island tours + Bangkok Dinner Cruise.",
+    "Phi Phi Island speedboat tour & Krabi 4-Island longtail boat tour.",
+    "Chao Phraya Princess River Dinner Cruise in Bangkok.",
+    "Private Phuket Airport pickup, Phuket–Krabi road transfer, Krabi Airport drop & Bangkok Airport transfers."
+  ],
+  "exclusions": [
+    "International flights India–Phuket & Bangkok–India, plus short Krabi–Bangkok domestic flight (~₹3,500–₹5,500 if booked early).",
+    "Thailand National Park entry fees at Phi Phi / Krabi (THB 400 per person per park paid locally at jetty).",
+    "Optional Safari World, James Bond Island, or Pattaya add-ons & 5% GST / TCS as applicable."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Arrival in Phuket – Patong Beach & Bangla Evening",
+      "location": "Phuket",
+      "description": "Arrive at Phuket International Airport (HKT) and transfer privately to your 4-star beach resort near Patong or Kata. Spend the afternoon by the sea and browse Old Phuket Town or night markets.",
+      "morningActivity": "HKT Airport pickup & hotel check-in",
+      "afternoonActivity": "Beach relaxation & pool swim",
+      "eveningActivity": "Explore Patong night market & seafood/Indian restaurants",
+      "stay": "4★ Beach Resort, Phuket",
+      "mealsIncluded": "No meals Day 1",
+      "transfers": "Private HKT airport transfer"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Phi Phi Islands, Maya Bay & Pileh Lagoon Speedboat Tour",
+      "location": "Phi Phi Islands",
+      "description": "Ride a twin-engine speedboat across sparkling Andaman waters to Maya Bay, swim inside emerald Pileh Lagoon, cruise past Viking Cave, enjoy buffet lunch at Phi Phi Don, and snorkel off Khai Island.",
+      "morningActivity": "Hotel pickup to pier & speedboat to Maya Bay & Pileh Lagoon",
+      "afternoonActivity": "Buffet island lunch & coral reef snorkeling",
+      "eveningActivity": "Return to Phuket & leisure evening",
+      "stay": "4★ Beach Resort, Phuket",
+      "mealsIncluded": "Breakfast & Island Lunch",
+      "transfers": "Shared speedboat excursion transfers"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Phuket City Viewpoints & Transfer to Krabi Ao Nang",
+      "location": "Phuket → Krabi",
+      "description": "Enjoy breakfast before driving ~2.5 hours around Phang Nga Bay past rubber plantations and dramatic limestone cliffs into laid-back Ao Nang Beach in Krabi.",
+      "morningActivity": "Breakfast & scenic coastal transfer from Phuket to Krabi",
+      "afternoonActivity": "Check into Ao Nang beach resort",
+      "eveningActivity": "Walk Ao Nang seaside promenade & night food stalls",
+      "stay": "4★ Beach Resort, Krabi",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private Phuket–Krabi cab"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Krabi 4-Island Longtail Boat Cruise – Railay & Poda Island",
+      "location": "Krabi Islands",
+      "description": "Board a traditional Thai wooden longtail boat from Ao Nang to visit Phra Nang Cave Beach at Railay, stroll across the natural sandbar at Tup Island (low tide), snorkel Chicken Island, and picnic on Poda Island.",
+      "morningActivity": "Longtail boat cruise to Phra Nang Cave & Railay cliffs",
+      "afternoonActivity": "Sandbar walk at Tup Island, Chicken Island & Poda beach lunch",
+      "eveningActivity": "Sunset beach walk in Ao Nang",
+      "stay": "4★ Beach Resort, Krabi",
+      "mealsIncluded": "Breakfast & Island Picnic Lunch",
+      "transfers": "Shared island boat tour transfers"
+    },
+    {
+      "dayNumber": 5,
+      "title": "Fly Krabi to Bangkok – Chao Phraya Dinner Cruise",
+      "location": "Bangkok",
+      "description": "Transfer to Krabi Airport for a crisp 75-minute flight to Bangkok. Check in, enjoy afternoon shopping at MBK/Platinum/Siam, and board the glittering Chao Phraya Princess Dinner Cruise past lit Wat Arun and Grand Palace.",
+      "morningActivity": "Krabi Airport transfer & domestic flight to Bangkok",
+      "afternoonActivity": "Bangkok hotel check-in & shopping",
+      "eveningActivity": "Chao Phraya River Dinner Cruise with live music",
+      "stay": "4★ City Hotel, Bangkok",
+      "mealsIncluded": "Breakfast & Dinner Cruise",
+      "transfers": "Private KBV & BKK airport transfers"
+    },
+    {
+      "dayNumber": 6,
+      "title": "Bangkok Temples / Shopping & Departure",
+      "location": "Bangkok Airport (BKK / DMK)",
+      "description": "After breakfast, visit Wat Traimit (Golden Buddha) or Wat Pho (time permitting) and pick up souvenirs before private transfer to Bangkok Airport for your flight back to India.",
+      "morningActivity": "Breakfast & optional city temple / market visit",
+      "afternoonActivity": "Private drop-off at BKK / DMK Airport",
+      "stay": "Tour Concludes",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private airport drop-off"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does this 6-day Thailand Phuket, Krabi and Bangkok package cost?",
+      "answer": "Our 6D/5N Thailand land package starts at ₹27,999 per person on twin sharing, including 4-star hotels, daily breakfast, Phi Phi speedboat tour, Krabi 4-Island cruise, Bangkok dinner cruise, and airport transfers (excluding flights)."
+    },
+    {
+      "question": "Are national park fees included in the Phi Phi and Krabi island tours?",
+      "answer": "Thai Marine National Park fees (THB 400 per adult at Phi Phi and THB 200–400 at Krabi) are collected directly in Thai Baht cash by park rangers at the island pier as mandated locally."
+    },
+    {
+      "question": "Is Indian vegetarian food available on Phi Phi and Krabi tours?",
+      "answer": "Yes! Both island tour buffets and the Chao Phraya dinner cruise offer dedicated Indian vegetarian and Jain buffet sections alongside Thai/continental items."
+    },
+    {
+      "question": "Can we extend this itinerary by 1 night for Bangkok Safari World or Pattaya?",
+      "answer": "Yes, simply let our specialist know and we can add 1–2 nights in Bangkok (for Safari World & Marine Park) or Pattaya Coral Island."
+    }
+  ],
+  "season": "All Season (November to April Best Beach Seas)",
+  "seoTitle": "Thailand Package (6D/5N) – Phuket, Krabi & Bangkok Price",
+  "seoDescription": "Book 6D/5N Phuket, Krabi & Bangkok package from ₹27,999. Includes Phi Phi speedboat, Krabi 4-Island tour, Chao Phraya dinner cruise, 4★ hotels & transfers.",
+  "isFeatured": true,
+  "isPopular": true
+}

@@ -61,6 +61,89 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "andaman-scuba-diving-ferry-booking-budget-guide",
+    "destinationSlug": "andaman",
+    "destinationName": "Andaman & Nicobar",
+    "title": "Andaman Scuba Diving, Makruzz Ferry & 6-Day Budget Guide (2027)",
+    "subtitle": "Where beginners get the clearest shore dives in Havelock & Neil Island, how inter-island ferries work, and true trip costs.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Rohan Deshmukh",
+      "role": "Coastal Travel Curator",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/guides/andaman-islands-guide-beaches-diving-ferries/0.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Can non-swimmers scuba dive in Andaman? Compare Nemo Reef vs Boat Dives in Havelock, Makruzz/Nautika ferry prices, Radhanagar sunset spots, and 6-day package costs.",
+    "seoTitle": "Andaman Scuba Diving, Ferry & Budget Guide 2027",
+    "seoDescription": "Complete Andaman diving & ferry guide: non-swimmer Nemo Reef vs boat scuba prices, Makruzz/Nautika booking rules, calm sea months & 6D/5N cost from ₹22,999.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: Scuba Diving Prices & Ferry Costs in Andaman",
+        "content": "Even complete non-swimmers can scuba dive safely in Havelock Island with a 1-on-1 PADI/SSI certified instructor holding your tank throughout. Shore dives at Nemo Reef (Beach No. 2) cost ~₹3,500–₹4,000, while deep-coral boat dives cost ~₹5,500–₹6,500 including underwater GoPro video.",
+        "bulletPoints": [
+          "Best Diving & Clear Water Months: October to May (calm Bay of Bengal seas & 15–20 m visibility).",
+          "High-Speed Catamaran Ferries (Makruzz / Nautika / Green Ocean): ~₹1,400–₹2,200 per leg (Port Blair → Havelock → Neil → Port Blair); always pre-booked in Safar Trails packages.",
+          "6D/5N Land Package Cost: From ₹22,999/person covering Port Blair, Havelock, Neil stays, ferries & cabs."
+        ]
+      },
+      {
+        "heading": "Flight Timing Trap & Island Hopping Order",
+        "content": "Land in Port Blair (IXZ) before 1:00 PM so you catch afternoon ferries straight to Havelock OR smoothly visit Cellular Jail Light & Sound Show on Day 1 evening without wasting hotel nights. Never schedule a return flight out of Port Blair on the same morning your ferry departs Havelock—always sleep back in Port Blair on your final night!",
+        "bulletPoints": [
+          "Radhanagar Beach (Asia's Finest): Arrive by 3:30 PM to swim safely before lifeguards clear water at sunset (~5:15 PM).",
+          "Ross Island & Elephant Beach: Book speedboats early morning to enjoy calm coral snorkeling."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "andaman-turquoise-havelock-scuba-dream",
+      "andaman-premium"
+    ]
+  },
+  {
+    "slug": "bali-honeymoon-travel-guide-indian-couples-visa-cost",
+    "destinationSlug": "bali",
+    "destinationName": "Bali",
+    "title": "Bali Honeymoon Guide for Indians (2027): Pool Villas, Nusa Penida & Cost",
+    "subtitle": "How to split your nights between Ubud and Seminyak, handle Bali Visa on Arrival, and budget a 6-day romantic getaway.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/bali/1.jpg",
+    "category": "Honeymoon",
+    "excerpt": "Planning a Bali honeymoon from India? Learn the ideal 3N Beach + 2N Ubud Pool Villa split, Visa on Arrival + LoveBali levy steps, and exact 6-day couple budget.",
+    "seoTitle": "Bali Honeymoon Guide for Indians 2027 – Villas, Visa & Cost",
+    "seoDescription": "Complete Bali honeymoon guide for Indians: 6D/5N itinerary, Ubud private pool villas, Nusa Penida fast boat, VOA cost, floating breakfast & best months.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: Bali Honeymoon Budget & Ideal Stay Split",
+        "content": "A 6D/5N Bali land package with 4-star Seminyak/Kuta stays, Ubud resort, Nusa Penida boat tour, Uluwatu sunset Kecak dance, Bali Swing, and private chauffeur starts around ₹32,999 per person (add ₹24,000–₹35,000 for return flights from Delhi/Mumbai/Bengaluru). Always split 3 nights on the southern coast + 2 nights in Ubud so you avoid 2-hour traffic jams.",
+        "bulletPoints": [
+          "Best Honeymoon Season: April to October (dry sunshine, calm Nusa Penida crossings, scenic terraces).",
+          "Indonesian Visa on Arrival (VOA): IDR 500,000 (~₹2,700) + Bali Tourism Levy IDR 150,000 (~₹800) paid online or at DPS.",
+          "Pool Villa Upgrade: Adding 2 nights in an Ubud private pool villa with floating breakfast averages ₹9,000–₹14,000 per couple."
+        ]
+      },
+      {
+        "heading": "Top Romantic Experiences Worth Pre-Booking",
+        "content": "Skip rushed group vans—Bali shines when you travel with your own driver setting custom cafe and waterfall timings. Pair Uluwatu Temple's clifftop Kecak Fire Dance with barefoot Jimbaran Bay candlelight dining, and spend a quiet Ubud afternoon soaking in a flower-petal bath overlooking emerald ravines.",
+        "bulletPoints": [
+          "Nusa Penida Morning Fast Boat: Sail early (7:30 AM) from Sanur to beat midday crowds at Kelingking Cliff.",
+          "Dress Tip for Temples: Carry modest sarongs (most temples lend them at entry) and good sandals for steep coastal stairs."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "bali-ubud-kuta-nusa-penida-honeymoon-6d5n"
+    ]
+  },
+  {
     "slug": "best-places-to-visit-in-kashmir-first-trip",
     "destinationSlug": "kashmir",
     "destinationName": "Kashmir",
@@ -562,6 +645,48 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "darjeeling-tour-package-tiger-hill-toy-train-5d4n"
+    ]
+  },
+  {
+    "slug": "dubai-travel-guide-indian-tourists-visa-cost-best-time",
+    "destinationSlug": "dubai",
+    "destinationName": "Dubai",
+    "title": "Dubai Travel Guide for Indians (2027): Visa Rules, Trip Cost & Best Time",
+    "subtitle": "Everything Indian families and couples need for a smooth first trip—UAE e-Visa documents, Burj Khalifa slot tips, and realistic 5-day budgets.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/dubai/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning your first Dubai trip from India? Check 2027 UAE tourist e-visa fees, total 5-day cost with flights, prime vs non-prime Burj Khalifa prices, and best months to visit.",
+    "seoTitle": "Dubai Travel Guide for Indians 2027 – Visa, Cost & Best Time",
+    "seoDescription": "Complete Dubai trip guide for Indians: UAE 30-day visa fees, 5-day budget with flights & Burj Khalifa, Indian veg food spots & Nov–Mar best season.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: Total Dubai Trip Cost & Visa for Indians",
+        "content": "A comfortable 5 Days / 4 Nights Dubai trip from India (4-star Downtown/Bur Dubai hotel, daily breakfast, Burj Khalifa 124th floor, Desert Safari BBQ, Marina Dhow Cruise, Abu Dhabi Grand Mosque & transfers) costs roughly ₹38,999 land package + ₹18,000–₹26,000 round-trip flights + ~₹7,000 UAE 30-day e-Visa = ₹64,000–₹72,000 total per person.",
+        "bulletPoints": [
+          "Best Months to Visit: November to March (18°C–28°C pleasant weather; Miracle Garden & Global Village open).",
+          "UAE 30-Day e-Visa Time: 3–5 working days (US/UK/Schengen visa holders can get 14-day VOA at DXB).",
+          "Tourism Dirham Tax: ~AED 15 (~₹340) per room per night paid directly at hotel check-in."
+        ]
+      },
+      {
+        "heading": "Smart Booking Tips: Burj Khalifa, Museum of the Future & Desert Safari",
+        "content": "Attraction timings make a huge difference to both budget and crowds. Burj Khalifa 'At The Top' non-prime hours (9 AM–3:30 PM & after 7:30 PM) cost nearly 35% less than 5:00 PM–6:30 PM sunset slots, while Museum of the Future regularly sells out 3–4 weeks ahead.",
+        "bulletPoints": [
+          "Pre-Book Future Museum: Reserve timed slots 25–30 days prior before arriving in Dubai.",
+          "Sheikh Zayed Grand Mosque Dress Code: Women require loose full sleeves, full trousers/skirt, and a head scarf; abayas are no longer loaned free inside.",
+          "Pure-Veg & Jain Food: Bur Dubai (Meena Bazaar) and Karama sit minutes from Dubai Metro stations with dozens of affordable Indian thali joints."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "dubai-burj-khalifa-desert-safari-tour-5d4n"
     ]
   },
   {
@@ -1144,6 +1269,48 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "manali-vs-kashmir-honeymoon-comparison-cost-guide",
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "Manali vs Kashmir for Honeymoon (2027): Snow, Cost & Stay Comparison",
+    "subtitle": "Trying to decide between Shimla–Manali and Srinagar–Gulmarg–Pahalgam? Compare total couple costs, travel hours, and romantic experiences.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/kashmir/3.jpg",
+    "category": "Honeymoon",
+    "excerpt": "Manali or Kashmir for your honeymoon? Compare couple budgets (₹31k vs ₹44k land packages), snowfall reliability, Dal Lake houseboats vs Manali orchard cottages & travel time.",
+    "seoTitle": "Manali vs Kashmir Honeymoon 2027 – Cost, Snow & Stays",
+    "seoDescription": "Honest Manali vs Kashmir honeymoon comparison: couple budgets, flight vs Delhi cab travel time, houseboats vs orchard resorts & month-by-month snow odds.",
+    "contentSections": [
+      {
+        "heading": "Quick Verdict: Choose Kashmir vs Shimla–Manali Based on Budget & Days",
+        "content": "Choose Kashmir (Srinagar–Pahalgam–Gulmarg) if you want direct flights straight into the mountains, iconic cedarwood Dal Lake houseboats, dramatic alpine valleys, and Asia’s highest cable car (Gulmarg Gondola). Choose Shimla & Manali if you are driving/taking a Volvo from Delhi NCR on a tighter budget, want vibrant Old Manali cafés, and love Solang paragliding + Atal Tunnel road trips.",
+        "bulletPoints": [
+          "6D/5N Couple Land Cost: Shimla–Manali from ₹30,998/couple (₹15,499 pp) | Kashmir Luxury Houseboat Honeymoon from ₹43,998/couple (₹21,999 pp).",
+          "Travel Convenience: Fly non-stop to Srinagar Airport (zero long uphill drive) vs 8–12 hr Delhi/Chandigarh highway ascent to Manali.",
+          "Peak Snowfall Odds: Both deliver heavy snow Dec–Feb; Gulmarg Gondola Phase 2 (13,780 ft) holds snow deep into April–May!"
+        ]
+      },
+      {
+        "heading": "Romantic Stays & Connectivity Realities",
+        "content": "Kashmir offers unmatched couple uniqueness via a night on Dal Lake or serene Nigeen Lake houseboat plus private sunset Shikara cruises. Manali shines for boutique apple-orchard wood cottages and relaxed riverside cafés. Note that only POSTPAID SIM cards (Airtel/Jio/BSNL) work in Kashmir, whereas both prepaid and postpaid SIMs work seamlessly in Himachal.",
+        "bulletPoints": [
+          "Best Honeymoon Windows: April–June (tulips/green valleys) and Dec–Feb (snow wonderlands) in both regions."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-honeymoon-package-luxury-houseboat",
+      "shimla-manali-honeymoon-package-delhi-6d5n",
+      "kashmir-premium-escape"
+    ]
+  },
+  {
     "slug": "meghalaya-assam-first-timer-guide-northeast",
     "destinationSlug": "northeast-india",
     "destinationName": "Northeast India",
@@ -1249,6 +1416,48 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "sikkim-nathula-permit-lachung-gurudongmar-travel-guide",
+    "destinationSlug": "sikkim",
+    "destinationName": "Sikkim",
+    "title": "Sikkim Travel Guide: Nathula Pass Permits, Lachung Snow & Best Season",
+    "subtitle": "Avoid last-minute permit rejections at Gangtok—exact ID card rules, Tsomgo & Yumthang best months, and Darjeeling add-ons.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/packages/sikkim-explorer/hero.jpg",
+    "category": "Best Time",
+    "excerpt": "Planning Gangtok, Tsomgo Lake, Nathula Pass, or Lachung–Yumthang Valley? Read Sikkim's strict Voter ID/Passport permit rules, open days, snow months, and 6-day package costs.",
+    "seoTitle": "Sikkim Guide 2027 – Nathula Permits, Lachung Snow & Cost",
+    "seoDescription": "Complete Sikkim guide: why Aadhaar isn't enough for Nathula/North Sikkim permits, Wed–Sun Nathula hours, Yumthang bloom & 6D/5N cost from ₹15,999.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: Sikkim Permit Rules That Catch First-Timers Off Guard",
+        "content": "Restricted areas like Tsomgo Lake, Nathula Pass (14,140 ft), Lachung/Yumthang Valley, and Lachen/Gurudongmar Lake require Protected Area Permits arranged through a registered Sikkim operator—and local Army checkpoints frequently reject Aadhaar and PAN cards.",
+        "bulletPoints": [
+          "Mandatory IDs for Adults: Original Passport OR Voter ID OR Driving License + 4 passport-size photographs.",
+          "Children Under 18: Original Birth Certificate or School ID + Passport (if held) + 4 photos.",
+          "Nathula Closed Days: Closed every Monday & Tuesday (only open Wednesday–Sunday for Indian nationals; foreign nationals not permitted at Nathula)."
+        ]
+      },
+      {
+        "heading": "When to Visit for Snow vs Rhododendron Blooms & Kanchenjunga",
+        "content": "Sikkim shines in two golden windows: Spring (March–May) fills Yumthang's Shingba Sanctuary with scarlet rhododendrons while Zero Point & Nathula still hold snow; Autumn–Early Winter (October–December) gives razor-sharp Kanchenjunga sunrises over Gangtok and Darjeeling.",
+        "bulletPoints": [
+          "6D/5N Gangtok + Darjeeling Cost: From ₹15,999/person ex-Bagdogra (IXB) or NJP.",
+          "6D/5N Gangtok + Lachung + Yumthang Cost: From ₹16,999/person including permits, stays & meals."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "sikkim-explorer",
+      "gangtok-darjeeling-himalayan-duo-6d5n"
+    ]
+  },
+  {
     "slug": "spiti-valley-road-trip-itinerary-permits-cost-guide",
     "destinationSlug": "spiti-valley",
     "destinationName": "Spiti Valley",
@@ -1296,6 +1505,49 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "spiti-valley-kaza-chandratal-road-trip-7d6n"
+    ]
+  },
+  {
+    "slug": "thailand-vs-vietnam-indian-travellers-budget-visa-guide",
+    "destinationSlug": "thailand",
+    "destinationName": "Thailand",
+    "title": "Thailand vs Vietnam for Indians (2027): Cost, Visa, Food & Weather Compared",
+    "subtitle": "Choosing your next international trip? Side-by-side comparison of Phuket–Krabi beaches vs Ha Long Bay & Da Nang highlights.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/thailand/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Torn between Thailand and Vietnam? Compare 6-day package prices, visa rules for Indians, vegetarian food options, nightlife vs culture, and best months for both.",
+    "seoTitle": "Thailand vs Vietnam for Indians 2027 – Cost, Visa & Weather",
+    "seoDescription": "Side-by-side Thailand vs Vietnam guide for Indian travellers: 6-day package costs, e-Visa vs visa exemption, veg food, beaches, cruises & best season.",
+    "contentSections": [
+      {
+        "heading": "Quick Comparison: Thailand vs Vietnam at a Glance",
+        "content": "Pick Thailand (Phuket, Krabi & Bangkok) if you want effortless turquoise beach lagoons, speedboat island-hopping, mega shopping malls, and zero visa paperwork under active visa-exemption rules. Pick Vietnam (Hanoi, Ha Long Bay & Da Nang–Hoi An) if you love scenic limestone bay cruises, historic lantern towns, cable-car mountains (Ba Na Hills Golden Bridge), and cultural coffee streets.",
+        "bulletPoints": [
+          "6D/5N Land Package Starting Price: Thailand from ₹27,999/person | Vietnam from ₹34,999/person.",
+          "Flight Time & Cost from India: 3.5–4.5 hrs (~₹16,000–₹24,000 return Thailand; ~₹18,000–₹27,000 return Vietnam).",
+          "Visa Formalities: Thailand offers streamlined visa-exempt entry (+ digital arrival card) | Vietnam requires ~USD 25 online e-Visa (3–5 working days).",
+          "Indian Vegetarian Dining: Both offer abundant Indian restaurants in Phuket, Bangkok, Hanoi, Da Nang & Hoi An."
+        ]
+      },
+      {
+        "heading": "Which Destination Suits Honeymooners vs Families vs Friends?",
+        "content": "Couples celebrating milestones often adore Vietnam’s romantic Ha Long overnight balcony cruises and lantern-lit Hoi An evenings, OR Krabi’s quiet cliff resorts in Thailand. Friend groups and families seeking water sports, easy nightlife, and theme parks (Safari World / Phi Phi snorkeling) tend to get maximum instant fun in Thailand.",
+        "bulletPoints": [
+          "Best Weather Window Thailand (Phuket/Krabi): November to April.",
+          "Best Weather Window Vietnam (Hanoi + Da Nang): February to April & September to November."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "thailand-bangkok-phuket-krabi-island-tour-6d5n",
+      "vietnam-hanoi-halong-bay-danang-bana-hills-6d5n"
     ]
   },
   {

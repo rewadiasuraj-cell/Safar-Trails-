@@ -1,0 +1,88 @@
+{
+  "slug": "thailand",
+  "name": "Thailand",
+  "category": "International",
+  "tagline": "Phi Phi Turquoise Lagoons, Krabi Limestone Cliffs & Bangkok Nightlife",
+  "state": "Thailand",
+  "heroImage": "/content/destinations/thailand/1.jpg",
+  "cardImage": "/content/destinations/thailand/1.jpg",
+  "shortDescription": "Speedboat island-hopping across Maya Bay & Phi Phi, Krabi's emerald 4-Island lagoons, Bangkok Chao Phraya river cruises, and easy visa-exempt entry for Indians.",
+  "fullOverview": "With direct 4-hour flights from Delhi, Mumbai, Bengaluru, Chennai, and Kolkata—and streamlined visa-free entry policies for Indian passport holders—Thailand remains the easiest, highest-value tropical escape abroad. Pair turquoise Andaman Sea lagoons around Phuket and Krabi with Bangkok’s glittering river temples, rooftop dining, and floating markets in one custom itinerary curated by Safar Trails.",
+  "bestTime": "November to April (Calm turquoise Andaman seas & breezy 24°C–32°C island weather) | May to October (Lush greenery & discounted 5★ beach resorts)",
+  "temperatureRange": "Year-Round Tropical: 24°C - 34°C",
+  "startingPrice": 27999,
+  "idealDays": "5 to 7 Days",
+  "highlights": [
+    "Phuket Phi Phi & Maya Bay speedboat tour with snorkeling & buffet lunch",
+    "Krabi 4-Island longtail boat cruise (Railay Beach, Poda, Chicken & Tup Islands)",
+    "Chao Phraya Princess Sunset/Dinner Cruise past illuminated Wat Arun in Bangkok",
+    "Bangkok City Temples: Grand Palace, Wat Pho Reclining Buddha & Chatuchak / Pratunam markets",
+    "Optional Phuket Big Buddha, Old Town & James Bond Island Phang Nga Bay tour",
+    "Private airport pickups, domestic flight/ferry coordination & Indian-friendly dining guides"
+  ],
+  "howToReach": {
+    "air": "Suvarnabhumi (BKK), Don Mueang (DMK), and Phuket (HKT) receive dozens of daily direct flights (3.5–4.5 hrs) from Delhi, Mumbai, Bengaluru, Chennai, Hyderabad & Kolkata.",
+    "rail": "Within Bangkok, BTS Skytrain and MRT subways skip traffic; short 75-minute domestic flights link Bangkok to Phuket/Krabi.",
+    "road": "Scenic 2.5-hour coastal highways or 2-hour Andaman ferries connect Phuket, Phang Nga, and Krabi seamlessly."
+  },
+  "topAttractions": [
+    {
+      "name": "Phi Phi Islands & Maya Bay (from Phuket / Krabi)",
+      "description": "Emerald coves walled by sheer limestone cliffs—famed for Pileh Lagoon swimming and coral snorkeling.",
+      "image": "/content/destinations/thailand/1.jpg"
+    },
+    {
+      "name": "Krabi Railay Beach & 4-Islands",
+      "description": "Laid-back coastal limestone peninsula only reachable by wooden longtail boat, perfect for couples.",
+      "image": "/content/destinations/thailand/1.jpg"
+    },
+    {
+      "name": "Bangkok Grand Palace, Wat Arun & River Cruise",
+      "description": "Ornate golden spires along the Chao Phraya paired with bustling night street markets and megamalls.",
+      "image": "/content/destinations/thailand/1.jpg"
+    },
+    {
+      "name": "James Bond Island (Phang Nga Bay)",
+      "description": "Sea-cave kayaking amidst towering karsts jutting straight from emerald coastal waters.",
+      "image": "/content/destinations/thailand/1.jpg"
+    }
+  ],
+  "stayCategories": [
+    {
+      "category": "4★ Beachfront Resorts (Patong / Ao Nang / Sukhumvit)",
+      "priceRange": "₹3,800 – ₹8,500 / night",
+      "recommendation": "Central access to boats, Indian restaurants, and night markets for families and groups."
+    },
+    {
+      "category": "5★ Honeymoon Cliff & Lagoon Villas (Krabi / Phuket)",
+      "priceRange": "₹12,000 – ₹30,000 / night",
+      "recommendation": "Sea-facing pools in Kata Noi, Kamala, or Tubkaek Beach for romantic privacy."
+    }
+  ],
+  "travelTips": [
+    "Always verify current Thai Immigration Digital Arrival Card (TDAC) / visa-exemption rules 7 days prior to departure and carry proof of hotel, return flight & minimum THB 10,000–20,000 cash.",
+    "For Phi Phi & 4-Island tours, carry THB 400 cash per adult if national park conservation fees are collected at the jetty.",
+    "Combine Phuket (2N) + Krabi (2N) + Bangkok (1-2N) rather than staying only in Pattaya if beaches & clarity matter most.",
+    "Book a Chao Phraya dinner cruise upper-deck table early for unobstructed views of lit Wat Arun."
+  ],
+  "faqs": [
+    {
+      "question": "How much does a 6-day Phuket, Krabi and Bangkok package cost from India?",
+      "answer": "Our 6D/5N Thailand Phuket–Krabi–Bangkok land package starts at ₹27,999 per person on twin sharing, covering 4-star stays, daily breakfast, Phi Phi Island speedboat tour, Krabi 4-Island cruise, Bangkok dinner cruise, and private airport transfers."
+    },
+    {
+      "question": "Do Indian passport holders need a visa in advance for Thailand?",
+      "answer": "Thailand offers visa-exempt entry / Visa on Arrival schemes for Indian tourists depending on active government gazettes (plus mandatory digital arrival registration before travel). Safar Trails shares exact document checklists before your flight."
+    },
+    {
+      "question": "Which is better for couples: Phuket + Krabi or Bangkok + Pattaya?",
+      "answer": "Phuket and Krabi offer dramatically clearer turquoise beaches, quieter resorts, and iconic island-hopping, making them far better for honeymoons and families; Bangkok adds unbeatable shopping and nightlife."
+    },
+    {
+      "question": "What is the best season to visit Thailand?",
+      "answer": "November to April brings calm seas and sunny beach weather across Phuket and Krabi. May to October sees brief tropical showers with lush landscapes and lower hotel tariffs."
+    }
+  ],
+  "seoTitle": "Thailand Tour Packages 2027 – Phuket, Krabi & Bangkok",
+  "seoDescription": "Book 6D/5N Thailand packages from ₹27,999. Includes Phuket Phi Phi speedboat, Krabi 4-Island tour, Bangkok Chao Phraya cruise, 4★ hotels & transfers."
+}

@@ -46,7 +46,7 @@ export const SpecialOfferSection: React.FC = () => {
               <br className="hidden sm:block" /> is yours to change
             </h2>
             <p className="mt-3.5 text-sm sm:text-[15px] text-stone-300 leading-relaxed max-w-md">
-              {packagesData.length} ready trips across India — swap a hotel, add a day, move
+              {packagesData.length} ready trips across India &amp; abroad — swap a hotel, add a day, move
               the dates. Prices include tax, and nothing is confirmed until you say so.
             </p>
             <Link

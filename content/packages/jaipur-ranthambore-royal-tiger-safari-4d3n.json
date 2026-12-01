@@ -1,0 +1,143 @@
+{
+  "id": "pkg-jaipur-ranthambore-4d3n",
+  "slug": "jaipur-ranthambore-royal-tiger-safari-4d3n",
+  "title": "Jaipur Palaces & Ranthambore Tiger Safari (4D/3N)",
+  "destination": "Jaipur & Ranthambore, Rajasthan",
+  "destinationSlug": "jaipur",
+  "state": "Rajasthan",
+  "durationDays": 4,
+  "durationNights": 3,
+  "startingPrice": 13999,
+  "originalPrice": 17500,
+  "tripType": [
+    "Family",
+    "Couple",
+    "Weekend",
+    "Heritage",
+    "Adventure"
+  ],
+  "hotelCategory": "Deluxe 4★",
+  "ratings": 4.9,
+  "reviewCount": 88,
+  "startingCity": "Delhi NCR / Jaipur",
+  "bestFor": "Families, Wildlife Enthusiasts & Delhi Weekend Travellers",
+  "heroImage": "/content/destinations/rajasthan/1.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/rajasthan/1.jpg",
+      "caption": "Grand Sandstone Courtyards of Amer Fort, Jaipur"
+    },
+    {
+      "src": "/content/destinations/rajasthan/3.jpg",
+      "caption": "Hawa Mahal & Pink City Heritage Streets"
+    },
+    {
+      "src": "/content/destinations/rajasthan/2.jpg",
+      "caption": "Royal Rajasthani Architecture & Wilderness Trails"
+    }
+  ],
+  "overview": "Combine Rajasthan’s royal Pink City with thrilling wild Bengal Tiger sightings in one crisp 4-day getaway from Delhi NCR or Jaipur. Spend 2 nights exploring Amer Fort, Hawa Mahal, Jantar Mantar, City Palace, and Nahargarh sunset cliffs in Jaipur, then drive 3.5 hours to Sawai Madhopur for an overnight jungle lodge stay and guided morning/evening safari inside Ranthambore Tiger Reserve.",
+  "packageDetails": [
+    {
+      "label": "Duration",
+      "value": "3 Nights / 4 Days"
+    },
+    {
+      "label": "Route",
+      "value": "Delhi / Jaipur → Jaipur (2N) → Ranthambore (1N) → Delhi / Jaipur"
+    },
+    {
+      "label": "Accommodation",
+      "value": "4★ Boutique Hotel in Jaipur + Jungle Resort near Ranthambore Gates"
+    },
+    {
+      "label": "Transfers",
+      "value": "100% Private AC Sedan / Innova Crysta"
+    }
+  ],
+  "highlights": [
+    "Amer Fort Sheesh Mahal, Jal Mahal & sunset views from Nahargarh Fort",
+    "Iconic Hawa Mahal, Jantar Mantar & City Palace guided sightseeing",
+    "Ranthambore National Park tiger safari zone permit coordination",
+    "Visit hilltop 10th-century UNESCO Ranthambore Fort overlooking Padam Talao",
+    "Expressway road pickup from Delhi NCR or Jaipur Airport/Station"
+  ],
+  "inclusions": [
+    "3 Nights stay (2N Jaipur 4★ hotel, 1N Ranthambore wildlife resort).",
+    "Daily Breakfast (plus All Meals during Ranthambore jungle lodge night).",
+    "100% Private AC Sedan/SUV for all transfers and Jaipur sightseeing.",
+    "Safari permit booking assistance + driver allowances, tolls & parking."
+  ],
+  "exclusions": [
+    "Ranthambore official Canter / Gypsy safari permit fee (~₹1,500–₹3,200/person at actuals depending on zone & vehicle).",
+    "Monument entry fees in Jaipur, lunches, personal tips & 5% GST."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Arrival in Jaipur – Hawa Mahal, City Palace & Jantar Mantar",
+      "location": "Jaipur",
+      "description": "Pickup in Delhi NCR (early morning via expressway) or Jaipur Airport/Station. Check in and tour the Old Pink City: City Palace royal courtyards, Jantar Mantar sundial observatory, and iconic Hawa Mahal facade.",
+      "morningActivity": "Delhi / Jaipur pickup & check-in",
+      "afternoonActivity": "City Palace Museum & Jantar Mantar UNESCO site",
+      "eveningActivity": "Hawa Mahal sunset photos & Johari Bazaar stroll",
+      "stay": "4★ Heritage/Boutique Hotel, Jaipur",
+      "mealsIncluded": "No meals Day 1",
+      "transfers": "Private AC cab"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Amer Fort, Jal Mahal & Nahargarh Sunset",
+      "location": "Jaipur",
+      "description": "Ascend hillside Amer Fort at opening hour to tour Sheesh Mahal and Diwan-i-Aam, stop beside Jal Mahal water palace, browse Sanganer block-printing crafts, and catch golden dusk views over Jaipur from Nahargarh Fort.",
+      "morningActivity": "Amer Fort tour & Jal Mahal photo stop",
+      "afternoonActivity": "Albert Hall Museum / Birla Mandir & local craft markets",
+      "eveningActivity": "Nahargarh Fort sunset & optional Chokhi Dhani village dinner",
+      "stay": "4★ Heritage/Boutique Hotel, Jaipur",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private AC sightseeing cab"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Jaipur to Ranthambore – Afternoon Safari & Forest Lodge",
+      "location": "Ranthambore",
+      "description": "Drive ~3.5 hours south to Sawai Madhopur. After lunch at your wildlife resort, head out on your 2:30 PM afternoon jungle safari tracking Royal Bengal Tigers, leopards, sambar deer, and ancient banyan lakes.",
+      "morningActivity": "Breakfast & highway drive Jaipur → Ranthambore",
+      "afternoonActivity": "Afternoon Jeep / Canter Jungle Safari in Ranthambore Reserve",
+      "eveningActivity": "Bonfire wildlife stories & lodge dinner",
+      "stay": "Wildlife Resort, Ranthambore",
+      "mealsIncluded": "Breakfast, Lunch & Dinner",
+      "transfers": "Private intercity cab"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Optional Morning Safari / Ranthambore Fort → Departure",
+      "location": "Ranthambore → Jaipur / Delhi",
+      "description": "Opt for a crisp 6:00 AM morning tiger safari (best sighting odds!) or visit historic Ranthambore Fort before returning comfortably to Jaipur or Delhi NCR.",
+      "morningActivity": "Optional 6:00 AM second safari or Ranthambore Fort walk",
+      "afternoonActivity": "Drive back to Jaipur Airport/Station or Delhi NCR",
+      "stay": "Tour Concludes",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private departure cab"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a Jaipur and Ranthambore tour package cost?",
+      "answer": "Our 4D/3N Jaipur & Ranthambore land package starts at ₹13,999 per person on twin sharing from Jaipur or Delhi, covering 3 nights stay, meals, and private AC cab. Official Ranthambore safari permits are booked at government actuals (~₹1,500 Canter / ~₹2,900+ shared Gypsy)."
+    },
+    {
+      "question": "Which Ranthambore safari zones have the best tiger sightings?",
+      "answer": "Core Zones 1 through 5 (especially Zone 2, Zone 3 Padam Talao, and Zone 4) are famous for lake-side sightings, though Zone 6–10 also produce frequent sightings. Booking 60+ days ahead maximizes Zone 1–5 availability."
+    },
+    {
+      "question": "Can we combine this with Agra Taj Mahal for a Golden Triangle + Tiger Safari?",
+      "answer": "Yes! Simply extend by 1 night (5D/4N) to travel Delhi → Agra (Taj Mahal) → Ranthambore → Jaipur → Delhi."
+    }
+  ],
+  "season": "October to June (Tiger Reserve Open)",
+  "seoTitle": "Jaipur & Ranthambore Tour (4D/3N) – Fort & Tiger Safari",
+  "seoDescription": "Book 4D/3N Jaipur & Ranthambore tiger safari tour from ₹13,999 ex-Delhi/Jaipur. Includes Amer Fort, Hawa Mahal, jungle resort & safari permit help.",
+  "isFeatured": true,
+  "isPopular": true
+}

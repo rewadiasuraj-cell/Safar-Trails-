@@ -1,0 +1,88 @@
+{
+  "slug": "dubai",
+  "name": "Dubai",
+  "category": "International",
+  "tagline": "Burj Khalifa Skylines, Desert Safaris & Marina Luxury for Indian Travellers",
+  "state": "UAE",
+  "heroImage": "/content/destinations/dubai/1.jpg",
+  "cardImage": "/content/destinations/dubai/1.jpg",
+  "shortDescription": "Burj Khalifa 124th-floor views, golden-dune BBQ desert safaris, Dubai Marina Dhow cruises, Palm Jumeirah Atlantis vistas, and Abu Dhabi Grand Mosque day trips.",
+  "fullOverview": "Just a 3.5-hour direct flight from Delhi, Mumbai, Bengaluru, and Hyderabad, Dubai is India’s favorite international luxury getaway for families, honeymooners, and first-time flyers. Combining futuristic landmarks like the Burj Khalifa and Museum of the Future with Arabian golden dunes, duty-free malls, Indian-friendly hospitality, and smooth 30-day e-visa processing, Safar Trails handles Dubai visa assistance, airport pickups, verified 4-star Downtown/Bur Dubai hotels, and pre-booked attraction slots.",
+  "bestTime": "November to March (Pleasant 18°C–28°C Global Village & Miracle Garden season) | April to October (Indoor attractions & lower 5★ hotel tariffs)",
+  "temperatureRange": "Winter: 16°C - 26°C | Summer: 30°C - 44°C",
+  "startingPrice": 38999,
+  "idealDays": "5 to 6 Days",
+  "highlights": [
+    "Burj Khalifa 124th & 125th Floor At The Top tickets + Dubai Fountain Lake Show",
+    "Evening Red Dunes Desert Safari with dune bashing, belly dance, Tanoura & BBQ dinner",
+    "Luxury Dubai Marina Dhow Cruise dinner past lit skyscrapers & Ain Dubai",
+    "Abu Dhabi day trip: Sheikh Zayed Grand Mosque, Heritage Village & Ferrari World photo stop",
+    "Miracle Garden, Global Village (winter) & Museum of the Future guided slots",
+    "Full UAE Tourist Visa & OK-to-Board coordination from India"
+  ],
+  "howToReach": {
+    "air": "Dubai International Airport (DXB) connects non-stop in 3–4 hours from Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, Kochi, Ahmedabad, and Jaipur.",
+    "rail": "Not applicable from India; within Dubai, the driverless Dubai Metro Red & Green lines link DXB Airport, Downtown Dubai, Mall of the Emirates, and Dubai Marina effortlessly.",
+    "road": "Private AC transfers connect Dubai to Abu Dhabi (~90 mins via Sheikh Zayed Road) and Sharjah (~35 mins)."
+  },
+  "topAttractions": [
+    {
+      "name": "Burj Khalifa & Dubai Mall",
+      "description": "World's tallest tower rising 828 m above Downtown Dubai, paired with Dubai Aquarium and evening musical fountains.",
+      "image": "/content/destinations/dubai/1.jpg"
+    },
+    {
+      "name": "Lahbab Red Dunes Desert Safari",
+      "description": "4x4 Land Cruiser dune bashing, sandboarding, sunset photography, henna, camel rides, and live entertainment BBQ dinner.",
+      "image": "/content/destinations/dubai/1.jpg"
+    },
+    {
+      "name": "Dubai Marina & Palm Jumeirah",
+      "description": "Skyline yachts, Marina evening dhow cruise, The View at The Palm, and Atlantis Aquaventure waterpark.",
+      "image": "/content/destinations/dubai/1.jpg"
+    },
+    {
+      "name": "Sheikh Zayed Grand Mosque (Abu Dhabi)",
+      "description": "Architecturally stunning white-marble mosque featuring crystal chandeliers and reflective pools on an easy day tour.",
+      "image": "/content/destinations/dubai/1.jpg"
+    }
+  ],
+  "stayCategories": [
+    {
+      "category": "Bur Dubai / Al Barsha 4★ City Hotels",
+      "priceRange": "₹5,500 – ₹9,500 / night",
+      "recommendation": "Great value near metro stations and Indian vegetarian restaurants, ideal for families."
+    },
+    {
+      "category": "Downtown Dubai & Dubai Marina 5★ Luxury Hotels",
+      "priceRange": "₹16,000 – ₹35,000+ / night",
+      "recommendation": "Burj Khalifa fountain views or waterfront beach access for honeymoon couples."
+    }
+  ],
+  "travelTips": [
+    "Apply for your UAE 30-day single-entry tourist e-visa 10–14 days before departure; US/UK/Schengen valid visa holders among Indian passport holders qualify for Visa on Arrival.",
+    "Book Museum of the Future and prime sunset (5 PM–6:30 PM) Burj Khalifa slots 3–4 weeks ahead as they sell out first.",
+    "Stay hydrated in summer and schedule outdoor Desert Safaris strictly after 3:30 PM.",
+    "Carry a modest scarf and full-length clothing for women visiting Sheikh Zayed Grand Mosque in Abu Dhabi (abayas are no longer loaned free on-site)."
+  ],
+  "faqs": [
+    {
+      "question": "How much does a 5-day Dubai tour package from India cost?",
+      "answer": "Our 5D/4N Dubai land package starts at ₹38,999 per person on twin sharing, including 4-star hotel, daily breakfast, Dubai Marina Dhow Cruise, Desert Safari with BBQ dinner, half-day city tour, Burj Khalifa 124th-floor ticket, Abu Dhabi tour, and private airport transfers (excluding airfare & visa)."
+    },
+    {
+      "question": "Do Indian citizens need a Dubai visa in advance?",
+      "answer": "Yes, most Indian passport holders require a pre-approved UAE 30-day tourist e-visa before boarding (unless holding a valid US, UK, or Schengen visa/residence permit). Safar Trails handles complete UAE e-visa documentation."
+    },
+    {
+      "question": "What is the best time to visit Dubai with family or on a honeymoon?",
+      "answer": "November to March offers comfortable 18°C–28°C weather when Global Village, Miracle Garden, and outdoor beach clubs are in full swing."
+    },
+    {
+      "question": "Are Indian vegetarian and Jain meals easily available in Dubai?",
+      "answer": "Yes, Bur Dubai, Karama, Downtown, and Marina offer hundreds of pure-vegetarian and Jain restaurants, and our desert safari & dhow cruises serve dedicated veg buffets."
+    }
+  ],
+  "seoTitle": "Dubai Tour Packages 2027 – Burj Khalifa, Visa & Safari",
+  "seoDescription": "Book custom 5D/4N Dubai tour packages from ₹38,999. Includes 4★ stays, Burj Khalifa, Desert Safari, Marina Dhow Cruise, Abu Dhabi & UAE visa help."
+}

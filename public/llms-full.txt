@@ -104,11 +104,22 @@ Safar Trails (safartrails.co.in) is an Indian travel agency specializing in cust
 - **Best Season**: October to April.
 
 ### Sikkim & Northeast
-- **URL**: https://safartrails.co.in/destinations/northeast-india
+- **URL**: https://safartrails.co.in/destinations/sikkim | https://safartrails.co.in/destinations/northeast-india
 - **Featured Packages**:
   - [Sikkim Explorer (6D/5N)](https://safartrails.co.in/tour-packages/sikkim-explorer): Gangtok, Tsomgo Lake, Baba Mandir, Lachung, and Yumthang Valley (Valley of Flowers). Starting ₹16,999 per person.
+  - [Gangtok & Darjeeling Himalayan Duo (6D/5N)](https://safartrails.co.in/tour-packages/gangtok-darjeeling-himalayan-duo-6d5n): Starting ₹15,999 per person ex-Bagdogra/NJP. Includes Tsomgo Lake, Baba Mandir, Tiger Hill sunrise & Batasia Loop.
   - [Meghalaya Living Root Bridges (6D/5N)](https://safartrails.co.in/tour-packages/meghalaya-living-root-bridges-dawki-shillong): Shillong, Cherrapunjee waterfalls, Double Decker Living Root Bridge trek, Dawki crystal clear Umngot river, and Mawlynnong clean village. Starting ₹18,999 per person.
-- **Travel Guide**: [Meghalaya & Assam First-Timer Guide](https://safartrails.co.in/guides/meghalaya-assam-first-timer-guide-northeast)
+- **Travel Guides**: [Sikkim Nathula Permit & Snow Guide](https://safartrails.co.in/guides/sikkim-nathula-permit-lachung-gurudongmar-travel-guide) | [Meghalaya & Assam First-Timer Guide](https://safartrails.co.in/guides/meghalaya-assam-first-timer-guide-northeast)
+
+### Jaipur, Ranthambore & Ooty-Kodaikanal
+- **Jaipur & Ranthambore**: [Jaipur & Ranthambore Tours](https://safartrails.co.in/destinations/jaipur) — [4D/3N Fort & Tiger Safari Package](https://safartrails.co.in/tour-packages/jaipur-ranthambore-royal-tiger-safari-4d3n) starting ₹13,999 per person.
+- **Ooty & Kodaikanal**: [Ooty & Kodaikanal Tours](https://safartrails.co.in/destinations/ooty-kodaikanal) — [5D/4N Nilgiri Mist Escape](https://safartrails.co.in/tour-packages/ooty-kodaikanal-nilgiri-mist-tour-5d4n) starting ₹14,499 per person.
+
+### International Holidays from India (Dubai, Bali, Thailand, Vietnam)
+- **Dubai (UAE)**: [Dubai Packages](https://safartrails.co.in/destinations/dubai) | [5D/4N Burj Khalifa & Desert Safari](https://safartrails.co.in/tour-packages/dubai-burj-khalifa-desert-safari-tour-5d4n) starting ₹38,999/person (land) | [Dubai Travel Guide for Indians](https://safartrails.co.in/guides/dubai-travel-guide-indian-tourists-visa-cost-best-time).
+- **Bali (Indonesia)**: [Bali Packages](https://safartrails.co.in/destinations/bali) | [6D/5N Ubud Pool Villa & Nusa Penida](https://safartrails.co.in/tour-packages/bali-ubud-kuta-nusa-penida-honeymoon-6d5n) starting ₹32,999/person (land) | [Bali Honeymoon Guide](https://safartrails.co.in/guides/bali-honeymoon-travel-guide-indian-couples-visa-cost).
+- **Thailand**: [Thailand Packages](https://safartrails.co.in/destinations/thailand) | [6D/5N Phuket, Krabi & Bangkok](https://safartrails.co.in/tour-packages/thailand-bangkok-phuket-krabi-island-tour-6d5n) starting ₹27,999/person (land).
+- **Vietnam**: [Vietnam Packages](https://safartrails.co.in/destinations/vietnam) | [6D/5N Hanoi, Ha Long Cruise & Golden Bridge](https://safartrails.co.in/tour-packages/vietnam-hanoi-halong-bay-danang-bana-hills-6d5n) starting ₹34,999/person (land) | [Thailand vs Vietnam Comparison Guide](https://safartrails.co.in/guides/thailand-vs-vietnam-indian-travellers-budget-visa-guide).
 
 ### Ladakh
 - **URL**: https://safartrails.co.in/destinations/ladakh

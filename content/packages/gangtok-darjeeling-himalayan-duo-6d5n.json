@@ -1,0 +1,173 @@
+{
+  "id": "pkg-gangtok-darjeeling-6d5n",
+  "slug": "gangtok-darjeeling-himalayan-duo-6d5n",
+  "title": "Gangtok & Darjeeling Himalayan Duo – Tsomgo & Tiger Hill (6D/5N)",
+  "destination": "Gangtok & Darjeeling, Sikkim & WB",
+  "destinationSlug": "sikkim",
+  "state": "Sikkim",
+  "durationDays": 6,
+  "durationNights": 5,
+  "startingPrice": 15999,
+  "originalPrice": 19999,
+  "tripType": [
+    "Family",
+    "Couple",
+    "Honeymoon",
+    "Nature",
+    "Relaxation"
+  ],
+  "hotelCategory": "Deluxe 4★",
+  "ratings": 4.9,
+  "reviewCount": 124,
+  "startingCity": "Bagdogra Airport (IXB) / New Jalpaiguri (NJP)",
+  "bestFor": "Families, Couples & First-Time Eastern Himalaya Travellers",
+  "heroImage": "/content/destinations/darjeeling/1.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/darjeeling/1.jpg",
+      "caption": "Kanchenjunga Morning Views & Himalayan Tea Hills of Darjeeling"
+    },
+    {
+      "src": "/content/packages/sikkim-explorer/hero.jpg",
+      "caption": "Scenic Gangtok & Eastern Himalayan Monasteries"
+    },
+    {
+      "src": "/content/packages/sikkim-explorer/tsomgo-lake-yak.jpg",
+      "caption": "Glacial Tsomgo Lake & Mountain Yak Trails"
+    }
+  ],
+  "overview": "Pair two iconic Eastern Himalayan classics in one smooth 6-day itinerary starting from Bagdogra (IXB) or NJP Station. Spend 3 nights in clean, monastery-dotted Gangtok with excursions to high-altitude Tsomgo Glacial Lake & Baba Mandir (plus optional Nathula Pass), then cross scenic tea-garden hills to spend 2 nights in Darjeeling for sunrise over Mount Kanchenjunga from Tiger Hill, Batasia Loop, and misty estate walks.",
+  "packageDetails": [
+    {
+      "label": "Duration",
+      "value": "5 Nights / 6 Days"
+    },
+    {
+      "label": "Route",
+      "value": "Bagdogra/NJP → Gangtok (3N) → Darjeeling (2N) → Bagdogra/NJP"
+    },
+    {
+      "label": "Accommodation",
+      "value": "4★ Mountain View Hotels near MG Marg & Chowrasta Mall Road"
+    },
+    {
+      "label": "Meals Included",
+      "value": "Daily Breakfast & Dinner (5 Breakfasts & 5 Dinners)"
+    },
+    {
+      "label": "Transfers",
+      "value": "100% Private Himalayan Vehicle (WagonR/Dzire or Innova/Xylo)"
+    }
+  ],
+  "highlights": [
+    "Tsomgo Glacial Lake (12,310 ft) & Baba Harbhajan Singh Mandir excursion with permit",
+    "Optional Indo-China border pass visit to Nathula (14,140 ft, Wed–Sun)",
+    "Gangtok city highlights: Rumtek/Enchey Monastery, Tashi Viewpoint & Bakthang Falls",
+    "Dawn sunrise over Mt. Kanchenjunga from Tiger Hill + Ghoom Monastery & Batasia Loop",
+    "Happy Valley Tea Estate, Himalayan Mountaineering Institute & Chowrasta Mall Road",
+    "Scenic Mirik Lake pine drive en route back to Bagdogra Airport / NJP"
+  ],
+  "inclusions": [
+    "5 Nights stay in vetted 4★ hotels (3N Gangtok, 2N Darjeeling).",
+    "Daily Breakfast and Dinner throughout.",
+    "Tsomgo Lake & Baba Mandir Restricted Area Permits + dedicated private sightseeing cab.",
+    "All airport/station transfers (IXB/NJP), parking, driver allowances & tolls."
+  ],
+  "exclusions": [
+    "Flights or train tickets to Bagdogra / NJP.",
+    "Nathula Pass optional permit & vehicle surcharge (~₹4,500–₹6,000 per cab Wed–Sun).",
+    "Darjeeling Toy Train joyride tickets (booked via IRCTC), ropeway, entry fees & 5% GST."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Bagdogra / NJP to Gangtok via Teesta River",
+      "location": "Gangtok",
+      "description": "Meet your driver at Bagdogra Airport or NJP Station and drive ~4.5 hours beside the emerald Teesta River into Gangtok. Spend your evening strolling clean, vibrant MG Marg.",
+      "morningActivity": "IXB / NJP pickup & drive up Teesta Gorge",
+      "afternoonActivity": "Check into Gangtok hotel",
+      "eveningActivity": "Walk traffic-free MG Marg cafes & local craft shops",
+      "stay": "4★ Hotel in Gangtok",
+      "mealsIncluded": "Dinner",
+      "transfers": "Private mountain vehicle"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Tsomgo Lake, Baba Mandir & Optional Nathula Pass",
+      "location": "East Sikkim",
+      "description": "Drive past alpine cliffs up to shimmering Tsomgo Glacial Lake (enjoy optional yak ride along snow banks) and Baba Harbhajan Singh Mandir. Add Nathula Pass (14,140 ft) if pre-permitted Wed–Sun.",
+      "morningActivity": "Scenic climb to Tsomgo Lake (12,310 ft)",
+      "afternoonActivity": "Baba Mandir & optional Nathula Indo-China border",
+      "eveningActivity": "Return to Gangtok for warm dinner",
+      "stay": "4★ Hotel in Gangtok",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private permitted Sikkim vehicle"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Gangtok Monasteries, Viewpoints & Botanical Gardens",
+      "location": "Gangtok",
+      "description": "Explore Tashi Viewpoint (famous for Kanchenjunga morning glow), Ganesh Tok, Bakthang Waterfall, Do Drul Chorten stupa, Namgyal Institute of Tibetology, and Flower Exhibition Centre.",
+      "morningActivity": "Tashi Viewpoint & Bakthang Falls",
+      "afternoonActivity": "Do Drul Chorten, Tibetology Institute & optional Ropeway",
+      "eveningActivity": "Leisure evening on MG Marg",
+      "stay": "4★ Hotel in Gangtok",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private local cab"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Gangtok to Darjeeling Across Tea Estates",
+      "location": "Gangtok → Darjeeling",
+      "description": "Descend via Singtam and cross picturesque Peshok tea gardens into misty Darjeeling (~4 hours). Check in and walk iconic Chowrasta Mall Road.",
+      "morningActivity": "Drive through Peshok viewpoints & Lovers Meet Sangam",
+      "afternoonActivity": "Check into Darjeeling hotel near Mall Road",
+      "eveningActivity": "Hot Darjeeling first-flush tea & Chowrasta promenade",
+      "stay": "4★ Hotel in Darjeeling",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private inter-hill transfer"
+    },
+    {
+      "dayNumber": 5,
+      "title": "Tiger Hill Sunrise, Batasia Loop & Darjeeling Highlights",
+      "location": "Darjeeling",
+      "description": "Wake at 4:00 AM for unforgettable sunrise colors hitting Kanchenjunga from Tiger Hill, returning via Ghoom Monastery and Batasia Loop War Memorial. Later tour Himalayan Mountaineering Institute, Padmaja Naidu Zoo & Happy Valley Tea Estate.",
+      "morningActivity": "4:00 AM Tiger Hill sunrise, Ghoom Monastery & Batasia Loop",
+      "afternoonActivity": "HMI Museum, Zoological Park, Japanese Peace Pagoda & Tea Estate",
+      "eveningActivity": "Optional Toy Train joyride & farewell dinner",
+      "stay": "4★ Hotel in Darjeeling",
+      "mealsIncluded": "Breakfast & Dinner",
+      "transfers": "Private Darjeeling sightseeing cab"
+    },
+    {
+      "dayNumber": 6,
+      "title": "Darjeeling to Bagdogra / NJP via Mirik Lake",
+      "location": "Darjeeling → IXB / NJP",
+      "description": "Check out after breakfast and drive down via pine-bordered Mirik Lake and Simana viewpoint (time permitting) to Bagdogra Airport or NJP Station.",
+      "morningActivity": "Drive past Mirik Lake & Nepal border viewpoints",
+      "afternoonActivity": "Drop at Bagdogra Airport (IXB) or NJP Station",
+      "stay": "Tour Concludes",
+      "mealsIncluded": "Breakfast",
+      "transfers": "Private departure transfer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a 6-day Gangtok and Darjeeling package cost?",
+      "answer": "Our 6D/5N Gangtok & Darjeeling Himalayan Duo starts at ₹15,999 per person on twin sharing from Bagdogra/NJP, including 4-star hotels, daily breakfast & dinner, Tsomgo Lake permits, Tiger Hill sunrise, and private transfers."
+    },
+    {
+      "question": "Can we add Nathula Pass and Darjeeling Toy Train to this package?",
+      "answer": "Yes! Nathula Pass permits (Wed–Sun for Indians with Voter ID/Passport + 2 photos) and IRCTC Toy Train steam/diesel joyrides can be added directly by our team."
+    },
+    {
+      "question": "What is the best season for Gangtok and Darjeeling?",
+      "answer": "March to May (pleasant spring & blooming tea hills) and October to early December (crystal-clear Kanchenjunga sunrise visibility) are top seasons."
+    }
+  ],
+  "season": "All Season (Mar–May & Oct–Dec Best Mountain Visibility)",
+  "seoTitle": "Gangtok & Darjeeling Package (6D/5N) – Tsomgo & Tiger Hill",
+  "seoDescription": "Book 6D/5N Gangtok & Darjeeling package from ₹15,999 ex-Bagdogra/NJP. Includes Tsomgo Lake, Baba Mandir, Tiger Hill sunrise, breakfast, dinner & cab.",
+  "isFeatured": true,
+  "isPopular": true
+}

@@ -2196,7 +2196,7 @@ export const packagesData: Package[] = [
     "slug": "sikkim-explorer",
     "title": "Sikkim Tour Package – Plan Your Perfect Sikkim Trip",
     "destination": "Sikkim",
-    "destinationSlug": "northeast-india",
+    "destinationSlug": "sikkim",
     "state": "Sikkim",
     "durationDays": 6,
     "durationNights": 5,
@@ -3506,6 +3506,177 @@ export const packagesData: Package[] = [
     "isPopular": true
   },
   {
+    "id": "pkg-bali-6d5n",
+    "slug": "bali-ubud-kuta-nusa-penida-honeymoon-6d5n",
+    "title": "Bali Honeymoon & Island Bliss – Ubud & Nusa Penida (6D/5N)",
+    "destination": "Bali, Indonesia",
+    "destinationSlug": "bali",
+    "state": "Indonesia",
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 32999,
+    "originalPrice": 39999,
+    "tripType": [
+      "Honeymoon",
+      "Couple",
+      "Luxury",
+      "Nature",
+      "Relaxation"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.9,
+    "reviewCount": 148,
+    "startingCity": "Denpasar Ngurah Rai Airport (DPS), Bali",
+    "bestFor": "Honeymoon Couples, Families & Tropical Island Lovers",
+    "heroImage": "/content/destinations/bali/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/bali/1.jpg",
+        "caption": "Bali Rice Terraces & Dramatic Turquoise Nusa Penida Cliffs"
+      }
+    ],
+    "overview": "Fall in love with tropical greenery, turquoise cliffs, and serene pool-villa mornings on Safar Trails' 6 Days / 5 Nights Bali Honeymoon & Island Package. Intelligently split between 2 nights in Ubud’s misty jungle heartland and 3 nights near Kuta/Seminyak’s vibrant beaches, this private chauffeur-driven tour includes West Nusa Penida by fast boat (Kelingking, Broken Beach & Angel's Billabong), Tegalalang Rice Terraces + Bali Swing, Kintamani volcano views, and Uluwatu Temple’s sunset Kecak fire dance.\n\nCouples can upgrade their Ubud nights to a Private Pool Villa with complimentary floral bath and floating breakfast!",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "5 Nights / 6 Days"
+      },
+      {
+        "label": "Stay Split",
+        "value": "3 Nights Kuta/Seminyak 4★ Beach Resort + 2 Nights Ubud Resort / Pool Villa"
+      },
+      {
+        "label": "Island Excursion",
+        "value": "Full-Day West Nusa Penida Speedboat Tour with Local Island Lunch"
+      },
+      {
+        "label": "Transfers",
+        "value": "100% Private AC Car with English-Speaking Balinese Chauffeur"
+      },
+      {
+        "label": "Visa Policy",
+        "value": "Easy 30-Day Indonesian Visa on Arrival / Online e-VOA for Indians"
+      }
+    ],
+    "highlights": [
+      "West Nusa Penida fast-boat island tour: Kelingking Beach, Broken Beach, Angel's Billabong & Crystal Bay",
+      "Ubud adventure: Tegenungan Waterfall, Tegalalang Rice Terrace & single Bali Swing experience",
+      "Scenic Kintamani Mount Batur volcanic viewpoint & Tirta Empul Holy Spring Temple",
+      "Tanjung Benoa water sports (1x Banana Boat included) & Uluwatu Cliff Temple Kecak sunset dance",
+      "Handara Gate / Ulun Danu Beratan Lake Temple & Tanah Lot ocean sunset option",
+      "100% Private airport pickups, hotel transfers & optional floating breakfast pool-villa upgrade"
+    ],
+    "inclusions": [
+      "5 Nights stay in vetted 4★ resorts (3N Seminyak/Kuta + 2N Ubud; Pool Villa upgrade available).",
+      "Daily Breakfast at all resorts + Island Lunch during Nusa Penida tour.",
+      "Return Denpasar Airport (DPS) private transfers + all inter-hotel & sightseeing drives in private AC cab.",
+      "Return Sanur–Nusa Penida fast-boat tickets + private island car on Nusa Penida.",
+      "Uluwatu Temple entry & Kecak Dance tickets, Tegenungan Waterfall & Bali Swing pass."
+    ],
+    "exclusions": [
+      "International flights between India and Denpasar (DPS).",
+      "Indonesian Visa on Arrival (IDR 500,000 ~₹2,700) & Bali Tourist Levy (IDR 150,000 ~₹800).",
+      "Optional Tanjung Benoa jet ski / parasailing / sea-walker upgrades & floating breakfast.",
+      "Lunches/dinners not specified, travel insurance & 5% GST / TCS as applicable."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Bali – Transfer to Seminyak / Kuta Beach Resort",
+        "location": "Kuta / Seminyak",
+        "description": "Land at Denpasar Airport, breeze through Visa on Arrival, and meet your English-speaking Balinese chauffeur for a private transfer to your beach hotel. Spend your first evening strolling the surf at Seminyak or Kuta Beach.",
+        "morningActivity": "DPS Airport meet-and-greet & private hotel transfer",
+        "afternoonActivity": "Check-in & relax beside resort pool",
+        "eveningActivity": "Sunset beach walk & dinner along Seminyak / Kuta cafes",
+        "stay": "4★ Beach Resort, Kuta / Seminyak",
+        "mealsIncluded": "No meals Day 1",
+        "transfers": "Private airport pickup"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Tanjung Benoa Water Sports & Uluwatu Sunset Kecak Dance",
+        "location": "Nusa Dua & Uluwatu",
+        "description": "Begin at Tanjung Benoa beach for complimentary Banana Boat fun (optional parasailing/jet ski on spot). Late afternoon, visit dramatic 70-meter Uluwatu sea cliffs for the fiery traditional Kecak Dance at sunset, with optional Jimbaran beachfront candlelight dinner.",
+        "morningActivity": "Breakfast & Tanjung Benoa marine water sports",
+        "afternoonActivity": "Padang Padang beach & scenic cliff drive",
+        "eveningActivity": "Uluwatu Temple clifftop Kecak Fire Dance at sunset",
+        "stay": "4★ Beach Resort, Kuta / Seminyak",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private sightseeing vehicle"
+      },
+      {
+        "dayNumber": 3,
+        "title": "West Nusa Penida Fast Boat – Kelingking & Crystal Bay",
+        "location": "Nusa Penida Island",
+        "description": "Board an early morning fast boat from Sanur Harbour (45 mins) to rugged Nusa Penida. Explore iconic T-Rex-shaped Kelingking Cliff, natural stone arch at Broken Beach, tidal pool Angel's Billabong, and Crystal Bay before sailing back.",
+        "morningActivity": "Sanur Harbour transfer & fast boat to Nusa Penida",
+        "afternoonActivity": "Kelingking Cliff, Angel's Billabong, Broken Beach & island lunch",
+        "eveningActivity": "Return boat to Bali mainland & rest at hotel",
+        "stay": "4★ Beach Resort, Kuta / Seminyak",
+        "mealsIncluded": "Breakfast & Island Lunch",
+        "transfers": "Private mainland & Penida island cabs + Fast Boat"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Transfer to Ubud via Tanah Lot or Ulun Danu & Handara Gate",
+        "location": "Bedugul → Ubud",
+        "description": "Check out and travel north into Bali's misty central highlands. Photograph iconic Handara Gate, visit serene lakeside Ulun Danu Beratan Temple (or Tanah Lot sea shrine), and check into your lush Ubud resort or private pool villa.",
+        "morningActivity": "Check-out & highland drive past emerald lakes",
+        "afternoonActivity": "Handara Gate & Ulun Danu Beratan Temple sightseeing",
+        "eveningActivity": "Check-in to Ubud resort/pool villa & Ubud Market walk",
+        "stay": "4★ Ubud Jungle Resort (or Pool Villa upgrade)",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private inter-hotel sightseeing cab"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Ubud Highlights – Kintamani, Rice Terraces, Bali Swing & Waterfall",
+        "location": "Ubud & Kintamani",
+        "description": "Take a magical morning over Tegalalang Rice Terraces with a thrilling Bali Swing photo session, enjoy Luwak coffee tasting overlooking Mount Batur caldera in Kintamani, and cool off beside cascading Tegenungan Waterfall.",
+        "morningActivity": "Tegalalang Rice Terraces & Bali Swing + Coffee plantation",
+        "afternoonActivity": "Kintamani Mount Batur volcano views & Tirta Empul",
+        "eveningActivity": "Tegenungan Waterfall & optional Balinese couple spa",
+        "stay": "4★ Ubud Jungle Resort (or Pool Villa upgrade)",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private sightseeing vehicle"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Departure from Bali",
+        "location": "Denpasar Airport (DPS)",
+        "description": "Savor breakfast (or floating tray breakfast if booked in a pool villa!) before private airport drop-off at Denpasar Airport for your return flight.",
+        "morningActivity": "Breakfast & Ubud souvenir packing",
+        "afternoonActivity": "Private drop-off at Denpasar Airport (DPS)",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private airport drop-off"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 6-day Bali honeymoon package cost with private pool villa?",
+        "answer": "Our 6D/5N Bali land package starts at ₹32,999 per person with 4-star stays (including Nusa Penida boat, Ubud swing & Uluwatu). Upgrading your 2 Ubud nights to a luxury Private Pool Villa with floating breakfast typically adds just ₹4,500–₹7,500 per person."
+      },
+      {
+        "question": "Are return flights from India included?",
+        "answer": "₹32,999 covers all ground arrangements in Bali; we gladly quote bundled Indigo / Air India / Singapore Airlines / Batik Air return flights from your departure city."
+      },
+      {
+        "question": "Is Nusa Penida fast boat safe and included?",
+        "answer": "Yes, return Sanur–Nusa Penida speedboat tickets, port fees, island lunch, and a private AC vehicle on Nusa Penida are all included in this package."
+      },
+      {
+        "question": "What documents do Indians need for Bali Visa on Arrival?",
+        "answer": "Just a passport valid for 6+ months from return date, confirmed return flight tickets, hotel vouchers, and IDR 500,000 (~₹2,700) VOA fee (payable online beforehand or on landing)."
+      }
+    ],
+    "season": "All Season (April–October Best Dry Weather)",
+    "seoTitle": "Bali Honeymoon Package (6D/5N) – Pool Villa & Nusa Penida",
+    "seoDescription": "Book 6D/5N Bali honeymoon & island package from ₹32,999. Includes Ubud resort/pool villa, Nusa Penida fast boat, Bali Swing, Uluwatu & private driver.",
+    "isFeatured": true,
+    "isPopular": true
+  },
+  {
     "id": "pkg-chardham-yatra-premium",
     "slug": "chardham-yatra-premium",
     "title": "Luxury Chardham Yatra with Helicopter & VIP Darshan (10D/9N)",
@@ -3845,6 +4016,338 @@ export const packagesData: Package[] = [
     "season": "All Season (Sept to May Best Sightseeing & Monsoon Waterfalls Jul–Aug)",
     "seoTitle": "Coorg & Chikmagalur Package (5D/4N) – Bengaluru Cab Price",
     "seoDescription": "Book 5D/4N Coorg & Chikmagalur package from ₹13,999 ex-Bengaluru. Coffee estate stays, Mullayanagiri, Abbey Falls, Golden Temple & private AC cab.",
+    "isFeatured": true,
+    "isPopular": true
+  },
+  {
+    "id": "pkg-dubai-5d4n",
+    "slug": "dubai-burj-khalifa-desert-safari-tour-5d4n",
+    "title": "Dubai Highlights & Desert Safari with Abu Dhabi (5D/4N)",
+    "destination": "Dubai, UAE",
+    "destinationSlug": "dubai",
+    "state": "UAE",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 38999,
+    "originalPrice": 46500,
+    "tripType": [
+      "Family",
+      "Couple",
+      "Luxury",
+      "Honeymoon",
+      "Friends"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.9,
+    "reviewCount": 134,
+    "startingCity": "Dubai International Airport (DXB)",
+    "bestFor": "Families, Honeymoon Couples & First-Time International Travellers",
+    "heroImage": "/content/destinations/dubai/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/dubai/1.jpg",
+        "caption": "Dubai Marina Skyline, Yachts & Sunset Promenade"
+      }
+    ],
+    "overview": "Experience Dubai’s dazzling skyline, golden Arabian dunes, and Abu Dhabi’s architectural marvels in 5 seamless days curated for Indian families and couples. Staying at centrally located 4-star hotels with daily breakfast, your trip bundles Burj Khalifa 124th-floor At The Top entry, Dubai Marina Dhow Cruise dinner, Red Dunes 4x4 Desert Safari with live Tanoura & BBQ buffet, and a guided Abu Dhabi Sheikh Zayed Grand Mosque excursion.\n\nOur team assists end-to-end with your 30-day UAE Tourist e-Visa, airport meet-and-greet at DXB, and optional add-ons like Museum of the Future or Miracle Garden.",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "4 Nights / 5 Days"
+      },
+      {
+        "label": "Destinations Covered",
+        "value": "Dubai Downtown, Palm Jumeirah, Lahbab Dunes, Dubai Marina & Abu Dhabi"
+      },
+      {
+        "label": "Accommodation",
+        "value": "4 Nights in vetted 4★ Dubai City / Bur Dubai / Al Barsha hotel"
+      },
+      {
+        "label": "Meals Included",
+        "value": "4 Breakfasts + Dhow Cruise Dinner + Desert Safari BBQ Dinner"
+      },
+      {
+        "label": "Visa Assistance",
+        "value": "Complete UAE 30-Day e-Visa & OK-to-Board filing support available"
+      }
+    ],
+    "highlights": [
+      "Burj Khalifa 124th & 125th Floor At The Top non-prime/prime slot & Dubai Mall Fountain Show",
+      "Dubai Marina Evening Dhow Cruise with international & Indian buffet dinner",
+      "4x4 Red Dunes Desert Safari with dune bashing, camel ride, henna & live BBQ dinner",
+      "Half-Day Dubai City Tour: Jumeirah Mosque, Burj Al Arab photo stop, Palm Jumeirah & Gold Souk",
+      "Abu Dhabi Guided Day Trip: Sheikh Zayed Grand Mosque & Ferrari World outside photo stop",
+      "Private DXB Airport return transfers & transparent Indian Veg/Jain dining guidance"
+    ],
+    "inclusions": [
+      "4 Nights stay in a centrally located 4★ hotel in Dubai.",
+      "Daily Buffet Breakfast at hotel + 2 Special Dinners (Marina Dhow Cruise & Desert Safari BBQ).",
+      "Return Dubai International Airport (DXB) private transfers.",
+      "Half-day Dubai City Sightseeing, Burj Khalifa 124th-floor entry, Desert Safari & Marina Cruise.",
+      "Full-day Abu Dhabi Sheikh Zayed Grand Mosque & city tour."
+    ],
+    "exclusions": [
+      "Return international flights from India to Dubai.",
+      "UAE Tourist e-Visa (~₹6,500–₹7,500 per person) & Tourism Dirham hotel fee (~AED 15/room/night paid at check-in).",
+      "Optional attractions: Museum of the Future, Atlantis Aquaventure, Global Village, Miracle Garden.",
+      "Lunches, personal shopping, travel insurance & 5% GST / TCS as applicable."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Dubai – Evening Marina Dhow Cruise Dinner",
+        "location": "Dubai Marina",
+        "description": "Arrive at Dubai International Airport (DXB), transfer privately to your 4-star hotel, and relax. By 7:00 PM, board a traditional illuminated wooden Dhow Cruise along glittering Dubai Marina skyscrapers for music and dinner.",
+        "morningActivity": "DXB Airport pickup & private hotel transfer",
+        "afternoonActivity": "Check-in & rest after flight",
+        "eveningActivity": "Dubai Marina 2-hour Dhow Cruise with Tanoura show & buffet dinner",
+        "stay": "4★ Hotel in Dubai",
+        "mealsIncluded": "Dinner (Dhow Cruise)",
+        "transfers": "Private Airport & SIC/Private Cruise transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Dubai City Tour & Burj Khalifa 124th Floor",
+        "location": "Downtown Dubai & Palm Jumeirah",
+        "description": "Explore Zabeel Palace, Jumeirah Beach, Burj Al Arab photo stop, and Atlantis on Palm Jumeirah crescent. Late afternoon, visit Dubai Mall, ascend to Burj Khalifa’s 124th-floor deck, and watch the illuminated Dubai Fountain show.",
+        "morningActivity": "Guided Dubai City Tour (Old Dubai, Jumeirah, Palm Jumeirah)",
+        "afternoonActivity": "Dubai Mall leisure & Burj Khalifa 124th Floor At The Top",
+        "eveningActivity": "Dubai Fountain choreographed musical water show",
+        "stay": "4★ Hotel in Dubai",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Included sightseeing & attraction transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Free Morning (Optional Future Museum) & Red Dunes Desert Safari",
+        "location": "Lahbab Desert",
+        "description": "Keep morning relaxed for Meena Bazaar shopping or Museum of the Future. Around 3:00 PM, board a 4x4 Land Cruiser for dune bashing across golden Arabian sands, camel ride, sunset photos, belly dance, fire show, and live BBQ dinner.",
+        "morningActivity": "Leisure morning or optional Museum of the Future / Miracle Garden",
+        "afternoonActivity": "4x4 Land Cruiser Desert Safari pickup (3:00 PM)",
+        "eveningActivity": "Desert sunset, camp cultural shows & veg/non-veg BBQ dinner",
+        "stay": "4★ Hotel in Dubai",
+        "mealsIncluded": "Breakfast & BBQ Dinner",
+        "transfers": "4x4 Desert Safari pickup & drop"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Abu Dhabi Sheikh Zayed Grand Mosque & Yas Island",
+        "location": "Abu Dhabi",
+        "description": "Drive 90 minutes down Sheikh Zayed Road to marvel at the white-marble Sheikh Zayed Grand Mosque, Corniche promenade, and Yas Island Ferrari World photo stop (upgradeable with park tickets).",
+        "morningActivity": "Scenic drive to Abu Dhabi & Sheikh Zayed Grand Mosque visit",
+        "afternoonActivity": "Dates market, Corniche drive & Ferrari World photo stop",
+        "eveningActivity": "Return to Dubai for Gold Souk & Spice Souk shopping",
+        "stay": "4★ Hotel in Dubai",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Full-day Abu Dhabi excursion vehicle"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Departure from Dubai",
+        "location": "Dubai Airport (DXB)",
+        "description": "Enjoy final breakfast at the hotel, pick up duty-free souvenirs or dates, and take your private transfer to DXB Airport for your return flight home to India.",
+        "morningActivity": "Breakfast, check-out & last-minute shopping",
+        "afternoonActivity": "Private drop-off at Dubai International Airport",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private DXB Airport drop-off"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does this ₹38,999 Dubai package include flights and UAE visa?",
+        "answer": "₹38,999 per person covers the 5D/4N land package (4-star hotel, daily breakfast, 2 dinners, Burj Khalifa, Desert Safari, Marina Cruise, Abu Dhabi tour & airport transfers). Safar Trails can bundle return Indian flights and your 30-day UAE Tourist e-Visa (~₹6,500–₹7,500) in one single quote."
+      },
+      {
+        "question": "How long does UAE Tourist Visa processing take for Indians?",
+        "answer": "Standard UAE 30-day single-entry e-visas take 3 to 5 working days once passport scan and white-background photo are submitted. Apply at least 12 days before travel."
+      },
+      {
+        "question": "Can we add Museum of the Future, Atlantis Aquaventure, or Global Village?",
+        "answer": "Yes! Museum of the Future, Miracle Garden (Nov–Apr), Global Village (Oct–Apr), Ski Dubai, and Ferrari World entry tickets can all be pre-booked into your itinerary."
+      },
+      {
+        "question": "Are Indian vegetarian or Jain meals available on the Desert Safari and Dhow Cruise?",
+        "answer": "Yes, both cruises and desert camps serve pure-vegetarian Indian/continental selections alongside dedicated veg counters; Jain requests are noted in advance."
+      }
+    ],
+    "season": "All Season (Nov–Mar Best Weather; May–Sept Value Deals)",
+    "seoTitle": "Dubai Tour Package (5D/4N) – Burj Khalifa & Safari Price",
+    "seoDescription": "Book 5D/4N Dubai package from ₹38,999. Includes 4★ hotel, Burj Khalifa 124th floor, Desert Safari BBQ, Marina Dhow Cruise, Abu Dhabi & UAE visa help.",
+    "isFeatured": true,
+    "isPopular": true
+  },
+  {
+    "id": "pkg-gangtok-darjeeling-6d5n",
+    "slug": "gangtok-darjeeling-himalayan-duo-6d5n",
+    "title": "Gangtok & Darjeeling Himalayan Duo – Tsomgo & Tiger Hill (6D/5N)",
+    "destination": "Gangtok & Darjeeling, Sikkim & WB",
+    "destinationSlug": "sikkim",
+    "state": "Sikkim",
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 15999,
+    "originalPrice": 19999,
+    "tripType": [
+      "Family",
+      "Couple",
+      "Honeymoon",
+      "Nature",
+      "Relaxation"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.9,
+    "reviewCount": 124,
+    "startingCity": "Bagdogra Airport (IXB) / New Jalpaiguri (NJP)",
+    "bestFor": "Families, Couples & First-Time Eastern Himalaya Travellers",
+    "heroImage": "/content/destinations/darjeeling/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/darjeeling/1.jpg",
+        "caption": "Kanchenjunga Morning Views & Himalayan Tea Hills of Darjeeling"
+      },
+      {
+        "src": "/content/packages/sikkim-explorer/hero.jpg",
+        "caption": "Scenic Gangtok & Eastern Himalayan Monasteries"
+      },
+      {
+        "src": "/content/packages/sikkim-explorer/tsomgo-lake-yak.jpg",
+        "caption": "Glacial Tsomgo Lake & Mountain Yak Trails"
+      }
+    ],
+    "overview": "Pair two iconic Eastern Himalayan classics in one smooth 6-day itinerary starting from Bagdogra (IXB) or NJP Station. Spend 3 nights in clean, monastery-dotted Gangtok with excursions to high-altitude Tsomgo Glacial Lake & Baba Mandir (plus optional Nathula Pass), then cross scenic tea-garden hills to spend 2 nights in Darjeeling for sunrise over Mount Kanchenjunga from Tiger Hill, Batasia Loop, and misty estate walks.",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "5 Nights / 6 Days"
+      },
+      {
+        "label": "Route",
+        "value": "Bagdogra/NJP → Gangtok (3N) → Darjeeling (2N) → Bagdogra/NJP"
+      },
+      {
+        "label": "Accommodation",
+        "value": "4★ Mountain View Hotels near MG Marg & Chowrasta Mall Road"
+      },
+      {
+        "label": "Meals Included",
+        "value": "Daily Breakfast & Dinner (5 Breakfasts & 5 Dinners)"
+      },
+      {
+        "label": "Transfers",
+        "value": "100% Private Himalayan Vehicle (WagonR/Dzire or Innova/Xylo)"
+      }
+    ],
+    "highlights": [
+      "Tsomgo Glacial Lake (12,310 ft) & Baba Harbhajan Singh Mandir excursion with permit",
+      "Optional Indo-China border pass visit to Nathula (14,140 ft, Wed–Sun)",
+      "Gangtok city highlights: Rumtek/Enchey Monastery, Tashi Viewpoint & Bakthang Falls",
+      "Dawn sunrise over Mt. Kanchenjunga from Tiger Hill + Ghoom Monastery & Batasia Loop",
+      "Happy Valley Tea Estate, Himalayan Mountaineering Institute & Chowrasta Mall Road",
+      "Scenic Mirik Lake pine drive en route back to Bagdogra Airport / NJP"
+    ],
+    "inclusions": [
+      "5 Nights stay in vetted 4★ hotels (3N Gangtok, 2N Darjeeling).",
+      "Daily Breakfast and Dinner throughout.",
+      "Tsomgo Lake & Baba Mandir Restricted Area Permits + dedicated private sightseeing cab.",
+      "All airport/station transfers (IXB/NJP), parking, driver allowances & tolls."
+    ],
+    "exclusions": [
+      "Flights or train tickets to Bagdogra / NJP.",
+      "Nathula Pass optional permit & vehicle surcharge (~₹4,500–₹6,000 per cab Wed–Sun).",
+      "Darjeeling Toy Train joyride tickets (booked via IRCTC), ropeway, entry fees & 5% GST."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Bagdogra / NJP to Gangtok via Teesta River",
+        "location": "Gangtok",
+        "description": "Meet your driver at Bagdogra Airport or NJP Station and drive ~4.5 hours beside the emerald Teesta River into Gangtok. Spend your evening strolling clean, vibrant MG Marg.",
+        "morningActivity": "IXB / NJP pickup & drive up Teesta Gorge",
+        "afternoonActivity": "Check into Gangtok hotel",
+        "eveningActivity": "Walk traffic-free MG Marg cafes & local craft shops",
+        "stay": "4★ Hotel in Gangtok",
+        "mealsIncluded": "Dinner",
+        "transfers": "Private mountain vehicle"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Tsomgo Lake, Baba Mandir & Optional Nathula Pass",
+        "location": "East Sikkim",
+        "description": "Drive past alpine cliffs up to shimmering Tsomgo Glacial Lake (enjoy optional yak ride along snow banks) and Baba Harbhajan Singh Mandir. Add Nathula Pass (14,140 ft) if pre-permitted Wed–Sun.",
+        "morningActivity": "Scenic climb to Tsomgo Lake (12,310 ft)",
+        "afternoonActivity": "Baba Mandir & optional Nathula Indo-China border",
+        "eveningActivity": "Return to Gangtok for warm dinner",
+        "stay": "4★ Hotel in Gangtok",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private permitted Sikkim vehicle"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Gangtok Monasteries, Viewpoints & Botanical Gardens",
+        "location": "Gangtok",
+        "description": "Explore Tashi Viewpoint (famous for Kanchenjunga morning glow), Ganesh Tok, Bakthang Waterfall, Do Drul Chorten stupa, Namgyal Institute of Tibetology, and Flower Exhibition Centre.",
+        "morningActivity": "Tashi Viewpoint & Bakthang Falls",
+        "afternoonActivity": "Do Drul Chorten, Tibetology Institute & optional Ropeway",
+        "eveningActivity": "Leisure evening on MG Marg",
+        "stay": "4★ Hotel in Gangtok",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private local cab"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Gangtok to Darjeeling Across Tea Estates",
+        "location": "Gangtok → Darjeeling",
+        "description": "Descend via Singtam and cross picturesque Peshok tea gardens into misty Darjeeling (~4 hours). Check in and walk iconic Chowrasta Mall Road.",
+        "morningActivity": "Drive through Peshok viewpoints & Lovers Meet Sangam",
+        "afternoonActivity": "Check into Darjeeling hotel near Mall Road",
+        "eveningActivity": "Hot Darjeeling first-flush tea & Chowrasta promenade",
+        "stay": "4★ Hotel in Darjeeling",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private inter-hill transfer"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Tiger Hill Sunrise, Batasia Loop & Darjeeling Highlights",
+        "location": "Darjeeling",
+        "description": "Wake at 4:00 AM for unforgettable sunrise colors hitting Kanchenjunga from Tiger Hill, returning via Ghoom Monastery and Batasia Loop War Memorial. Later tour Himalayan Mountaineering Institute, Padmaja Naidu Zoo & Happy Valley Tea Estate.",
+        "morningActivity": "4:00 AM Tiger Hill sunrise, Ghoom Monastery & Batasia Loop",
+        "afternoonActivity": "HMI Museum, Zoological Park, Japanese Peace Pagoda & Tea Estate",
+        "eveningActivity": "Optional Toy Train joyride & farewell dinner",
+        "stay": "4★ Hotel in Darjeeling",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Darjeeling sightseeing cab"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Darjeeling to Bagdogra / NJP via Mirik Lake",
+        "location": "Darjeeling → IXB / NJP",
+        "description": "Check out after breakfast and drive down via pine-bordered Mirik Lake and Simana viewpoint (time permitting) to Bagdogra Airport or NJP Station.",
+        "morningActivity": "Drive past Mirik Lake & Nepal border viewpoints",
+        "afternoonActivity": "Drop at Bagdogra Airport (IXB) or NJP Station",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private departure transfer"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 6-day Gangtok and Darjeeling package cost?",
+        "answer": "Our 6D/5N Gangtok & Darjeeling Himalayan Duo starts at ₹15,999 per person on twin sharing from Bagdogra/NJP, including 4-star hotels, daily breakfast & dinner, Tsomgo Lake permits, Tiger Hill sunrise, and private transfers."
+      },
+      {
+        "question": "Can we add Nathula Pass and Darjeeling Toy Train to this package?",
+        "answer": "Yes! Nathula Pass permits (Wed–Sun for Indians with Voter ID/Passport + 2 photos) and IRCTC Toy Train steam/diesel joyrides can be added directly by our team."
+      },
+      {
+        "question": "What is the best season for Gangtok and Darjeeling?",
+        "answer": "March to May (pleasant spring & blooming tea hills) and October to early December (crystal-clear Kanchenjunga sunrise visibility) are top seasons."
+      }
+    ],
+    "season": "All Season (Mar–May & Oct–Dec Best Mountain Visibility)",
+    "seoTitle": "Gangtok & Darjeeling Package (6D/5N) – Tsomgo & Tiger Hill",
+    "seoDescription": "Book 6D/5N Gangtok & Darjeeling package from ₹15,999 ex-Bagdogra/NJP. Includes Tsomgo Lake, Baba Mandir, Tiger Hill sunrise, breakfast, dinner & cab.",
     "isFeatured": true,
     "isPopular": true
   },
@@ -4465,6 +4968,149 @@ export const packagesData: Package[] = [
     "season": "Year-round (March to June Pleasant & Winter Snow)",
     "seoTitle": "Himachal Grand Adventure Tour (6N/7D) | Safar Trails",
     "seoDescription": "Book the 6N/7D Himachal Grand Adventure Tour with Safar Trails from Delhi/Chandigarh. Explore Shimla, Manali, Solang Valley, Sissu, Kasol & Manikaran.",
+    "isFeatured": true,
+    "isPopular": true
+  },
+  {
+    "id": "pkg-jaipur-ranthambore-4d3n",
+    "slug": "jaipur-ranthambore-royal-tiger-safari-4d3n",
+    "title": "Jaipur Palaces & Ranthambore Tiger Safari (4D/3N)",
+    "destination": "Jaipur & Ranthambore, Rajasthan",
+    "destinationSlug": "jaipur",
+    "state": "Rajasthan",
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 13999,
+    "originalPrice": 17500,
+    "tripType": [
+      "Family",
+      "Couple",
+      "Weekend",
+      "Heritage",
+      "Adventure"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.9,
+    "reviewCount": 88,
+    "startingCity": "Delhi NCR / Jaipur",
+    "bestFor": "Families, Wildlife Enthusiasts & Delhi Weekend Travellers",
+    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/rajasthan/1.jpg",
+        "caption": "Grand Sandstone Courtyards of Amer Fort, Jaipur"
+      },
+      {
+        "src": "/content/destinations/rajasthan/3.jpg",
+        "caption": "Hawa Mahal & Pink City Heritage Streets"
+      },
+      {
+        "src": "/content/destinations/rajasthan/2.jpg",
+        "caption": "Royal Rajasthani Architecture & Wilderness Trails"
+      }
+    ],
+    "overview": "Combine Rajasthan’s royal Pink City with thrilling wild Bengal Tiger sightings in one crisp 4-day getaway from Delhi NCR or Jaipur. Spend 2 nights exploring Amer Fort, Hawa Mahal, Jantar Mantar, City Palace, and Nahargarh sunset cliffs in Jaipur, then drive 3.5 hours to Sawai Madhopur for an overnight jungle lodge stay and guided morning/evening safari inside Ranthambore Tiger Reserve.",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "3 Nights / 4 Days"
+      },
+      {
+        "label": "Route",
+        "value": "Delhi / Jaipur → Jaipur (2N) → Ranthambore (1N) → Delhi / Jaipur"
+      },
+      {
+        "label": "Accommodation",
+        "value": "4★ Boutique Hotel in Jaipur + Jungle Resort near Ranthambore Gates"
+      },
+      {
+        "label": "Transfers",
+        "value": "100% Private AC Sedan / Innova Crysta"
+      }
+    ],
+    "highlights": [
+      "Amer Fort Sheesh Mahal, Jal Mahal & sunset views from Nahargarh Fort",
+      "Iconic Hawa Mahal, Jantar Mantar & City Palace guided sightseeing",
+      "Ranthambore National Park tiger safari zone permit coordination",
+      "Visit hilltop 10th-century UNESCO Ranthambore Fort overlooking Padam Talao",
+      "Expressway road pickup from Delhi NCR or Jaipur Airport/Station"
+    ],
+    "inclusions": [
+      "3 Nights stay (2N Jaipur 4★ hotel, 1N Ranthambore wildlife resort).",
+      "Daily Breakfast (plus All Meals during Ranthambore jungle lodge night).",
+      "100% Private AC Sedan/SUV for all transfers and Jaipur sightseeing.",
+      "Safari permit booking assistance + driver allowances, tolls & parking."
+    ],
+    "exclusions": [
+      "Ranthambore official Canter / Gypsy safari permit fee (~₹1,500–₹3,200/person at actuals depending on zone & vehicle).",
+      "Monument entry fees in Jaipur, lunches, personal tips & 5% GST."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Jaipur – Hawa Mahal, City Palace & Jantar Mantar",
+        "location": "Jaipur",
+        "description": "Pickup in Delhi NCR (early morning via expressway) or Jaipur Airport/Station. Check in and tour the Old Pink City: City Palace royal courtyards, Jantar Mantar sundial observatory, and iconic Hawa Mahal facade.",
+        "morningActivity": "Delhi / Jaipur pickup & check-in",
+        "afternoonActivity": "City Palace Museum & Jantar Mantar UNESCO site",
+        "eveningActivity": "Hawa Mahal sunset photos & Johari Bazaar stroll",
+        "stay": "4★ Heritage/Boutique Hotel, Jaipur",
+        "mealsIncluded": "No meals Day 1",
+        "transfers": "Private AC cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Amer Fort, Jal Mahal & Nahargarh Sunset",
+        "location": "Jaipur",
+        "description": "Ascend hillside Amer Fort at opening hour to tour Sheesh Mahal and Diwan-i-Aam, stop beside Jal Mahal water palace, browse Sanganer block-printing crafts, and catch golden dusk views over Jaipur from Nahargarh Fort.",
+        "morningActivity": "Amer Fort tour & Jal Mahal photo stop",
+        "afternoonActivity": "Albert Hall Museum / Birla Mandir & local craft markets",
+        "eveningActivity": "Nahargarh Fort sunset & optional Chokhi Dhani village dinner",
+        "stay": "4★ Heritage/Boutique Hotel, Jaipur",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private AC sightseeing cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Jaipur to Ranthambore – Afternoon Safari & Forest Lodge",
+        "location": "Ranthambore",
+        "description": "Drive ~3.5 hours south to Sawai Madhopur. After lunch at your wildlife resort, head out on your 2:30 PM afternoon jungle safari tracking Royal Bengal Tigers, leopards, sambar deer, and ancient banyan lakes.",
+        "morningActivity": "Breakfast & highway drive Jaipur → Ranthambore",
+        "afternoonActivity": "Afternoon Jeep / Canter Jungle Safari in Ranthambore Reserve",
+        "eveningActivity": "Bonfire wildlife stories & lodge dinner",
+        "stay": "Wildlife Resort, Ranthambore",
+        "mealsIncluded": "Breakfast, Lunch & Dinner",
+        "transfers": "Private intercity cab"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Optional Morning Safari / Ranthambore Fort → Departure",
+        "location": "Ranthambore → Jaipur / Delhi",
+        "description": "Opt for a crisp 6:00 AM morning tiger safari (best sighting odds!) or visit historic Ranthambore Fort before returning comfortably to Jaipur or Delhi NCR.",
+        "morningActivity": "Optional 6:00 AM second safari or Ranthambore Fort walk",
+        "afternoonActivity": "Drive back to Jaipur Airport/Station or Delhi NCR",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private departure cab"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a Jaipur and Ranthambore tour package cost?",
+        "answer": "Our 4D/3N Jaipur & Ranthambore land package starts at ₹13,999 per person on twin sharing from Jaipur or Delhi, covering 3 nights stay, meals, and private AC cab. Official Ranthambore safari permits are booked at government actuals (~₹1,500 Canter / ~₹2,900+ shared Gypsy)."
+      },
+      {
+        "question": "Which Ranthambore safari zones have the best tiger sightings?",
+        "answer": "Core Zones 1 through 5 (especially Zone 2, Zone 3 Padam Talao, and Zone 4) are famous for lake-side sightings, though Zone 6–10 also produce frequent sightings. Booking 60+ days ahead maximizes Zone 1–5 availability."
+      },
+      {
+        "question": "Can we combine this with Agra Taj Mahal for a Golden Triangle + Tiger Safari?",
+        "answer": "Yes! Simply extend by 1 night (5D/4N) to travel Delhi → Agra (Taj Mahal) → Ranthambore → Jaipur → Delhi."
+      }
+    ],
+    "season": "October to June (Tiger Reserve Open)",
+    "seoTitle": "Jaipur & Ranthambore Tour (4D/3N) – Fort & Tiger Safari",
+    "seoDescription": "Book 4D/3N Jaipur & Ranthambore tiger safari tour from ₹13,999 ex-Delhi/Jaipur. Includes Amer Fort, Hawa Mahal, jungle resort & safari permit help.",
     "isFeatured": true,
     "isPopular": true
   },
@@ -5916,6 +6562,154 @@ export const packagesData: Package[] = [
     "isPopular": true
   },
   {
+    "id": "pkg-ooty-kodaikanal-5d4n",
+    "slug": "ooty-kodaikanal-nilgiri-mist-tour-5d4n",
+    "title": "Ooty, Coonoor & Kodaikanal Mist Escape (5D/4N)",
+    "destination": "Ooty & Kodaikanal, Tamil Nadu",
+    "destinationSlug": "ooty-kodaikanal",
+    "state": "Tamil Nadu",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 14499,
+    "originalPrice": 18500,
+    "tripType": [
+      "Couple",
+      "Family",
+      "Honeymoon",
+      "Nature",
+      "Relaxation"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.9,
+    "reviewCount": 95,
+    "startingCity": "Coimbatore (CJB) / Bengaluru (BLR optional)",
+    "bestFor": "Families, Honeymoon Couples & South India Summer Escape Travellers",
+    "heroImage": "/content/destinations/ooty-kodaikanal/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/ooty-kodaikanal/1.jpg",
+        "caption": "Nilgiri Tea Estates & Heritage Toy Train Hills of Ooty & Kodaikanal"
+      }
+    ],
+    "overview": "Escape the city heat on Safar Trails' 5 Days / 4 Nights Ooty, Coonoor & Kodaikanal Mist Escape. Starting in Coimbatore (or customizable from Bengaluru via Bandipur–Mysuru), spend 2 nights exploring Ooty’s Botanical Gardens, Doddabetta Peak, Pykara Lake, and Coonoor tea slopes (with optional UNESCO Toy Train joyride), followed by 2 nights amidst Kodaikanal’s star-shaped lake, Coaker’s Walk, Pine Forest, and dramatic Pillar Rocks.",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "4 Nights / 5 Days"
+      },
+      {
+        "label": "Route",
+        "value": "Coimbatore → Ooty & Coonoor (2N) → Kodaikanal (2N) → Coimbatore / Madurai"
+      },
+      {
+        "label": "Accommodation",
+        "value": "4★ Hill Resorts & Valley View Cottages"
+      },
+      {
+        "label": "Transfers",
+        "value": "100% Private AC Sedan / SUV (Coimbatore pickup to drop)"
+      }
+    ],
+    "highlights": [
+      "Ooty Botanical Garden, Rose Garden, Doddabetta Peak (8,652 ft) & Pykara Boat House",
+      "Coonoor Sim’s Park, Lamb’s Rock, Dolphin’s Nose & optional Coonoor–Ooty Toy Train",
+      "Scenic Palani Ghat ascent into serene Kodaikanal",
+      "Coaker’s Walk ridge clouds, Bryant Park, Pine Forest, Guna Caves & Pillar Rocks",
+      "Coimbatore Airport/Station transfers & Tamil Nadu hill e-Pass coordination"
+    ],
+    "inclusions": [
+      "4 Nights stay in vetted 4★ hill hotels (2N Ooty, 2N Kodaikanal).",
+      "Daily Breakfast at hotels.",
+      "100% Private AC Sedan/SUV from Coimbatore arrival to departure.",
+      "All fuel, driver allowances, hill-entry permits, tolls & parking."
+    ],
+    "exclusions": [
+      "Flights or train tickets to Coimbatore / Madurai.",
+      "IRCTC Nilgiri Mountain Railway Toy Train tickets (booked on advance request).",
+      "Park entry tickets, boating fees, lunches, dinners & 5% GST."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Coimbatore to Ooty – Botanical Garden & Ooty Lake",
+        "location": "Ooty",
+        "description": "Meet your chauffeur at Coimbatore Airport or Railway Station and wind uphill through hairpin tea hills into Ooty (~3 hrs). Check in, visit the heritage Botanical Garden, and enjoy peaceful evening pedal-boating on Ooty Lake.",
+        "morningActivity": "Coimbatore pickup & scenic Nilgiri climb",
+        "afternoonActivity": "Check-in & Government Botanical Garden tour",
+        "eveningActivity": "Ooty Lake boating & homemade chocolate shopping",
+        "stay": "4★ Hill Resort, Ooty",
+        "mealsIncluded": "No meals Day 1",
+        "transfers": "Private AC pickup"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Doddabetta Peak, Coonoor Tea Hills & Optional Toy Train",
+        "location": "Ooty & Coonoor",
+        "description": "Morning drive to Doddabetta Peak (highest Nilgiri point) and Tea Factory Museum, then continue to Coonoor’s Sim’s Park, Lamb’s Rock & Dolphin’s Nose (or ride the Coonoor–Ooty heritage Toy Train sector).",
+        "morningActivity": "Doddabetta Peak & Tea Museum visit",
+        "afternoonActivity": "Coonoor Sim’s Park, Dolphin’s Nose & optional Toy Train",
+        "eveningActivity": "Rose Garden walk & bonfire night at resort",
+        "stay": "4★ Hill Resort, Ooty",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private AC sightseeing cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Ooty to Kodaikanal – Scenic Palani Hills Drive",
+        "location": "Ooty → Kodaikanal",
+        "description": "Drive past Pykara Waterfalls & Shooting Point before descending and climbing lush Palani hills into Kodaikanal (~6.5 hrs). Unwind by Kodaikanal Lake on arrival.",
+        "morningActivity": "Breakfast & Pykara stop en route down Nilgiris",
+        "afternoonActivity": "Scenic drive across Coimbatore plains up Palani Ghat",
+        "eveningActivity": "Check-in at Kodaikanal & lakeside cycling/stroll",
+        "stay": "4★ Hill Resort, Kodaikanal",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private inter-hill cab"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Kodaikanal – Coaker’s Walk, Pine Forest, Guna Caves & Pillar Rocks",
+        "location": "Kodaikanal",
+        "description": "Spend a misty morning strolling cliff-edge Coaker’s Walk and blooming Bryant Park, then tour Moir Point, towering Kodaikanal Pine Forest, Guna Caves, and dramatic granite Pillar Rocks.",
+        "morningActivity": "Coaker’s Walk, Green Valley View & Bryant Park",
+        "afternoonActivity": "Pine Forest, Guna Caves & Pillar Rocks",
+        "eveningActivity": "Kodaikanal Lake boating & local artisan cheese shopping",
+        "stay": "4★ Hill Resort, Kodaikanal",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private AC sightseeing cab"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Departure to Coimbatore or Madurai",
+        "location": "Coimbatore / Madurai",
+        "description": "Enjoy fresh South Indian filter coffee and breakfast before checking out for drop-off at Coimbatore Airport/Station (~4.5 hrs) or Madurai Airport (~3.5 hrs).",
+        "morningActivity": "Breakfast & check-out",
+        "afternoonActivity": "Private drop-off at Coimbatore / Madurai Airport or Station",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private departure cab"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 5-day Ooty and Kodaikanal package cost?",
+        "answer": "Our 5D/4N Ooty, Coonoor & Kodaikanal package starts at ₹14,499 per person on twin sharing ex-Coimbatore, including 4-star stays, daily breakfast, and a private AC cab."
+      },
+      {
+        "question": "Can we start this tour from Bengaluru instead of Coimbatore?",
+        "answer": "Yes! We gladly operate Bengaluru → Mysuru → Bandipur → Ooty → Kodaikanal → Bengaluru or Coimbatore drops on custom quotes."
+      },
+      {
+        "question": "Is the Nilgiri Toy Train included automatically?",
+        "answer": "IRCTC Toy Train seats sell out weeks in advance; let us know your dates early and our team arranges Coonoor–Ooty joyride tickets alongside your cab transfers."
+      }
+    ],
+    "season": "All Season (Oct–Jun Best Clear Views)",
+    "seoTitle": "Ooty & Kodaikanal Tour Package (5D/4N) – Coimbatore Cab",
+    "seoDescription": "Book 5D/4N Ooty, Coonoor & Kodaikanal tour from ₹14,499 ex-Coimbatore. Includes 4★ resorts, Doddabetta Peak, Pillar Rocks, Toy Train help & AC cab.",
+    "isFeatured": true,
+    "isPopular": true
+  },
+  {
     "id": "pkg-rajasthan-heritage-tour",
     "slug": "rajasthan-heritage-tour",
     "title": "Grand Rajasthan Heritage Tour Package",
@@ -6583,6 +7377,172 @@ export const packagesData: Package[] = [
     "isPopular": true
   },
   {
+    "id": "pkg-thailand-6d5n",
+    "slug": "thailand-bangkok-phuket-krabi-island-tour-6d5n",
+    "title": "Thailand Island Hopper – Phuket, Krabi & Bangkok (6D/5N)",
+    "destination": "Phuket, Krabi & Bangkok, Thailand",
+    "destinationSlug": "thailand",
+    "state": "Thailand",
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 27999,
+    "originalPrice": 34500,
+    "tripType": [
+      "Couple",
+      "Friends",
+      "Family",
+      "Honeymoon",
+      "Adventure"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.8,
+    "reviewCount": 162,
+    "startingCity": "Phuket (HKT) / Bangkok (BKK)",
+    "bestFor": "Couples, Friends, Honeymooners & Tropical Beach Travellers",
+    "heroImage": "/content/destinations/thailand/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/thailand/1.jpg",
+        "caption": "Limestone Karsts, Longtail Boats & Crystal Bays of Krabi & Phi Phi"
+      }
+    ],
+    "overview": "Skip noisy party clichés and explore Thailand’s finest coastal lagoons and river temples on Safar Trails' 6 Days / 5 Nights Phuket, Krabi & Bangkok Island Hopper. Spend 2 nights in Phuket with a speedboat excursion to Phi Phi Islands & Maya Bay, 2 nights in laid-back Krabi cruising the emerald 4-Island lagoons by traditional longtail boat, and 1 night in vibrant Bangkok highlighted by a Chao Phraya Princess dinner cruise.",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "5 Nights / 6 Days"
+      },
+      {
+        "label": "Route",
+        "value": "Phuket (2N) → Krabi (2N) → Bangkok (1N)"
+      },
+      {
+        "label": "Accommodation",
+        "value": "4★ Beach Resorts in Patong/Ao Nang + 4★ Bangkok City Hotel"
+      },
+      {
+        "label": "Meals Included",
+        "value": "5 Breakfasts + 2 Island Lunches + Chao Phraya Dinner Cruise"
+      }
+    ],
+    "highlights": [
+      "Full-day Phi Phi Islands & Maya Bay speedboat tour from Phuket with lunch & snorkeling",
+      "Scenic coastal drive from Phuket to Krabi + Krabi 4-Island longtail boat cruise",
+      "Emerald Pool & Railay Beach limestone cliff panoramas in Krabi",
+      "Chao Phraya Princess Sunset/Dinner Cruise past illuminated Bangkok temples",
+      "Bangkok Grand Palace / Wat Pho / Pratunam shopping time before departure",
+      "Smooth airport transfers & domestic Krabi–Bangkok flight coordination"
+    ],
+    "inclusions": [
+      "5 Nights stay in vetted 4★ hotels (2N Phuket, 2N Krabi, 1N Bangkok).",
+      "Daily Breakfast (5 Breakfasts) + Island Lunches on Phi Phi & 4-Island tours + Bangkok Dinner Cruise.",
+      "Phi Phi Island speedboat tour & Krabi 4-Island longtail boat tour.",
+      "Chao Phraya Princess River Dinner Cruise in Bangkok.",
+      "Private Phuket Airport pickup, Phuket–Krabi road transfer, Krabi Airport drop & Bangkok Airport transfers."
+    ],
+    "exclusions": [
+      "International flights India–Phuket & Bangkok–India, plus short Krabi–Bangkok domestic flight (~₹3,500–₹5,500 if booked early).",
+      "Thailand National Park entry fees at Phi Phi / Krabi (THB 400 per person per park paid locally at jetty).",
+      "Optional Safari World, James Bond Island, or Pattaya add-ons & 5% GST / TCS as applicable."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Phuket – Patong Beach & Bangla Evening",
+        "location": "Phuket",
+        "description": "Arrive at Phuket International Airport (HKT) and transfer privately to your 4-star beach resort near Patong or Kata. Spend the afternoon by the sea and browse Old Phuket Town or night markets.",
+        "morningActivity": "HKT Airport pickup & hotel check-in",
+        "afternoonActivity": "Beach relaxation & pool swim",
+        "eveningActivity": "Explore Patong night market & seafood/Indian restaurants",
+        "stay": "4★ Beach Resort, Phuket",
+        "mealsIncluded": "No meals Day 1",
+        "transfers": "Private HKT airport transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Phi Phi Islands, Maya Bay & Pileh Lagoon Speedboat Tour",
+        "location": "Phi Phi Islands",
+        "description": "Ride a twin-engine speedboat across sparkling Andaman waters to Maya Bay, swim inside emerald Pileh Lagoon, cruise past Viking Cave, enjoy buffet lunch at Phi Phi Don, and snorkel off Khai Island.",
+        "morningActivity": "Hotel pickup to pier & speedboat to Maya Bay & Pileh Lagoon",
+        "afternoonActivity": "Buffet island lunch & coral reef snorkeling",
+        "eveningActivity": "Return to Phuket & leisure evening",
+        "stay": "4★ Beach Resort, Phuket",
+        "mealsIncluded": "Breakfast & Island Lunch",
+        "transfers": "Shared speedboat excursion transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Phuket City Viewpoints & Transfer to Krabi Ao Nang",
+        "location": "Phuket → Krabi",
+        "description": "Enjoy breakfast before driving ~2.5 hours around Phang Nga Bay past rubber plantations and dramatic limestone cliffs into laid-back Ao Nang Beach in Krabi.",
+        "morningActivity": "Breakfast & scenic coastal transfer from Phuket to Krabi",
+        "afternoonActivity": "Check into Ao Nang beach resort",
+        "eveningActivity": "Walk Ao Nang seaside promenade & night food stalls",
+        "stay": "4★ Beach Resort, Krabi",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private Phuket–Krabi cab"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Krabi 4-Island Longtail Boat Cruise – Railay & Poda Island",
+        "location": "Krabi Islands",
+        "description": "Board a traditional Thai wooden longtail boat from Ao Nang to visit Phra Nang Cave Beach at Railay, stroll across the natural sandbar at Tup Island (low tide), snorkel Chicken Island, and picnic on Poda Island.",
+        "morningActivity": "Longtail boat cruise to Phra Nang Cave & Railay cliffs",
+        "afternoonActivity": "Sandbar walk at Tup Island, Chicken Island & Poda beach lunch",
+        "eveningActivity": "Sunset beach walk in Ao Nang",
+        "stay": "4★ Beach Resort, Krabi",
+        "mealsIncluded": "Breakfast & Island Picnic Lunch",
+        "transfers": "Shared island boat tour transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Fly Krabi to Bangkok – Chao Phraya Dinner Cruise",
+        "location": "Bangkok",
+        "description": "Transfer to Krabi Airport for a crisp 75-minute flight to Bangkok. Check in, enjoy afternoon shopping at MBK/Platinum/Siam, and board the glittering Chao Phraya Princess Dinner Cruise past lit Wat Arun and Grand Palace.",
+        "morningActivity": "Krabi Airport transfer & domestic flight to Bangkok",
+        "afternoonActivity": "Bangkok hotel check-in & shopping",
+        "eveningActivity": "Chao Phraya River Dinner Cruise with live music",
+        "stay": "4★ City Hotel, Bangkok",
+        "mealsIncluded": "Breakfast & Dinner Cruise",
+        "transfers": "Private KBV & BKK airport transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Bangkok Temples / Shopping & Departure",
+        "location": "Bangkok Airport (BKK / DMK)",
+        "description": "After breakfast, visit Wat Traimit (Golden Buddha) or Wat Pho (time permitting) and pick up souvenirs before private transfer to Bangkok Airport for your flight back to India.",
+        "morningActivity": "Breakfast & optional city temple / market visit",
+        "afternoonActivity": "Private drop-off at BKK / DMK Airport",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private airport drop-off"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does this 6-day Thailand Phuket, Krabi and Bangkok package cost?",
+        "answer": "Our 6D/5N Thailand land package starts at ₹27,999 per person on twin sharing, including 4-star hotels, daily breakfast, Phi Phi speedboat tour, Krabi 4-Island cruise, Bangkok dinner cruise, and airport transfers (excluding flights)."
+      },
+      {
+        "question": "Are national park fees included in the Phi Phi and Krabi island tours?",
+        "answer": "Thai Marine National Park fees (THB 400 per adult at Phi Phi and THB 200–400 at Krabi) are collected directly in Thai Baht cash by park rangers at the island pier as mandated locally."
+      },
+      {
+        "question": "Is Indian vegetarian food available on Phi Phi and Krabi tours?",
+        "answer": "Yes! Both island tour buffets and the Chao Phraya dinner cruise offer dedicated Indian vegetarian and Jain buffet sections alongside Thai/continental items."
+      },
+      {
+        "question": "Can we extend this itinerary by 1 night for Bangkok Safari World or Pattaya?",
+        "answer": "Yes, simply let our specialist know and we can add 1–2 nights in Bangkok (for Safari World & Marine Park) or Pattaya Coral Island."
+      }
+    ],
+    "season": "All Season (November to April Best Beach Seas)",
+    "seoTitle": "Thailand Package (6D/5N) – Phuket, Krabi & Bangkok Price",
+    "seoDescription": "Book 6D/5N Phuket, Krabi & Bangkok package from ₹27,999. Includes Phi Phi speedboat, Krabi 4-Island tour, Chao Phraya dinner cruise, 4★ hotels & transfers.",
+    "isFeatured": true,
+    "isPopular": true
+  },
+  {
     "id": "pkg-udaipur-jodhpur-5d4n",
     "slug": "udaipur-jodhpur-romantic-heritage-5d4n",
     "title": "Udaipur & Jodhpur Royal Lake-Blue City Tour (5D/4N)",
@@ -7241,6 +8201,176 @@ export const packagesData: Package[] = [
     "season": "All Season (October to March Most Pleasant)",
     "seoTitle": "Varanasi Ayodhya Prayagraj Tour (5D/4N) – Kashi Package",
     "seoDescription": "Book 5D/4N Kashi, Prayagraj Triveni Sangam & Ayodhya Ram Mandir tour from ₹14,999. Private AC cab, elevator-equipped stays & Ganga boat included.",
+    "isFeatured": true,
+    "isPopular": true
+  },
+  {
+    "id": "pkg-vietnam-6d5n",
+    "slug": "vietnam-hanoi-halong-bay-danang-bana-hills-6d5n",
+    "title": "Vietnam Classics – Hanoi, Ha Long Cruise & Golden Bridge (6D/5N)",
+    "destination": "Hanoi, Ha Long Bay, Da Nang & Hoi An, Vietnam",
+    "destinationSlug": "vietnam",
+    "state": "Vietnam",
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 34999,
+    "originalPrice": 42500,
+    "tripType": [
+      "Couple",
+      "Family",
+      "Honeymoon",
+      "Cultural",
+      "Nature"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.9,
+    "reviewCount": 109,
+    "startingCity": "Hanoi (HAN) & Da Nang (DAD)",
+    "bestFor": "Couples, Families & Cultural Photographers",
+    "heroImage": "/content/destinations/vietnam/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/vietnam/1.jpg",
+        "caption": "Emerald Limestone Karsts & Boutique Cruises in Ha Long Bay"
+      }
+    ],
+    "overview": "Discover Vietnam’s greatest highlights in one crisp 6-day North-to-Central itinerary with zero tedious train journeys. Start in Hanoi’s atmospheric Old Quarter, sail overnight aboard a 4-star/5-star boutique cruise through UNESCO Ha Long Bay’s limestone karsts, fly south to coastal Da Nang to walk the giant Golden Hand Bridge at Ba Na Hills, spin in coconut basket boats, and wander lantern-lit Hoi An Ancient Town.",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "5 Nights / 6 Days"
+      },
+      {
+        "label": "Route",
+        "value": "Hanoi (2N) → Ha Long Bay Overnight Cruise (1N) → Da Nang & Hoi An (2N)"
+      },
+      {
+        "label": "Accommodation",
+        "value": "4★ Boutique Hotels + 1 Night Deluxe Balcony Cabin Ha Long Cruise"
+      },
+      {
+        "label": "Meals Included",
+        "value": "Daily Breakfast + All Meals on Ha Long Cruise + Ba Na Hills Buffet Lunch"
+      },
+      {
+        "label": "Visa Support",
+        "value": "Vietnam 90-Day Online e-Visa filing & review guidance included"
+      }
+    ],
+    "highlights": [
+      "Overnight Ha Long Bay Cruise with limestone cave tour, sea kayaking & sunrise Tai Chi",
+      "Ba Na Hills record-breaking cable car & Giant Golden Hand Bridge above Da Nang",
+      "Hoi An Ancient Town evening lantern walk & Japanese Covered Bridge",
+      "Cam Thanh Coconut Palm Basket Boat ride & Marble Mountains visit",
+      "Hanoi Old Quarter, Hoan Kiem Lake, Temple of Literature & Ho Chi Minh Complex",
+      "Complete private transfers & domestic flight timing coordination"
+    ],
+    "inclusions": [
+      "4 Nights stay in vetted 4★ hotels (2N Hanoi, 2N Da Nang) + 1 Night Ha Long Bay Cruise cabin.",
+      "5 Breakfasts, 1 Ha Long Lunch + Dinner + Brunch, and 1 Ba Na Hills Buffet Lunch.",
+      "Ba Na Hills return cable car ticket + Golden Bridge + Fantasy Park entry.",
+      "Hoi An walking pass, Coconut Basket Boat ticket & Ha Long Bay cruise kayaking.",
+      "Private airport pickups/drop-offs & Hanoi–Ha Long luxury shuttle/limousine transfer."
+    ],
+    "exclusions": [
+      "International flights India–Hanoi / Da Nang–India & domestic Hanoi–Da Nang flight (~₹4,500–₹6,500).",
+      "Vietnam Tourist e-Visa (~USD 25 govt fee).",
+      "Dinners in Hanoi/Da Nang, personal beverages, tips & 5% GST / TCS as applicable."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Hanoi – Old Quarter & Hoan Kiem Lake",
+        "location": "Hanoi",
+        "description": "Arrive at Noi Bai International Airport (HAN), meet your guide, and check into your Old Quarter boutique hotel. Stroll around misty Hoan Kiem Lake, Ngoc Son Temple, and watch street life along Hanoi Train Street.",
+        "morningActivity": "HAN Airport pickup & hotel transfer",
+        "afternoonActivity": "Check-in & rest after flight",
+        "eveningActivity": "Hoan Kiem Lake & Old Quarter heritage walk",
+        "stay": "4★ Boutique Hotel, Hanoi",
+        "mealsIncluded": "No meals Day 1",
+        "transfers": "Private HAN airport pickup"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Hanoi to Ha Long Bay – Overnight UNESCO Cruise",
+        "location": "Ha Long Bay",
+        "description": "Drive 2.5 hours along the modern expressway to Tuan Chau Marina and board your deluxe cruise vessel. Dine overlooking emerald limestone pillars, explore Sung Sot Surprise Cave, kayak past floating coves, and sleep under starry bay skies.",
+        "morningActivity": "Expressway transfer Hanoi → Ha Long Bay pier & cruise boarding",
+        "afternoonActivity": "Cruise lunch, Sung Sot Cave & lagoon kayaking",
+        "eveningActivity": "Sunset deck party, squid fishing & cruise dinner",
+        "stay": "Overnight Deluxe Cabin Cruise, Ha Long Bay",
+        "mealsIncluded": "Breakfast, Cruise Lunch & Dinner",
+        "transfers": "Hanoi–Ha Long shuttle & cruise boat"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Ha Long Sunrise Brunch → Return Hanoi → Fly to Da Nang",
+        "location": "Ha Long → Da Nang",
+        "description": "Wake up to morning Tai Chi on the sun deck, cruise past Titop Island, enjoy brunch before disembarking at 11:00 AM, and transfer to Hanoi Airport for an afternoon flight south to coastal Da Nang.",
+        "morningActivity": "Morning Tai Chi, final bay cruising & cruise brunch",
+        "afternoonActivity": "Disembark, transfer to HAN Airport & fly to Da Nang (DAD)",
+        "eveningActivity": "Da Nang hotel check-in & Dragon Bridge evening waterfront",
+        "stay": "4★ Beach/City Hotel, Da Nang",
+        "mealsIncluded": "Cruise Breakfast & Brunch",
+        "transfers": "Ha Long–HAN & DAD Airport private pickup"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Ba Na Hills Cable Car & Iconic Golden Hand Bridge",
+        "location": "Ba Na Hills, Da Nang",
+        "description": "Ascend early via one of the world’s longest single-wire cable cars to 1,487 m Ba Na Hills. Walk the world-famous Golden Hand Bridge held aloft by giant stone hands, explore French Village gardens, Fantasy Park, and enjoy an international buffet lunch.",
+        "morningActivity": "Private cab to Ba Na Hills & cable car ascent to Golden Bridge",
+        "afternoonActivity": "Le Jardin D'Amour gardens, French Village & buffet lunch",
+        "eveningActivity": "Return to Da Nang My Khe Beach for sunset leisure",
+        "stay": "4★ Beach/City Hotel, Da Nang",
+        "mealsIncluded": "Breakfast & Buffet Lunch",
+        "transfers": "Private Da Nang–Ba Na Hills transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Marble Mountains, Coconut Basket Boats & Hoi An Lantern Night",
+        "location": "Hoi An Ancient Town",
+        "description": "Visit Marble Mountains' stone cave shrines, spin through Cam Thanh coconut water palms in traditional round bamboo basket boats, and step into lantern-lit Hoi An Ancient Town at dusk before returning to Da Nang.",
+        "morningActivity": "Marble Mountains caves & Non Nuoc stone village",
+        "afternoonActivity": "Cam Thanh Bamboo Basket Boat ride",
+        "eveningActivity": "Lantern-lit Hoi An Old Town & Japanese Covered Bridge walk",
+        "stay": "4★ Beach/City Hotel, Da Nang",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private Da Nang–Hoi An sightseeing cab"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Departure from Da Nang",
+        "location": "Da Nang Airport (DAD)",
+        "description": "Enjoy final Vietnamese drip coffee and breakfast at your hotel before private transfer to Da Nang International Airport (DAD) for your return journey to India.",
+        "morningActivity": "Breakfast & check-out",
+        "afternoonActivity": "Private drop-off at Da Nang Airport (DAD)",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private DAD airport drop-off"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 6-day Vietnam tour package cost from India?",
+        "answer": "Our 6D/5N Hanoi, Ha Long Bay cruise & Da Nang–Hoi An land package starts at ₹34,999 per person on twin sharing, including 4-star hotels, 1 night overnight Ha Long Bay cruise, Ba Na Hills cable car & Golden Bridge, Hoi An basket boat, and private transfers."
+      },
+      {
+        "question": "Is the Ha Long Bay overnight cruise safe and comfortable for families?",
+        "answer": "Yes. Safar Trails books inspected steel-hull boutique vessels featuring private en-suite balcony cabins, calm bay anchorages, and customizable Indian/vegetarian meals."
+      },
+      {
+        "question": "Can we add Ho Chi Minh City (Cu Chi Tunnels & Mekong) or Phu Quoc Island?",
+        "answer": "Yes! Simply add 2–3 extra days and a short Da Nang–Ho Chi Minh or Phu Quoc domestic flight to turn this into an 8-day or 9-day complete Vietnam tour."
+      },
+      {
+        "question": "How does Vietnam e-Visa work for Indian tourists?",
+        "answer": "Indians apply online via Vietnam's official e-Visa portal (evisa.gov.vn) using passport scan and photo (~USD 25). Approval normally arrives via email in 3–5 working days."
+      }
+    ],
+    "season": "All Season (Feb–Apr & Sept–Nov Most Pleasant)",
+    "seoTitle": "Vietnam Tour Package (6D/5N) – Ha Long Cruise & Golden Bridge",
+    "seoDescription": "Book 6D/5N Vietnam package from ₹34,999. Includes overnight Ha Long Bay cruise, Hanoi, Da Nang Ba Na Hills Golden Bridge, Hoi An lanterns & transfers.",
     "isFeatured": true,
     "isPopular": true
   }

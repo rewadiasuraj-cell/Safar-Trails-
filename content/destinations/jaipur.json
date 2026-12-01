@@ -1,0 +1,76 @@
+{
+  "slug": "jaipur",
+  "name": "Jaipur & Ranthambore",
+  "tagline": "The Pink City — Amer Fort Palaces, Hawa Mahal & Bengal Tiger Safaris",
+  "state": "Rajasthan",
+  "heroImage": "/content/destinations/rajasthan/1.jpg",
+  "cardImage": "/content/destinations/rajasthan/1.jpg",
+  "shortDescription": "Amber hill fort courtyards, rose-pink Hawa Mahal facades, Jantar Mantar heritage, and dawn Royal Bengal Tiger jeep safaris in Ranthambore.",
+  "fullOverview": "Just a 4.5-hour expressway drive from Delhi NCR, Jaipur pairs seamlessly with Ranthambore National Park for India’s easiest heritage-and-wildlife getaway. Explore hilltop Amer Fort, Jal Mahal, City Palace, and vibrant Johari Bazaar in the Pink City before heading 3.5 hours south to spot wild Bengal tigers roaming around lakeside Padam Talao ruins in Sawai Madhopur.",
+  "bestTime": "October to March (Cool heritage walks & open Ranthambore tiger safari zones) | April to June (Peak summer wildlife sightings near waterholes)",
+  "temperatureRange": "Winter: 8°C - 25°C | Summer: 25°C - 43°C",
+  "startingPrice": 13999,
+  "idealDays": "3 to 5 Days",
+  "highlights": [
+    "Amer (Amber) Fort Sheesh Mahal & Nahargarh Fort sunset city panorama",
+    "Iconic Hawa Mahal, Jantar Mantar astronomical observatory & Jaipur City Palace",
+    "Morning & afternoon Ranthambore Tiger Reserve safaris across Zones 1–10",
+    "UNESCO-listed 10th-century Ranthambore Fort overlooking Padam Talao lake",
+    "Authentic Rajasthani thali evenings at Chokhi Dhani or heritage havelis"
+  ],
+  "howToReach": {
+    "air": "Jaipur International Airport (JAI) offers frequent daily flights from Delhi, Mumbai, Bengaluru, Hyderabad, Pune & Kolkata.",
+    "rail": "Jaipur Junction (JP) and Sawai Madhopur (SWM, Ranthambore gateway) connect via Vande Bharat, Shatabdi & overnight superfast expresses.",
+    "road": "Delhi–Mumbai Expressway (NE-4) cuts Delhi–Jaipur to ~4 hours and Delhi–Ranthambore to ~5.5 hours."
+  },
+  "topAttractions": [
+    {
+      "name": "Amer Fort & Nahargarh Fort",
+      "description": "Sweeping Rajput sandstone ramparts, Mirror Palace courtyards, and sunset viewpoints overlooking Jaipur city.",
+      "image": "/content/destinations/rajasthan/1.jpg"
+    },
+    {
+      "name": "Hawa Mahal, City Palace & Jantar Mantar",
+      "description": "953-window Palace of Winds, royal museum galleries, and UNESCO solar sundial heritage in Old Jaipur.",
+      "image": "/content/destinations/rajasthan/3.jpg"
+    },
+    {
+      "name": "Ranthambore National Park Safaris",
+      "description": "Renowned former royal hunting grounds offering thrilling open-Gypsy and Canter tiger safaris amidst ancient banyan ruins.",
+      "image": "/content/destinations/rajasthan/2.jpg"
+    }
+  ],
+  "stayCategories": [
+    {
+      "category": "Jaipur 4★ Boutique Havelis & Heritage Hotels",
+      "priceRange": "₹4,000 – ₹9,500 / night",
+      "recommendation": "Courtyard properties in Bani Park, C-Scheme, or Amer Road."
+    },
+    {
+      "category": "Ranthambore Wildlife Lodges & Luxury Tents",
+      "priceRange": "₹5,500 – ₹18,000 / night",
+      "recommendation": "All-meals forest lodges along Ranthambore Road within 10 mins of safari gates."
+    }
+  ],
+  "travelTips": [
+    "Ranthambore Gypsy (6-seater) and Canter (20-seater) permits for core Zones 1–5 sell out 60–90 days ahead; send full ID details early to lock permits.",
+    "Carry warm windproof jackets for 6:00 AM open-vehicle winter safaris (Nov–Feb) when morning temperatures dip to 6°C.",
+    "Visit Hawa Mahal from the rooftop cafes opposite the street at 8:00 AM for warm morning light."
+  ],
+  "faqs": [
+    {
+      "question": "How much does a 4-day Jaipur and Ranthambore tiger safari package cost?",
+      "answer": "Our 4D/3N Jaipur & Ranthambore package starts at ₹13,999 per person on twin sharing from Delhi or Jaipur, covering 3 nights in 4-star/heritage stays, breakfast, 1 shared Canter/Gypsy jungle safari booking assistance, and a private AC cab."
+    },
+    {
+      "question": "When is Ranthambore National Park open for tiger safaris?",
+      "answer": "Core Zones 1–5 are open October 1 to June 30 and remain closed July–September for monsoon; Buffer Zones 6–10 operate even during parts of monsoon depending on rainfall."
+    },
+    {
+      "question": "Can we book this trip as a weekend getaway from Delhi NCR?",
+      "answer": "Yes! Thanks to the Delhi–Mumbai Expressway, Jaipur + Ranthambore works cleanly as a 3-night / 4-day weekend road trip from Delhi, Gurgaon, or Noida."
+    }
+  ],
+  "seoTitle": "Jaipur & Ranthambore Tour Packages 2027 – Forts & Tiger Safari",
+  "seoDescription": "Book 4D/3N Jaipur & Ranthambore packages from ₹13,999 ex-Delhi/Jaipur. Includes Amer Fort, Hawa Mahal, tiger safari assistance & private AC cab."
+}
