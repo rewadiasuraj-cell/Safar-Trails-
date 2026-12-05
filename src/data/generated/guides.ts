@@ -661,6 +661,289 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "delhi-to-jaipur-udaipur-tour-package-cost-distance",
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Delhi to Jaipur & Udaipur Tour Package Cost, Distance & Cab Fare",
+    "subtitle": "Golden Triangle & Mewar road trip guide: exact km, toll highway times, heritage stays & transparent package pricing.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "category": "Route & Cost Guide",
+    "excerpt": "Complete Delhi to Jaipur & Udaipur road trip cost guide: Delhi–Mumbai Expressway timings, heritage haveli stay budgets, Sedan/Innova rates & 5D/4N packages.",
+    "seoTitle": "Delhi to Jaipur & Udaipur Package from ₹7,999 – Cab & Cost",
+    "seoDescription": "Delhi to Jaipur & Udaipur tour package cost from ₹7,999/person. Check expressway distance, Sedan/Innova cab fare, heritage hotels & 5D/4N itinerary.",
+    "contentSections": [
+      {
+        "heading": "Delhi to Jaipur & Udaipur Distance & Expressway Time",
+        "content": "With the Delhi–Dausa–Lalsot section of the Delhi–Mumbai Expressway, reaching Jaipur from Delhi NCR takes just 4 to 4.5 hours, making Rajasthan ideal for both weekend trips and 5–7 day heritage circuits.",
+        "bulletPoints": [
+          "Delhi to Jaipur: ~275 km (4–4.5 hours via Expressway)",
+          "Jaipur to Udaipur: ~395 km (6 hours via Ajmer–Bhilwara–Chittorgarh)",
+          "Delhi to Udaipur Direct: ~660 km (10–11 hours by road or 1h 20m direct flight)"
+        ]
+      },
+      {
+        "heading": "Rajasthan Cab & Tour Package Cost (2027)",
+        "content": "Safar Trails offers private chauffeur-driven Rajasthan tours from Delhi with verified heritage havelis and lakeside resorts.",
+        "bulletPoints": [
+          "Jaipur & Ranthambore 4D/3N Package: Starting ₹13,999 per person",
+          "Udaipur 3D/2N City Palace & Lake Pichola Package: Starting ₹7,999 per person (ex-Udaipur)",
+          "Udaipur & Jodhpur 5D/4N Heritage Tour: Starting ₹16,999 per person",
+          "Royal Rajasthan 7D/6N (Jaipur–Jodhpur–Jaisalmer–Udaipur): Starting ₹18,999 per person",
+          "Private Sedan Cab (Delhi–Jaipur–Udaipur–Delhi 6 Days): ₹18,000 – ₹22,000 total"
+        ],
+        "highlightQuote": "Best season: October to March for pleasant daytime sightseeing at Amer Fort, City Palace, and Thar desert camps."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "jaipur-ranthambore-royal-tiger-safari-4d3n",
+      "udaipur-tour-package-city-palace-lake-pichola-3d2n",
+      "udaipur-jodhpur-romantic-heritage-5d4n"
+    ]
+  },
+  {
+    "slug": "delhi-to-ladakh-road-trip-cost-distance-guide",
+    "destinationSlug": "ladakh",
+    "destinationName": "Ladakh",
+    "title": "Delhi to Ladakh Tour Package Cost, Flight vs Road Route Guide",
+    "subtitle": "Leh, Nubra Valley, Khardung La & Pangong Tso: compare Delhi flight + Leh cab vs Manali–Leh highway cost from ₹22,999.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/ladakh/1.jpg",
+    "category": "Route & Cost Guide",
+    "excerpt": "Compare Delhi to Ladakh by flight vs Manali–Leh road trip. Check Inner Line Permit fees, local Leh SUV union rates, Pangong camp stays & 6D/5N packages from ₹22,999.",
+    "seoTitle": "Delhi to Ladakh Tour Package from ₹22,999 – Route & Cost",
+    "seoDescription": "Delhi to Ladakh tour package cost from ₹22,999/person. Compare Leh flight + local Innova vs Manali–Leh road trip, Pangong Lake camps & permit fees.",
+    "contentSections": [
+      {
+        "heading": "Flight to Leh vs Delhi–Manali–Leh Road Trip",
+        "content": "Choosing between flying into Leh (IXL) and driving the Manali–Leh or Srinagar–Leh highway comes down to available days and acclimatization.",
+        "bulletPoints": [
+          "Delhi to Leh Flight (Recommended for 6D/5N): 1 hr 25 min flight; spend Day 1 & 2 resting in Leh (3,500m) for safe acclimatization",
+          "Delhi – Manali – Leh Highway (Recommended for 9–11 Days): ~1,000 km total; crosses Atal Tunnel, Baralacha La & Tanglang La (May to September)",
+          "Srinagar – Kargil – Leh Route: Gentler altitude gain via Sonamarg, Zoji La & Lamayuru"
+        ]
+      },
+      {
+        "heading": "Ladakh 6D/5N Package & Local Union Cab Cost",
+        "content": "Inside Ladakh (Nubra Valley, Pangong Lake, Tso Moriri), only Leh-registered union cabs are permitted to operate sightseeing circuits.",
+        "bulletPoints": [
+          "Ladakh 6D/5N Land Package (Leh – Nubra – Pangong – Leh): Starting ₹22,999 per person (verified hotels, Swiss camps, meals, Inner Line Permits & private SUV)",
+          "Delhi–Leh Return Airfare (Booked Early): ₹8,500 – ₹15,000 per person",
+          "Inner Line Permit & Environment Fee: ~₹700 – ₹900 per Indian traveller (handled by Safar Trails)"
+        ],
+        "highlightQuote": "Always keep Day 1 strictly for rest and hydration in Leh before crossing Khardung La (5,359m) to Nubra Valley."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "ladakh-pangong-nubra-khardungla"
+    ]
+  },
+  {
+    "slug": "delhi-to-manali-tour-package-price-distance-guide",
+    "destinationSlug": "manali",
+    "destinationName": "Manali",
+    "title": "Delhi to Manali Tour Package Price, Distance & Cab/Volvo Cost",
+    "subtitle": "Complete 2027 route guide: 530 km via NH44 & Atal Tunnel, Volvo vs Sedan/Innova fare, and 3N/4D package pricing.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/manali/1.jpg",
+    "category": "Route & Cost Guide",
+    "excerpt": "Planning Delhi to Manali? Check exact road distance (530 km), Volvo vs private cab fare, Solang & Sissu sightseeing costs, and 3N/4D packages starting ₹9,499/person.",
+    "seoTitle": "Delhi to Manali Tour Package from ₹9,499 – Distance & Fare",
+    "seoDescription": "Delhi to Manali tour package price from ₹9,499/person. Compare Volvo vs Sedan/Innova cab fare, 530 km route time & 3N/4D Solang-Sissu itinerary.",
+    "contentSections": [
+      {
+        "heading": "Delhi to Manali Distance, Route & Travel Time",
+        "content": "The road distance from Delhi to Manali is approximately 530 km via NH44 (Delhi – Panipat – Karnal – Ambala – Chandigarh – Bilaspur – Sundernagar – Mandi – Kullu – Manali). With the Kiratpur–Nerchowk four-lane highway tunnels, travel time is 10 to 12 hours by private cab or overnight AC Volvo.",
+        "bulletPoints": [
+          "Distance: ~530 km (one-way via Chandigarh & Mandi)",
+          "Private Cab Time: 10–11 hours with food & tea breaks",
+          "Overnight AC Semi-Sleeper Volvo: Departs Delhi (Majnu Ka Tilla / RK Ashram) at 6:30–8:30 PM, reaches Manali 7:00–8:30 AM",
+          "Nearest Airport: Bhuntar (Kullu, 50 km / 1.5 hrs from Manali)"
+        ]
+      },
+      {
+        "heading": "Delhi to Manali Volvo vs Private Cab Cost (Round-Trip)",
+        "content": "Your transport choice determines both comfort and total trip budget. Couples on a budget prefer overnight AC Volvo + local cab for sightseeing, while families choose a dedicated Sedan or Innova Crysta from Delhi.",
+        "bulletPoints": [
+          "AC Volvo Package (2 Adults): ₹9,499 – ₹12,999 per person (includes Volvo tickets, 3★ hotel, breakfast & dinner, local sightseeing)",
+          "Private Sedan (Dzire/Etios, 2–4 Guests): ₹13,500 – ₹16,500 total round-trip cab (incl. fuel, tolls, state tax & driver allowance)",
+          "Private SUV (Ertiga/Innova Crysta, 4–6 Guests): ₹19,500 – ₹25,500 total round-trip",
+          "Atal Tunnel & Sissu (Lahaul) Local Permit / Union Cab Add-on: ₹2,500 – ₹3,500 per cab depending on snow conditions"
+        ]
+      },
+      {
+        "heading": "Recommended 3 Nights / 4 Days Delhi to Manali Itinerary",
+        "content": "A 3N/4D (or 5D/4N including overnight journey) plan covers every top attraction without rushing.",
+        "bulletPoints": [
+          "Day 1: Arrive in Manali, check in, visit Hadimba Devi Temple, Vashisht Hot Springs, Van Vihar & Mall Road",
+          "Day 2: Full-day Solang Valley snow activities, Atal Tunnel & Sissu Valley (Lahaul)",
+          "Day 3: Kullu Valley river rafting, Naggar Castle & local shawl factories",
+          "Day 4: Morning leisure shopping & return to Delhi by evening Volvo or private cab"
+        ],
+        "highlightQuote": "Call or WhatsApp Safar Trails on +91 80766 65782 for an exact custom quote from Delhi with verified heated hotels."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "himachal-manali-solang-sissu-retreat",
+      "shimla-manali-honeymoon-package-delhi-6d5n",
+      "shimla-manali-kasol-tour-package-7d6n"
+    ]
+  },
+  {
+    "slug": "delhi-to-nainital-rishikesh-tour-package-cost-distance",
+    "destinationSlug": "uttarakhand",
+    "destinationName": "Uttarakhand",
+    "title": "Delhi to Nainital, Rishikesh & Mussoorie Tour Package Cost",
+    "subtitle": "Weekend Kumaon & Garhwal road trip guide: exact km (240–300 km), cab fare, lake-view stays & 3D/2N packages from ₹7,999.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "category": "Route & Cost Guide",
+    "excerpt": "Check Delhi to Nainital (300 km), Rishikesh (240 km), and Mussoorie (290 km) cab fares, Kainchi Dham darshan timings & weekend packages starting ₹7,999/person.",
+    "seoTitle": "Delhi to Nainital & Rishikesh Package from ₹7,999 – Cab Cost",
+    "seoDescription": "Delhi to Nainital, Rishikesh & Mussoorie tour package from ₹7,999/person. Check 240–300 km driving time, Sedan/Innova cab fare & Kainchi Dham guide.",
+    "contentSections": [
+      {
+        "heading": "Distances from Delhi NCR to Top Uttarakhand Hill Stations",
+        "content": "Uttarakhand is the easiest 3-day weekend escape from Delhi, Noida, Gurugram, and Ghaziabad.",
+        "bulletPoints": [
+          "Delhi to Rishikesh: ~240 km (4.5–5.5 hours via Delhi–Meerut Expressway & Roorkee)",
+          "Delhi to Mussoorie: ~290 km (6–6.5 hours via Dehradun)",
+          "Delhi to Nainital & Kainchi Dham: ~300 km (6.5–7 hours via Hapur–Moradabad–Haldwani)"
+        ]
+      },
+      {
+        "heading": "Uttarakhand Cab & Weekend Package Pricing",
+        "content": "Ideal for families, couples, and Kainchi Dham weekend trips with doorstep pickup from Delhi NCR.",
+        "bulletPoints": [
+          "Nainital & Kainchi Dham 3D/2N Package: Starting ₹7,999 per person (hotel, breakfast & dinner, sightseeing)",
+          "Rishikesh – Mussoorie – Jim Corbett Circuit: Customizable 4D/3N & 5D/4N plans",
+          "Private Sedan Round-Trip Cab (3 Days from Delhi NCR): ₹9,000 – ₹11,500 total",
+          "Private Innova / Ertiga (3 Days from Delhi NCR): ₹13,500 – ₹17,000 total"
+        ],
+        "highlightQuote": "Combine Nainital Lake, Naina Devi Temple, Snow View Point, and Kainchi Dham Ashram smoothly in a 3-day private cab plan."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "nainital-tour-package-naini-lake-mall-road-3d2n",
+      "uttarakhand-rishikesh-mussoorie-corbett",
+      "auli-himalayan-retreat"
+    ]
+  },
+  {
+    "slug": "delhi-to-shimla-tour-package-price-distance-guide",
+    "destinationSlug": "shimla",
+    "destinationName": "Shimla",
+    "title": "Delhi to Shimla Tour Package Price, Distance & Cab Fare",
+    "subtitle": "350 km scenic drive via Kalka: Compare private Sedan/Innova fare, Toy Train timings, Kufri trip cost & 3D/2N packages.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/shimla/1.jpg",
+    "category": "Route & Cost Guide",
+    "excerpt": "Planning a weekend trip from Delhi to Shimla? Check exact distance (350 km), Sedan/Innova cab fare, Kalka–Shimla Toy Train options & 3D/2N packages.",
+    "seoTitle": "Delhi to Shimla Tour Package Cost – 350 km Route & Cab Fare",
+    "seoDescription": "Delhi to Shimla tour package price, 350 km highway route time, Kufri sightseeing & Sedan/Innova cab fare. Book custom weekend trips with Safar Trails.",
+    "contentSections": [
+      {
+        "heading": "Delhi to Shimla Distance & Best Route",
+        "content": "Shimla is the closest major Himalayan hill station from Delhi NCR at roughly 350 km via NH44 and NH5 (Delhi – Panipat – Ambala – Zirakpur – Panchkula – Solan – Shimla).",
+        "bulletPoints": [
+          "Distance: ~350 km (one-way)",
+          "Driving Time: 7 to 8 hours by private cab from Delhi NCR",
+          "Train Option: Shatabdi Express from New Delhi to Kalka + UNESCO Kalka–Shimla Toy Train (5.5 hours)"
+        ]
+      },
+      {
+        "heading": "Delhi to Shimla Cab & Package Cost Breakdown",
+        "content": "Weekend packages from Delhi work best with a private Sedan for couples or an Innova for families, avoiding local taxi hassles at Kufri and Chail.",
+        "bulletPoints": [
+          "3D/2N Weekend Package (3★ Hotel + Private Cab + Meals): ₹7,500 – ₹10,999 per person (twin sharing)",
+          "Private Sedan (Dzire/Etios, 3 Days Round-Trip): ₹9,500 – ₹11,500 total (incl. tolls, fuel & driver)",
+          "Private SUV (Ertiga/Innova Crysta, 3 Days): ₹13,500 – ₹17,500 total",
+          "Add-on Manali Extension (6D/5N Shimla + Manali): Starts from ₹15,499 per person"
+        ],
+        "highlightQuote": "Tip: Start from Delhi by 5:30 AM to beat Chandigarh–Pinjore traffic and reach Mall Road in time for sunset."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "shimla-tour-package-kufri-mall-road-3d2n",
+      "shimla-manali-honeymoon-package-delhi-6d5n",
+      "shimla-manali-kasol-tour-package-7d6n"
+    ]
+  },
+  {
+    "slug": "delhi-to-spiti-valley-road-trip-cost-distance-guide",
+    "destinationSlug": "spiti-valley",
+    "destinationName": "Spiti Valley",
+    "title": "Delhi to Spiti Valley Road Trip Cost, Distance & Route Guide",
+    "subtitle": "Shimla–Kinnaur–Kaza–Chandratal–Manali full circuit: 1,450 km breakdown, Innova/Tempo Traveller cost & 7D/6N package.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/himachal-pradesh/4.avif",
+    "category": "Route & Cost Guide",
+    "excerpt": "Planning a Delhi to Spiti Valley road trip? Check the full 1,450 km Shimla-to-Manali circuit route, SUV/Tempo Traveller cost, homestays & packages from ₹18,999.",
+    "seoTitle": "Delhi to Spiti Valley Road Trip from ₹18,999 – Route & Cost",
+    "seoDescription": "Delhi to Spiti Valley road trip cost from ₹18,999/person. Full 7D/6N Shimla–Kalpa–Kaza–Chandratal–Manali circuit distance, SUV fare & permit guide.",
+    "contentSections": [
+      {
+        "heading": "Why Enter Spiti via Shimla & Exit via Manali",
+        "content": "Entering via Shimla and Kinnaur lets your body acclimatize gradually to high altitude before reaching Kaza (3,800m), Komic, Hikkim, and Chandratal Lake (4,250m).",
+        "bulletPoints": [
+          "Total Circuit Distance from Delhi: ~1,450 km round-trip",
+          "Key Stops: Delhi → Shimla/Narkanda → Sangla/Chitkul → Kalpa → Nako → Tabo → Kaza → Key Monastery & Langza → Chandratal → Manali → Delhi",
+          "Best Time for Full Circuit: Mid-May to Mid-October (Winter Spiti via Shimla runs Nov–Apr)"
+        ]
+      },
+      {
+        "heading": "Spiti Valley Road Trip Cost Breakdown",
+        "content": "High-clearance SUVs (Innova Crysta / Scorpio / Tempo Traveller) with experienced mountain drivers are essential on Spiti's river-crossing and Kunzum Pass stretches.",
+        "bulletPoints": [
+          "7D/6N Spiti Group / Custom Package: Starting ₹18,999 per person (stays, breakfast & dinner, permits, local mountain transport)",
+          "Private Innova / SUV from Delhi (7–8 Days): ₹38,000 – ₹48,000 total",
+          "12-Seater Tempo Traveller (Group of 8–12): ₹52,000 – ₹65,000 total"
+        ],
+        "highlightQuote": "Safar Trails assigns local Himachal drivers trained in high-altitude mountain driving and carries oxygen support on private/group departures."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "spiti-valley-kaza-chandratal-road-trip-7d6n",
+      "himachal-adventure-tour"
+    ]
+  },
+  {
     "slug": "dubai-travel-guide-indian-tourists-visa-cost-best-time",
     "destinationSlug": "dubai",
     "destinationName": "Dubai",
