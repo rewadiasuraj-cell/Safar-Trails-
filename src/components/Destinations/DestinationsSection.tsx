@@ -188,7 +188,7 @@ export const DestinationsSection: React.FC<DestinationsSectionProps> = ({
               >
                 <img
                   src={dest.cardImage || dest.heroImage}
-                  alt=""
+                  alt={`${dest.name} tour packages — Safar Trails`}
                   className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                   loading="lazy"
                   referrerPolicy="no-referrer"

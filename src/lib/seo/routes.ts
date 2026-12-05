@@ -485,7 +485,7 @@ function packageRoute(pkg: Package): RouteSeo {
 
   return {
     path,
-    title: pkg.seoTitle ?? fitTitle(`${pkg.title} – ${pkg.durationNights}N/${pkg.durationDays}D`),
+    title: pkg.seoTitle ?? fitTitle(`${pkg.title} from ₹${pkg.startingPrice.toLocaleString('en-IN')}`),
     description: fitDescription(
       pkg.seoDescription ??
         `${pkg.overview} Starting ₹${pkg.startingPrice.toLocaleString('en-IN')} per person from ${pkg.startingCity}.`,

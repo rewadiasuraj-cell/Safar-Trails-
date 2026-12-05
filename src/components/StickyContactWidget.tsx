@@ -1,8 +1,9 @@
 import React from 'react';
 import { WhatsAppIcon } from './WhatsAppIcon';
 import { Phone, FileText } from 'lucide-react';
-import { callPhone, enquiryMessage, openWhatsApp } from '../lib/contact';
-import { PRIMARY_PHONE_DISPLAY } from '../lib/seo/siteConfig';
+import { enquiryMessage, whatsAppUrl } from '../lib/contact';
+import { trackPhoneCallClick, trackWhatsAppClick } from '../lib/analytics';
+import { PRIMARY_PHONE, PRIMARY_PHONE_DISPLAY } from '../lib/seo/siteConfig';
 
 interface StickyContactWidgetProps {
   onOpenQuoteModal: (summary?: string) => void;
@@ -25,8 +26,7 @@ interface StickyContactWidgetProps {
 export const StickyContactWidget: React.FC<StickyContactWidgetProps> = ({
   onOpenQuoteModal
 }) => {
-  const handleWhatsApp = () => openWhatsApp(enquiryMessage(), 'sticky_widget');
-  const handleCall = () => callPhone('sticky_widget');
+  const whatsappHref = whatsAppUrl(enquiryMessage());
 
   return (
     <div 
@@ -55,10 +55,10 @@ export const StickyContactWidget: React.FC<StickyContactWidgetProps> = ({
       </button>
 
       {/* 2. Direct Phone Call */}
-      <button
+      <a
         id="sticky-btn-call"
-        type="button"
-        onClick={handleCall}
+        href={`tel:${PRIMARY_PHONE}`}
+        onClick={() => trackPhoneCallClick('sticky_widget')}
         className="relative flex items-center justify-center w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-warm-orange hover:brightness-95 text-cta-ink shadow-xl hover:shadow-2xl border-2 border-white transition-all duration-300 hover:scale-110 active:scale-95 cursor-pointer group/item focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
         title={`Call a travel specialist (${PRIMARY_PHONE_DISPLAY})`}
         aria-label={`Call a travel specialist on ${PRIMARY_PHONE_DISPLAY}`}
@@ -67,13 +67,15 @@ export const StickyContactWidget: React.FC<StickyContactWidgetProps> = ({
         <span className="absolute right-full mr-2.5 px-2.5 py-1 rounded-lg bg-stone-900 text-white text-[11px] font-bold whitespace-nowrap shadow-lg opacity-0 group-hover/item:opacity-100 pointer-events-none transition-opacity duration-200 hidden sm:block">
           Call {PRIMARY_PHONE_DISPLAY}
         </span>
-      </button>
+      </a>
 
       {/* 3. WhatsApp, desktop only. MobileBottomNav carries it below lg. */}
-      <button
+      <a
         id="sticky-btn-whatsapp"
-        type="button"
-        onClick={handleWhatsApp}
+        href={whatsappHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={() => trackWhatsAppClick('sticky_widget')}
         className="relative hidden lg:flex items-center justify-center w-12 h-12 rounded-full bg-whatsapp hover:bg-whatsapp-hover text-white shadow-xl hover:shadow-2xl border-2 border-white transition-all duration-300 hover:scale-110 active:scale-95 cursor-pointer group/item focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp"
         title="Chat on WhatsApp"
         aria-label="Chat on WhatsApp"
@@ -82,7 +84,7 @@ export const StickyContactWidget: React.FC<StickyContactWidgetProps> = ({
         <span className="absolute right-full mr-2.5 px-2.5 py-1 rounded-lg bg-midnight-blue text-white text-[11px] font-bold whitespace-nowrap shadow-lg opacity-0 group-hover/item:opacity-100 pointer-events-none transition-opacity duration-200 hidden sm:block">
           WhatsApp Specialist
         </span>
-      </button>
+      </a>
     </div>
   );
 };

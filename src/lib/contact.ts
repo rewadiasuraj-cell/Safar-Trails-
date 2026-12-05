@@ -20,12 +20,15 @@ import { PRIMARY_PHONE, WHATSAPP_NUMBER } from './seo/siteConfig';
  *                 GA4 event's `source` param, which is what makes it possible
  *                 to tell which CTA actually drives enquiries.
  */
-export function openWhatsApp(message: string, source: string, destination?: string): void {
-  trackWhatsAppClick(source, destination);
+export function whatsAppUrl(message: string): string {
   const attrNote = formatAttributionNote();
   const fullMessage = attrNote ? `${message}\n\n${attrNote}` : message;
-  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(fullMessage)}`;
-  window.open(url, '_blank', 'noopener,noreferrer');
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(fullMessage)}`;
+}
+
+export function openWhatsApp(message: string, source: string, destination?: string): void {
+  trackWhatsAppClick(source, destination);
+  window.open(whatsAppUrl(message), '_blank', 'noopener,noreferrer');
 }
 
 export function callPhone(source: string): void {

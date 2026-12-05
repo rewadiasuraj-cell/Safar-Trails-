@@ -3,10 +3,10 @@ import { AnimatePresence, motion } from 'motion/react';
 import { SafarLogo } from './SafarLogo';
 import { WhatsAppIcon } from './WhatsAppIcon';
 import { AIIcon } from './AIIcon';
-import { enquiryMessage, openWhatsApp } from '../lib/contact';
-import { trackPhoneCallClick } from '../lib/analytics';
+import { enquiryMessage, whatsAppUrl } from '../lib/contact';
+import { trackPhoneCallClick, trackWhatsAppClick } from '../lib/analytics';
 import { PRIMARY_PHONE, PRIMARY_PHONE_DISPLAY } from '../lib/seo/siteConfig';
-import { Search, X, ChevronDown } from 'lucide-react';
+import { Search, X, ChevronDown, Phone } from 'lucide-react';
 
 interface HeaderProps {
   currentView: string;
@@ -77,7 +77,7 @@ export const Header: React.FC<HeaderProps> = ({
     }
   };
 
-  const handleWhatsAppClick = () => openWhatsApp(enquiryMessage(), 'header');
+  const whatsappHref = whatsAppUrl(enquiryMessage());
 
   return (
     <>
@@ -370,16 +370,32 @@ export const Header: React.FC<HeaderProps> = ({
               <Search className="w-4 h-4 sm:w-4.5 sm:h-4.5 md:w-5 md:h-5 stroke-[2]" aria-hidden="true" />
             </button>
 
-            {/* WhatsApp Circular Button with Original Logo */}
-            <button
+            {/* Direct Phone Call Link */}
+            <a
+              id="header-call-btn"
+              href={`tel:${PRIMARY_PHONE}`}
+              onClick={() => trackPhoneCallClick('header')}
+              className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full border border-[#D9E6F0] bg-white hover:border-warm-orange text-stone-800 hover:text-stone-950 text-xs font-bold transition-all shadow-2xs whitespace-nowrap flex-shrink-0"
+              title={`Call Safar Trails (${PRIMARY_PHONE_DISPLAY})`}
+              aria-label={`Call Safar Trails on ${PRIMARY_PHONE_DISPLAY}`}
+            >
+              <Phone className="w-3.5 h-3.5 text-warm-orange" aria-hidden="true" />
+              <span className="hidden xl:inline">{PRIMARY_PHONE_DISPLAY}</span>
+            </a>
+
+            {/* WhatsApp Circular Link with Original Logo */}
+            <a
               id="header-whatsapp-btn"
-              onClick={handleWhatsAppClick}
+              href={whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackWhatsAppClick('header')}
               className="w-7 h-7 sm:w-8.5 sm:h-8.5 md:w-9.5 md:h-9.5 rounded-full border border-[#D9E6F0] hover:border-forest-green bg-white hover:bg-white flex items-center justify-center transition-all shadow-2xs cursor-pointer flex-shrink-0"
               title="Chat with an expert on WhatsApp"
               aria-label="Chat with a Safar Trails travel specialist on WhatsApp"
             >
               <WhatsAppIcon className="w-4 h-4 sm:w-5 sm:h-5 md:w-5.5 md:h-5.5" aria-hidden="true" />
-            </button>
+            </a>
 
             {/* Plan My Trip CTA Button */}
             <button
@@ -508,13 +524,16 @@ export const Header: React.FC<HeaderProps> = ({
               >
                 <span>Plan My Trip</span>
               </button>
-              <button
-                onClick={handleWhatsAppClick}
+              <a
+                href={whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackWhatsAppClick('header_mobile_drawer')}
                 className="w-full py-3 rounded-full border border-stone-200 text-stone-800 font-semibold text-sm hover:bg-stone-50 text-center flex items-center justify-center gap-2 cursor-pointer"
               >
                 <WhatsAppIcon className="w-5 h-5" />
                 <span>Expert Help on WhatsApp</span>
-              </button>
+              </a>
             </div>
             </motion.div>
           </motion.div>

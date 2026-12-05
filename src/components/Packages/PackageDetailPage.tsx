@@ -2,7 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { packagesData } from '../../data/packagesData';
 import { guidesData } from '../../data/guidesData';
-import { GST_NOTE } from '../../lib/seo/siteConfig';
+import { GST_NOTE, PRIMARY_PHONE, PRIMARY_PHONE_DISPLAY } from '../../lib/seo/siteConfig';
 import { WhatsAppIcon } from '../WhatsAppIcon';
 import { AIIcon } from '../AIIcon';
 import {
@@ -34,7 +34,8 @@ import {
   ExternalLink,
   ChevronRight
 } from 'lucide-react';
-import { openWhatsApp } from '../../lib/contact';
+import { openWhatsApp, whatsAppUrl } from '../../lib/contact';
+import { formatAttributionNote, trackPhoneCallClick, trackQuoteFormSubmit, trackQuoteFormSuccess, trackWhatsAppClick } from '../../lib/analytics';
 import { packageGallery } from '../../lib/packageMedia';
 import { PackageGallery } from './PackageGallery';
 
@@ -151,8 +152,14 @@ export const PackageDetailPage: React.FC<PackageDetailPageProps> = ({
 
   const formattedQuoteSummary = `${packageData.title} (${packageData.durationDays}D/${packageData.durationNights}N) - ${selectedHotelTier} stay with ${selectedVehicle} for ${travellersCount} guests (Est. ₹${estimatedTotalPrice.toLocaleString('en-IN')})`;
 
-  const handleWhatsApp = () => {
-    const summary = `*SafarTrails Expedition Booking Enquiry*\n\n` +
+  const [quickName, setQuickName] = useState('');
+  const [quickPhone, setQuickPhone] = useState('');
+  const [quickDate, setQuickDate] = useState('');
+  const [quickSubmitting, setQuickSubmitting] = useState(false);
+  const [quickDone, setQuickDone] = useState(false);
+  const [quickError, setQuickError] = useState<string | null>(null);
+
+  const whatsappSummary = `*SafarTrails Expedition Booking Enquiry*\n\n` +
       `📦 *Package:* ${packageData.title}\n` +
       `📍 *Destination:* ${packageData.destination} (${packageData.durationDays}D/${packageData.durationNights}N)\n` +
       `🏨 *Stay Tier:* ${selectedHotelTier}\n` +
@@ -161,7 +168,50 @@ export const PackageDetailPage: React.FC<PackageDetailPageProps> = ({
       `💰 *Estimated Cost:* ₹${estimatedPerPersonPrice.toLocaleString('en-IN')}/person (Total: ₹${estimatedTotalPrice.toLocaleString('en-IN')})\n\n` +
       `_Please confirm hotel availability, custom dates, and provide the exact final quote!_`;
 
-    openWhatsApp(summary, 'package_detail', packageData.destination);
+  const whatsappHref = whatsAppUrl(whatsappSummary);
+
+  const handleWhatsApp = () => {
+    openWhatsApp(whatsappSummary, 'package_detail', packageData.destination);
+  };
+
+  const handleQuickCallbackSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setQuickError(null);
+    const digits = quickPhone.replace(/\D/g, '');
+    if (!quickName.trim() || digits.length < 7) {
+      setQuickError('Please enter your name and valid WhatsApp/phone number.');
+      return;
+    }
+    setQuickSubmitting(true);
+    trackQuoteFormSubmit(packageData.destination, 'package_inline');
+    const attrNote = formatAttributionNote();
+    const notesText = attrNote ? `${formattedQuoteSummary}\n\n${attrNote}` : formattedQuoteSummary;
+
+    try {
+      const res = await fetch('/api/quotes', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: quickName.trim(),
+          phone: quickPhone.trim(),
+          destination: packageData.destination,
+          travelDates: quickDate.trim() || 'Flexible',
+          travellers: `${travellersCount} Guests`,
+          budget: `₹${estimatedPerPersonPrice.toLocaleString('en-IN')}/person`,
+          itinerarySummary: formattedQuoteSummary,
+          specialNotes: notesText,
+          website_hp: '',
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.success) throw new Error(data.error || 'Could not submit. Please WhatsApp or call us.');
+      trackQuoteFormSuccess(packageData.destination, data.leadId);
+      setQuickDone(true);
+    } catch (err: any) {
+      setQuickError(err?.message || 'Submission failed. Please call or WhatsApp directly.');
+    } finally {
+      setQuickSubmitting(false);
+    }
   };
 
   const gallery = packageGallery(packageData);
@@ -1241,15 +1291,81 @@ export const PackageDetailPage: React.FC<PackageDetailPageProps> = ({
                   <ArrowRight className="w-4 h-4 text-cta-ink" />
                 </button>
 
-                {/* WhatsApp Enquiry Button */}
-                <button
-                  type="button"
-                  onClick={handleWhatsApp}
-                  className="w-full py-3 px-4 rounded-2xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer"
-                >
-                  <WhatsAppIcon className="w-4 h-4 text-emerald-600" />
-                  <span>Instant WhatsApp Quote</span>
-                </button>
+                {/* Direct Call & WhatsApp Links */}
+                <div className="grid grid-cols-2 gap-2">
+                  <a
+                    href={whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackWhatsAppClick('package_detail', packageData.destination)}
+                    className="py-3 px-3 rounded-2xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold text-[11px] uppercase tracking-wider transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+                  >
+                    <WhatsAppIcon className="w-4 h-4 text-emerald-600 shrink-0" />
+                    <span>WhatsApp</span>
+                  </a>
+                  <a
+                    href={`tel:${PRIMARY_PHONE}`}
+                    onClick={() => trackPhoneCallClick('package_detail')}
+                    className="py-3 px-3 rounded-2xl bg-stone-900 hover:bg-black text-white font-bold text-[11px] uppercase tracking-wider transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+                  >
+                    <PhoneCall className="w-3.5 h-3.5 text-warm-orange shrink-0" />
+                    <span>Call Now</span>
+                  </a>
+                </div>
+
+                {/* Embedded 3-Field Quick Callback Form (Zero Modal Friction) */}
+                <div className="pt-3 mt-1 border-t border-stone-200">
+                  <div className="text-[11px] font-extrabold uppercase tracking-wider text-midnight-blue mb-2">
+                    Quick 3-Min Callback Request
+                  </div>
+                  {quickDone ? (
+                    <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-medium">
+                      Received! Our specialist will WhatsApp/call you shortly for {packageData.destination}.
+                    </div>
+                  ) : (
+                    <form onSubmit={handleQuickCallbackSubmit} className="space-y-2">
+                      {quickError && (
+                        <div className="text-[11px] text-red-700 bg-red-50 border border-red-200 rounded-lg px-2.5 py-1.5">
+                          {quickError}
+                        </div>
+                      )}
+                      <input
+                        type="text"
+                        required
+                        value={quickName}
+                        onChange={(e) => setQuickName(e.target.value)}
+                        placeholder="Your Name *"
+                        aria-label="Your Name"
+                        className="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs text-stone-900 bg-white focus:border-midnight-blue focus:outline-none"
+                      />
+                      <input
+                        type="tel"
+                        required
+                        inputMode="tel"
+                        value={quickPhone}
+                        onChange={(e) => setQuickPhone(e.target.value)}
+                        placeholder="WhatsApp / Phone Number *"
+                        aria-label="WhatsApp or Phone Number"
+                        className="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs text-stone-900 bg-white focus:border-midnight-blue focus:outline-none"
+                      />
+                      <input
+                        type="text"
+                        value={quickDate}
+                        onChange={(e) => setQuickDate(e.target.value)}
+                        placeholder="Travel Month (e.g. Dec / Jan)"
+                        aria-label="Travel Month"
+                        className="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs text-stone-900 bg-white focus:border-midnight-blue focus:outline-none"
+                      />
+                      <button
+                        type="submit"
+                        disabled={quickSubmitting}
+                        className="w-full py-2.5 px-3 rounded-xl bg-deep-emerald hover:bg-forest-green text-white font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer disabled:opacity-60"
+                      >
+                        {quickSubmitting ? 'Sending...' : 'Request Instant Callback'}
+                      </button>
+                    </form>
+                  )}
+                </div>
 
                 {/* AI Trip Customizer Button */}
                 <button
@@ -1292,12 +1408,24 @@ export const PackageDetailPage: React.FC<PackageDetailPageProps> = ({
               <p className="text-xs text-stone-200 leading-relaxed mb-3">
                 Talk directly to our destination specialists for candle-light dinners, floral bed decors, and flight connections.
               </p>
-              <button
-                onClick={handleWhatsApp}
-                className="w-full py-2.5 rounded-xl bg-white text-midnight-blue font-bold text-xs uppercase tracking-wider hover:bg-stone-100 transition-colors cursor-pointer"
-              >
-                Talk to Destination Specialist
-              </button>
+              <div className="flex flex-col gap-2">
+                <a
+                  href={whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackWhatsAppClick('package_specialist_banner', packageData.destination)}
+                  className="block text-center w-full py-2.5 rounded-xl bg-white text-midnight-blue font-bold text-xs uppercase tracking-wider hover:bg-stone-100 transition-colors cursor-pointer"
+                >
+                  Talk to Destination Specialist
+                </a>
+                <a
+                  href={`tel:${PRIMARY_PHONE}`}
+                  onClick={() => trackPhoneCallClick('package_specialist_banner')}
+                  className="block text-center w-full py-2 rounded-xl border border-white/30 text-white font-bold text-xs tracking-wider hover:bg-white/10 transition-colors cursor-pointer"
+                >
+                  Call {PRIMARY_PHONE_DISPLAY}
+                </a>
+              </div>
             </div>
 
           </div>

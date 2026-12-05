@@ -151,7 +151,7 @@ export const PackagesSection: React.FC<PackagesSectionProps> = ({
               >
                 <img
                   src={pkg.heroImage}
-                  alt=""
+                  alt={`${pkg.title} — ${pkg.destination} tour package`}
                   className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   loading="lazy"
                   referrerPolicy="no-referrer"

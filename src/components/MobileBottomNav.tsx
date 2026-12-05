@@ -2,7 +2,8 @@ import React from 'react';
 import { Home, Compass, Package as PackageIcon } from 'lucide-react';
 import { WhatsAppIcon } from './WhatsAppIcon';
 import { AIIcon } from './AIIcon';
-import { enquiryMessage, openWhatsApp } from '../lib/contact';
+import { enquiryMessage, whatsAppUrl } from '../lib/contact';
+import { trackWhatsAppClick } from '../lib/analytics';
 
 interface MobileBottomNavProps {
   currentView: string;
@@ -13,14 +14,21 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
   currentView,
   onNavigate
 }) => {
-  const handleWhatsApp = () => openWhatsApp(enquiryMessage(), 'mobile_bottom_nav');
+  const whatsappHref = whatsAppUrl(enquiryMessage());
 
   const navItems = [
-    { id: 'home', label: 'Home', icon: Home },
-    { id: 'destinations', label: 'Explore', icon: Compass },
-    { id: 'ai-planner', label: 'AI Plan', icon: AIIcon, isSpecial: true },
-    { id: 'packages', label: 'Trips', icon: PackageIcon },
+    { id: 'home', href: '/', label: 'Home', icon: Home },
+    { id: 'destinations', href: '/destinations', label: 'Explore', icon: Compass },
+    { id: 'ai-planner', href: '/ai-planner', label: 'AI Plan', icon: AIIcon, isSpecial: true },
+    { id: 'packages', href: '/packages', label: 'Trips', icon: PackageIcon },
   ];
+
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, view: string) => {
+    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+      e.preventDefault();
+      onNavigate(view);
+    }
+  };
 
   return (
     <nav
@@ -34,10 +42,11 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
           
           if (item.isSpecial) {
             return (
-              <button
+              <a
                 key={item.id}
                 id="mobile-bottom-ai-plan"
-                onClick={() => onNavigate(item.id)}
+                href={item.href}
+                onClick={(e) => handleNavClick(e, item.id)}
                 aria-current={isActive ? 'page' : undefined}
                 className="flex flex-col items-center justify-center -mt-5 min-w-[48px] cursor-pointer rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink"
               >
@@ -47,15 +56,16 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
                 <span className="text-[10px] font-bold uppercase tracking-wider text-deep-emerald mt-0.5">
                   {item.label}
                 </span>
-              </button>
+              </a>
             );
           }
 
           return (
-            <button
+            <a
               key={item.id}
               id={`mobile-bottom-${item.id}`}
-              onClick={() => onNavigate(item.id)}
+              href={item.href}
+              onClick={(e) => handleNavClick(e, item.id)}
               aria-current={isActive ? 'page' : undefined}
               className={`flex min-h-[48px] min-w-[48px] flex-col items-center justify-center rounded-lg px-2.5 py-1 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink ${
                 isActive ? 'text-deep-emerald font-bold' : 'text-stone-600 hover:text-deep-emerald font-medium'
@@ -65,14 +75,17 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
               <span className="text-[10px] mt-0.5 uppercase tracking-wider">
                 {item.label}
               </span>
-            </button>
+            </a>
           );
         })}
 
-        {/* WhatsApp Icon Button with Original Logo */}
-        <button
+        {/* WhatsApp Icon Link with Original Logo */}
+        <a
           id="mobile-bottom-whatsapp"
-          onClick={handleWhatsApp}
+          href={whatsappHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => trackWhatsAppClick('mobile_bottom_nav')}
           aria-label="Chat with a Safar Trails travel specialist on WhatsApp"
           className="flex min-h-[48px] min-w-[48px] flex-col items-center justify-center rounded-lg px-2.5 py-1 transition-colors cursor-pointer group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp"
         >
@@ -80,7 +93,7 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
           <span className="text-[10px] font-bold text-whatsapp mt-0.5 uppercase tracking-wider">
             WhatsApp
           </span>
-        </button>
+        </a>
       </div>
     </nav>
   );

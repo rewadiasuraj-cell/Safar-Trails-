@@ -72,7 +72,7 @@ export const TravelGuidesSection: React.FC<TravelGuidesSectionProps> = ({
                   <div className="relative aspect-[16/10] overflow-hidden">
                     <img
                       src={guide.heroImage}
-                      alt=""
+                      alt={guide.title}
                       className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                       loading="lazy"
                       referrerPolicy="no-referrer"

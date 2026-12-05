@@ -1,8 +1,10 @@
 import React from 'react';
-import { ArrowRight, Sliders, BadgeCheck, ReceiptIndianRupee, Headphones } from 'lucide-react';
+import { ArrowRight, Sliders, BadgeCheck, ReceiptIndianRupee, Headphones, Phone } from 'lucide-react';
 import { WhatsAppIcon } from './WhatsAppIcon';
 import { AIIcon } from './AIIcon';
-import { enquiryMessage, openWhatsApp } from '../lib/contact';
+import { enquiryMessage, whatsAppUrl } from '../lib/contact';
+import { trackPhoneCallClick, trackWhatsAppClick } from '../lib/analytics';
+import { PRIMARY_PHONE, PRIMARY_PHONE_DISPLAY } from '../lib/seo/siteConfig';
 
 interface FinalCTASectionProps {
   onStartAIPlan: () => void;
@@ -52,7 +54,7 @@ export const FinalCTASection: React.FC<FinalCTASectionProps> = ({
   onStartAIPlan,
   onOpenQuoteModal,
 }) => {
-  const handleWhatsApp = () => openWhatsApp(enquiryMessage(), 'final_cta');
+  const whatsappHref = whatsAppUrl(enquiryMessage());
 
   return (
     <section id="final-cta-section" className="w-full bg-light-blue border-t border-[#D9E6F0]">
@@ -113,14 +115,27 @@ export const FinalCTASection: React.FC<FinalCTASectionProps> = ({
               Request Custom Package
             </button>
 
-            <button
+            <a
               id="final-cta-whatsapp"
-              onClick={handleWhatsApp}
+              href={whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackWhatsAppClick('final_cta')}
               className="w-full sm:w-auto px-6 py-4 rounded-full border border-[#D9E6F0] bg-white hover:bg-light-blue text-stone-900 font-bold text-sm transition-colors flex items-center justify-center gap-2.5 cursor-pointer"
             >
               <WhatsAppIcon className="w-[18px] h-[18px]" aria-hidden="true" />
               <span>Chat on WhatsApp</span>
-            </button>
+            </a>
+
+            <a
+              id="final-cta-call"
+              href={`tel:${PRIMARY_PHONE}`}
+              onClick={() => trackPhoneCallClick('final_cta')}
+              className="w-full sm:w-auto px-6 py-4 rounded-full border border-[#D9E6F0] bg-white hover:bg-light-blue text-stone-900 font-bold text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <Phone className="w-4 h-4 text-warm-orange" aria-hidden="true" />
+              <span>Call {PRIMARY_PHONE_DISPLAY}</span>
+            </a>
           </div>
         </div>
       </div>
