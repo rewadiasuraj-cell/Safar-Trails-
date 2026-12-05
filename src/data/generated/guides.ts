@@ -661,6 +661,51 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "delhi-to-auli-chopta-uttarakhand-snow-trip-cost",
+    "destinationSlug": "uttarakhand",
+    "destinationName": "Uttarakhand",
+    "title": "Delhi to Auli & Chopta Snow Tour Package Cost & Route Guide",
+    "subtitle": "500 km Garhwal winter trip: Rishikesh–Devprayag–Joshimath–Auli ropeway, Tungnath trek & private cab cost.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning a winter snow trip from Delhi to Auli & Chopta? Check 500 km route stops via Rishikesh & Joshimath, Auli ropeway cost, cab fare & custom packages.",
+    "seoTitle": "Delhi to Auli & Chopta Snow Tour Package – Route & Cost",
+    "seoDescription": "Delhi to Auli & Chopta winter snow tour package cost, 500 km Rishikesh–Joshimath route, Auli ropeway & skiing prices with verified stays & cabs.",
+    "contentSections": [
+      {
+        "heading": "Delhi to Auli Distance & Overnight Halt Strategy",
+        "content": "Auli is roughly 500 km from Delhi via Haridwar, Rishikesh, Devprayag, and Joshimath. Splitting the drive with a night halt in Rishikesh or Rudraprayag keeps the journey comfortable.",
+        "bulletPoints": [
+          "Delhi to Rishikesh: ~240 km (5 hours)",
+          "Rishikesh to Joshimath / Auli: ~260 km (8–9 hours via Panch Prayag confluences)",
+          "Best Snow Season: Late December to early March for skiing & Nanda Devi views"
+        ]
+      },
+      {
+        "heading": "Auli & Chopta Trip Cost Estimate",
+        "content": "Private cabs from Delhi NCR avoid multiple bus changes at Rishikesh and Joshimath.",
+        "bulletPoints": [
+          "Joshimath–Auli Ropeway / Chairlift: ~₹1,000 per person (subject to operational schedule)",
+          "Private Sedan / SUV (5–6 Days from Delhi): ₹18,000 – ₹28,000 total",
+          "Custom 5D/4N Auli Package (Hotels, Meals & Private Cab): Request exact winter dates quote"
+        ],
+        "highlightQuote": "WhatsApp +91 80766 65782 for live Auli snow updates and verified Joshimath/Auli resort availability."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "auli-himalayan-retreat",
+      "uttarakhand-rishikesh-mussoorie-corbett",
+      "nainital-tour-package-naini-lake-mall-road-3d2n"
+    ]
+  },
+  {
     "slug": "delhi-to-jaipur-udaipur-tour-package-cost-distance",
     "destinationSlug": "rajasthan",
     "destinationName": "Rajasthan",
@@ -674,7 +719,7 @@ export const guidesData: TravelGuide[] = [
     },
     "publishedDate": "December 2026",
     "heroImage": "/content/destinations/rajasthan/1.jpg",
-    "category": "Route & Cost Guide",
+    "category": "Cost Breakdown",
     "excerpt": "Complete Delhi to Jaipur & Udaipur road trip cost guide: Delhi–Mumbai Expressway timings, heritage haveli stay budgets, Sedan/Innova rates & 5D/4N packages.",
     "seoTitle": "Delhi to Jaipur & Udaipur Package from ₹7,999 – Cab & Cost",
     "seoDescription": "Delhi to Jaipur & Udaipur tour package cost from ₹7,999/person. Check expressway distance, Sedan/Innova cab fare, heritage hotels & 5D/4N itinerary.",
@@ -708,6 +753,142 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "delhi-to-jaisalmer-desert-camp-tour-package-cost",
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Delhi to Jaisalmer Desert Camp Tour Package Cost & Route",
+    "subtitle": "Golden City & Sam Sand Dunes winter guide: train/flight/cab from Delhi, Swiss tent camps, camel safari & 7D/6N Rajasthan tours from ₹18,999.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/rajasthan/2.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Complete Delhi to Jaisalmer desert camp tour cost guide: overnight train vs flight vs private cab, Sam Sand Dunes luxury tents, jeep safari & packages from ₹18,999.",
+    "seoTitle": "Delhi to Jaisalmer Tour Package from ₹18,999 – Desert Cost",
+    "seoDescription": "Delhi to Jaisalmer & Thar Desert camp tour package from ₹18,999/person. Compare train, flight & cab options, Sam Sand Dunes Swiss tents & 7D/6N route.",
+    "contentSections": [
+      {
+        "heading": "How to Reach Jaisalmer from Delhi",
+        "content": "Jaisalmer is ~780 km from Delhi, making overnight trains, direct winter flights (JSA), or a multi-city Rajasthan road trip via Jaipur and Jodhpur the best ways to visit.",
+        "bulletPoints": [
+          "Direct Flight (DEL to JSA, seasonal Oct–Mar): 1 hr 35 mins",
+          "Overnight Train: Ranikhet / Corbett / Jaisalmer Express from Old Delhi",
+          "Classic Road Circuit: Delhi → Jaipur → Jodhpur → Jaisalmer → Udaipur (7–8 days)"
+        ]
+      },
+      {
+        "heading": "Jaisalmer Desert Camp & Rajasthan Package Cost",
+        "content": "Winter (November to February) is peak season in Jaisalmer for desert Swiss tents, folk music evenings, and dune bashing.",
+        "bulletPoints": [
+          "Royal Rajasthan 7D/6N (Jaipur, Jodhpur, Jaisalmer & Desert Camp): Starting ₹18,999 per person",
+          "Luxury Sam Sand Dunes Swiss Tent (Dinner, Cultural Show, Camel/Jeep Safari): ₹4,500 – ₹9,500 per night",
+          "Heritage Haveli inside/near Jaisalmer Fort: ₹2,800 – ₹6,500 per night"
+        ],
+        "highlightQuote": "Safar Trails vets every desert camp personally for clean attached baths, hot water, and genuine Rajasthani hospitality."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "royal-rajasthan-heritage-desert-dunes",
+      "rajasthan-heritage-tour",
+      "udaipur-jodhpur-romantic-heritage-5d4n"
+    ]
+  },
+  {
+    "slug": "delhi-to-kashmir-tour-package-cost-flight-houseboat",
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "Delhi to Kashmir Tour Package Cost – Flight, Houseboat & Cab",
+    "subtitle": "Complete 2027 Kashmir trip guide from Delhi: Srinagar flight vs road, Dal Lake houseboat, Gulmarg Gondola & 6D/5N packages from ₹17,499.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/kashmir/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning a Kashmir trip from Delhi? Compare Srinagar flights vs road distance, Dal Lake houseboat prices, Gulmarg Gondola costs & 6D/5N packages starting ₹17,499.",
+    "seoTitle": "Delhi to Kashmir Tour Package from ₹17,499 – Flight & Cost",
+    "seoDescription": "Delhi to Kashmir tour package price from ₹17,499/person. Check Srinagar flight cost, Dal Lake houseboat, Gulmarg Gondola & private cab 6D/5N plan.",
+    "contentSections": [
+      {
+        "heading": "How to Reach Kashmir from Delhi (Flight vs Road)",
+        "content": "Flying from Delhi (DEL) to Srinagar (SXR) is the fastest and most comfortable way to start a Kashmir holiday, saving two full days of highway travel.",
+        "bulletPoints": [
+          "Delhi to Srinagar Direct Flight: 1 hr 30 mins (₹6,500 – ₹11,000 return if booked 30–45 days ahead)",
+          "Delhi to Srinagar Road Distance: ~810 km via Jammu & Banihal Tunnel (15–17 hours)",
+          "Train + Cab: Vande Bharat / Rajdhani to Jammu or Katra + cab to Srinagar (8 hours)"
+        ]
+      },
+      {
+        "heading": "Kashmir Package Cost Breakdown from Delhi (5N/6D)",
+        "content": "Every Safar Trails Kashmir itinerary includes heated 3★–5★ stays, a Dal/Nigeen Lake houseboat night, shikara ride, breakfast & dinner, and a private cab.",
+        "bulletPoints": [
+          "Kashmir Escape Houseboat Bliss (6D/5N Land): Starting ₹17,499 per person",
+          "Kashmir Honeymoon Luxury Houseboat (6D/5N): Starting ₹21,999 per person (candlelit dinner & Pahalgam overnight)",
+          "Kashmir Premium Luxury Escape (7D/6N): Starting ₹24,999 per person",
+          "Gulmarg Gondola Phase 1 + Phase 2 Tickets: ~₹1,850 per person (book early on official JKCCC portal)"
+        ],
+        "highlightQuote": "Peak snow season runs December to March in Gulmarg and Pahalgam; tulip & spring bloom peaks in April."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-escape-houseboat-bliss",
+      "kashmir-honeymoon-package-luxury-houseboat",
+      "kashmir-premium-escape"
+    ]
+  },
+  {
+    "slug": "delhi-to-kasol-kheerganga-manali-trip-cost",
+    "destinationSlug": "himachal-pradesh",
+    "destinationName": "Himachal Pradesh",
+    "title": "Delhi to Kasol & Manali Tour Package Price, Distance & Volvo",
+    "subtitle": "Parvati Valley + Manali 6D/5N & 7D/6N route guide: 515 km from Delhi, riverside camps, Tosh, Chalal & Solang from ₹15,999.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/himachal-pradesh/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Complete Delhi to Kasol, Manikaran & Manali trip cost guide: 515 km highway route via Bhuntar, Volvo vs cab pricing, riverside stays & packages from ₹15,999.",
+    "seoTitle": "Delhi to Kasol & Manali Tour Package from ₹15,999 – Route",
+    "seoDescription": "Delhi to Kasol & Manali tour package cost from ₹15,999/person. Check 515 km distance via Bhuntar, Volvo & cab fare, Tosh/Chalal & Solang itinerary.",
+    "contentSections": [
+      {
+        "heading": "Delhi to Kasol Distance & Route via Bhuntar",
+        "content": "Kasol sits in Parvati Valley, branching east from Bhuntar (just before Kullu) on the Delhi–Manali highway, making it effortless to combine with Manali.",
+        "bulletPoints": [
+          "Delhi to Kasol Distance: ~515 km (10–11 hours by Volvo or private cab)",
+          "Kasol to Manali Distance: ~75 km (2.5 hours along the Beas & Parvati rivers)",
+          "Best Combo Route: Delhi → Shimla/Kullu → Kasol (Manikaran, Chalal, Tosh) → Manali (Solang, Atal Tunnel) → Delhi"
+        ]
+      },
+      {
+        "heading": "Kasol & Manali Package Pricing (2027)",
+        "content": "Great for friends groups, couples, and first-time Himachal travellers wanting both Parvati Valley cafes and Manali snow points.",
+        "bulletPoints": [
+          "7D/6N Shimla – Manali – Kasol Complete Package: Starting ₹15,999 per person",
+          "Private SUV (Innova/Ertiga) for Friends Group (4–6 Pax): ~₹4,000–₹5,000/day all-inclusive",
+          "Riverside Camps & Boutique Stays in Kasol: ₹2,000 – ₹4,500 per night"
+        ],
+        "highlightQuote": "All Safar Trails Himachal packages include verified mountain-experienced drivers and zero hidden toll surprises."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "shimla-manali-kasol-tour-package-7d6n",
+      "himachal-manali-solang-sissu-retreat",
+      "himachal-adventure-tour"
+    ]
+  },
+  {
     "slug": "delhi-to-ladakh-road-trip-cost-distance-guide",
     "destinationSlug": "ladakh",
     "destinationName": "Ladakh",
@@ -721,7 +902,7 @@ export const guidesData: TravelGuide[] = [
     },
     "publishedDate": "December 2026",
     "heroImage": "/content/destinations/ladakh/1.jpg",
-    "category": "Route & Cost Guide",
+    "category": "Cost Breakdown",
     "excerpt": "Compare Delhi to Ladakh by flight vs Manali–Leh road trip. Check Inner Line Permit fees, local Leh SUV union rates, Pangong camp stays & 6D/5N packages from ₹22,999.",
     "seoTitle": "Delhi to Ladakh Tour Package from ₹22,999 – Route & Cost",
     "seoDescription": "Delhi to Ladakh tour package cost from ₹22,999/person. Compare Leh flight + local Innova vs Manali–Leh road trip, Pangong Lake camps & permit fees.",
@@ -764,7 +945,7 @@ export const guidesData: TravelGuide[] = [
     },
     "publishedDate": "December 2026",
     "heroImage": "/content/destinations/manali/1.jpg",
-    "category": "Route & Cost Guide",
+    "category": "Cost Breakdown",
     "excerpt": "Planning Delhi to Manali? Check exact road distance (530 km), Volvo vs private cab fare, Solang & Sissu sightseeing costs, and 3N/4D packages starting ₹9,499/person.",
     "seoTitle": "Delhi to Manali Tour Package from ₹9,499 – Distance & Fare",
     "seoDescription": "Delhi to Manali tour package price from ₹9,499/person. Compare Volvo vs Sedan/Innova cab fare, 530 km route time & 3N/4D Solang-Sissu itinerary.",
@@ -821,7 +1002,7 @@ export const guidesData: TravelGuide[] = [
     },
     "publishedDate": "December 2026",
     "heroImage": "/content/destinations/uttarakhand/1.jpg",
-    "category": "Route & Cost Guide",
+    "category": "Cost Breakdown",
     "excerpt": "Check Delhi to Nainital (300 km), Rishikesh (240 km), and Mussoorie (290 km) cab fares, Kainchi Dham darshan timings & weekend packages starting ₹7,999/person.",
     "seoTitle": "Delhi to Nainital & Rishikesh Package from ₹7,999 – Cab Cost",
     "seoDescription": "Delhi to Nainital, Rishikesh & Mussoorie tour package from ₹7,999/person. Check 240–300 km driving time, Sedan/Innova cab fare & Kainchi Dham guide.",
@@ -867,7 +1048,7 @@ export const guidesData: TravelGuide[] = [
     },
     "publishedDate": "December 2026",
     "heroImage": "/content/destinations/shimla/1.jpg",
-    "category": "Route & Cost Guide",
+    "category": "Cost Breakdown",
     "excerpt": "Planning a weekend trip from Delhi to Shimla? Check exact distance (350 km), Sedan/Innova cab fare, Kalka–Shimla Toy Train options & 3D/2N packages.",
     "seoTitle": "Delhi to Shimla Tour Package Cost – 350 km Route & Cab Fare",
     "seoDescription": "Delhi to Shimla tour package price, 350 km highway route time, Kufri sightseeing & Sedan/Innova cab fare. Book custom weekend trips with Safar Trails.",
@@ -913,7 +1094,7 @@ export const guidesData: TravelGuide[] = [
     },
     "publishedDate": "December 2026",
     "heroImage": "/content/destinations/himachal-pradesh/4.avif",
-    "category": "Route & Cost Guide",
+    "category": "Cost Breakdown",
     "excerpt": "Planning a Delhi to Spiti Valley road trip? Check the full 1,450 km Shimla-to-Manali circuit route, SUV/Tempo Traveller cost, homestays & packages from ₹18,999.",
     "seoTitle": "Delhi to Spiti Valley Road Trip from ₹18,999 – Route & Cost",
     "seoDescription": "Delhi to Spiti Valley road trip cost from ₹18,999/person. Full 7D/6N Shimla–Kalpa–Kaza–Chandratal–Manali circuit distance, SUV fare & permit guide.",
@@ -1520,6 +1701,50 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "ladakh-pangong-nubra-khardungla"
+    ]
+  },
+  {
+    "slug": "manali-honeymoon-package-from-delhi-cost-guide",
+    "destinationSlug": "manali",
+    "destinationName": "Manali",
+    "title": "Manali Honeymoon Package from Delhi – Price, Volvo & Stays",
+    "subtitle": "Couple-friendly 3N/4D & 5N/6D Shimla–Manali plans with private jacuzzi/balcony rooms, candlelit dinner, Solang & Sissu from ₹9,499.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/manali/2.avif",
+    "category": "Honeymoon",
+    "excerpt": "Looking for a Manali honeymoon package from Delhi? Compare Volvo vs private Dzire cab costs, honeymoon room inclusions, Atal Tunnel & pricing from ₹9,499.",
+    "seoTitle": "Manali Honeymoon Package from Delhi ₹9,499 – Couple Guide",
+    "seoDescription": "Book Manali honeymoon packages from Delhi starting ₹9,499/person. Includes Volvo/private cab, heated valley-view room, candlelit dinner & Solang-Sissu.",
+    "contentSections": [
+      {
+        "heading": "Manali Honeymoon Cost for Couples from Delhi",
+        "content": "Manali is India's most popular winter and summer honeymoon destination from Delhi NCR, offering luxury valley-view cottages, heated rooms, and snow views at Solang and Sissu.",
+        "bulletPoints": [
+          "3N/4D Manali Solang & Sissu Couple Package (Volvo): Starting ₹9,499 per person",
+          "5N/6D Shimla & Manali Honeymoon Special (Private Cab from Delhi): Starting ₹15,499 per person",
+          "Honeymoon Inclusions: Flower bed decoration, honeymoon cake, candlelit dinner & heated mountain-view room"
+        ]
+      },
+      {
+        "heading": "Must-Visit Romantic Spots Around Manali",
+        "content": "Plan private cab sightseeing so you can travel at your own pace without rushing group buses.",
+        "bulletPoints": [
+          "Solang Valley & Atal Tunnel to Sissu Waterfall (Lahaul)",
+          "Old Manali cafes, Hadimba Forest & Jogini Waterfall trail",
+          "Naggar Castle heritage view & Sethan Igloo/Snow point (winter)"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom couple packages with verified valley-view hotels and private cab from Delhi."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "himachal-manali-solang-sissu-retreat",
+      "shimla-manali-honeymoon-package-delhi-6d5n"
     ]
   },
   {
