@@ -21,7 +21,7 @@ export const GA_MEASUREMENT_ID: string = import.meta.env.VITE_GA_MEASUREMENT_ID 
  * configured for Ads so imported GA4 conversions and remarketing audiences work
  * without a second tag. Leave unset until the Ads account exists.
  */
-export const GOOGLE_ADS_ID: string = import.meta.env.VITE_GOOGLE_ADS_ID || '';
+export const GOOGLE_ADS_ID: string = import.meta.env.VITE_GOOGLE_ADS_ID || 'AW-18418048605';
 
 /**
  * Meta (Facebook/Instagram) Pixel ID. Optional: when VITE_META_PIXEL_ID is set
@@ -153,10 +153,12 @@ export function initGA(): void {
     window.gtag('config', GOOGLE_ADS_ID);
   }
 
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
-  document.head.appendChild(script);
+  if (!document.querySelector(`script[src*="googletagmanager.com/gtag/js"]`)) {
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
+    document.head.appendChild(script);
+  }
 }
 
 /** Sends a GA4 page_view (and optional Meta PageView) for the given route. */

@@ -26,7 +26,7 @@ export const SpecialOfferSection: React.FC = () => {
           <div className="relative min-h-[200px] sm:min-h-[260px] lg:min-h-[320px] order-1">
             <img
               src={photo}
-              alt=""
+              alt="Scenic India travel destination for custom Safar Trails holidays"
               className="absolute inset-0 w-full h-full object-cover"
               loading="lazy"
               referrerPolicy="no-referrer"

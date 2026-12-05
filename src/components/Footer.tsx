@@ -43,21 +43,34 @@ export const Footer: React.FC<FooterProps> = ({
     { name: 'Uttarakhand Rafting & Devbhoomi', slug: 'uttarakhand' }
   ];
 
+  const handleLinkClick = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    view: string,
+    param?: string
+  ) => {
+    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+      e.preventDefault();
+      onNavigate(view, param);
+    }
+  };
+
   return (
     <footer id="main-footer" className="w-full bg-midnight-blue text-stone-300 pt-16 pb-24 lg:pb-12 border-t border-luxury-gold/20">
       <div className="w-full max-w-7xl xl:max-w-[1440px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
           {/* Column 1: Brand & Identity */}
           <div className="lg:col-span-2 space-y-4">
-            <div 
-              onClick={() => onNavigate('home')}
+            <a
+              href="/"
+              onClick={(e) => handleLinkClick(e, 'home')}
+              aria-label="Safar Trails home"
               className="cursor-pointer inline-flex items-center"
             >
-              <SafarLogo 
-                variant="dark" 
-                size="lg" 
+              <SafarLogo
+                variant="dark"
+                size="lg"
               />
-            </div>
+            </a>
             
             {/* Was "India's premier AI-powered domestic travel agency" - a
                 superlative nobody can substantiate, and the line Google was
@@ -89,7 +102,18 @@ export const Footer: React.FC<FooterProps> = ({
               {SOCIAL_PROFILES.map((href) => {
                 const isInstagram = href.includes('instagram');
                 const label = isInstagram ? 'Instagram' : 'Facebook';
-                return (
+                const handleLinkClick = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    view: string,
+    param?: string
+  ) => {
+    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+      e.preventDefault();
+      onNavigate(view, param);
+    }
+  };
+
+  return (
                   <a
                     key={href}
                     href={href}
@@ -122,12 +146,13 @@ export const Footer: React.FC<FooterProps> = ({
             <ul className="space-y-2 text-stone-300">
               {popularDestinations.slice(0, 6).map((d) => (
                 <li key={d.slug}>
-                  <button
-                    onClick={() => onNavigate('destination-detail', d.slug)}
+                  <a
+                    href={`/destinations/${d.slug}`}
+                    onClick={(e) => handleLinkClick(e, 'destination-detail', d.slug)}
                     className="hover:text-luxury-gold transition-colors text-left cursor-pointer"
                   >
                     {d.name}
-                  </button>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -140,57 +165,63 @@ export const Footer: React.FC<FooterProps> = ({
             </h3>
             <ul className="space-y-2 text-stone-300">
               <li>
-                <button
-                  onClick={() => onNavigate('home')}
+                <a
+                  href="/"
+                  onClick={(e) => handleLinkClick(e, 'home')}
                   className="hover:text-luxury-gold transition-colors cursor-pointer"
                 >
                   Home
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('ai-planner')}
+                <a
+                  href="/ai-planner"
+                  onClick={(e) => handleLinkClick(e, 'ai-planner')}
                   className="hover:text-luxury-gold transition-colors flex items-center gap-1.5 cursor-pointer"
                 >
                   <AIIcon className="w-3 h-3 text-white" />
                   <span>AI Trip Studio</span>
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('packages')}
+                <a
+                  href="/packages"
+                  onClick={(e) => handleLinkClick(e, 'packages')}
                   className="hover:text-luxury-gold transition-colors cursor-pointer"
                 >
                   Curated Holiday Packages
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('guides')}
+                <a
+                  href="/guides"
+                  onClick={(e) => handleLinkClick(e, 'guides')}
                   className="hover:text-luxury-gold transition-colors cursor-pointer"
                 >
                   Travel Guides & Insights
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('why-us')}
+                <a
+                  href="/about-us"
+                  onClick={(e) => handleLinkClick(e, 'why-us')}
                   className="hover:text-luxury-gold transition-colors cursor-pointer"
                 >
                   Why SafarTrails
-                </button>
+                </a>
               </li>
               {/* Contact Us left the header nav when it was cut from seven
                   links to three. /contact-us is in SITE_NAV_LINKS and so is
                   prerendered on every page; this is the React link that keeps
                   that honest. */}
               <li>
-                <button
-                  onClick={() => onNavigate('contact-us')}
+                <a
+                  href="/contact-us"
+                  onClick={(e) => handleLinkClick(e, 'contact-us')}
                   className="hover:text-luxury-gold transition-colors cursor-pointer"
                 >
                   Contact Us
-                </button>
+                </a>
               </li>
             </ul>
           </div>

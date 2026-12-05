@@ -131,7 +131,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
             <img
               key={slide.src}
               src={slide.src}
-              alt={i === 0 ? slide.alt : ''}
+              alt={slide.alt}
               aria-hidden={i !== 0}
               className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-[1200ms] ease-in-out ${
                 i === active ? 'opacity-100' : 'opacity-0'

@@ -54,7 +54,7 @@ export const QuoteRequestModal: React.FC<QuoteRequestModalProps> = ({
    * is prefilled into notes and the sender should be able to see what is being
    * sent on their behalf.
    */
-  const [showMore, setShowMore] = useState(Boolean(initialSummary));
+  const [showMore, setShowMore] = useState(false);
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submittedLead, setSubmittedLead] = useState<any>(null);
@@ -68,10 +68,6 @@ export const QuoteRequestModal: React.FC<QuoteRequestModalProps> = ({
       }
       if (initialSummary) {
         setNotes(initialSummary);
-        // The useState initialiser only runs on first mount, and this modal stays
-        // mounted between opens - so the planner path has to re-open the section
-        // here, not just on mount.
-        setShowMore(true);
       }
       setSubmittedLead(null);
       setErrorMsg(null);

@@ -64,6 +64,19 @@ export const Header: React.FC<HeaderProps> = ({
     { name: 'Andaman & Nicobar', slug: 'andaman' }
   ];
 
+  const handleLinkClick = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    view: string,
+    param?: string,
+    closeMenu?: () => void
+  ) => {
+    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+      e.preventDefault();
+      onNavigate(view, param);
+      closeMenu?.();
+    }
+  };
+
   const handleWhatsAppClick = () => openWhatsApp(enquiryMessage(), 'header');
 
   return (
@@ -79,15 +92,15 @@ export const Header: React.FC<HeaderProps> = ({
         <div className="w-full max-w-7xl xl:max-w-[1440px] 2xl:max-w-[1600px] mx-auto px-3 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 flex items-center justify-between gap-1.5 sm:gap-3 md:gap-4">
           {/* Brand Logo (Clean left alignment on Mobile, Tablet & Desktop) */}
           <div className="flex items-center flex-shrink-0">
-            <button
+            <a
               id="brand-logo-btn"
-              type="button"
-              onClick={() => onNavigate('home')}
+              href="/"
+              onClick={(e) => handleLinkClick(e, 'home')}
               aria-label="Safar Trails — go to homepage"
               className="cursor-pointer flex items-center flex-shrink-0 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-ink"
             >
               <SafarLogo variant="light" size="responsive" />
-            </button>
+            </a>
           </div>
 
           {/* Four links, not seven.
@@ -148,42 +161,48 @@ export const Header: React.FC<HeaderProps> = ({
                       Popular Domestic Destinations
                     </div>
                     {popularDestinations.map((dest) => (
-                      <button
+                      <a
                         key={dest.slug}
-                        onClick={() => {
-                          onNavigate('destination-detail', dest.slug);
-                          setDestinationsDropdown(false);
-                        }}
+                        href={`/destinations/${dest.slug}`}
+                        onClick={(e) =>
+                          handleLinkClick(e, 'destination-detail', dest.slug, () =>
+                            setDestinationsDropdown(false)
+                          )
+                        }
                         className="text-left px-3 py-2 rounded-xl hover:bg-[#F2F8FC] transition-colors flex group/item cursor-pointer"
                       >
                         <span className="text-sm font-semibold text-stone-900 group-hover/item:text-luxury-gold transition-colors whitespace-nowrap">
                           {dest.name}
                         </span>
-                      </button>
+                      </a>
                     ))}
                     <div className="pt-2 border-t border-stone-100 mt-1 grid grid-cols-2 gap-1">
-                      <button
+                      <a
                         id="nav-link-all-destinations"
-                        onClick={() => {
-                          onNavigate('destinations');
-                          setDestinationsDropdown(false);
-                        }}
+                        href="/destinations"
+                        onClick={(e) =>
+                          handleLinkClick(e, 'destinations', undefined, () =>
+                            setDestinationsDropdown(false)
+                          )
+                        }
                         className="w-full text-center py-1.5 text-xs font-bold text-stone-900 hover:text-luxury-gold uppercase tracking-wider cursor-pointer whitespace-nowrap"
                       >
                         All destinations →
-                      </button>
+                      </a>
                       {/* Where "Blogs" went. The guides are destination reading,
                           so this is where someone is already looking for them. */}
-                      <button
+                      <a
                         id="nav-link-blogs"
-                        onClick={() => {
-                          onNavigate('guides');
-                          setDestinationsDropdown(false);
-                        }}
+                        href="/guides"
+                        onClick={(e) =>
+                          handleLinkClick(e, 'guides', undefined, () =>
+                            setDestinationsDropdown(false)
+                          )
+                        }
                         className="w-full text-center py-1.5 text-xs font-bold text-stone-900 hover:text-luxury-gold uppercase tracking-wider cursor-pointer whitespace-nowrap"
                       >
                         Travel guides →
-                      </button>
+                      </a>
                     </div>
                   </motion.div>
                 )}
@@ -191,13 +210,15 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
 
             {/* 2. Tour Packages */}
-            <button
+            <a
               id="nav-link-packages"
-              onClick={() => {
-                onNavigate('packages');
-                setDestinationsDropdown(false);
-                setContactDropdown(false);
-              }}
+              href="/packages"
+              onClick={(e) =>
+                handleLinkClick(e, 'packages', undefined, () => {
+                  setDestinationsDropdown(false);
+                  setContactDropdown(false);
+                })
+              }
               className={`py-1.5 transition-colors inline-flex items-center cursor-pointer select-none whitespace-nowrap ${
                 currentView === 'packages'
                   ? 'text-accent-ink font-bold underline decoration-2 underline-offset-8 decoration-accent-ink'
@@ -205,16 +226,18 @@ export const Header: React.FC<HeaderProps> = ({
               }`}
             >
               <span className="whitespace-nowrap">Tour Packages</span>
-            </button>
+            </a>
 
             {/* 3. Plan with AI */}
-            <button
+            <a
               id="nav-link-ai-planner"
-              onClick={() => {
-                onNavigate('ai-planner');
-                setDestinationsDropdown(false);
-                setContactDropdown(false);
-              }}
+              href="/ai-planner"
+              onClick={(e) =>
+                handleLinkClick(e, 'ai-planner', undefined, () => {
+                  setDestinationsDropdown(false);
+                  setContactDropdown(false);
+                })
+              }
               className={`py-1.5 transition-colors inline-flex items-center gap-1.5 cursor-pointer select-none whitespace-nowrap ${
                 currentView === 'ai-planner'
                   ? 'text-accent-ink font-bold underline decoration-2 underline-offset-8 decoration-accent-ink'
@@ -223,16 +246,18 @@ export const Header: React.FC<HeaderProps> = ({
             >
               <AIIcon className="w-3.5 h-3.5" />
               <span className="whitespace-nowrap">Plan with AI</span>
-            </button>
+            </a>
 
             {/* 4. Blog */}
-            <button
+            <a
               id="nav-link-blog"
-              onClick={() => {
-                onNavigate('guides');
-                setDestinationsDropdown(false);
-                setContactDropdown(false);
-              }}
+              href="/guides"
+              onClick={(e) =>
+                handleLinkClick(e, 'guides', undefined, () => {
+                  setDestinationsDropdown(false);
+                  setContactDropdown(false);
+                })
+              }
               className={`py-1.5 transition-colors inline-flex items-center cursor-pointer select-none whitespace-nowrap ${
                 currentView === 'guides' || currentView === 'guide-detail' || currentView === 'blog'
                   ? 'text-accent-ink font-bold underline decoration-2 underline-offset-8 decoration-accent-ink'
@@ -240,7 +265,7 @@ export const Header: React.FC<HeaderProps> = ({
               }`}
             >
               <span className="whitespace-nowrap">Blog</span>
-            </button>
+            </a>
 
             {/* 5. Contact Us, carrying About Us with it.
                 Right-aligned because this is the last item before the button
@@ -286,23 +311,25 @@ export const Header: React.FC<HeaderProps> = ({
                         id: 'contact-me',
                         label: 'Contact Us',
                         view: 'contact-us',
+                        href: '/contact-us',
                         desc: 'Call, WhatsApp or send us your dates',
                       },
                       {
                         id: 'contact-about',
                         label: 'About Us',
                         view: 'why-us',
+                        href: '/about-us',
                         desc: 'Who we are and why people book with us',
                       },
                     ].map((item) => (
-                      <button
+                      <a
                         key={item.view}
                         id={`nav-contact-${item.view}`}
-                        onClick={() => {
-                          onNavigate(item.view);
-                          setContactDropdown(false);
-                        }}
-                        className="text-left px-3 py-2 rounded-xl hover:bg-[#F2F8FC] transition-colors cursor-pointer group/item"
+                        href={item.href}
+                        onClick={(e) =>
+                          handleLinkClick(e, item.view, undefined, () => setContactDropdown(false))
+                        }
+                        className="block text-left px-3 py-2 rounded-xl hover:bg-[#F2F8FC] transition-colors cursor-pointer group/item"
                       >
                         <span className="block text-sm font-semibold text-stone-900 group-hover/item:text-luxury-gold transition-colors">
                           {item.label}
@@ -310,7 +337,7 @@ export const Header: React.FC<HeaderProps> = ({
                         <span className="block text-xs text-stone-600 mt-0.5">
                           {item.desc}
                         </span>
-                      </button>
+                      </a>
                     ))}
                     <div className="pt-2 border-t border-stone-100 mt-1">
                       <a
@@ -446,25 +473,25 @@ export const Header: React.FC<HeaderProps> = ({
                 </div>
                 <div className="space-y-1 text-sm font-medium text-stone-800">
                   {[
-                    { label: 'Blog', id: 'mobile-nav-blog', view: 'guides', active: currentView === 'guides' || currentView === 'guide-detail' || currentView === 'blog' },
-                    { label: 'Travel Guides', id: 'mobile-nav-guides', view: 'guides', active: currentView === 'guides' || currentView === 'guide-detail' },
-                    { label: 'About Us', id: 'mobile-nav-about', view: 'why-us', active: currentView === 'why-us' },
-                    { label: 'Contact Us', id: 'mobile-nav-contact', view: 'contact-us', active: currentView === 'contact-us' },
+                    { label: 'Blog', id: 'mobile-nav-blog', view: 'guides', href: '/guides', active: currentView === 'guides' || currentView === 'guide-detail' || currentView === 'blog' },
+                    { label: 'Travel Guides', id: 'mobile-nav-guides', view: 'guides', href: '/guides', active: currentView === 'guides' || currentView === 'guide-detail' },
+                    { label: 'About Us', id: 'mobile-nav-about', view: 'why-us', href: '/about-us', active: currentView === 'why-us' },
+                    { label: 'Contact Us', id: 'mobile-nav-contact', view: 'contact-us', href: '/contact-us', active: currentView === 'contact-us' },
                   ].map((item) => (
-                    <button
+                    <a
                       key={item.id}
                       id={item.id}
-                      onClick={() => {
-                        onNavigate(item.view);
-                        setMobileMenuOpen(false);
-                      }}
+                      href={item.href}
+                      onClick={(e) =>
+                        handleLinkClick(e, item.view, undefined, () => setMobileMenuOpen(false))
+                      }
                       aria-current={item.active ? 'page' : undefined}
-                      className={`w-full text-left px-4 py-2.5 rounded-xl font-semibold transition-colors ${
+                      className={`block w-full text-left px-4 py-2.5 rounded-xl font-semibold transition-colors ${
                         item.active ? 'bg-[#E4EFF7] text-[#075985]' : 'hover:bg-stone-50'
                       }`}
                     >
                       {item.label}
-                    </button>
+                    </a>
                   ))}
                 </div>
               </div>

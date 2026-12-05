@@ -148,7 +148,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
     path: '/',
     title: 'Custom India Tour Packages – AI Trip Planner | Safar Trails',
     description:
-      'Custom Kashmir, Kerala, Himachal & Rajasthan tour packages, planned by AI and refined by real travel experts. 24x7 support, transparent pricing. Get a free itinerary!',
+      'Book custom India & abroad tour packages from ₹7,500. AI plans, real travel experts perfect. Verified stays, 24x7 support. Get a free quote!',
     h1: 'Custom India Tour Packages · AI Plans, Experts Perfect — Your Journey. Our Passion.',
     intro:
       'Safar Trails builds hand-planned holiday packages across India — Kashmir houseboats, Kerala backwaters, Himachal road trips, Rajasthan forts, Andaman beaches and the Chardham Yatra. Every itinerary starts from your dates, budget and travel style, is checked by a destination specialist, and comes with verified stays, trained drivers and 24x7 on-trip support. Travel with Trust.',
@@ -195,7 +195,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
     path: '/destinations',
     title: 'India & Global Tour Packages by Destination | Safar Trails',
     description:
-      'Browse Safar Trails destinations across India and abroad — Kashmir, Kerala, Goa, Rajasthan, Himachal, Spiti, Sikkim, Dubai, Bali, Thailand & Vietnam.',
+      'Browse 23+ Safar Trails destinations from ₹7,500 — Kashmir, Kerala, Goa, Rajasthan, Himachal, Spiti, Sikkim, Dubai, Bali, Thailand & Vietnam.',
     h1: 'India & International Destinations',
     intro:
       'Every Safar Trails destination page carries practical detail: when to go, what a trip actually costs, visa & permit rules, where to stay, how to reach, and customisable packages.',
@@ -206,7 +206,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
     path: '/packages',
     title: 'India & Global Holiday Packages – Curated Tours | Safar Trails',
     description:
-      'Curated domestic and international holiday packages with day-wise itineraries, verified stays and clear inclusions. Customise any trip to your dates with Safar Trails.',
+      'Compare 38+ curated India & global holiday packages from ₹7,500 with day-wise itineraries, verified stays & clear pricing. Customise to your dates!',
     h1: 'India & Global Holiday Packages',
     intro:
       'Each package below is a starting point, not a fixed menu. Day counts, hotel categories, transport and add-ons can all be adjusted — tell us your dates and we will send a revised itinerary with pricing.',
@@ -222,7 +222,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
     path: '/ai-planner',
     title: 'AI Trip Planner India – Free Custom Itinerary | Safar Trails',
     description:
-      'Tell us your destination, dates and stay style — get a day-by-day India itinerary with realistic cost estimates in minutes. AI plans, Safar Trails experts perfect.',
+      'Build a free day-by-day India holiday itinerary with realistic costs in minutes. AI plans your route and Safar Trails travel experts perfect every stay.',
     h1: 'Free AI Trip Planner for India Holidays',
     intro:
       'Describe the trip you want in plain language — "7 days in Kashmir in December for two, mid-range hotels" — and the planner returns a day-by-day itinerary with stays, travel time and an honest cost estimate. A Safar Trails specialist then reviews it before you book anything.',
@@ -244,7 +244,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
     path: '/guides',
     title: 'India Travel Guides – Costs, Seasons & Tips | Safar Trails',
     description:
-      'Month-by-month travel guides, realistic trip cost breakdowns and first-timer itineraries for Kashmir, Kerala, Goa, Rajasthan, Himachal, Andaman and the Northeast.',
+      'Season-by-season India travel guides, realistic trip cost breakdowns and itineraries for Kashmir, Kerala, Goa, Rajasthan, Himachal & Northeast.',
     h1: 'India Travel Guides',
     intro:
       'Written by the specialists who plan these trips every week: when to visit, what a trip really costs, how many days each region deserves, and the mistakes first-timers make.',
@@ -256,7 +256,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
     path: '/about-us',
     title: 'About Safar Trails – Travel with Trust',
     description:
-      'Who we are: a travel agency building hand-planned India itineraries with verified stays, transparent pricing, trained drivers and 24x7 on-trip support. Travel with Trust.',
+      'About Safar Trails: New Delhi travel agency crafting hand-planned India & global tours with verified stays, transparent pricing and 24x7 WhatsApp support.',
     h1: 'About Safar Trails — Travel with Trust',
     intro:
       'Safar Trails is a New Delhi-based travel agency planning custom holidays across India and abroad. "Travel with Trust" is not a tagline we print and forget: it means written inclusions and exclusions, hotels we have actually verified, drivers we know by name, and a human reachable on WhatsApp for the entire length of your trip.',
