@@ -369,6 +369,30 @@ export const TravelGuideArticleView: React.FC<TravelGuideArticleViewProps> = ({
           </div>
         </div>
 
+        {/* Frequently Asked Questions (AEO) */}
+        {guide.faqs && guide.faqs.length > 0 && (
+          <section aria-label="Frequently Asked Questions" className="pt-8 border-t border-stone-200 space-y-4">
+            <h2 className="text-xl sm:text-2xl font-serif font-bold text-stone-900 tracking-tight">
+              Frequently Asked Questions
+            </h2>
+            <div className="space-y-3">
+              {guide.faqs.map((faq) => (
+                <div
+                  key={faq.question}
+                  className="bg-white rounded-2xl border border-stone-200 p-4 sm:p-5 shadow-2xs"
+                >
+                  <h3 className="text-sm sm:text-base font-bold text-stone-900">
+                    {faq.question}
+                  </h3>
+                  <p className="mt-1.5 text-xs sm:text-sm text-stone-700 leading-relaxed">
+                    {faq.answer}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* Category Related Packages Section */}
         <div className="pt-10 border-t border-stone-200">
           <div className="mb-6">

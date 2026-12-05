@@ -283,6 +283,7 @@ export interface TravelGuide {
     image?: string;
   }[];
   relatedPackageSlugs: string[];
+  faqs?: { question: string; answer: string }[];
 }
 
 export interface CustomerReview {

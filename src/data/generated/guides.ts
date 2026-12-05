@@ -146,6 +146,113 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "bangalore-to-coorg-chikmagalur-road-trip-cost",
+    "destinationSlug": "coorg-chikmagalur",
+    "destinationName": "Coorg & Chikmagalur",
+    "title": "Bangalore to Coorg & Chikmagalur Road Trip Cost, Distance & Cab Fare",
+    "subtitle": "250 km coffee-estate escape from Bengaluru: Mysore highway route, Mullayanagiri, Abbey Falls & 5D/4N packages from ₹13,999.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/coorg-chikmagalur/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Complete Bangalore to Coorg & Chikmagalur road trip cost guide: 250 km expressway route, Sedan/Innova cab fare, coffee estate stays & 5D/4N packages from ₹13,999.",
+    "seoTitle": "Bangalore to Coorg & Chikmagalur Package from ₹13,999 – Cab",
+    "seoDescription": "Bangalore to Coorg & Chikmagalur tour package from ₹13,999/person. Check 250 km route time, Sedan/Innova cab fare, coffee estate cottages & 5D/4N plan.",
+    "contentSections": [
+      {
+        "heading": "Bangalore to Coorg & Chikmagalur Distances",
+        "content": "Both coffee regions sit within a comfortable 5-hour drive from Bengaluru, making them ideal for couples, families, and long-weekend corporate breaks.",
+        "bulletPoints": [
+          "Bengaluru to Coorg (Madikeri via Mysuru Expressway): ~255 km (5–5.5 hours)",
+          "Coorg to Chikmagalur (via Hassan/Belur): ~150 km (3.5 hours)",
+          "Chikmagalur to Bengaluru (via Hassan NH75): ~245 km (4.5–5 hours)"
+        ]
+      },
+      {
+        "heading": "Cab Fare & 5D/4N Coffee Hills Package Cost",
+        "content": "Enjoy misty coffee-estate cottages, Dubare Elephant Camp, Abbey Falls, Raja's Seat, and Mullayanagiri peak in one loop.",
+        "bulletPoints": [
+          "Coorg & Chikmagalur 5D/4N Complete Package (ex-Bengaluru): Starting ₹13,999 per person",
+          "Private Sedan Cab (5 Days from Bengaluru): ₹13,500 – ₹16,500 total",
+          "Private Innova / Ertiga (5 Days from Bengaluru): ₹19,000 – ₹24,000 total"
+        ],
+        "highlightQuote": "Best time: October to March for cool misty mornings and post-monsoon waterfalls."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a Bangalore to Coorg & Chikmagalur 5D/4N package cost?",
+        "answer": "Safar Trails' 5D/4N Coorg & Chikmagalur Coffee Hills Escape starts at ₹13,999 per person from Bengaluru, including verified estate cottages, breakfast, and private AC cab transfers."
+      },
+      {
+        "question": "Can we cover both Coorg and Chikmagalur in 4–5 days from Bangalore?",
+        "answer": "Yes, 4 Nights / 5 Days is ideal: 2 nights in Coorg and 2 nights in Chikmagalur, connected by a 3.5-hour scenic drive via Belur."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "coorg-chikmagalur-coffee-hills-escape-5d4n"
+    ]
+  },
+  {
+    "slug": "bangalore-to-kerala-tour-package-cost-route",
+    "destinationSlug": "kerala",
+    "destinationName": "Kerala",
+    "title": "Bangalore to Kerala Tour Package Cost – Munnar, Thekkady & Alleppey",
+    "subtitle": "550–600 km scenic southern circuit: private cab vs overnight train/flight to Kochi, houseboat cost & 6D/5N packages from ₹15,999.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/kerala/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Kerala from Bangalore? Compare private cab road trip, BLR–COK flight & overnight train to Ernakulam, Alleppey houseboat rates & 6D/5N packages from ₹15,999.",
+    "seoTitle": "Bangalore to Kerala Tour Package from ₹15,999 – Route & Cost",
+    "seoDescription": "Bangalore to Kerala tour package cost from ₹15,999/person. Covers Munnar, Thekkady & Alleppey houseboat with cab, train or BLR–COK flight options.",
+    "contentSections": [
+      {
+        "heading": "Bangalore to Kerala Travel Options",
+        "content": "Kerala is an easy overnight train, 1-hour flight, or scenic road trip from Bengaluru.",
+        "bulletPoints": [
+          "Flight (BLR to Kochi COK): 1 hr 10 mins (₹4,000 – ₹7,500 return)",
+          "Overnight Train: KSR Bengaluru to Ernakulam / Alappuzha (10–11 hours)",
+          "Private Cab Road Trip (BLR → Mysore/Bandipur → Wayanad or Salem → Munnar): ~480–560 km"
+        ]
+      },
+      {
+        "heading": "Munnar, Thekkady & Alleppey Package Cost (6D/5N)",
+        "content": "Safar Trails arranges verified tea-estate resorts in Munnar, private AC houseboats in Alleppey, and dedicated AC Sedan/Innova cabs.",
+        "bulletPoints": [
+          "Kerala Nature & Houseboat (6D/5N ex-Kochi): Starting ₹15,999 per person",
+          "Kerala Complete Grand Tour (10D/9N incl. Kovalam & Kanyakumari): Starting ₹22,499 per person",
+          "Private AC Alleppey Houseboat (All Meals Included): Included in 6D/5N itinerary"
+        ],
+        "highlightQuote": "Best months for Kerala tea hills & backwaters: September to March for cool, clear weather."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 6D/5N Bangalore to Kerala package cost?",
+        "answer": "A 6D/5N Kerala tour covering Munnar, Thekkady, and an Alleppey houseboat starts at ₹15,999 per person (ex-Kochi) including verified stays, daily breakfast, houseboat meals, and a private AC cab."
+      },
+      {
+        "question": "Is it better to fly to Kochi or drive from Bangalore to Kerala?",
+        "answer": "For Munnar and Alleppey, flying or taking an overnight train to Kochi saves 10 hours of highway driving so you spend more time in the hills and backwaters."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kerala-nature-munnar-alleppey-houseboat",
+      "kerala-complete-holiday"
+    ]
+  },
+  {
     "slug": "best-places-to-visit-in-kashmir-first-trip",
     "destinationSlug": "kashmir",
     "destinationName": "Kashmir",
@@ -661,6 +768,61 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "delhi-agra-jaipur-golden-triangle-tour-cost",
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Delhi Agra Jaipur Golden Triangle Tour Package Cost & 5D/4N Route",
+    "subtitle": "Complete 720 km loop via Yamuna & Mumbai Expressways: Taj Mahal, Fatehpur Sikri, Amer Fort, cab fare & hotel packages.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "category": "Itinerary",
+    "excerpt": "Explore India's Golden Triangle (Delhi – Agra – Jaipur) in 4 to 5 days. Check expressway distances, private Sedan/Innova cab cost, Taj Mahal timings & packages.",
+    "seoTitle": "Golden Triangle Tour (Delhi Agra Jaipur) Cost & 5D/4N Plan",
+    "seoDescription": "Delhi Agra Jaipur Golden Triangle tour package cost, 720 km expressway route, Taj Mahal & Amer Fort sightseeing, Sedan/Innova cab & 4★ hotels.",
+    "contentSections": [
+      {
+        "heading": "Golden Triangle Highway Distances & Driving Times",
+        "content": "India's classic heritage circuit connects three iconic cities via fast expressways, making it comfortable for families, senior citizens, and international visitors.",
+        "bulletPoints": [
+          "Delhi to Agra (Yamuna Expressway): ~230 km (3.5 hours)",
+          "Agra to Jaipur (via Fatehpur Sikri): ~240 km (4.5 hours)",
+          "Jaipur to Delhi (Delhi–Mumbai Expressway / NH48): ~275 km (4–4.5 hours)"
+        ]
+      },
+      {
+        "heading": "Golden Triangle Cab & 5D/4N Package Cost",
+        "content": "Compare standalone private chauffeur cab rates against complete hotel + sightseeing + cab packages.",
+        "bulletPoints": [
+          "5D/4N Complete Package (4★ Heritage Hotels + Breakfast + Private Cab): ₹14,999 – ₹22,999 per person",
+          "Private Sedan (5 Days Full Loop): ₹14,500 – ₹17,500 total (incl. tolls, state taxes & parking)",
+          "Private Innova Crysta (5 Days Full Loop): ₹22,000 – ₹27,000 total"
+        ],
+        "highlightQuote": "Note: The Taj Mahal is closed every Friday—plan Agra between Saturday and Thursday."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many days are enough for Delhi Agra Jaipur Golden Triangle tour?",
+        "answer": "4 Nights / 5 Days is ideal for the Golden Triangle: 1 night in Delhi, 1 night in Agra for Taj Mahal sunrise, and 2 nights in Jaipur for Amer Fort, Hawa Mahal, and City Palace."
+      },
+      {
+        "question": "How much does a private cab cost for the Golden Triangle?",
+        "answer": "A 5-day private chauffeur-driven Sedan (Dzire/Etios) costs roughly ₹14,500–₹17,500 total including fuel, highway tolls, and state taxes, while an Innova Crysta costs ₹22,000–₹27,000."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "jaipur-ranthambore-royal-tiger-safari-4d3n",
+      "rajasthan-heritage-tour",
+      "royal-rajasthan-heritage-desert-dunes"
+    ]
+  },
+  {
     "slug": "delhi-to-auli-chopta-uttarakhand-snow-trip-cost",
     "destinationSlug": "uttarakhand",
     "destinationName": "Uttarakhand",
@@ -795,6 +957,64 @@ export const guidesData: TravelGuide[] = [
       "royal-rajasthan-heritage-desert-dunes",
       "rajasthan-heritage-tour",
       "udaipur-jodhpur-romantic-heritage-5d4n"
+    ]
+  },
+  {
+    "slug": "delhi-to-jim-corbett-tour-package-safari-cost",
+    "destinationSlug": "uttarakhand",
+    "destinationName": "Uttarakhand",
+    "title": "Delhi to Jim Corbett Safari Package Cost, Distance & Resort Guide",
+    "subtitle": "245 km wildlife getaway from Delhi NCR: Ramnagar route time, Jeep & Canter safari zones, river resorts & 3D/2N packages.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning a Delhi to Jim Corbett weekend safari? Check exact road distance (245 km), Jeep safari zone permit charges, private cab cost & 3D/2N resort packages.",
+    "seoTitle": "Delhi to Jim Corbett Safari Package Cost & Resort Guide",
+    "seoDescription": "Delhi to Jim Corbett tour package cost, 245 km NH9 route time, Bijrani/Jhirna Jeep safari permits, luxury river resorts & private cab rates.",
+    "contentSections": [
+      {
+        "heading": "Delhi to Jim Corbett Distance & Best Highway Route",
+        "content": "Jim Corbett National Park (Ramnagar gate) is 245 km from Delhi via NH9 (Delhi – Hapur – Gajraula – Moradabad – Kashipur – Ramnagar), taking 5 to 5.5 hours by private cab.",
+        "bulletPoints": [
+          "Distance: ~245 km from Delhi NCR",
+          "Private Sedan Cab (3 Days Round-Trip): ₹8,500 – ₹10,500 total",
+          "Private Innova / Ertiga (3 Days Round-Trip): ₹12,500 – ₹16,000 total"
+        ]
+      },
+      {
+        "heading": "Jim Corbett Safari Zones & Package Budget",
+        "content": "Safari permits for Bijrani, Jhirna, Dhela, Garjiya, and Dhikala (night stay) must be booked in advance with valid government ID.",
+        "bulletPoints": [
+          "3D/2N Jungle Resort Package (Meals + Private Cab + 1 Jeep Safari): ₹8,999 – ₹14,999 per person depending on resort category",
+          "Jeep Safari Permit + Gypsy + Guide (up to 6 Guests): ₹6,500 – ₹8,500 per Jeep",
+          "Best Wildlife Sighting Months: November to June (winter mornings & summer waterholes)"
+        ],
+        "highlightQuote": "Book Corbett safari permits at least 30–45 days ahead for weekends and winter holidays."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a Delhi to Jim Corbett 2N/3D tour package cost?",
+        "answer": "A 2 Nights / 3 Days Jim Corbett package from Delhi typically costs ₹8,999 to ₹14,999 per person on twin sharing, including a 3★ or 4★ resort stay, breakfast and dinner, private cab transfers from Delhi NCR, and one Jeep safari."
+      },
+      {
+        "question": "What is the distance and travel time from Delhi to Jim Corbett?",
+        "answer": "Jim Corbett (Ramnagar) is approximately 245 km from Delhi via NH9 (Hapur–Moradabad–Kashipur) and takes 5 to 5.5 hours by car."
+      },
+      {
+        "question": "Which safari zone is best in Jim Corbett for tiger sightings?",
+        "answer": "Dhikala and Bijrani are the most famous zones for tiger sightings, while Jhirna and Dhela stay open year-round and offer reliable wildlife spotting."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "uttarakhand-rishikesh-mussoorie-corbett",
+      "nainital-tour-package-naini-lake-mall-road-3d2n"
     ]
   },
   {
@@ -986,6 +1206,60 @@ export const guidesData: TravelGuide[] = [
       "himachal-manali-solang-sissu-retreat",
       "shimla-manali-honeymoon-package-delhi-6d5n",
       "shimla-manali-kasol-tour-package-7d6n"
+    ]
+  },
+  {
+    "slug": "delhi-to-mussoorie-dhanaulti-tour-package-cost",
+    "destinationSlug": "uttarakhand",
+    "destinationName": "Uttarakhand",
+    "title": "Delhi to Mussoorie & Dhanaulti Package Cost, Distance & Cab Fare",
+    "subtitle": "290 km Queen of Hills weekend guide: Dehradun expressway time, Kempty Falls, Landour, Dhanaulti Eco Park & 3D/2N trip cost.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Delhi to Mussoorie & Dhanaulti? Check 290 km driving time, Sedan vs Innova cab fare, Landour cafes, Mall Road stays & 3D/2N weekend packages.",
+    "seoTitle": "Delhi to Mussoorie & Dhanaulti Package Cost – 290 km Cab",
+    "seoDescription": "Delhi to Mussoorie & Dhanaulti tour package cost, 290 km route time via Dehradun, Sedan/Innova cab fare, Landour & Mall Road stays. Get a free quote.",
+    "contentSections": [
+      {
+        "heading": "Delhi to Mussoorie Distance & Route via Dehradun",
+        "content": "Mussoorie is 290 km from Delhi via Meerut, Muzaffarnagar, Roorkee, and Dehradun, taking 6 to 6.5 hours by private cab.",
+        "bulletPoints": [
+          "Delhi to Dehradun: ~255 km (5 hours)",
+          "Dehradun to Mussoorie: ~35 km uphill (1 hour)",
+          "Mussoorie to Dhanaulti: ~25 km (1 hour scenic pine forest drive)"
+        ]
+      },
+      {
+        "heading": "Mussoorie Weekend Package & Cab Cost",
+        "content": "A private cab from Delhi NCR lets you explore Mall Road, Gun Hill, Company Garden, Kempty Falls, Landour Bakehouse, and Dhanaulti smoothly.",
+        "bulletPoints": [
+          "3D/2N Mussoorie Weekend Package (3★ Hotel + Private Cab + Meals): ₹8,499 – ₹12,999 per person",
+          "Private Sedan Round-Trip Cab (3 Days from Delhi): ₹9,500 – ₹11,500 total",
+          "Private Innova / Ertiga (3 Days from Delhi): ₹13,500 – ₹17,500 total"
+        ],
+        "highlightQuote": "Add Rishikesh Ganga Aarti on the return drive to turn Mussoorie into a complete 4D/3N Uttarakhand circuit."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 3-day Delhi to Mussoorie trip cost?",
+        "answer": "A 3 Days / 2 Nights Delhi to Mussoorie trip costs around ₹8,499 to ₹12,999 per person on twin sharing, covering a 3★ hotel, breakfast and dinner, and a private cab from Delhi NCR."
+      },
+      {
+        "question": "Is Dhanaulti worth adding to a Mussoorie trip?",
+        "answer": "Yes, Dhanaulti is only 25 km (1 hour) from Mussoorie, much quieter than Mall Road, and often receives heavier winter snow between late December and February."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "uttarakhand-rishikesh-mussoorie-corbett",
+      "nainital-tour-package-naini-lake-mall-road-3d2n"
     ]
   },
   {
@@ -1381,6 +1655,61 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "romantic-goa-boutique-beach-backwater",
       "goa-premium-holiday"
+    ]
+  },
+  {
+    "slug": "kashmir-gulmarg-gondola-ticket-snow-trip-cost",
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "Gulmarg Gondola Ticket Price, Snow Season & Kashmir Package Cost",
+    "subtitle": "Phase 1 vs Phase 2 ticket fares, official booking rules, skiing & sledge tips, plus 6D/5N Kashmir packages from ₹17,499.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/kashmir/3.jpg",
+    "category": "Best Time",
+    "excerpt": "Everything about Gulmarg Gondola Phase 1 & Phase 2 tickets, winter snow chaining rules at Tangmarg, skiing costs & 6D/5N Kashmir packages starting ₹17,499.",
+    "seoTitle": "Gulmarg Gondola Ticket Price & Kashmir Snow Package ₹17,499",
+    "seoDescription": "Check Gulmarg Gondola Phase 1 & 2 ticket prices, official booking tips, Tangmarg snow-chain cab rules & 6D/5N Kashmir winter packages from ₹17,499.",
+    "contentSections": [
+      {
+        "heading": "Gulmarg Gondola Phase 1 & Phase 2 Ticket Prices",
+        "content": "The Gulmarg Gondola is one of the highest cable cars in the world and sells out weeks in advance during winter and spring.",
+        "bulletPoints": [
+          "Phase 1 (Gulmarg Base to Kongdoori, ~2,600m): ~₹810 per person",
+          "Phase 2 (Kongdoori to Apharwat Peak, ~3,980m): ~₹1,010 per person",
+          "Book ONLY on the official Jammu & Kashmir Cable Car Corporation (JKCCC) portal 3–4 weeks ahead"
+        ]
+      },
+      {
+        "heading": "Winter Gulmarg Transfer & Kashmir Package Cost",
+        "content": "During heavy snow (Dec–Feb), regular cabs stop at Tangmarg and local snow-chained 4x4 vehicles drive the final 13 km up to Gulmarg.",
+        "bulletPoints": [
+          "Tangmarg to Gulmarg Snow-Chained Union Cab: ~₹2,000 – ₹3,000 round-trip",
+          "6D/5N Kashmir Escape Houseboat Bliss: Starting ₹17,499 per person",
+          "6D/5N Kashmir Honeymoon Luxury Houseboat: Starting ₹21,999 per person"
+        ],
+        "highlightQuote": "Safar Trails alerts you the moment your travel dates open on the official JKCCC Gondola portal so you never miss Phase 2 slots."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much do Gulmarg Gondola Phase 1 and Phase 2 tickets cost?",
+        "answer": "Phase 1 (Gulmarg to Kongdoori) costs approximately ₹810 per person and Phase 2 (Kongdoori to Apharwat Peak) costs approximately ₹1,010 per person when booked online on the official JKCCC website."
+      },
+      {
+        "question": "Which months have snow in Gulmarg?",
+        "answer": "Gulmarg receives heavy snow from December to March, while Apharwat Peak (Phase 2) often retains snow until May and June."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-escape-houseboat-bliss",
+      "kashmir-honeymoon-package-luxury-houseboat",
+      "kashmir-premium-escape"
     ]
   },
   {
@@ -1800,6 +2129,61 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "manali-snowfall-best-time-package-cost-guide",
+    "destinationSlug": "manali",
+    "destinationName": "Manali",
+    "title": "Best Time for Snowfall in Manali – Months, Places & Package Cost",
+    "subtitle": "Where to find guaranteed snow in Dec, Jan, Feb & March: Solang Valley, Atal Tunnel, Sissu, Sethan & packages from ₹9,499.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/manali/2.avif",
+    "category": "Best Time",
+    "excerpt": "Want live snowfall in Manali? Check month-by-month snow chances from Dec to May, where to see snow around Solang & Sissu, heated hotel tips & packages from ₹9,499.",
+    "seoTitle": "Best Time for Snowfall in Manali & Package Cost from ₹9,499",
+    "seoDescription": "Best months for snowfall in Manali (Dec–Feb), Solang Valley & Sissu snow points, 4x4 cab rules & heated hotel packages from ₹9,499/person.",
+    "contentSections": [
+      {
+        "heading": "Month-by-Month Snowfall Guide for Manali",
+        "content": "Fresh snowfall in Manali town peaks between late December and February, while higher spots like Solang, Atal Tunnel, Sissu, and Rohtang hold snow much longer.",
+        "bulletPoints": [
+          "Late December – January: Peak fresh snowfall in Manali town, Old Manali, Solang Valley & Sissu",
+          "February – Mid-March: Heavy accumulated snow at Solang, Atal Tunnel, Sissu & Sethan",
+          "April – June: Pleasant summer in Manali town + snow at Rohtang Pass (after permit opening) & high passes"
+        ]
+      },
+      {
+        "heading": "Winter Manali Package Tips & Cost",
+        "content": "Always confirm central heating or room heaters and 4x4 snow-chain local cab arrangements during peak winter.",
+        "bulletPoints": [
+          "3N/4D Manali Solang & Sissu Snow Package: Starting ₹9,499 per person",
+          "5N/6D Shimla & Manali Winter Honeymoon: Starting ₹15,499 per person",
+          "4x4 Local Gypsy / Sumo during Heavy Snow: ₹3,000 – ₹4,500 per cab (required when regular sedans cannot cross snow)"
+        ],
+        "highlightQuote": "WhatsApp +91 80766 65782 for today's live Manali & Atal Tunnel road and snow status before booking."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which month is best for snowfall in Manali?",
+        "answer": "Late December through February is the best time for fresh snowfall in Manali town and Solang Valley. In March and April, you can still see snow at Sissu (beyond Atal Tunnel) and higher valleys."
+      },
+      {
+        "question": "How much does a winter Manali snow package from Delhi cost?",
+        "answer": "A 3N/4D Manali package from Delhi starts at ₹9,499 per person (Volvo, 3★ heated stay, meals, and Solang–Sissu sightseeing), with private cab options available for families and couples."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "himachal-manali-solang-sissu-retreat",
+      "shimla-manali-honeymoon-package-delhi-6d5n",
+      "shimla-manali-kasol-tour-package-7d6n"
+    ]
+  },
+  {
     "slug": "manali-vs-kashmir-honeymoon-comparison-cost-guide",
     "destinationSlug": "kashmir",
     "destinationName": "Kashmir",
@@ -1893,6 +2277,170 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "meghalaya-living-root-bridges-dawki-shillong",
       "sikkim-explorer"
+    ]
+  },
+  {
+    "slug": "mumbai-to-goa-tour-package-cost-train-flight-cab",
+    "destinationSlug": "goa",
+    "destinationName": "Goa",
+    "title": "Mumbai to Goa Tour Package Cost – Flight, Train, Cab & Stays",
+    "subtitle": "590 km Konkan coast getaway: Vande Bharat / Tejas train, 1h 15m flight, North & South Goa resorts & 5D/4N packages from ₹12,999.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/goa/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Mumbai to Goa? Compare Vande Bharat Express train, 1h 15m flight to Mopa/Dabolim, NH66 road trip & boutique beach packages starting ₹12,999/person.",
+    "seoTitle": "Mumbai to Goa Tour Package from ₹12,999 – Train, Flight & Stay",
+    "seoDescription": "Mumbai to Goa tour package cost from ₹12,999/person. Compare Vande Bharat train, Mopa/Dabolim flight, NH66 road distance & North/South Goa stays.",
+    "contentSections": [
+      {
+        "heading": "Best Ways to Travel from Mumbai to Goa",
+        "content": "Goa is connected to Mumbai by scenic Konkan Railway trains, short flights to both Mopa (GOX) and Dabolim (GOI), and the Mumbai–Goa highway.",
+        "bulletPoints": [
+          "Flight (BOM to GOX / GOI): 1 hr 15 mins (₹4,500 – ₹9,000 return booked early)",
+          "Train (Vande Bharat / Tejas / Konkan Kanya): 7.5–9 hours from CSMT/LTT to Madgaon/Thivim",
+          "Road Distance (NH66 or Pune–Kolhapur NH48): ~590 km (10–11 hours)"
+        ]
+      },
+      {
+        "heading": "Mumbai to Goa 4N/5D Package Cost",
+        "content": "Choose lively North Goa beaches (Candolim, Baga, Vagator) or peaceful South Goa boutique resorts (Palolem, Colva, Benaulim).",
+        "bulletPoints": [
+          "Romantic Goa Boutique Beach & Backwater (5D/4N Land): Starting ₹12,999 per person",
+          "Airport/Station Private Pickup + North & South Goa Sightseeing: Included in Safar Trails custom plans",
+          "Peak Season (Dec 15 – Jan 5): Book stays 45+ days early for best beachside rates"
+        ],
+        "highlightQuote": "Split your trip: 2 nights in North Goa for cafes & forts, and 2 nights in South Goa for calm beaches."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 4N/5D Goa trip from Mumbai cost?",
+        "answer": "A 5D/4N Goa land package (verified boutique hotel, breakfast, airport/station transfers & sightseeing) starts at ₹12,999 per person. Adding Mumbai–Goa train or flight tickets brings the total to ₹15,500–₹22,000 per person."
+      },
+      {
+        "question": "Which Goa airport is closer to North Goa beaches?",
+        "answer": "Manohar International Airport (Mopa / GOX) is closer to North Goa beaches like Morjim, Vagator, and Baga, while Dabolim (GOI) is closer to South Goa."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "romantic-goa-boutique-beach-backwater",
+      "goa-premium-holiday"
+    ]
+  },
+  {
+    "slug": "mumbai-to-kashmir-tour-package-flight-cost",
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "Mumbai to Kashmir Tour Package Cost – Flights, Houseboat & 6D/5N Plan",
+    "subtitle": "Direct BOM–SXR flight timings, Srinagar Dal Lake houseboat, Gulmarg, Pahalgam & land packages starting ₹17,499/person.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/kashmir/2.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning a Kashmir holiday from Mumbai? Check Mumbai–Srinagar flight fares, 6D/5N land & flight-inclusive package costs, houseboat stays & Gulmarg Gondola tips.",
+    "seoTitle": "Mumbai to Kashmir Tour Package from ₹17,499 – Flight Cost",
+    "seoDescription": "Mumbai to Kashmir tour package cost from ₹17,499/person (land) + flights. Compare BOM–SXR flight fares, Dal Lake houseboat & 6D/5N Gulmarg plan.",
+    "contentSections": [
+      {
+        "heading": "Mumbai (BOM) to Srinagar (SXR) Flights",
+        "content": "Direct and 1-stop flights operate daily from Mumbai Chhatrapati Shivaji Maharaj International Airport to Srinagar.",
+        "bulletPoints": [
+          "Direct Flight Duration: ~3 hours 10 minutes",
+          "Return Airfare (Booked 45 Days Ahead): ₹9,500 – ₹15,500 per person",
+          "Airport Pickup: Safar Trails chauffeur greets you at Srinagar Airport for Dal Lake check-in"
+        ]
+      },
+      {
+        "heading": "Mumbai to Kashmir 6D/5N Package Pricing",
+        "content": "Choose land-only packages if you book flights with miles, or ask Safar Trails for an all-inclusive Mumbai-to-Mumbai quote.",
+        "bulletPoints": [
+          "Kashmir Escape Houseboat Bliss (6D/5N Land): Starting ₹17,499 per person",
+          "Kashmir Honeymoon Luxury Houseboat (6D/5N Land): Starting ₹21,999 per person",
+          "With Return Mumbai Flights (Estimated Total): ₹27,500 – ₹36,500 per person"
+        ],
+        "highlightQuote": "Safar Trails arranges verified heated rooms across Srinagar, Pahalgam & Gulmarg plus pre-booked shikara rides."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a Kashmir trip from Mumbai cost per person?",
+        "answer": "A 6D/5N Kashmir land package starts at ₹17,499 per person (hotels, Dal Lake houseboat, meals, private cab). Including direct Mumbai–Srinagar return flights, total cost is typically ₹27,500 to ₹36,500 per person."
+      },
+      {
+        "question": "Are there direct flights from Mumbai to Srinagar?",
+        "answer": "Yes, IndiGo and Air India operate direct daily flights from Mumbai (BOM) to Srinagar (SXR) taking around 3 hours 10 minutes."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-escape-houseboat-bliss",
+      "kashmir-honeymoon-package-luxury-houseboat",
+      "kashmir-premium-escape"
+    ]
+  },
+  {
+    "slug": "mumbai-to-manali-tour-package-cost-route",
+    "destinationSlug": "manali",
+    "destinationName": "Manali",
+    "title": "Mumbai to Manali Tour Package Cost – Flight, Cab & Volvo Route",
+    "subtitle": "Best ways from Mumbai to Manali: Fly to Chandigarh/Delhi/Bhuntar + private cab or Volvo, with 5N/6D packages from ₹9,499.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/manali/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Travelling from Mumbai to Manali? Compare flying into Chandigarh (IXC) vs Delhi (DEL) vs Bhuntar (KUU), private cab transfer cost & Manali packages from ₹9,499.",
+    "seoTitle": "Mumbai to Manali Tour Package from ₹9,499 – Flight & Route",
+    "seoDescription": "Mumbai to Manali tour package cost from ₹9,499/person (ex-Delhi) or via Chandigarh flight + cab. Compare flight routes, Solang & Sissu stays.",
+    "contentSections": [
+      {
+        "heading": "Fastest Routes from Mumbai to Manali",
+        "content": "Since Manali has no major direct flight from Mumbai, the smartest option is flying into Chandigarh (IXC) or Delhi (DEL) and continuing by private cab or overnight Volvo.",
+        "bulletPoints": [
+          "Mumbai → Chandigarh Flight (2h 15m) + Private Cab to Manali (295 km / 6.5–7 hrs): Fastest & most comfortable",
+          "Mumbai → Delhi Flight (2h 10m) + Overnight AC Volvo or Private Cab to Manali: Most budget-friendly",
+          "Mumbai → Delhi → Bhuntar (Kullu) Connecting Flight: 50 km (1.5 hrs) from Manali"
+        ]
+      },
+      {
+        "heading": "Mumbai to Manali Trip Cost Estimate",
+        "content": "Safar Trails arranges seamless airport pickup from Chandigarh or Delhi directly to your Manali resort.",
+        "bulletPoints": [
+          "Manali Solang & Sissu Land Package (ex-Delhi Volvo): Starting ₹9,499 per person",
+          "Shimla & Manali 6D/5N Private Cab Package (ex-Chandigarh/Delhi): Starting ₹15,499 per person",
+          "Mumbai–Chandigarh/Delhi Return Flights: ₹8,000 – ₹13,000 per person"
+        ],
+        "highlightQuote": "Flying into Chandigarh cuts highway driving from 11 hours down to 6.5 hours via the new Mandi–Kiratpur tunnels."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which airport is closest to Manali from Mumbai?",
+        "answer": "Bhuntar (Kullu, KUU) is closest at 50 km, though flights are limited. Chandigarh (IXC, ~295 km / 6.5 hrs drive) has frequent direct flights from Mumbai and is the most reliable option."
+      },
+      {
+        "question": "What is the total cost of a Mumbai to Manali couple trip?",
+        "answer": "With Mumbai–Delhi/Chandigarh flights plus a 4–5 night Manali package (hotels, meals, Solang & Sissu sightseeing, and transfers), a couple trip typically totals ₹36,000 to ₹52,000 for two people."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "himachal-manali-solang-sissu-retreat",
+      "shimla-manali-honeymoon-package-delhi-6d5n",
+      "shimla-manali-kasol-tour-package-7d6n"
     ]
   },
   {

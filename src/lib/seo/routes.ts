@@ -565,6 +565,7 @@ function guideRoute(guide: TravelGuide): RouteSeo {
         { name: 'Travel Guides', path: '/guides' },
         { name: guide.title, path },
       ]),
+      faqSchema(guide.faqs ?? []),
     ]),
     h1: guide.title,
     intro: `${guide.subtitle} ${guide.excerpt}`,
@@ -573,7 +574,7 @@ function guideRoute(guide: TravelGuide): RouteSeo {
       paragraphs: [section.content, ...(section.highlightQuote ? [section.highlightQuote] : [])],
       bullets: section.bulletPoints,
     })),
-    faqs: [],
+    faqs: guide.faqs ?? [],
     relatedLinks: withSiteNav(path, [
       { label: `${guide.destinationName} tour packages`, href: `/destinations/${guide.destinationSlug}` },
       ...guide.relatedPackageSlugs
