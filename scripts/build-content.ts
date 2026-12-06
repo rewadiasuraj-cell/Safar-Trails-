@@ -122,7 +122,15 @@ const COLLECTIONS: Collection[] = [
       contentSections: 'array',
       relatedPackageSlugs: 'array',
     },
-    sortBy: (g) => String(g.slug),
+    sortBy: (g) => {
+      const order = String(g.displayOrder ?? 999).padStart(3, '0');
+      const rawDate = String(g.publishedDate ?? '');
+      const parsed = new Date(`1 ${rawDate}`);
+      const direct = Number.isNaN(parsed.getTime()) ? new Date(rawDate) : parsed;
+      const ts = Number.isNaN(direct.getTime()) ? 0 : direct.getTime();
+      const revTs = String(9999999999999 - ts).padStart(13, '0');
+      return `${order}|${revTs}|${String(g.slug)}`;
+    },
   },
 ];
 

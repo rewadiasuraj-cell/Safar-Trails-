@@ -14,52 +14,742 @@ import { TravelGuide } from '../../types';
 
 export const guidesData: TravelGuide[] = [
   {
-    "slug": "andaman-islands-guide-beaches-diving-ferries",
-    "destinationSlug": "andaman",
-    "destinationName": "Andaman & Nicobar",
-    "title": "Andaman Tour Package Guide: Best Deals, Islands & Activities",
-    "subtitle": "Everything you need to know about planning an island vacation — Port Blair, Havelock, Neil Island, scuba diving, and inter-island catamaran transfers.",
-    "readTime": "7 min read",
+    "slug": "tempo-traveller-on-rent-delhi-price-per-km-9-12-17-20-seater",
+    "displayOrder": 1,
+    "destinationSlug": "himachal-pradesh",
+    "destinationName": "Himachal Pradesh",
+    "title": "Tempo Traveller on Rent in Delhi: 9, 12, 17 & 20 Seater Price Per KM (2027)",
+    "subtitle": "Complete Delhi NCR outstation Tempo Traveller & Force Urbania rate card for Manali, Shimla, Rajasthan, Chardham Yatra & weekend family trips.",
+    "readTime": "6 min read",
     "author": {
-      "name": "SafarTrails Editorial Team",
-      "role": "Destination Specialist",
-      "avatar": "/favicon.svg"
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
-    "publishedDate": "2026-09-25T00:00:00Z",
-    "heroImage": "/content/destinations/andaman/1.jpg",
-    "category": "Itinerary",
-    "excerpt": "Planning an island holiday is easy with an Andaman Tour Package combining beach resorts, ferry transfers, scuba diving, and historical sightseeing across Port Blair, Havelock, and Neil.",
-    "seoTitle": "Andaman Travel Guide 2027 – Islands, Scuba & Ferry",
-    "seoDescription": "Complete Andaman tour guide: Port Blair, Havelock Radhanagar Beach, Neil Island, Makruzz ferry timings, scuba diving & 6D/5N costs from ₹22,999.",
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/himachal-pradesh/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Looking for a 9, 12, 17, or 20-seater Tempo Traveller on rent in Delhi? Compare exact per-km rates (₹22–₹35/km), Force Urbania fares, 250 km/day billing, and driver allowance.",
+    "seoTitle": "Tempo Traveller Rent in Delhi – 9/12/17/20 Seater Per-KM Rate",
+    "seoDescription": "Rent a 9, 12, 17, or 20-seater Tempo Traveller or Force Urbania in Delhi from ₹22/km. Transparent driver allowance, tolls & all-inclusive group tour packages.",
+    "focusKeyword": "tempo traveller on rent in delhi price per km",
+    "secondaryKeywords": [
+      "12 seater tempo traveller rent delhi",
+      "17 seater tempo traveller rate per km delhi",
+      "force urbania rent in delhi per km",
+      "delhi to manali tempo traveller cost"
+    ],
     "contentSections": [
       {
-        "heading": "Why Choose an Andaman Tour Package?",
-        "content": "Planning an island holiday is easy with an Andaman Tour Package that combines hotels, sightseeing, transfers, and activities in one plan. Whether travelling with family, friends, or your partner, you can choose a package that fits your budget. Enjoy beautiful beaches, clear waters, peaceful islands, exciting activities, and a memorable vacation without the stress of detailed planning. Planning hotels, transportation, sightseeing, and inter-island ferry transfers independently can be confusing, especially if you are visiting Andaman for the first time."
-      },
-      {
-        "heading": "Top Islands and Places to Visit in Andaman",
-        "content": "An ideal Andaman holiday combines historical discovery in Port Blair with tropical relaxation on outer islands.",
+        "heading": "Delhi Tempo Traveller & Force Urbania Rate Card (Outstation)",
+        "content": "For family groups, corporate offsites, wedding guests, and Chardham or Himachal trips from Delhi NCR, a pushback-seat AC Tempo Traveller is far more economical and fun than booking 2–3 separate SUVs.",
         "bulletPoints": [
-          "Port Blair — the starting point, home to historic Cellular Jail, the evening Light & Sound show, Corbyn's Cove Beach, and lively seafood markets.",
-          "Havelock Island (Swaraj Dweep) — world-famous for Radhanagar Beach (Beach No. 7), clear turquoise waters, and vibrant scuba diving and snorkeling at Elephant Beach.",
-          "Neil Island (Shaheed Dweep) — a serene, quieter island renowned for its natural living coral bridge (Howrah Bridge), shallow-water swimming at Bharatpur Beach, and Laxmanpur sunset vistas."
+          "9-Seater / 12-Seater Standard AC Tempo Traveller: ₹22 – ₹25 per km (Min. 250 km/day)",
+          "12-Seater Maharaja (1x1 Luxury Pushback Seats): ₹25 – ₹27 per km (Min. 250 km/day)",
+          "16-Seater / 17-Seater AC Tempo Traveller: ₹24 – ₹27 per km (Min. 250 km/day)",
+          "20-Seater / 26-Seater Large Tempo Traveller: ₹27 – ₹30 per km (Min. 250 km/day)",
+          "Force Urbania Luxury Van (14 / 17 Seater, Dual AC & Suspension): ₹32 – ₹36 per km (Min. 250 km/day)"
         ]
       },
       {
-        "heading": "Top Activities to Enjoy in Andaman",
-        "content": "Scuba diving is one of the most popular experiences in Andaman with certified instructors and thriving marine life. Snorkeling at Elephant Beach offers a simpler way to view colorful reefs. Travelers also enjoy sea walks, glass-bottom boat rides, and relaxing sunset strolls on powder-soft beaches."
+        "heading": "Outstation Billing Rules, Driver Allowance & Taxes",
+        "content": "Every outstation Tempo Traveller booking from Delhi follows standard North India transport rules—check these upfront so there are zero disputes during the trip.",
+        "bulletPoints": [
+          "Minimum Daily Limit: 250 km per calendar day (e.g., 4-day Manali trip = minimum 1,000 km billed)",
+          "Driver Allowance (Bhatta): ₹500 per day for Tempo Travellers and ₹600/day for Force Urbania",
+          "State Border Taxes, Tolls & Parking: Charged at actuals on receipt, or 100% bundled into a fixed Safar Trails quote",
+          "Hill AC Policy: On steep Himalayan climbs (Manali, Shimla, Mussoorie, Kedarnath route), AC is switched off temporarily to protect engine pull"
+        ]
       },
       {
-        "heading": "What is Included in an Andaman Tour Package?",
-        "content": "A comprehensive package from Safar Trails covers beachfront resort stays, daily breakfast, airport transfers, luxury catamaran cruise tickets (Makruzz/Nautika), private AC cabs on each island, Cellular Jail entry passes, and dedicated on-ground coordinators at all ferry jetties."
-      },
-      {
-        "heading": "Best Time to Visit & Money-Saving Tips",
-        "content": "October to May is the ideal travel season with calm seas and clear skies. To save money, book 60–90 days ahead to secure affordable flight fares to Port Blair, choose combo packages bundling ferry tickets and transfers, and travel during October or early March to avoid peak holiday hotel surcharges."
+        "heading": "Popular Fixed Tempo Traveller Packages from Delhi",
+        "content": "Prefer one fixed price covering vehicle, tolls, state tax, and verified hotels?",
+        "bulletPoints": [
+          "Delhi – Haridwar – Rishikesh (2D/1N, 12-Seater): ₹14,500 – ₹17,500 total vehicle",
+          "Delhi – Khatu Shyam Ji – Salasar Balaji (2D/1N, 12-Seater): ₹16,500 – ₹19,500 total vehicle",
+          "Delhi – Shimla or Manali (4D/3N – 5D/4N, 12-Seater): ₹28,500 – ₹36,500 total vehicle",
+          "Delhi – Chardham Yatra (10D/9N, 12-Seater): Custom all-inclusive group quotes starting ₹18,500/person with hotels"
+        ],
+        "highlightQuote": "Call or WhatsApp Safar Trails on +91 80766 65782 for clean, verified 9/12/17/20-seater Tempo Travellers and Force Urbania quotes in 15 minutes."
       }
     ],
     "relatedPackageSlugs": [
-      "andaman-turquoise-havelock-scuba-dream"
+      "himachal-manali-solang-sissu-retreat",
+      "shimla-manali-kasol-tour-package-7d6n",
+      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n"
+    ],
+    "faqs": [
+      {
+        "question": "What is the 12-seater Tempo Traveller rate per km from Delhi?",
+        "answer": "A standard 12-seater AC Tempo Traveller from Delhi costs ₹22 to ₹25 per km (₹25–₹27/km for 1x1 Maharaja seats) with a 250 km/day minimum billing rule and ₹500/day driver allowance."
+      },
+      {
+        "question": "Is Force Urbania available for Manali and Rajasthan trips from Delhi?",
+        "answer": "Yes! Safar Trails provides 14-seater and 17-seater Force Urbania vans from Delhi NCR at ₹32–₹36/km, ideal for senior citizens and corporate groups seeking extra legroom and smoother hill suspension."
+      },
+      {
+        "question": "Can we book a Tempo Traveller with hotels included in one package?",
+        "answer": "Yes, we offer both vehicle-only outstation rentals and complete group tour packages combining Tempo Traveller, verified hotels, breakfast/dinner, tolls, and state taxes in one transparent invoice."
+      }
+    ]
+  },
+  {
+    "slug": "innova-crysta-outstation-cab-fare-delhi-per-km-rate",
+    "displayOrder": 2,
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Innova Crysta Outstation Cab Fare from Delhi: Per-KM Rate & Tour Packages",
+    "subtitle": "2027 Toyota Innova Crysta (6+1 & 7+1) rental rates from Delhi NCR for Rajasthan, Manali, Shimla, Kashmir pickup, and Chardham Yatra.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Book a Toyota Innova Crysta for outstation trips from Delhi. Check exact per-km fare (₹19–₹22/km), 250 km/day limit, driver allowance, and fixed Jaipur, Agra, Manali & Chardham cab rates.",
+    "seoTitle": "Innova Crysta Outstation Fare Delhi – Per-KM Rate & Packages",
+    "seoDescription": "Toyota Innova Crysta outstation cab from Delhi at ₹19–₹22/km. Compare 6+1 captain seat fares for Jaipur, Agra, Manali, Nainital & Chardham Yatra.",
+    "focusKeyword": "innova crysta outstation cab fare delhi",
+    "secondaryKeywords": [
+      "innova crysta per km rate delhi",
+      "delhi to jaipur innova crysta fare",
+      "delhi to manali innova crysta cost",
+      "7 seater cab for outstation delhi"
+    ],
+    "contentSections": [
+      {
+        "heading": "Toyota Innova Crysta Outstation Rates from Delhi NCR",
+        "content": "For 4 to 6 family members with suitcases, the Toyota Innova Crysta (6+1 Captain Seats or 7+1 Bench) is India's gold-standard highway and mountain SUV.",
+        "bulletPoints": [
+          "Innova Crysta Per-KM Rate (Outstation): ₹19 – ₹22 per km (Min. 250 km/day)",
+          "Driver Allowance (DA): ₹400 – ₹500 per day",
+          "Toyota Innova Hycross (Hybrid): ₹22 – ₹25 per km",
+          "Maruti Ertiga (Budget 6-Seater Alternative): ₹15 – ₹17 per km"
+        ]
+      },
+      {
+        "heading": "Estimated Innova Crysta Total Cab Cost on Top Delhi Routes",
+        "content": "Here is what a round-trip Innova Crysta typically costs on popular North India circuits (excluding or including tolls/state taxes based on your quote preference).",
+        "bulletPoints": [
+          "Delhi – Agra Same-Day Return: ₹6,800 – ₹8,500",
+          "Delhi – Jaipur 2D/1N or 3D/2N: ₹11,500 – ₹14,500",
+          "Delhi – Nainital or Mussoorie 3D/2N: ₹13,500 – ₹16,500",
+          "Delhi – Shimla / Manali 5D/4N: ₹22,000 – ₹26,500",
+          "Delhi – Golden Triangle 5D/4N (Agra + Jaipur): ₹21,000 – ₹25,000"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for a verified Innova Crysta with an experienced hill & highway chauffeur."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "royal-rajasthan-heritage-desert-dunes",
+      "jaipur-ranthambore-royal-tiger-safari-4d3n",
+      "himachal-manali-solang-sissu-retreat"
+    ],
+    "faqs": [
+      {
+        "question": "How many passengers and bags fit comfortably in an Innova Crysta?",
+        "answer": "An Innova Crysta (6+1 captain seats) comfortably seats 6 passengers plus driver, with roof-carrier support if you are carrying 5–6 large suitcases for a 5+ day trip."
+      },
+      {
+        "question": "What is the minimum km per day for Innova Crysta outstation rental?",
+        "answer": "Like all North India outstation cabs, Innova Crysta billing uses a 250 km/day minimum average, plus ₹400–₹500/day driver allowance and actual tolls/state taxes."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-outstation-cab-tempo-traveller-fare-per-km-guide",
+    "displayOrder": 3,
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Outstation Cab & Tempo Traveller Fare from Delhi (Per-KM Rate Guide 2027)",
+    "subtitle": "Complete vehicle-wise per-km rates for Dzire Sedan, Ertiga, Innova Crysta, 12/17-Seater Tempo Traveller & Force Urbania from Delhi NCR.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning an outstation road trip from Delhi? Compare per-km cab rates for Sedan, Innova Crysta & Tempo Traveller, 250 km/day billing rules, driver allowance, and all-inclusive tour packages.",
+    "seoTitle": "Outstation Cab & Tempo Traveller Fare from Delhi (Per KM)",
+    "seoDescription": "Check 2027 Delhi outstation cab & Tempo Traveller per-km rates: Sedan ₹12/km, Innova Crysta ₹20/km, 12-Seater ₹24/km. Transparent tolls & driver charges.",
+    "focusKeyword": "outstation cab fare from delhi per km",
+    "secondaryKeywords": [
+      "tempo traveller rent per km delhi",
+      "innova crysta outstation rate delhi",
+      "delhi to rajasthan cab package",
+      "private cab tour package india"
+    ],
+    "contentSections": [
+      {
+        "heading": "Outstation Cab & Tempo Traveller Per-KM Rates from Delhi",
+        "content": "Outstation car and Tempo Traveller rentals from Delhi NCR (to Jaipur, Udaipur, Shimla, Manali, Nainital, Haridwar, Agra, and Khatu Shyam Ji) follow a standard per-kilometer rate with a minimum 250 km/day average billing rule.",
+        "bulletPoints": [
+          "AC Sedan (Swift Dzire / Toyota Etios — up to 4 Guests): ₹11 – ₹13 per km (Min. 250 km/day)",
+          "AC SUV (Maruti Ertiga — up to 6 Guests): ₹15 – ₹17 per km (Min. 250 km/day)",
+          "Toyota Innova Crysta (6+1 Guests, Captain Seats): ₹19 – ₹22 per km (Min. 250 km/day)",
+          "9 / 12-Seater Standard AC Tempo Traveller: ₹22 – ₹25 per km (Min. 250 km/day)",
+          "16 / 17-Seater AC Tempo Traveller: ₹24 – ₹27 per km (Min. 250 km/day)",
+          "Force Urbania Luxury Van (14 / 17 Seater): ₹32 – ₹36 per km (Min. 250 km/day)"
+        ]
+      },
+      {
+        "heading": "How Total Outstation Trip Cost Is Calculated (No Hidden Charges)",
+        "content": "Understanding the billing formula prevents last-minute surprises at check-out. You can choose either a per-km billing plan or an all-inclusive fixed tour package with hotels.",
+        "bulletPoints": [
+          "Formula: Total Cab Cost = (Total KM × Per-KM Rate) + Driver Allowance + Toll, Parking & State Border Tax",
+          "Minimum KM Rule: Even if a day's driving is 150 km, outstation billing averages 250 km per calendar day (e.g., 3 days = 750 km minimum)",
+          "Driver Allowance (DA): ₹400/day for Sedans/SUVs and ₹500/day for Tempo Travellers (covers driver meals & overnight stay)",
+          "State Entry Tax & Tolls: Haryana, UP, Rajasthan, Himachal, and Uttarakhand border taxes + FASTag tolls are charged at actuals on receipt—or bundled 100% into a fixed Safar Trails quote"
+        ]
+      },
+      {
+        "heading": "Sample All-Inclusive Cab Packages from Delhi",
+        "content": "Want fixed pricing with verified hotels and sightseeing included? Here are our most-booked Delhi NCR outstation routes.",
+        "bulletPoints": [
+          "Delhi – Agra – Fatehpur Sikri (Same Day Sedan): ₹4,500 – ₹5,500 total cab",
+          "Delhi – Jaipur – Pushkar / Ajmer (3D/2N Sedan + 3★ Hotel): From ₹7,999 per person",
+          "Delhi – Shimla or Manali (5D/4N Cab + Hotel + Breakfast & Dinner): From ₹9,499 per person",
+          "Delhi – Golden Triangle 5D/4N (Delhi, Agra, Jaipur with Private Cab): From ₹14,999 per person",
+          "Delhi – Royal Rajasthan 7D/6N (Jaipur, Jodhpur, Jaisalmer, Udaipur): From ₹18,999 per person"
+        ],
+        "highlightQuote": "Call or WhatsApp Safar Trails on +91 80766 65782 for a fixed, zero-surprise outstation cab or full family tour quote in 15 minutes."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "royal-rajasthan-heritage-desert-dunes",
+      "rajasthan-heritage-tour",
+      "jaipur-ranthambore-royal-tiger-safari-4d3n",
+      "himachal-manali-solang-sissu-retreat"
+    ],
+    "faqs": [
+      {
+        "question": "What is the per-km rate for a 12-seater Tempo Traveller from Delhi?",
+        "answer": "A 12-seater AC Tempo Traveller from Delhi typically costs ₹22 to ₹25 per km with a 250 km/day minimum billing rule, plus ₹500/day driver allowance and actual tolls/state taxes."
+      },
+      {
+        "question": "Does Safar Trails include tolls, parking, and state tax in package quotes?",
+        "answer": "Yes. When you book a fixed tour package with Safar Trails, we give you an all-inclusive quote covering cab, fuel, driver allowance, tolls, state border taxes, and verified hotels so there are zero surprises on the road."
+      },
+      {
+        "question": "Which car is best for a 4-to-6 member family trip from Delhi to Himachal or Rajasthan?",
+        "answer": "For 4 guests with luggage, an Ertiga works well on highways, while a Toyota Innova Crysta (6+1) is the most comfortable choice for hill routes (Manali, Shimla, Nainital) and long Rajasthan circuits."
+      },
+      {
+        "question": "Are hill-route AC rules different for Manali, Shimla, and Mussoorie?",
+        "answer": "Yes. On steep mountain climbs, drivers turn off the AC temporarily to protect engine torque and prevent overheating, and keep it running smoothly on highways and plains."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-haridwar-rishikesh-cab-fare-tour-package-cost",
+    "displayOrder": 4,
+    "destinationSlug": "uttarakhand",
+    "destinationName": "Uttarakhand",
+    "title": "Delhi to Haridwar & Rishikesh Tour by Car: Distance, Cab Fare & 2D/1N Plan",
+    "subtitle": "220 km via Delhi–Meerut Expressway in 4.5 hours — complete guide to Har Ki Pauri Ganga Aarti, Laxman Jhula, river rafting & cab packages.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "category": "Itinerary",
+    "excerpt": "Planning a Delhi to Haridwar & Rishikesh weekend trip? Check 220 km expressway drive time, Sedan/Innova/Tempo Traveller cab cost, Ganga Aarti timings, and 3D/2N packages.",
+    "seoTitle": "Delhi to Haridwar & Rishikesh Cab Fare – Distance & 2D/1N Plan",
+    "seoDescription": "Book Delhi to Haridwar & Rishikesh cab tour from ₹5,500. Check 220 km Delhi-Meerut Expressway time, Ganga Aarti, river rafting & 3D/2N packages.",
+    "focusKeyword": "delhi to haridwar rishikesh cab fare",
+    "secondaryKeywords": [
+      "delhi to haridwar distance by car",
+      "delhi to rishikesh tour package cost",
+      "har ki pauri ganga aarti timings",
+      "rishikesh river rafting cost"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Haridwar & Rishikesh Distance & Drive Time",
+        "content": "Thanks to the Delhi–Meerut Expressway (NE3) and Muzaffarnagar–Roorkee highway, Haridwar and Rishikesh are now a smooth 4.5 to 5-hour drive from Delhi NCR.",
+        "bulletPoints": [
+          "Delhi to Haridwar: ~220 km (4.5 hours via Meerut Expressway – Roorkee)",
+          "Haridwar to Rishikesh: ~25 km (45 minutes)",
+          "By Train: Vande Bharat / Shatabdi Express from New Delhi to Haridwar (~4 hrs 15 min)",
+          "Har Ki Pauri Evening Ganga Aarti: ~5:30 PM – 6:30 PM in Winter; ~6:30 PM – 7:15 PM in Summer"
+        ]
+      },
+      {
+        "heading": "Private Cab & Package Cost from Delhi",
+        "content": "Choose between a weekend cab-only rental or an all-inclusive hotel + rafting + sightseeing package.",
+        "bulletPoints": [
+          "Same-Day Haridwar Return (AC Sedan): ₹5,200 – ₹6,200 total cab",
+          "2D/1N Haridwar & Rishikesh (AC Sedan): ₹6,800 – ₹8,200 total cab",
+          "2D/1N Haridwar & Rishikesh (Innova Crysta): ₹10,500 – ₹12,500 total cab",
+          "3D/2N Complete Uttarakhand Package (Rishikesh + Mussoorie / Corbett): Starting ₹7,999 per person with 3★ stays & meals"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for Haridwar, Rishikesh, Mussoorie & Chardham Yatra cab packages."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "uttarakhand-rishikesh-mussoorie-corbett",
+      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
+      "auli-himalayan-retreat"
+    ],
+    "faqs": [
+      {
+        "question": "How long does it take from Delhi to Haridwar by car?",
+        "answer": "It takes around 4.5 hours (220 km) via the Delhi–Meerut Expressway, though Friday evenings and peak Kanwar/festival weekends can take 5.5–6 hours."
+      },
+      {
+        "question": "What is the best time for Rishikesh river rafting?",
+        "answer": "River rafting in Rishikesh (Shivpuri to Nim Beach, 16 km) is open from late September to June, and remains closed during July–August monsoon months."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-vaishno-devi-katra-tour-package-cost-cab-train",
+    "displayOrder": 5,
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "Delhi to Vaishno Devi Katra Tour Package Cost: Vande Bharat, Cab & Helicopter",
+    "subtitle": "Complete 2027 Mata Vaishno Devi Yatra guide from Delhi covering Vande Bharat tickets, Katra hotels, helicopter/battery car fares & Shiv Khori add-on.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/kashmir/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Mata Vaishno Devi Yatra from Delhi? Compare Vande Bharat Express, Jammu flights, private cab cost (640 km), Katra–Sanjichhat helicopter price & 3D/2N family packages.",
+    "seoTitle": "Delhi to Vaishno Devi Katra Tour Package & Cost Guide 2027",
+    "seoDescription": "Delhi to Vaishno Devi Katra tour package cost guide: Vande Bharat vs cab (640 km), Katra hotel stays, helicopter fare & Shiv Khori 3D/2N itinerary.",
+    "focusKeyword": "delhi to vaishno devi katra tour package cost",
+    "secondaryKeywords": [
+      "vaishno devi yatra package from delhi",
+      "katra helicopter ticket price",
+      "delhi to katra cab fare",
+      "vaishno devi with shiv khori package"
+    ],
+    "contentSections": [
+      {
+        "heading": "How to Reach Katra (Vaishno Devi) from Delhi",
+        "content": "Shri Mata Vaishno Devi Katra is well connected by Vande Bharat Express, Jammu flights, and the Delhi–Amritsar–Katra highway.",
+        "bulletPoints": [
+          "By Vande Bharat Express: Departs New Delhi 6:00 AM, reaches Katra 2:00 PM (8 hours; Chair Car ~₹1,650, Executive ~₹3,000)",
+          "By Flight: Delhi to Jammu (1 hr 20 min) + 1.5-hour private cab (48 km) from Jammu Airport to Katra",
+          "By Private Cab / Tempo Traveller: ~640 km (11–12 hours via Ambala – Ludhiana – Jalandhar – Pathankot – Jammu – Katra)",
+          "RFID Yatra Parchi: Mandatory free registration at Katra Yatra counter or online via maavaishnodevi.org"
+        ]
+      },
+      {
+        "heading": "Vaishno Devi Package Cost, Helicopter & Bhairon Baba Ropeway",
+        "content": "Families and senior citizens can combineKatras' verified hotels with helicopter, battery car, or Shiv Khori transfers.",
+        "bulletPoints": [
+          "3D/2N Katra Family Package (3★ Hotel, Meals & Jammu/Katra Transfers): Starting ₹6,999 – ₹9,499 per person",
+          "4D/3N Vaishno Devi + Shiv Khori + Patnitop (with Private Cab): ₹10,999 – ₹13,999 per person",
+          "Katra – Sanjichhat Helicopter (Official Shrine Board Rate): ~₹2,100 one-way / ~₹4,200 round-trip per person",
+          "Bhairon Baba Cable Car (Bhawan to Bhairon Temple): ~₹100 per person (booked directly at counter)"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for customized Katra + Shiv Khori + Kashmir combo packages with verified stays."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-escape-houseboat-bliss",
+      "kashmir-premium-escape"
+    ],
+    "faqs": [
+      {
+        "question": "Which train is fastest from Delhi to Vaishno Devi Katra?",
+        "answer": "The New Delhi – Shri Mata Vaishno Devi Katra Vande Bharat Express takes just 8 hours (6:00 AM departure, 2:00 PM arrival)."
+      },
+      {
+        "question": "Can we combine Vaishno Devi with a Kashmir tour package?",
+        "answer": "Yes! Many families take Vande Bharat or a cab to Katra for 2 nights, then continue by road via Patnitop/Banihal Tunnel to Srinagar for a 5–6 day Kashmir houseboat and Gulmarg tour."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-dharamshala-dalhousie-khajjiar-tour-package-cost",
+    "displayOrder": 6,
+    "destinationSlug": "himachal-pradesh",
+    "destinationName": "Himachal Pradesh",
+    "title": "Delhi to Dharamshala, McLeodGanj & Dalhousie Tour Cost & Cab Guide",
+    "subtitle": "485 km Kangra–Chamba circuit — complete 5D/4N itinerary, Triund, Khajjiar Mini Switzerland & private cab/Volvo fares from Delhi.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/himachal-pradesh/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Dharamshala, McLeodGanj & Dalhousie from Delhi? Check 485 km road distance, Volvo vs private Sedan/Innova cab cost, Khajjiar sightseeing, and 5D/4N packages from ₹11,499.",
+    "seoTitle": "Delhi to Dharamshala & Dalhousie Tour Package from ₹11,499",
+    "seoDescription": "Book Delhi to Dharamshala, McLeodGanj & Dalhousie tour from ₹11,499/person. Check 485 km route, Sedan/Innova cab fare, Khajjiar & 5D/4N itinerary.",
+    "focusKeyword": "delhi to dharamshala dalhousie tour package cost",
+    "secondaryKeywords": [
+      "dharamshala mcleodganj dalhousie itinerary 5 days",
+      "delhi to dharamshala cab fare",
+      "khajjiar dalhousie tour from delhi",
+      "himachal tour package from delhi"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Dharamshala & Dalhousie Distance & Route",
+        "content": "Dharamshala, McLeodGanj, and Dalhousie offer pine forests, Tibetan monasteries, cricket stadium views, and Khajjiar's lush meadows—far calmer than crowded Shimla or Manali.",
+        "bulletPoints": [
+          "Delhi to Dharamshala / McLeodGanj: ~485 km (9.5–10.5 hours via Chandigarh – Una – Kangra)",
+          "Dharamshala to Dalhousie: ~120 km (3.5–4 hours)",
+          "Dalhousie to Khajjiar (Mini Switzerland): ~22 km (45 minutes)",
+          "Nearest Airport / Railhead: Gaggal Airport (Kangra, 15 km) & Pathankot Cantt (85 km)"
+        ]
+      },
+      {
+        "heading": "Package & Private Cab Cost from Delhi",
+        "content": "You can travel by overnight AC Volvo to McLeodGanj + local cab, or book a dedicated Sedan/Innova from Delhi for the complete Kangra–Chamba loop.",
+        "bulletPoints": [
+          "5D/4N Dharamshala + Dalhousie + Khajjiar (Volvo + 3★ Hotels + Breakfast & Dinner): ₹11,499 – ₹14,500 per person",
+          "5D/4N Private Sedan Cab Package (2–4 Guests, Door-to-Door from Delhi): ₹14,999 – ₹18,500 per person",
+          "Private Innova Crysta Cab Only (5 Days Round-Trip from Delhi): ₹24,000 – ₹28,500 total cab",
+          "7D/6N Complete Amritsar + Dharamshala + Dalhousie Combo: Starting ₹17,999 per person"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom Dharamshala, McLeodGanj, Dalhousie & Amritsar packages."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "himachal-adventure-tour",
+      "shimla-manali-kasol-tour-package-7d6n",
+      "himachal-manali-solang-sissu-retreat"
+    ],
+    "faqs": [
+      {
+        "question": "How many days are ideal for Dharamshala and Dalhousie together?",
+        "answer": "5 Days / 4 Nights (2 nights in Dharamshala/McLeodGanj and 2 nights in Dalhousie including Khajjiar) is the ideal duration from Delhi."
+      },
+      {
+        "question": "Can we add Golden Temple Amritsar on a Dalhousie trip?",
+        "answer": "Yes! Pathankot/Dalhousie connects easily to Amritsar (200 km / 4 hrs), making a 6D/5N or 7D/6N Amritsar + Dalhousie + Dharamshala circuit very popular."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost",
+    "displayOrder": 7,
+    "destinationSlug": "jaipur",
+    "destinationName": "Jaipur",
+    "title": "Delhi to Agra Taj Mahal Tour by Car: Distance, Cab Cost & Same-Day Itinerary",
+    "subtitle": "230 km via Yamuna Expressway in 3.5 hours — complete guide to sunrise Taj Mahal tickets, cab fares, and Agra–Jaipur Golden Triangle add-ons.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/jaipur/1.jpg",
+    "category": "Itinerary",
+    "excerpt": "Planning a Delhi to Agra Taj Mahal trip by car? Check Yamuna Expressway distance (230 km), same-day Sedan/Innova cab cost, Taj Mahal ticket prices, and Friday closure rules.",
+    "seoTitle": "Delhi to Agra Taj Mahal Tour by Car – Cab Fare & Itinerary",
+    "seoDescription": "Delhi to Agra Taj Mahal same-day cab tour from ₹4,500. Check 230 km Yamuna Expressway drive time, ticket prices, sunrise timings & Golden Triangle upgrades.",
+    "focusKeyword": "delhi to agra taj mahal tour by car",
+    "secondaryKeywords": [
+      "delhi to agra cab fare",
+      "same day agra tour from delhi",
+      "taj mahal ticket price 2027",
+      "delhi agra jaipur tour by car"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Agra Distance, Route & Drive Time",
+        "content": "Agra is the fastest and smoothest weekend getaway from Delhi NCR via the 6-lane Yamuna Expressway, making both a same-day sunrise tour and an overnight Golden Triangle extension effortless.",
+        "bulletPoints": [
+          "Distance: ~230 km via Yamuna Expressway (Noida – Greater Noida – Mathura – Agra)",
+          "Drive Time: 3.5 to 4 hours one-way from South/Central Delhi or IGI Airport",
+          "Gatimaan Express Train Alternative: Departs Hazrat Nizamuddin 8:10 AM, reaches Agra Cantt 9:50 AM (1 hr 40 min)",
+          "Important Rule: Taj Mahal is CLOSED every Friday for general tourists"
+        ]
+      },
+      {
+        "heading": "Delhi to Agra Same-Day & 2-Day Private Cab Cost",
+        "content": "Private AC cab rates from Delhi to Agra depend on your vehicle class and whether you include Fatehpur Sikri or extend onward to Jaipur.",
+        "bulletPoints": [
+          "AC Sedan (Dzire / Etios — up to 4 Guests, Same-Day Return): ₹4,500 – ₹5,500 (approx. incl. toll & state tax)",
+          "AC SUV (Ertiga / Innova Crysta — up to 6 Guests, Same-Day Return): ₹6,800 – ₹8,500",
+          "12-Seater AC Tempo Traveller (Same-Day Group Tour): ₹10,500 – ₹12,500",
+          "Delhi – Agra – Jaipur 5D/4N Golden Triangle Package (Cab + 3★/4★ Hotels + Breakfast): Starting ₹14,999 per person"
+        ]
+      },
+      {
+        "heading": "Ideal Same-Day Sunrise Agra Itinerary from Delhi",
+        "content": "Starting early beats both expressway traffic and midday crowds at the Taj Mahal.",
+        "bulletPoints": [
+          "5:30 AM: Pickup from your Delhi/NCR hotel or home; drive via Yamuna Expressway",
+          "9:00 AM: Arrive in Agra, meet your ASI-approved local guide, and visit the Taj Mahal (tickets: ₹50 entry + ₹200 main mausoleum for Indians; ₹1,300 total for foreign nationals)",
+          "12:00 PM: Explore Agra Fort (UNESCO World Heritage Site) & enjoy lunch at a verified Agra restaurant",
+          "2:30 PM: Visit Itmad-ud-Daulah (Baby Taj) or Mehtab Bagh sunset viewpoint across the Yamuna",
+          "5:00 PM: Depart Agra via Yamuna Expressway; drop back in Delhi by 8:30–9:00 PM"
+        ],
+        "highlightQuote": "WhatsApp +91 80766 65782 for instant Delhi-to-Agra same-day cab booking or a custom Delhi–Agra–Jaipur Golden Triangle itinerary."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "jaipur-ranthambore-royal-tiger-safari-4d3n",
+      "royal-rajasthan-heritage-desert-dunes",
+      "rajasthan-heritage-tour"
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to leave Delhi for a same-day Taj Mahal tour?",
+        "answer": "Leaving Delhi between 5:00 AM and 6:00 AM is ideal—you reach Agra around 9:00 AM with pleasant weather, lighter queues, and plenty of time for Agra Fort and Mehtab Bagh before returning by 9:00 PM."
+      },
+      {
+        "question": "Is the Taj Mahal open on Fridays?",
+        "answer": "No, the Taj Mahal is closed every Friday for general visitors. All other Agra monuments including Agra Fort, Fatehpur Sikri, and Mehtab Bagh remain open."
+      },
+      {
+        "question": "Can we combine Mathura Vrindavan on the same Delhi to Agra cab trip?",
+        "answer": "Yes! Mathura and Vrindavan sit directly along the Yamuna Expressway route. Adding an evening stop at Prem Mandir or Banke Bihari Temple works best on an overnight 2D/1N Agra–Mathura cab trip."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost",
+    "displayOrder": 8,
+    "destinationSlug": "varanasi",
+    "destinationName": "Varanasi",
+    "title": "Delhi to Mathura Vrindavan Tour by Car: Distance, Temple Timings & Cab Cost",
+    "subtitle": "165 km via Yamuna Expressway — complete 1-day & 2-day Mathura, Vrindavan, Govardhan and Barsana darshan guide with private cab fares.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/varanasi/1.jpg",
+    "category": "Itinerary",
+    "excerpt": "Planning a Braj Darshan from Delhi? Check Delhi to Mathura Vrindavan distance (165 km), Banke Bihari & Prem Mandir timings, Sedan/Innova/Tempo Traveller fare, and 2D/1N family packages.",
+    "seoTitle": "Delhi to Mathura Vrindavan Cab Tour – Fare & Temple Timings",
+    "seoDescription": "Book Delhi to Mathura Vrindavan cab tour from ₹3,800. Check 165 km Yamuna Expressway route, Banke Bihari & Prem Mandir darshan timings, and 2D/1N itinerary.",
+    "focusKeyword": "delhi to mathura vrindavan tour by car",
+    "secondaryKeywords": [
+      "delhi to mathura vrindavan cab fare",
+      "mathura vrindavan weekend package from delhi",
+      "banke bihari temple timings",
+      "prem mandir vrindavan light show timing"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Mathura & Vrindavan Distance and Cab Cost",
+        "content": "Mathura and Vrindavan are just 3 hours from Delhi via the Yamuna Expressway (Vrindavan Exit / Raya Cut), making them India's most popular family pilgrimage weekend trip.",
+        "bulletPoints": [
+          "Distance: ~165 km to Vrindavan, ~180 km to Mathura via Yamuna Expressway",
+          "Drive Time: 2.5 to 3.5 hours depending on your Delhi/Noida/Gurugram pickup point",
+          "Same-Day AC Sedan (Dzire/Etios): ₹3,800 – ₹4,800 total round-trip cab",
+          "2D/1N AC SUV (Ertiga / Innova Crysta): ₹7,500 – ₹10,500 total cab (incl. Govardhan & Barsana)",
+          "12-Seater Tempo Traveller (Family Group): ₹11,500 – ₹14,500 for 2D/1N Braj circuit"
+        ]
+      },
+      {
+        "heading": "Must-Know Temple Darshan Timings in Vrindavan & Mathura",
+        "content": "Most Vrindavan temples close in the afternoon between 12:30 PM and 4:30 PM. Planning your route around darshan hours ensures you never wait outside closed gates.",
+        "bulletPoints": [
+          "Shri Banke Bihari Ji Temple (Vrindavan): Morning 7:45 AM – 12:00 PM (Summer) / 8:45 AM – 1:00 PM (Winter); Evening 5:30 PM – 9:30 PM",
+          "Prem Mandir (Vrindavan): Open 5:30 AM – 12:00 PM & 4:30 PM – 8:30 PM; musical fountain & lighting from 7:00 PM",
+          "ISKCON Sri Krishna Balaram Mandir: Morning 4:30 AM – 12:45 PM; Evening 4:30 PM – 8:30 PM",
+          "Shri Krishna Janmabhoomi (Mathura): 5:00 AM – 12:00 PM & 4:00 PM – 9:30 PM (phones/bags deposited in locker outside)",
+          "Nidhivan & Seva Kunj: Closes strictly at sunset (~5:30–6:30 PM)"
+        ]
+      },
+      {
+        "heading": "Recommended 2-Day / 1-Night Braj Darshan Itinerary",
+        "content": "A 2-day trip lets senior citizens and families cover Mathura, Vrindavan, Gokul, Govardhan, and Barsana comfortably.",
+        "bulletPoints": [
+          "Day 1: Morning pickup from Delhi -> Vrindavan arrival by 9:30 AM -> Banke Bihari Ji, ISKCON & Nidhivan -> Afternoon rest at hotel -> Evening Prem Mandir light show",
+          "Day 2: Morning Shri Krishna Janmabhoomi & Dwarkadhish Temple in Mathura -> Gokul (Raman Reti) -> Barsana (Radha Rani Temple) & Govardhan -> Drive back to Delhi by 9:00 PM"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for senior-citizen-friendly Mathura Vrindavan family cab + hotel packages."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
+      "dev-deepawali-kashi-package-varanasi-3d2n"
+    ],
+    "faqs": [
+      {
+        "question": "Can we cover Mathura and Vrindavan in one day from Delhi?",
+        "answer": "Yes. Leaving Delhi at 6:00 AM lets you visit Banke Bihari Ji and Krishna Janmabhoomi in the morning session, rest during afternoon temple closure, attend Prem Mandir's evening light show at 7:00 PM, and return to Delhi by 11:00 PM."
+      },
+      {
+        "question": "Are cars allowed right up to Banke Bihari Temple?",
+        "answer": "No, private vehicles are restricted inside the narrow old-town lanes of Vrindavan. Your cab drops you at the nearest permitted parking zone (around 800m–1.2 km away), where e-rickshaws are easily available."
+      },
+      {
+        "question": "What is the best season to visit Mathura and Vrindavan?",
+        "answer": "October to March offers the best weather for temple walking and parikrama. Holi in Barsana/Vrindavan and Janmashtami in August/September are iconic peak festivals requiring advance hotel & cab booking."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost",
+    "displayOrder": 9,
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Delhi to Khatu Shyam Ji & Salasar Balaji Tour by Car: Distance & Cab Cost",
+    "subtitle": "275 km via NH48 & Rewari — complete 1-day & 2-day Khatu Shyam Ji, Salasar Balaji and Jeen Mata darshan guide with cab & Tempo Traveller rates.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Khatu Shyam Ji & Salasar Balaji darshan from Delhi? Check exact highway distance (275 km), Sedan/Innova/Tempo Traveller cab fare, darshan timings, and 2D/1N circuit plan.",
+    "seoTitle": "Delhi to Khatu Shyam Ji & Salasar Balaji Cab Cost & Guide",
+    "seoDescription": "Book Delhi to Khatu Shyam Ji & Salasar Balaji cab tour from ₹6,500. Check 275 km route, Sedan/Innova/Tempo Traveller rates & 2D/1N darshan itinerary.",
+    "focusKeyword": "delhi to khatu shyam ji cab fare",
+    "secondaryKeywords": [
+      "delhi to khatu shyam salasar balaji tour",
+      "khatu shyam ji distance from delhi",
+      "salasar balaji tempo traveller from delhi",
+      "khatu shyam ji darshan timings"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Khatu Shyam Ji & Salasar Balaji Distance & Route",
+        "content": "The Shekhawati spiritual triangle of Khatu Shyam Ji, Salasar Balaji, and Jeen Mata is one of North India's highest-demand weekend cab circuits from Delhi and Gurugram.",
+        "bulletPoints": [
+          "Delhi to Khatu Shyam Ji (Sikar, Rajasthan): ~275 km (5 to 5.5 hours via Gurugram – Behror – Kotputli – Neem Ka Thana – Ringas)",
+          "Khatu Shyam Ji to Salasar Balaji (Churu): ~105 km (2 hours via Sikar)",
+          "Khatu Shyam Ji to Jeen Mata Temple: ~28 km (45 minutes)",
+          "Total Round-Trip Circuit (Delhi – Khatu Shyam – Salasar – Delhi): ~680 km"
+        ]
+      },
+      {
+        "heading": "Cab & Tempo Traveller Rates for Khatu Shyam – Salasar Circuit",
+        "content": "Because the full Delhi – Khatu Shyam Ji – Salasar Balaji – Delhi round trip covers ~680 km, an overnight 2D/1N trip is both safer and more economical than rushing in one day.",
+        "bulletPoints": [
+          "AC Sedan (Dzire/Etios, 2D/1N Round-Trip): ₹7,800 – ₹9,200 (per-km + DA; tolls/state tax at actuals or fixed all-inclusive quote)",
+          "AC SUV (Ertiga / Innova Crysta, 2D/1N): ₹10,500 – ₹14,500",
+          "12-Seater AC Tempo Traveller (2D/1N Family Group): ₹16,500 – ₹19,500",
+          "Same-Day Only Khatu Shyam Ji (Sedan): ₹6,500 – ₹7,500"
+        ]
+      },
+      {
+        "heading": "Recommended 2-Day / 1-Night Darshan Plan",
+        "content": "Avoid Ekadashi and Saturday/Sunday peak queues when possible, or book early-morning aarti slots.",
+        "bulletPoints": [
+          "Day 1: Depart Delhi 5:30 AM -> Reach Khatu Shyam Ji by 11:00 AM -> Darshan at Khatu Shyam Ji Temple & Shyam Kund -> Afternoon drive to Jeen Mata Temple -> Overnight stay near Khatu or Sikar",
+          "Day 2: Early morning drive to Salasar Balaji (2 hrs) -> Darshan & prasad -> Return via Sikar – Neem Ka Thana – Gurugram to Delhi by 8:00 PM"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 to book a verified Sedan, Innova Crysta, or 12/17-Seater Tempo Traveller from Delhi to Khatu Shyam Ji & Salasar Balaji."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "rajasthan-heritage-tour",
+      "royal-rajasthan-heritage-desert-dunes",
+      "jaipur-ranthambore-royal-tiger-safari-4d3n"
+    ],
+    "faqs": [
+      {
+        "question": "How long does it take to reach Khatu Shyam Ji from Delhi by car?",
+        "answer": "It takes about 5 to 5.5 hours (275 km) via NH48 (Gurugram–Behror–Kotputli–Ringas). Starting before 6:00 AM helps avoid Gurugram–Manesar highway traffic."
+      },
+      {
+        "question": "Is online darshan registration required for Khatu Shyam Ji?",
+        "answer": "Online slot registration on the official Shri Shyam Mandir Committee portal is recommended during Ekadashi, Phalgun Mela, and busy weekends to reduce queue wait times."
+      },
+      {
+        "question": "Can we add Jaipur or Mehandipur Balaji on the same trip?",
+        "answer": "Yes! Khatu Shyam Ji is only ~80 km from Jaipur, so many families extend this 2-day pilgrimage into a 3D/2N Khatu Shyam Ji + Salasar + Jaipur package."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-ayodhya-ram-mandir-varanasi-tour-package-cost",
+    "displayOrder": 10,
+    "destinationSlug": "varanasi",
+    "destinationName": "Varanasi",
+    "title": "Delhi to Ayodhya Ram Mandir & Varanasi Tour Package Cost & Route Guide",
+    "subtitle": "Complete 2027 pilgrimage guide covering Ayodhya Ram Mandir darshan timings, Kashi Vishwanath Corridor, Prayagraj Sangam, flight/train/cab options & 5D/4N pricing.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/varanasi/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning an Ayodhya Ram Mandir & Kashi Yatra from Delhi? Compare Vande Bharat, direct flights, private cab route via Agra–Lucknow Expressway, and 5D/4N packages from ₹14,999/person.",
+    "seoTitle": "Ayodhya Ram Mandir & Varanasi Tour Package from ₹14,999",
+    "seoDescription": "Delhi to Ayodhya Ram Mandir & Varanasi tour cost from ₹14,999/person. Check darshan timings, Vande Bharat vs cab route, Prayagraj Sangam & 5D/4N itinerary.",
+    "focusKeyword": "delhi to ayodhya ram mandir varanasi tour package",
+    "secondaryKeywords": [
+      "ayodhya varanasi prayagraj tour cost",
+      "ram mandir darshan timings 2027",
+      "kashi vishwanath ayodhya package from delhi",
+      "delhi to ayodhya distance by road"
+    ],
+    "contentSections": [
+      {
+        "heading": "How to Reach Ayodhya & Varanasi from Delhi",
+        "content": "You can reach Ayodhya (Maharishi Valmiki International Airport) or Varanasi (Lal Bahadur Shastri Airport) in 1.5 hours by flight, or travel comfortably by Vande Bharat Express or private cab via the Agra–Lucknow–Purvanchal Expressways.",
+        "bulletPoints": [
+          "By Air: Direct Delhi -> Ayodhya (1 hr 20 min) or Delhi -> Varanasi (1 hr 25 min); return from the other city with a dedicated private cab between Ayodhya, Prayagraj & Varanasi",
+          "By Train: Vande Bharat Express (Delhi Anand Vihar -> Ayodhya Cantt in ~8 hrs; New Delhi -> Varanasi in ~8 hrs)",
+          "By Private Cab (Road Trip): Delhi -> Ayodhya is ~685 km (9.5–10.5 hrs via Yamuna, Agra–Lucknow & Purvanchal Expressways); Ayodhya -> Varanasi is ~215 km (4 hrs)",
+          "Recommended Triangle: Varanasi (2N) -> Prayagraj (day stop) -> Ayodhya (2N)"
+        ]
+      },
+      {
+        "heading": "Ayodhya Ram Mandir & Kashi Package Cost Breakdown",
+        "content": "Combining Varanasi, Prayagraj Triveni Sangam, and Ayodhya in a single 5D/4N circuit saves both hotel overlap and intercity cab cost.",
+        "bulletPoints": [
+          "5D/4N Kashi, Prayagraj & Ayodhya Package (3★ Hotels, Breakfast & Dinner, Private AC Cab): Starting ₹14,999 per person",
+          "4★ Heritage / Boutique Upgrade (with Sunrise Boat Ride & VIP Ghat Transfers): ₹21,500 – ₹26,500 per person",
+          "Short 3D/2N Varanasi & Sarnath Escape: Starting ₹11,999 per person",
+          "Private AC Sedan / Innova Crysta Ground Transfer Only (Ayodhya–Prayagraj–Varanasi 4 days): ₹14,500 – ₹21,000 total cab"
+        ]
+      },
+      {
+        "heading": "Darshan Timings & Senior-Citizen Tips",
+        "content": "Both Shri Ram Janmabhoomi Mandir and Kashi Vishwanath Corridor are well-organized, but luggage rules and aarti passes require planning ahead.",
+        "bulletPoints": [
+          "Ram Mandir Darshan Timings: Generally 7:00 AM – 11:30 AM & 2:00 PM – 7:00 PM (Shayan/Aarti passes via official SRJBTKshetra portal)",
+          "Electronics Rule: Mobile phones, smartwatches, belts, and bags are NOT allowed inside Ram Mandir or Kashi Vishwanath — free/paid lockers are provided outside",
+          "Best Experience in Varanasi: Book an early-morning sunrise boat from Assi Ghat to Manikarnika Ghat and attend evening Ganga Aarti at Dashashwamedh Ghat"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom senior-citizen-friendly Ayodhya, Prayagraj & Kashi tour packages."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
+      "dev-deepawali-kashi-package-varanasi-3d2n"
+    ],
+    "faqs": [
+      {
+        "question": "How many days are enough for Ayodhya, Prayagraj, and Varanasi together?",
+        "answer": "5 Days / 4 Nights (2 nights in Varanasi and 2 nights in Ayodhya, with a half-day stop at Prayagraj Triveni Sangam in between) is the ideal pace for families and senior citizens."
+      },
+      {
+        "question": "Are wheelchairs available at Ram Mandir Ayodhya and Kashi Vishwanath?",
+        "answer": "Yes, both temples provide wheelchair assistance at designated gates for senior citizens and differently-abled devotees. Our local coordinators help arrange smooth drop-off points."
+      },
+      {
+        "question": "What is the best time to visit Ayodhya and Varanasi?",
+        "answer": "October to March offers cool, pleasant weather for ghat walks and temple queues. Dev Deepawali (November), Maha Shivratri, and Ram Navami are peak spiritual festivals."
+      }
     ]
   },
   {
@@ -253,521 +943,6 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
-    "slug": "best-places-to-visit-in-kashmir-first-trip",
-    "destinationSlug": "kashmir",
-    "destinationName": "Kashmir",
-    "title": "Best Places to Visit in Kashmir for First-Time Travelers",
-    "subtitle": "The places worth your time, when to go, and how to plan without stress on your first trip to Kashmir.",
-    "readTime": "7 min read",
-    "author": {
-      "name": "SafarTrails Editorial Team",
-      "role": "Destination Specialist",
-      "avatar": "/favicon.svg"
-    },
-    "publishedDate": "2026-11-02T00:00:00Z",
-    "heroImage": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=800&h=450&auto=format&fit=crop",
-    "category": "Blog",
-    "excerpt": "Explore the best places to visit in Kashmir, including Srinagar, Gulmarg, Pahalgam and Sonamarg. Discover travel tips and plan your first trip.",
-    "contentSections": [
-      {
-        "heading": "Srinagar: Start Here",
-        "content": "Most Kashmir trips begin in Srinagar, and it deserves at least two nights. Take a shikara ride on Dal Lake early in the morning, when the water is still and the floating vegetable boats are out. Spend one night on a houseboat, even if you usually avoid touristy things. The rooms are cozy, the food is homemade, and people remember it long after the trip.\n\nSet aside an afternoon for the Mughal Gardens. Shalimar Bagh, Nishat Bagh and Chashme Shahi are close enough to see in one go. After that, walk through the old city for shawls, saffron and walnut wood crafts. Bargain politely, and ask what is truly handmade.",
-        "image": "https://images.pexels.com/photos/29090768/pexels-photo-29090768.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&fit=crop"
-      },
-      {
-        "heading": "Gulmarg: Green Meadows or Fresh Snow",
-        "content": "Gulmarg is around two hours from Srinagar by road. The Gulmarg Gondola lifts you high above the slopes, and on a clear day the views are worth the wait in line. Come in winter for skiing and snow play, or in summer for flower-covered meadows and pony rides. Book gondola tickets online in advance, because queues get long in peak season.",
-        "image": "https://images.pexels.com/photos/26110236/pexels-photo-26110236.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&fit=crop"
-      },
-      {
-        "heading": "Pahalgam and Betaab Valley",
-        "content": "Pahalgam sits beside the Lidder River and feels slower and greener than the city. Use it as a base for Betaab Valley, Aru Valley and Chandanwari. Stay two nights if you enjoy easy walks, and give yourself time to just sit by the river with a cup of kahwa.",
-        "image": "https://images.pexels.com/photos/37241100/pexels-photo-37241100.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&fit=crop"
-      },
-      {
-        "heading": "Sonamarg: The Meadow of Gold",
-        "content": "Sonamarg means \"meadow of gold,\" and in late spring the name makes sense. The main draw is the trip toward Thajiwas Glacier, which you can do on foot or by pony. Most travelers visit Sonamarg as a day trip from Srinagar. The road also leads toward Ladakh and can close after heavy snow, so check conditions before you leave.",
-        "image": "https://images.unsplash.com/photo-1598091383021-15ddea10925d?q=80&w=800&h=450&auto=format&fit=crop"
-      },
-      {
-        "heading": "Offbeat Picks: Doodhpathri, Yusmarg and Gurez",
-        "content": "If crowds bother you, Doodhpathri and Yusmarg are calm meadows within a few hours of Srinagar. They suit families and anyone who wants a slow, quiet day. Gurez Valley is remote and beautiful, but it takes more planning. Access rules can change, so confirm permits and road status before you commit."
-      },
-      {
-        "heading": "Tulip Garden and the Lakes",
-        "content": "The Tulip Garden in Srinagar blooms roughly from late March to April, though the exact dates shift with the weather. If spring is your plan, ask your tour operator for the current bloom status. For a slower itinerary, Wular Lake and Mansar Lake are peaceful places to break up a long drive.",
-        "image": "https://images.pexels.com/photos/31777310/pexels-photo-31777310.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&fit=crop"
-      },
-      {
-        "heading": "Best Time to Visit Kashmir",
-        "content": "Each season gives you a distinct and memorable experience across the valley:",
-        "bulletPoints": [
-          "Spring (March to May): Tulips in bloom, mild weather, and fewer crowds early on.",
-          "Summer (June to August): Green alpine meadows, trekking trails, and comfortable daytime temperatures.",
-          "Autumn (September to November): Golden chinar leaves, apple harvests, and crisp clear skies.",
-          "Winter (December to February): Deep snow, skiing in Gulmarg, and a serene, quiet Dal Lake."
-        ]
-      },
-      {
-        "heading": "How Many Days Do You Need?",
-        "content": "Five to six days is a comfortable plan for Srinagar, Gulmarg, Pahalgam and Sonamarg. Four days works if you are happy to move quickly. If you want offbeat places or a relaxed pace, plan for seven days."
-      },
-      {
-        "heading": "Quick Travel Tips",
-        "content": "Practical essentials to ensure a seamless holiday in Kashmir:",
-        "bulletPoints": [
-          "Pack layers even in summer, because mountain evenings turn cool quickly.",
-          "Carry a valid government photo ID and sufficient cash for small local shops.",
-          "Mobile connectivity: Prepaid SIM cards from other Indian states often do not work in Kashmir, so ensure you carry a postpaid connection.",
-          "Check official travel advisories and weather forecasts before departing, and start intercity road trips early in the day."
-        ]
-      },
-      {
-        "heading": "Why Book a Kashmir Tour Package With Us",
-        "content": "Planning Kashmir independently means coordinating private cabs, houseboats, hotels, and changing mountain road conditions. A verified tour package takes that stress off your plate. With Safar Trails, you get:",
-        "bulletPoints": [
-          "Experienced local drivers who know the mountain roads and weather patterns",
-          "Personally verified hotels and authentic luxury houseboats",
-          "Customized itineraries for couples, families, groups, and honeymooners",
-          "100% transparent pricing with no hidden or surprise charges",
-          "Dedicated on-trip support from our ground team throughout your journey"
-        ]
-      },
-      {
-        "heading": "Frequently Asked Questions",
-        "content": "Get answers to the most common questions about planning your first visit to Kashmir, from seasonal highlights and family travel to top destinations and ideal trip durations."
-      },
-      {
-        "heading": "1. What are the best places to visit in Kashmir in winter?",
-        "content": "Winter transforms Kashmir into a breathtaking snowy wonderland, offering magnificent views and thrilling winter sports. Key highlights include:",
-        "bulletPoints": [
-          "Gulmarg: World-famous for its pristine powder snow, premium skiing, and the iconic Gulmarg Gondola ride offering panoramic views of snow-capped peaks.",
-          "Pahalgam: Features snow-covered pine forests, serene riverbanks, and scenic winter treks around Aru and Betaab Valleys.",
-          "Srinagar & Dal Lake: Experience tranquil Shikara rides on mist-shrouded waters and comfortable cozy stays in luxury houseboats.",
-          "Sonamarg: Known as the \"Meadow of Gold\", perfect for witnessing dramatic winter snowscapes."
-        ]
-      },
-      {
-        "heading": "2. What are the best places to visit in Kashmir with family?",
-        "content": "Kashmir offers welcoming and easy-to-navigate experiences tailored for families traveling with children or elders:",
-        "bulletPoints": [
-          "Srinagar: Enjoy historic Mughal Gardens (Shalimar Bagh, Nishat Bagh) and gentle Shikara rides on Dal Lake.",
-          "Pahalgam: Safe horse riding trails, easy riverside walks along the Lidder River, and picnicking in Betaab Valley.",
-          "Gulmarg: Family-friendly cable car rides (Gondola Phase 1) and introductory sledding activities."
-        ]
-      },
-      {
-        "heading": "3. What are the top 5 tourist places in Kashmir?",
-        "content": "The five essential destinations that define the Kashmir experience are:",
-        "bulletPoints": [
-          "Srinagar: The summer capital, famous for houseboats, Shikaras, and heritage gardens.",
-          "Gulmarg: Premier hill station renowned for high-altitude Gondola rides and skiing slopes.",
-          "Pahalgam: Picturesque valley known as the valley of shepherds, surrounded by lush pine woods.",
-          "Sonamarg: Gateway to Thajiwas Glacier and alpine trekking adventures.",
-          "Doodhpathri: An unspoiled alpine meadow featuring rolling green pastures and rushing streams."
-        ]
-      },
-      {
-        "heading": "4. What are some unique places to visit in Kashmir?",
-        "content": "For travelers seeking off-the-beaten-path experiences away from main crowds:",
-        "bulletPoints": [
-          "Gurez Valley: A secluded valley with traditional wooden homes and dramatic mountain backdrops.",
-          "Doodhpathri (\"Valley of Milk\"): Serene pastures and clear mountain rivers offering calm natural beauty.",
-          "Yusmarg: Known as the \"Meadow of Jesus\", perfect for quiet nature walks and trekking.",
-          "Sinthan Top: A high mountain pass offering 360-degree snow views year-round."
-        ]
-      },
-      {
-        "heading": "5. What are the most beautiful places to visit in Kashmir in January?",
-        "content": "January brings peak winter snow across the region, making these locations magical:",
-        "bulletPoints": [
-          "Gulmarg Phase 2 Gondola: Experience deep snow layers and alpine peaks at Mt. Apharwat.",
-          "Betaab Valley in Pahalgam: Striking contrast of turquoise rivers amidst heavy snowfall.",
-          "Dal Lake (Srinagar): Frequently freezes along the edges in January, creating serene winter photography opportunities."
-        ]
-      },
-      {
-        "heading": "6. Is 2 days enough for a Kashmir trip?",
-        "content": "No, 2 days is generally too brief to fully experience Kashmir due to travel times between destinations. While a 2-day trip allows for a quick visit to Srinagar (Dal Lake and Mughal Gardens), exploring key highlights like Gulmarg or Pahalgam ideally requires a minimum of 5 to 7 days."
-      },
-      {
-        "heading": "7. Is Pahalgam better or Gulmarg?",
-        "content": "Both offer unique attractions depending on your travel preferences:",
-        "bulletPoints": [
-          "Gulmarg: Ideal for adventure enthusiasts, snow sports, skiing, and high-altitude cable car rides.",
-          "Pahalgam: Best suited for relaxing stays, pine valley views, river walks, and gentle family outings."
-        ]
-      },
-      {
-        "heading": "8. Which place in Kashmir is the most beautiful?",
-        "content": "Beauty in Kashmir varies by region and season. Pahalgam is celebrated for its verdant valleys and peaceful rivers, Gulmarg for snow-capped peaks and meadows, and Srinagar for its timeless charm on Dal Lake. Unspoiled locations like Doodhpathri and Gurez are often considered the most pristine.",
-        "highlightQuote": "Kashmir is the kind of place that looks better in person than in any photo. Once you know the best places to visit, the next step is choosing your dates."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "kashmir-escape-houseboat-bliss",
-      "kashmir-premium-escape"
-    ],
-    "seoTitle": "Best Places to Visit in Kashmir for First-Time Travelers",
-    "seoDescription": "Explore the best places to visit in Kashmir, including Srinagar, Gulmarg, Pahalgam and Sonamarg. Discover travel tips and plan your first trip.",
-    "focusKeyword": "best places to visit in Kashmir",
-    "secondaryKeywords": [
-      "Kashmir tourist places",
-      "Places to visit in Kashmir",
-      "Kashmir travel guide",
-      "Kashmir trip itinerary",
-      "Best time to visit Kashmir",
-      "Kashmir sightseeing places",
-      "Kashmir tourism"
-    ],
-    "robots": "index, follow",
-    "canonical": "https://safartrails.co.in/guides/best-places-to-visit-in-kashmir-first-trip/"
-  },
-  {
-    "slug": "best-time-for-chardham-yatra",
-    "destinationSlug": "chardham-yatra",
-    "destinationName": "Chardham Yatra",
-    "title": "Best Time for Chardham Yatra: Season-by-Season Guide (2027)",
-    "subtitle": "From peak summer darshan crowds to golden post-monsoon skies — find the ideal window for your Yamunotri, Gangotri, Kedarnath & Badrinath pilgrimage.",
-    "readTime": "5 min read",
-    "author": {
-      "name": "Priya Rawat",
-      "role": "Senior Pilgrimage Travel Specialist, Uttarakhand",
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "November 2026",
-    "heroImage": "https://images.unsplash.com/photo-1601821139366-eb14f3628e26?q=80&w=1200&auto=format&fit=crop",
-    "category": "Best Time",
-    "excerpt": "The ideal time for the Chardham Yatra depends on temple opening dates, weather conditions, road accessibility, crowd levels and official travel advisories. Here is a season-by-season breakdown to help you plan.",
-    "seoTitle": "Best Time for Chardham Yatra 2027 – Season & Weather Guide",
-    "seoDescription": "When to plan Yamunotri, Gangotri, Kedarnath & Badrinath in 2027: compare May–June summer crowds, monsoon advisories & Sept–Oct clear mountain skies.",
-    "contentSections": [
-      {
-        "heading": "Summer Season (May–June): Peak Pilgrimage Window",
-        "content": "May and June are among the most popular months for Chardham Yatra. The weather is generally pleasant and suitable for travelling through the Himalayan region. However, these months can experience higher pilgrim crowds, especially during weekends and holidays.",
-        "bulletPoints": [
-          "Ideal for: First-time pilgrims, families, senior citizens.",
-          "Expect: Pleasant daytime weather with cooler evenings at higher altitudes.",
-          "SafarTrails Pro-Tip: Advance hotel and transport bookings are strongly recommended for this window."
-        ]
-      },
-      {
-        "heading": "Monsoon Season (July–August): Proceed with Flexibility",
-        "content": "July and August bring heavy rainfall to Uttarakhand, which may cause landslides, road blockages and travel delays in some areas. Pilgrims should be prepared for changing weather and follow official travel advisories.",
-        "bulletPoints": [
-          "Ideal for: Pilgrims comfortable with a flexible itinerary.",
-          "Expect: Heavy rainfall, possible road disruptions and route delays.",
-          "SafarTrails Pro-Tip: Build extra buffer days into your itinerary during the monsoon season."
-        ]
-      },
-      {
-        "heading": "Post-Monsoon Season (September–October): Clear Skies, Fewer Crowds",
-        "content": "September and October are generally considered a favourable period for the Chardham Yatra, with clearer skies, cooler weather and beautiful Himalayan views. Road conditions usually improve after the monsoon, although temperatures can drop at higher altitudes.",
-        "bulletPoints": [
-          "Ideal for: Pilgrims seeking clearer views and comparatively lighter crowds.",
-          "Expect: Cooler temperatures, especially at Kedarnath and Badrinath.",
-          "SafarTrails Pro-Tip: Booking in advance is still recommended as this remains a popular season."
-        ]
-      }
-    ],
-    "relatedPackageSlugs": [
-      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
-      "chardham-yatra-premium"
-    ]
-  },
-  {
-    "slug": "best-time-to-visit-kashmir",
-    "destinationSlug": "kashmir",
-    "destinationName": "Kashmir",
-    "title": "Best Time to Visit Kashmir: Month-by-Month Guide for Snow, Tulips & Chinar",
-    "subtitle": "From sub-zero ski slopes in Gulmarg to 1.5 million blooming tulips in Srinagar, find your ideal season.",
-    "readTime": "6 min read",
-    "author": {
-      "name": "Tariq Mir",
-      "role": "Senior Destination Specialist, Srinagar",
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "January 2026",
-    "heroImage": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=1200&auto=format&fit=crop",
-    "category": "Best Time",
-    "excerpt": "The best time to visit Kashmir depends on your travel goals: March to May offers blooming flowers and the Indira Gandhi Tulip Garden, June to August provides cool summer weather for families, September to November showcases golden Chinar leaves, and December to February brings heavy snowfall and Gulmarg skiing.",
-    "seoTitle": "Best Time to Visit Kashmir 2027 – Snow, Tulips & Months",
-    "seoDescription": "Month-by-month Kashmir travel guide: Dec–Feb Gulmarg snowfall, late Mar–Apr Tulip Festival, Jun–Aug meadows & Sept–Nov golden Chinar leaves.",
-    "contentSections": [
-      {
-        "heading": "Quick Answer: When is the Best Time to Visit Kashmir?",
-        "content": "Overall, the best time to visit Kashmir is from March to October for pleasant sightseeing, blooming meadows, and family holidays, and from December to February for snow lovers, honeymooners, and skiing in Gulmarg. Temperatures range from -8°C in peak winter to 28°C during mid-summer.",
-        "bulletPoints": [
-          "Best for Snow & Skiing: December, January, February (Gulmarg, Sonamarg, Pahalgam).",
-          "Best for Flowers & Tulip Garden: Late March to late April (Srinagar).",
-          "Best for Families & Summer Relief: May, June, July, August (All valleys pleasant).",
-          "Best for Romantic Autumn Scenery: September, October, November (Golden Chinar trees & apple harvest).",
-          "Average Package Cost: Custom 6-day itineraries range from ₹16,999 to ₹24,500 per person including private cab, stays, and Dal Lake houseboat."
-        ]
-      },
-      {
-        "heading": "Spring (March to May): The Grand Bloom & Tulip Festival",
-        "content": "Spring is Kashmir’s most colorful awakening. The snow begins to melt in the lower valleys, filling rivers with fresh mountain run-off. Asia’s largest Tulip Garden (Indira Gandhi Memorial Tulip Garden in Srinagar) opens from late March to late April with over 60 varieties of vibrant tulips.",
-        "bulletPoints": [
-          "Ideal for: Couples, flower enthusiasts, family vacations.",
-          "Expected Weather: 10°C to 20°C with crisp sunlit days and cool evenings.",
-          "SafarTrails Pro-Tip: Book flights and houseboats at least 6 weeks ahead for the Tulip Festival period."
-        ]
-      },
-      {
-        "heading": "Summer (June to August): Pleasant Escapes & Green Meadows",
-        "content": "When the plains of North and West India experience scorching heat, Kashmir remains a refreshing sanctuary. The higher altitude meadows of Betaab Valley, Aru, and Doodhpathri turn lush emerald green.",
-        "bulletPoints": [
-          "Ideal for: Summer family holidays, river rafting in Pahalgam, trekking to Great Lakes.",
-          "Expected Weather: 15°C to 28°C.",
-          "Highlights: Shikara rides in pleasant breezes, pony rides in Baisaran, trout fishing."
-        ]
-      },
-      {
-        "heading": "Autumn (September to November): Golden Chinar Leaves & Apple Harvest",
-        "content": "Autumn is Kashmir’s most romantic, photographic season. The leaves of ancient Chinar trees transform into fiery copper, gold, and amber. Orchards in Sopore and Shopian are laden with crisp red Kashmiri apples.",
-        "bulletPoints": [
-          "Ideal for: Photography tours, honeymooners seeking fewer crowds, foodies.",
-          "Expected Weather: 8°C to 20°C with minimal rainfall and crystal-clear skies."
-        ]
-      },
-      {
-        "heading": "Winter (December to February): Snow Wonderland & Gulmarg Skiing",
-        "content": "Kashmir transforms into a winter wonderland. Srinagar receives intermittent snowfall, while Gulmarg, Pahalgam, and Sonamarg become snow-clad wonderlands. Gulmarg Gondola Phase 2 allows access to world-class deep powder skiing.",
-        "bulletPoints": [
-          "Ideal for: Snow lovers, skiers, winter honeymooners.",
-          "Expected Weather: -8°C to 6°C.",
-          "Must Pack: Thermal base layers, waterproof insulated snow boots, windproof jackets, and woolen gloves."
-        ]
-      }
-    ],
-    "relatedPackageSlugs": [
-      "kashmir-escape-houseboat-bliss",
-      "kashmir-honeymoon-package-luxury-houseboat",
-      "kashmir-premium-escape"
-    ]
-  },
-  {
-    "slug": "best-time-to-visit-ladakh-leh-pangong-guide",
-    "destinationSlug": "ladakh",
-    "destinationName": "Ladakh",
-    "title": "Best Time to Visit Ladakh: Month-by-Month Guide for Pangong, Nubra & Khardung La",
-    "subtitle": "Compare May–June snow walls, July–August emerald lakes, September golden valleys, and winter frozen Pangong.",
-    "readTime": "7 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "November 2026",
-    "heroImage": "/content/destinations/ladakh/1.jpg",
-    "category": "Best Time",
-    "excerpt": "When should you book Leh Ladakh? See exact monthly weather, Manali–Leh & Srinagar–Leh highway opening schedules, Pangong Tso color shifts, and when to visit for snow vs smooth riding.",
-    "seoTitle": "Best Time to Visit Ladakh 2027 – Month-by-Month & Passes",
-    "seoDescription": "Month-by-month Leh Ladakh travel guide: highway opening dates, Khardung La & Chang La snow, Pangong Tso weather & best season for families or bikers.",
-    "contentSections": [
-      {
-        "heading": "Quick Answer: When is the Best Time to Visit Leh Ladakh?",
-        "content": "The best overall season for Leh Ladakh is May to September, when both the Manali–Leh and Srinagar–Leh highways stay open, Khardung La and Chang La passes remain motorable, and Pangong Tso reflects vivid cobalt blues under sunny 12°C–24°C skies.",
-        "bulletPoints": [
-          "Best for First-Timers, Families & Photographers: Late May, June, and September (sunny skies, lower rain risk, active camps).",
-          "Best for Bikers & Full Highway Road Trips: Mid-June to mid-September (all mountain passes clear).",
-          "Best for Snow Walls at Passes: May to early June (high passes framed by freshly cleared snow).",
-          "Best for Winter Frozen Pangong & Snow Leopards: January to February (flights only; -15°C nights)."
-        ]
-      },
-      {
-        "heading": "May to June vs July to August: Choosing Your Summer Window",
-        "content": "May and June are peak family months with crisp blue skies and 6-foot snow walls still lining Khardung La (17,582 ft) and Chang La. July and August bring slightly warmer days (up to 26°C in Leh) and blooming apricot orchards, though occasional Himachal monsoon landslides can delay the Manali highway—flying directly into Leh (IXL) bypasses highway rain altogether.",
-        "bulletPoints": [
-          "April & Early May Bonus: Sham Valley apricot blossoms paint Indus river villages pink and white.",
-          "Monsoon Safety Note: Srinagar–Leh and Manali–Leh approaches see rain delays in July–August; Leh town itself sits in a rain shadow."
-        ]
-      },
-      {
-        "heading": "September to October: Golden Poplar Valleys & Clear Skies",
-        "content": "September is arguably photographers' favorite month in Ladakh. Crowds thin out, poplar trees along the Indus turn brilliant gold, skies stay razor-sharp for Milky Way astrophotography at Hanle and Pangong, and passes remain comfortably open through early October before winter snow returns.",
-        "bulletPoints": [
-          "Daytime Leh Temps (Sept): 10°C to 19°C; Pangong lakeside nights drop near 0°C.",
-          "Book Early: October sees camps around Pangong Tso begin shutting down for winter."
-        ],
-        "highlightQuote": "For clear skies, vivid Pangong reflections, and manageable crowds, late May–June and September are Ladakh's sweet spots."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "ladakh-pangong-nubra-khardungla"
-    ]
-  },
-  {
-    "slug": "chardham-yatra-package-cost-guide-2026",
-    "destinationSlug": "chardham-yatra",
-    "destinationName": "Chardham Yatra",
-    "title": "Chardham Yatra Package Cost 2027: Helicopter vs Road & What’s Included",
-    "subtitle": "A transparent breakdown of what drives your Chardham Yatra package cost, plus exactly what’s included and excluded.",
-    "readTime": "7 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "November 2026",
-    "heroImage": "https://images.unsplash.com/photo-1724432799555-6414c4a669b9?q=80&w=1200&auto=format&fit=crop",
-    "category": "Cost Breakdown",
-    "excerpt": "The cost of a Chardham Yatra package depends on the itinerary, travel dates, number of travellers and the level of services selected. Here is exactly what drives the price, and what’s included in your package.",
-    "seoTitle": "Chardham Yatra Package Cost 2027 – Road vs Helicopter",
-    "seoDescription": "Transparent 2027 Chardham Yatra budget guide: Haridwar road packages from ₹24,999 vs helicopter & VIP darshan options, hotel tiers & inclusions.",
-    "contentSections": [
-      {
-        "heading": "What Affects Your Chardham Yatra Package Cost",
-        "content": "At Safar Trails, packages can be customised according to your travel requirements, preferred accommodation and transportation. The final package cost may vary based on several factors.",
-        "bulletPoints": [
-          "Number of Travellers: Pricing depends on the total number of adults and children travelling.",
-          "Travel Dates: Peak season, weekends and holidays may affect hotel and transport rates.",
-          "Number of Days: Longer itineraries generally have higher accommodation and transportation costs.",
-          "Vehicle Type: Sedan, SUV, Tempo Traveller or other vehicles can be selected according to group size.",
-          "Hotel Category: Budget, standard, deluxe and premium accommodation options have different rates.",
-          "Meal Plan, Pickup & Drop Location, and whether you travel Private or in a Group.",
-          "Additional Services: Helicopter services, pony/palki arrangements and special transfers may involve additional charges."
-        ]
-      },
-      {
-        "heading": "What’s Included in the Package",
-        "content": "Depending on the package selected, your Chardham Yatra typically includes the following services.",
-        "bulletPoints": [
-          "Accommodation in selected hotels, guesthouses or camps as mentioned in the itinerary",
-          "Transportation as per the selected vehicle and itinerary, with an experienced driver",
-          "Sightseeing & transfers mentioned in the itinerary, plus pickup & drop",
-          "Meals such as breakfast and dinner, where specifically mentioned",
-          "Travel assistance and pilgrimage route coordination throughout the journey"
-        ]
-      },
-      {
-        "heading": "What’s Not Included",
-        "content": "Unless specifically included, the following expenses are generally not covered in the package.",
-        "bulletPoints": [
-          "Personal expenses, additional meals, and entry fees or permits where applicable",
-          "Additional sightseeing or activities not included in the confirmed itinerary",
-          "Travel or medical insurance unless specifically mentioned",
-          "Pony, palki and helicopter services unless specifically included",
-          "Unforeseen expenses due to weather, road closures or circumstances beyond our control"
-        ]
-      }
-    ],
-    "relatedPackageSlugs": [
-      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
-      "chardham-yatra-premium"
-    ]
-  },
-  {
-    "slug": "darjeeling-tour-package-guide-best-time-places-cost",
-    "destinationSlug": "northeast-india",
-    "destinationName": "Darjeeling",
-    "title": "Darjeeling Tour Package Guide: Best Time, Places & Cost",
-    "subtitle": "What to see, when to go, how to get there, and what a package should actually include.",
-    "readTime": "7 min read",
-    "author": {
-      "name": "SafarTrails Editorial Team",
-      "role": "Destination Specialist",
-      "avatar": "/favicon.svg"
-    },
-    "publishedDate": "2026-09-24T00:00:00Z",
-    "heroImage": "/content/destinations/darjeeling/1.jpg",
-    "category": "Itinerary",
-    "excerpt": "When to go, what to see, how to reach Darjeeling, and what a tour package should really include — Tiger Hill, the toy train, Batasia Loop and the tea gardens.",
-    "seoTitle": "Darjeeling Travel Guide 2027 – Tiger Hill, Cost & Time",
-    "seoDescription": "Plan a Darjeeling trip: Tiger Hill Kanchenjunga sunrise, Batasia Loop, Toy Train, tea estates, Bagdogra cab transfers & package costs from ₹12,500.",
-    "contentSections": [
-      {
-        "heading": "Why plan Darjeeling as a package rather than piece by piece",
-        "content": "Darjeeling is one of India's most charming hill stations — misty mountains, tea gardens, colonial-era streets, and on a clear morning, the Himalayas. It is also a place where the logistics eat the holiday if you let them: the drive up from Bagdogra, a cab for sightseeing that is spread across hillsides, a Tiger Hill start that means leaving the hotel at four in the morning. A package exists to take that off your plate. Stays, transfers and the sightseeing order are arranged in advance, so what you spend your time on is the hills rather than the arranging.",
-        "highlightQuote": "The transfer from Bagdogra is three to four hours of winding mountain road. Treat it as part of the trip, not a chore before it."
-      },
-      {
-        "heading": "Best time to visit Darjeeling",
-        "content": "The season decides what you actually get to see, and in Darjeeling that mostly means whether Kanchenjunga is out or behind cloud. Autumn and spring are what most travellers pick, for good reason.",
-        "bulletPoints": [
-          "March to May — spring. Pleasant weather, flowers out, comfortable for sightseeing.",
-          "June to September — monsoon. Heavy rain and occasional landslides on the hill roads, but the hills are at their greenest and rates are at their lowest.",
-          "October to November — the clearest mountain views of the year, pleasant temperatures, and the busiest booking window.",
-          "December to February — cold, quiet, and lovely if you want the cosy version. Snow is possible but never promised."
-        ]
-      },
-      {
-        "heading": "Top places to visit in Darjeeling",
-        "content": "A first trip to Darjeeling tends to cover the same handful of places, and they are on the list because they earn it.",
-        "bulletPoints": [
-          "Tiger Hill — the sunrise viewpoint. You leave in the dark; on a clear day the Himalayan peaks light up one after another.",
-          "Batasia Loop — where the Darjeeling Himalayan Railway spirals through the hills, with a war memorial and mountain views at the same stop.",
-          "Darjeeling Himalayan Railway — the toy train, a UNESCO World Heritage listing, and the best-known thing about the town.",
-          "Himalayan Mountaineering Institute — the history of Himalayan climbing, next to the zoo and worth an hour.",
-          "Padmaja Naidu Himalayan Zoological Park — snow leopards and red pandas; the one children ask about afterwards.",
-          "Japanese Peace Pagoda — quiet, and one of the better views back over the town.",
-          "Happy Valley Tea Estate — how Darjeeling tea is actually made, in the gardens it comes from."
-        ]
-      },
-      {
-        "heading": "How many days do you need, and which package length",
-        "content": "Three to four days cover the main attractions at a relaxed pace, which is the honest answer to the question people ask most. A 2 nights / 3 days package suits a short break and covers Tiger Hill, Batasia Loop, the Mountaineering Institute and the local markets. A 3 nights / 4 days package leaves room for a tea estate and an unhurried day. For a longer Himalayan trip, Darjeeling pairs naturally with Gangtok, adding Sikkim to the same journey. There are also versions shaped for couples, families, groups and honeymooners — the difference is usually pace and hotel, not the sightseeing list."
-      },
-      {
-        "heading": "What a Darjeeling package usually includes — and what it does not",
-        "content": "Inclusions vary between operators, which is exactly why they are worth reading before you pay rather than after. A typical package covers:",
-        "bulletPoints": [
-          "Hotel accommodation, usually with daily breakfast",
-          "Airport or railway station transfers",
-          "Local sightseeing by private or shared vehicle",
-          "Driver or on-trip assistance",
-          "Pickup and drop-off"
-        ],
-        "highlightQuote": "Entry tickets, the toy train ticket, permits, extra meals and personal spending are commonly excluded. Ask about those four before you compare two prices."
-      },
-      {
-        "heading": "What a Darjeeling tour package costs",
-        "content": "Price moves with season, hotel category, group size, trip length, whether the vehicle is private or shared, and which activities are inside the price rather than outside it. Budget packages lean on affordable hotels and shared transport; premium ones on better stays, a private vehicle and a flexible itinerary. Comparing two packages on price alone is how people end up surprised — compare the itinerary, where the hotel actually is, the transport, the inclusions and the cancellation terms, and the cheaper one often stops looking cheaper."
-      },
-      {
-        "heading": "How to reach Darjeeling",
-        "content": "Bagdogra Airport is the nearest airport, connected to most major Indian cities, and the road up to Darjeeling takes three to four hours from there. New Jalpaiguri (NJP) is the nearest major railway station, with taxis and shared vehicles for the same climb. From Siliguri the drive is popular in its own right — winding mountain roads, tea gardens on both sides, and the temperature dropping as you go."
-      },
-      {
-        "heading": "Things to do, and what to eat",
-        "content": "Beyond the viewpoints: an early start for the Tiger Hill sunrise, a toy train ride, a walk around Chowrasta, a monastery or two, and time in the tea gardens. The food leans Tibetan and Nepali — momos everywhere, thukpa when it is cold, and the old bakeries for everything in between. And Darjeeling tea, which is worth drinking where it is grown. For photographers the mix of colonial buildings, market colour, mist and mountain is hard to beat."
-      },
-      {
-        "heading": "Practical tips before you go",
-        "content": "None of this is complicated, and all of it saves a bad morning.",
-        "bulletPoints": [
-          "Pack for the season, in layers. Evenings are cold even outside winter.",
-          "Start early, especially for viewpoints — Tiger Hill means leaving around 4am.",
-          "Keep the plan flexible. Mountain weather changes faster than an itinerary can.",
-          "In peak season, book the hotel and the vehicle well ahead.",
-          "Carry shoes you can walk slopes in. Several attractions involve uneven ground.",
-          "Respect local communities, carry your litter out, and travel lightly."
-        ]
-      },
-      {
-        "heading": "How to choose between two packages",
-        "content": "Start from what matters to your group: couples usually want a relaxed pace and a view from the room, families want short drives and a convenient hotel. Then compare the same six things across both quotes.",
-        "bulletPoints": [
-          "Nights and days, counted the same way",
-          "Hotel category and, more importantly, where it is",
-          "Private vehicle or shared",
-          "Which sightseeing is inside the price",
-          "Meals included",
-          "Cancellation and change terms, and any charge that only appears later"
-        ],
-        "highlightQuote": "A transparent itinerary is the whole point. If you cannot tell what you are paying for, that is the answer."
-      },
-      {
-        "heading": "A sample four-day shape",
-        "content": "Day 1: arrive, check in, and walk Chowrasta and Mall Road. Day 2: Tiger Hill for sunrise, then Batasia Loop, the Mountaineering Institute and the local attractions. Day 3: a tea estate, the toy train, the Peace Pagoda, evening free. Day 4: breakfast, souvenirs and the onward drive. That is a shape rather than a booking — Safar Trails' own Darjeeling trip runs 5 days and 4 nights from Bagdogra and is linked below, and either can be adjusted for your dates and pace."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "darjeeling-tour-package-tiger-hill-toy-train-5d4n"
-    ]
-  },
-  {
     "slug": "delhi-agra-jaipur-golden-triangle-tour-cost",
     "destinationSlug": "rajasthan",
     "destinationName": "Rajasthan",
@@ -823,85 +998,6 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
-    "slug": "delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost",
-    "destinationSlug": "jaipur",
-    "destinationName": "Jaipur",
-    "title": "Delhi to Agra Taj Mahal Tour by Car: Distance, Cab Cost & Same-Day Itinerary",
-    "subtitle": "230 km via Yamuna Expressway in 3.5 hours — complete guide to sunrise Taj Mahal tickets, cab fares, and Agra–Jaipur Golden Triangle add-ons.",
-    "readTime": "5 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/jaipur/1.jpg",
-    "category": "Itinerary",
-    "excerpt": "Planning a Delhi to Agra Taj Mahal trip by car? Check Yamuna Expressway distance (230 km), same-day Sedan/Innova cab cost, Taj Mahal ticket prices, and Friday closure rules.",
-    "seoTitle": "Delhi to Agra Taj Mahal Tour by Car – Cab Fare & Itinerary",
-    "seoDescription": "Delhi to Agra Taj Mahal same-day cab tour from ₹4,500. Check 230 km Yamuna Expressway drive time, ticket prices, sunrise timings & Golden Triangle upgrades.",
-    "focusKeyword": "delhi to agra taj mahal tour by car",
-    "secondaryKeywords": [
-      "delhi to agra cab fare",
-      "same day agra tour from delhi",
-      "taj mahal ticket price 2027",
-      "delhi agra jaipur tour by car"
-    ],
-    "contentSections": [
-      {
-        "heading": "Delhi to Agra Distance, Route & Drive Time",
-        "content": "Agra is the fastest and smoothest weekend getaway from Delhi NCR via the 6-lane Yamuna Expressway, making both a same-day sunrise tour and an overnight Golden Triangle extension effortless.",
-        "bulletPoints": [
-          "Distance: ~230 km via Yamuna Expressway (Noida – Greater Noida – Mathura – Agra)",
-          "Drive Time: 3.5 to 4 hours one-way from South/Central Delhi or IGI Airport",
-          "Gatimaan Express Train Alternative: Departs Hazrat Nizamuddin 8:10 AM, reaches Agra Cantt 9:50 AM (1 hr 40 min)",
-          "Important Rule: Taj Mahal is CLOSED every Friday for general tourists"
-        ]
-      },
-      {
-        "heading": "Delhi to Agra Same-Day & 2-Day Private Cab Cost",
-        "content": "Private AC cab rates from Delhi to Agra depend on your vehicle class and whether you include Fatehpur Sikri or extend onward to Jaipur.",
-        "bulletPoints": [
-          "AC Sedan (Dzire / Etios — up to 4 Guests, Same-Day Return): ₹4,500 – ₹5,500 (approx. incl. toll & state tax)",
-          "AC SUV (Ertiga / Innova Crysta — up to 6 Guests, Same-Day Return): ₹6,800 – ₹8,500",
-          "12-Seater AC Tempo Traveller (Same-Day Group Tour): ₹10,500 – ₹12,500",
-          "Delhi – Agra – Jaipur 5D/4N Golden Triangle Package (Cab + 3★/4★ Hotels + Breakfast): Starting ₹14,999 per person"
-        ]
-      },
-      {
-        "heading": "Ideal Same-Day Sunrise Agra Itinerary from Delhi",
-        "content": "Starting early beats both expressway traffic and midday crowds at the Taj Mahal.",
-        "bulletPoints": [
-          "5:30 AM: Pickup from your Delhi/NCR hotel or home; drive via Yamuna Expressway",
-          "9:00 AM: Arrive in Agra, meet your ASI-approved local guide, and visit the Taj Mahal (tickets: ₹50 entry + ₹200 main mausoleum for Indians; ₹1,300 total for foreign nationals)",
-          "12:00 PM: Explore Agra Fort (UNESCO World Heritage Site) & enjoy lunch at a verified Agra restaurant",
-          "2:30 PM: Visit Itmad-ud-Daulah (Baby Taj) or Mehtab Bagh sunset viewpoint across the Yamuna",
-          "5:00 PM: Depart Agra via Yamuna Expressway; drop back in Delhi by 8:30–9:00 PM"
-        ],
-        "highlightQuote": "WhatsApp +91 80766 65782 for instant Delhi-to-Agra same-day cab booking or a custom Delhi–Agra–Jaipur Golden Triangle itinerary."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "jaipur-ranthambore-royal-tiger-safari-4d3n",
-      "royal-rajasthan-heritage-desert-dunes",
-      "rajasthan-heritage-tour"
-    ],
-    "faqs": [
-      {
-        "question": "What is the best time to leave Delhi for a same-day Taj Mahal tour?",
-        "answer": "Leaving Delhi between 5:00 AM and 6:00 AM is ideal—you reach Agra around 9:00 AM with pleasant weather, lighter queues, and plenty of time for Agra Fort and Mehtab Bagh before returning by 9:00 PM."
-      },
-      {
-        "question": "Is the Taj Mahal open on Fridays?",
-        "answer": "No, the Taj Mahal is closed every Friday for general visitors. All other Agra monuments including Agra Fort, Fatehpur Sikri, and Mehtab Bagh remain open."
-      },
-      {
-        "question": "Can we combine Mathura Vrindavan on the same Delhi to Agra cab trip?",
-        "answer": "Yes! Mathura and Vrindavan sit directly along the Yamuna Expressway route. Adding an evening stop at Prem Mandir or Banke Bihari Temple works best on an overnight 2D/1N Agra–Mathura cab trip."
-      }
-    ]
-  },
-  {
     "slug": "delhi-to-auli-chopta-uttarakhand-snow-trip-cost",
     "destinationSlug": "uttarakhand",
     "destinationName": "Uttarakhand",
@@ -944,210 +1040,6 @@ export const guidesData: TravelGuide[] = [
       "auli-himalayan-retreat",
       "uttarakhand-rishikesh-mussoorie-corbett",
       "nainital-tour-package-naini-lake-mall-road-3d2n"
-    ]
-  },
-  {
-    "slug": "delhi-to-ayodhya-ram-mandir-varanasi-tour-package-cost",
-    "destinationSlug": "varanasi",
-    "destinationName": "Varanasi",
-    "title": "Delhi to Ayodhya Ram Mandir & Varanasi Tour Package Cost & Route Guide",
-    "subtitle": "Complete 2027 pilgrimage guide covering Ayodhya Ram Mandir darshan timings, Kashi Vishwanath Corridor, Prayagraj Sangam, flight/train/cab options & 5D/4N pricing.",
-    "readTime": "6 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/varanasi/1.jpg",
-    "category": "Cost Breakdown",
-    "excerpt": "Planning an Ayodhya Ram Mandir & Kashi Yatra from Delhi? Compare Vande Bharat, direct flights, private cab route via Agra–Lucknow Expressway, and 5D/4N packages from ₹14,999/person.",
-    "seoTitle": "Ayodhya Ram Mandir & Varanasi Tour Package from ₹14,999",
-    "seoDescription": "Delhi to Ayodhya Ram Mandir & Varanasi tour cost from ₹14,999/person. Check darshan timings, Vande Bharat vs cab route, Prayagraj Sangam & 5D/4N itinerary.",
-    "focusKeyword": "delhi to ayodhya ram mandir varanasi tour package",
-    "secondaryKeywords": [
-      "ayodhya varanasi prayagraj tour cost",
-      "ram mandir darshan timings 2027",
-      "kashi vishwanath ayodhya package from delhi",
-      "delhi to ayodhya distance by road"
-    ],
-    "contentSections": [
-      {
-        "heading": "How to Reach Ayodhya & Varanasi from Delhi",
-        "content": "You can reach Ayodhya (Maharishi Valmiki International Airport) or Varanasi (Lal Bahadur Shastri Airport) in 1.5 hours by flight, or travel comfortably by Vande Bharat Express or private cab via the Agra–Lucknow–Purvanchal Expressways.",
-        "bulletPoints": [
-          "By Air: Direct Delhi -> Ayodhya (1 hr 20 min) or Delhi -> Varanasi (1 hr 25 min); return from the other city with a dedicated private cab between Ayodhya, Prayagraj & Varanasi",
-          "By Train: Vande Bharat Express (Delhi Anand Vihar -> Ayodhya Cantt in ~8 hrs; New Delhi -> Varanasi in ~8 hrs)",
-          "By Private Cab (Road Trip): Delhi -> Ayodhya is ~685 km (9.5–10.5 hrs via Yamuna, Agra–Lucknow & Purvanchal Expressways); Ayodhya -> Varanasi is ~215 km (4 hrs)",
-          "Recommended Triangle: Varanasi (2N) -> Prayagraj (day stop) -> Ayodhya (2N)"
-        ]
-      },
-      {
-        "heading": "Ayodhya Ram Mandir & Kashi Package Cost Breakdown",
-        "content": "Combining Varanasi, Prayagraj Triveni Sangam, and Ayodhya in a single 5D/4N circuit saves both hotel overlap and intercity cab cost.",
-        "bulletPoints": [
-          "5D/4N Kashi, Prayagraj & Ayodhya Package (3★ Hotels, Breakfast & Dinner, Private AC Cab): Starting ₹14,999 per person",
-          "4★ Heritage / Boutique Upgrade (with Sunrise Boat Ride & VIP Ghat Transfers): ₹21,500 – ₹26,500 per person",
-          "Short 3D/2N Varanasi & Sarnath Escape: Starting ₹11,999 per person",
-          "Private AC Sedan / Innova Crysta Ground Transfer Only (Ayodhya–Prayagraj–Varanasi 4 days): ₹14,500 – ₹21,000 total cab"
-        ]
-      },
-      {
-        "heading": "Darshan Timings & Senior-Citizen Tips",
-        "content": "Both Shri Ram Janmabhoomi Mandir and Kashi Vishwanath Corridor are well-organized, but luggage rules and aarti passes require planning ahead.",
-        "bulletPoints": [
-          "Ram Mandir Darshan Timings: Generally 7:00 AM – 11:30 AM & 2:00 PM – 7:00 PM (Shayan/Aarti passes via official SRJBTKshetra portal)",
-          "Electronics Rule: Mobile phones, smartwatches, belts, and bags are NOT allowed inside Ram Mandir or Kashi Vishwanath — free/paid lockers are provided outside",
-          "Best Experience in Varanasi: Book an early-morning sunrise boat from Assi Ghat to Manikarnika Ghat and attend evening Ganga Aarti at Dashashwamedh Ghat"
-        ],
-        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom senior-citizen-friendly Ayodhya, Prayagraj & Kashi tour packages."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
-      "dev-deepawali-kashi-package-varanasi-3d2n"
-    ],
-    "faqs": [
-      {
-        "question": "How many days are enough for Ayodhya, Prayagraj, and Varanasi together?",
-        "answer": "5 Days / 4 Nights (2 nights in Varanasi and 2 nights in Ayodhya, with a half-day stop at Prayagraj Triveni Sangam in between) is the ideal pace for families and senior citizens."
-      },
-      {
-        "question": "Are wheelchairs available at Ram Mandir Ayodhya and Kashi Vishwanath?",
-        "answer": "Yes, both temples provide wheelchair assistance at designated gates for senior citizens and differently-abled devotees. Our local coordinators help arrange smooth drop-off points."
-      },
-      {
-        "question": "What is the best time to visit Ayodhya and Varanasi?",
-        "answer": "October to March offers cool, pleasant weather for ghat walks and temple queues. Dev Deepawali (November), Maha Shivratri, and Ram Navami are peak spiritual festivals."
-      }
-    ]
-  },
-  {
-    "slug": "delhi-to-dharamshala-dalhousie-khajjiar-tour-package-cost",
-    "destinationSlug": "himachal-pradesh",
-    "destinationName": "Himachal Pradesh",
-    "title": "Delhi to Dharamshala, McLeodGanj & Dalhousie Tour Cost & Cab Guide",
-    "subtitle": "485 km Kangra–Chamba circuit — complete 5D/4N itinerary, Triund, Khajjiar Mini Switzerland & private cab/Volvo fares from Delhi.",
-    "readTime": "6 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/himachal-pradesh/1.jpg",
-    "category": "Cost Breakdown",
-    "excerpt": "Planning Dharamshala, McLeodGanj & Dalhousie from Delhi? Check 485 km road distance, Volvo vs private Sedan/Innova cab cost, Khajjiar sightseeing, and 5D/4N packages from ₹11,499.",
-    "seoTitle": "Delhi to Dharamshala & Dalhousie Tour Package from ₹11,499",
-    "seoDescription": "Book Delhi to Dharamshala, McLeodGanj & Dalhousie tour from ₹11,499/person. Check 485 km route, Sedan/Innova cab fare, Khajjiar & 5D/4N itinerary.",
-    "focusKeyword": "delhi to dharamshala dalhousie tour package cost",
-    "secondaryKeywords": [
-      "dharamshala mcleodganj dalhousie itinerary 5 days",
-      "delhi to dharamshala cab fare",
-      "khajjiar dalhousie tour from delhi",
-      "himachal tour package from delhi"
-    ],
-    "contentSections": [
-      {
-        "heading": "Delhi to Dharamshala & Dalhousie Distance & Route",
-        "content": "Dharamshala, McLeodGanj, and Dalhousie offer pine forests, Tibetan monasteries, cricket stadium views, and Khajjiar's lush meadows—far calmer than crowded Shimla or Manali.",
-        "bulletPoints": [
-          "Delhi to Dharamshala / McLeodGanj: ~485 km (9.5–10.5 hours via Chandigarh – Una – Kangra)",
-          "Dharamshala to Dalhousie: ~120 km (3.5–4 hours)",
-          "Dalhousie to Khajjiar (Mini Switzerland): ~22 km (45 minutes)",
-          "Nearest Airport / Railhead: Gaggal Airport (Kangra, 15 km) & Pathankot Cantt (85 km)"
-        ]
-      },
-      {
-        "heading": "Package & Private Cab Cost from Delhi",
-        "content": "You can travel by overnight AC Volvo to McLeodGanj + local cab, or book a dedicated Sedan/Innova from Delhi for the complete Kangra–Chamba loop.",
-        "bulletPoints": [
-          "5D/4N Dharamshala + Dalhousie + Khajjiar (Volvo + 3★ Hotels + Breakfast & Dinner): ₹11,499 – ₹14,500 per person",
-          "5D/4N Private Sedan Cab Package (2–4 Guests, Door-to-Door from Delhi): ₹14,999 – ₹18,500 per person",
-          "Private Innova Crysta Cab Only (5 Days Round-Trip from Delhi): ₹24,000 – ₹28,500 total cab",
-          "7D/6N Complete Amritsar + Dharamshala + Dalhousie Combo: Starting ₹17,999 per person"
-        ],
-        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom Dharamshala, McLeodGanj, Dalhousie & Amritsar packages."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "himachal-adventure-tour",
-      "shimla-manali-kasol-tour-package-7d6n",
-      "himachal-manali-solang-sissu-retreat"
-    ],
-    "faqs": [
-      {
-        "question": "How many days are ideal for Dharamshala and Dalhousie together?",
-        "answer": "5 Days / 4 Nights (2 nights in Dharamshala/McLeodGanj and 2 nights in Dalhousie including Khajjiar) is the ideal duration from Delhi."
-      },
-      {
-        "question": "Can we add Golden Temple Amritsar on a Dalhousie trip?",
-        "answer": "Yes! Pathankot/Dalhousie connects easily to Amritsar (200 km / 4 hrs), making a 6D/5N or 7D/6N Amritsar + Dalhousie + Dharamshala circuit very popular."
-      }
-    ]
-  },
-  {
-    "slug": "delhi-to-haridwar-rishikesh-cab-fare-tour-package-cost",
-    "destinationSlug": "uttarakhand",
-    "destinationName": "Uttarakhand",
-    "title": "Delhi to Haridwar & Rishikesh Tour by Car: Distance, Cab Fare & 2D/1N Plan",
-    "subtitle": "220 km via Delhi–Meerut Expressway in 4.5 hours — complete guide to Har Ki Pauri Ganga Aarti, Laxman Jhula, river rafting & cab packages.",
-    "readTime": "5 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/uttarakhand/1.jpg",
-    "category": "Itinerary",
-    "excerpt": "Planning a Delhi to Haridwar & Rishikesh weekend trip? Check 220 km expressway drive time, Sedan/Innova/Tempo Traveller cab cost, Ganga Aarti timings, and 3D/2N packages.",
-    "seoTitle": "Delhi to Haridwar & Rishikesh Cab Fare – Distance & 2D/1N Plan",
-    "seoDescription": "Book Delhi to Haridwar & Rishikesh cab tour from ₹5,500. Check 220 km Delhi-Meerut Expressway time, Ganga Aarti, river rafting & 3D/2N packages.",
-    "focusKeyword": "delhi to haridwar rishikesh cab fare",
-    "secondaryKeywords": [
-      "delhi to haridwar distance by car",
-      "delhi to rishikesh tour package cost",
-      "har ki pauri ganga aarti timings",
-      "rishikesh river rafting cost"
-    ],
-    "contentSections": [
-      {
-        "heading": "Delhi to Haridwar & Rishikesh Distance & Drive Time",
-        "content": "Thanks to the Delhi–Meerut Expressway (NE3) and Muzaffarnagar–Roorkee highway, Haridwar and Rishikesh are now a smooth 4.5 to 5-hour drive from Delhi NCR.",
-        "bulletPoints": [
-          "Delhi to Haridwar: ~220 km (4.5 hours via Meerut Expressway – Roorkee)",
-          "Haridwar to Rishikesh: ~25 km (45 minutes)",
-          "By Train: Vande Bharat / Shatabdi Express from New Delhi to Haridwar (~4 hrs 15 min)",
-          "Har Ki Pauri Evening Ganga Aarti: ~5:30 PM – 6:30 PM in Winter; ~6:30 PM – 7:15 PM in Summer"
-        ]
-      },
-      {
-        "heading": "Private Cab & Package Cost from Delhi",
-        "content": "Choose between a weekend cab-only rental or an all-inclusive hotel + rafting + sightseeing package.",
-        "bulletPoints": [
-          "Same-Day Haridwar Return (AC Sedan): ₹5,200 – ₹6,200 total cab",
-          "2D/1N Haridwar & Rishikesh (AC Sedan): ₹6,800 – ₹8,200 total cab",
-          "2D/1N Haridwar & Rishikesh (Innova Crysta): ₹10,500 – ₹12,500 total cab",
-          "3D/2N Complete Uttarakhand Package (Rishikesh + Mussoorie / Corbett): Starting ₹7,999 per person with 3★ stays & meals"
-        ],
-        "highlightQuote": "Call or WhatsApp +91 80766 65782 for Haridwar, Rishikesh, Mussoorie & Chardham Yatra cab packages."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "uttarakhand-rishikesh-mussoorie-corbett",
-      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
-      "auli-himalayan-retreat"
-    ],
-    "faqs": [
-      {
-        "question": "How long does it take from Delhi to Haridwar by car?",
-        "answer": "It takes around 4.5 hours (220 km) via the Delhi–Meerut Expressway, though Friday evenings and peak Kanwar/festival weekends can take 5.5–6 hours."
-      },
-      {
-        "question": "What is the best time for Rishikesh river rafting?",
-        "answer": "River rafting in Rishikesh (Shivpuri to Nim Beach, 16 km) is open from late September to June, and remains closed during July–August monsoon months."
-      }
     ]
   },
   {
@@ -1392,82 +1284,6 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
-    "slug": "delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost",
-    "destinationSlug": "rajasthan",
-    "destinationName": "Rajasthan",
-    "title": "Delhi to Khatu Shyam Ji & Salasar Balaji Tour by Car: Distance & Cab Cost",
-    "subtitle": "275 km via NH48 & Rewari — complete 1-day & 2-day Khatu Shyam Ji, Salasar Balaji and Jeen Mata darshan guide with cab & Tempo Traveller rates.",
-    "readTime": "5 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/rajasthan/1.jpg",
-    "category": "Cost Breakdown",
-    "excerpt": "Planning Khatu Shyam Ji & Salasar Balaji darshan from Delhi? Check exact highway distance (275 km), Sedan/Innova/Tempo Traveller cab fare, darshan timings, and 2D/1N circuit plan.",
-    "seoTitle": "Delhi to Khatu Shyam Ji & Salasar Balaji Cab Cost & Guide",
-    "seoDescription": "Book Delhi to Khatu Shyam Ji & Salasar Balaji cab tour from ₹6,500. Check 275 km route, Sedan/Innova/Tempo Traveller rates & 2D/1N darshan itinerary.",
-    "focusKeyword": "delhi to khatu shyam ji cab fare",
-    "secondaryKeywords": [
-      "delhi to khatu shyam salasar balaji tour",
-      "khatu shyam ji distance from delhi",
-      "salasar balaji tempo traveller from delhi",
-      "khatu shyam ji darshan timings"
-    ],
-    "contentSections": [
-      {
-        "heading": "Delhi to Khatu Shyam Ji & Salasar Balaji Distance & Route",
-        "content": "The Shekhawati spiritual triangle of Khatu Shyam Ji, Salasar Balaji, and Jeen Mata is one of North India's highest-demand weekend cab circuits from Delhi and Gurugram.",
-        "bulletPoints": [
-          "Delhi to Khatu Shyam Ji (Sikar, Rajasthan): ~275 km (5 to 5.5 hours via Gurugram – Behror – Kotputli – Neem Ka Thana – Ringas)",
-          "Khatu Shyam Ji to Salasar Balaji (Churu): ~105 km (2 hours via Sikar)",
-          "Khatu Shyam Ji to Jeen Mata Temple: ~28 km (45 minutes)",
-          "Total Round-Trip Circuit (Delhi – Khatu Shyam – Salasar – Delhi): ~680 km"
-        ]
-      },
-      {
-        "heading": "Cab & Tempo Traveller Rates for Khatu Shyam – Salasar Circuit",
-        "content": "Because the full Delhi – Khatu Shyam Ji – Salasar Balaji – Delhi round trip covers ~680 km, an overnight 2D/1N trip is both safer and more economical than rushing in one day.",
-        "bulletPoints": [
-          "AC Sedan (Dzire/Etios, 2D/1N Round-Trip): ₹7,800 – ₹9,200 (per-km + DA; tolls/state tax at actuals or fixed all-inclusive quote)",
-          "AC SUV (Ertiga / Innova Crysta, 2D/1N): ₹10,500 – ₹14,500",
-          "12-Seater AC Tempo Traveller (2D/1N Family Group): ₹16,500 – ₹19,500",
-          "Same-Day Only Khatu Shyam Ji (Sedan): ₹6,500 – ₹7,500"
-        ]
-      },
-      {
-        "heading": "Recommended 2-Day / 1-Night Darshan Plan",
-        "content": "Avoid Ekadashi and Saturday/Sunday peak queues when possible, or book early-morning aarti slots.",
-        "bulletPoints": [
-          "Day 1: Depart Delhi 5:30 AM -> Reach Khatu Shyam Ji by 11:00 AM -> Darshan at Khatu Shyam Ji Temple & Shyam Kund -> Afternoon drive to Jeen Mata Temple -> Overnight stay near Khatu or Sikar",
-          "Day 2: Early morning drive to Salasar Balaji (2 hrs) -> Darshan & prasad -> Return via Sikar – Neem Ka Thana – Gurugram to Delhi by 8:00 PM"
-        ],
-        "highlightQuote": "Call or WhatsApp +91 80766 65782 to book a verified Sedan, Innova Crysta, or 12/17-Seater Tempo Traveller from Delhi to Khatu Shyam Ji & Salasar Balaji."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "rajasthan-heritage-tour",
-      "royal-rajasthan-heritage-desert-dunes",
-      "jaipur-ranthambore-royal-tiger-safari-4d3n"
-    ],
-    "faqs": [
-      {
-        "question": "How long does it take to reach Khatu Shyam Ji from Delhi by car?",
-        "answer": "It takes about 5 to 5.5 hours (275 km) via NH48 (Gurugram–Behror–Kotputli–Ringas). Starting before 6:00 AM helps avoid Gurugram–Manesar highway traffic."
-      },
-      {
-        "question": "Is online darshan registration required for Khatu Shyam Ji?",
-        "answer": "Online slot registration on the official Shri Shyam Mandir Committee portal is recommended during Ekadashi, Phalgun Mela, and busy weekends to reduce queue wait times."
-      },
-      {
-        "question": "Can we add Jaipur or Mehandipur Balaji on the same trip?",
-        "answer": "Yes! Khatu Shyam Ji is only ~80 km from Jaipur, so many families extend this 2-day pilgrimage into a 3D/2N Khatu Shyam Ji + Salasar + Jaipur package."
-      }
-    ]
-  },
-  {
     "slug": "delhi-to-ladakh-road-trip-cost-distance-guide",
     "destinationSlug": "ladakh",
     "destinationName": "Ladakh",
@@ -1565,83 +1381,6 @@ export const guidesData: TravelGuide[] = [
       "himachal-manali-solang-sissu-retreat",
       "shimla-manali-honeymoon-package-delhi-6d5n",
       "shimla-manali-kasol-tour-package-7d6n"
-    ]
-  },
-  {
-    "slug": "delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost",
-    "destinationSlug": "varanasi",
-    "destinationName": "Varanasi",
-    "title": "Delhi to Mathura Vrindavan Tour by Car: Distance, Temple Timings & Cab Cost",
-    "subtitle": "165 km via Yamuna Expressway — complete 1-day & 2-day Mathura, Vrindavan, Govardhan and Barsana darshan guide with private cab fares.",
-    "readTime": "6 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/varanasi/1.jpg",
-    "category": "Itinerary",
-    "excerpt": "Planning a Braj Darshan from Delhi? Check Delhi to Mathura Vrindavan distance (165 km), Banke Bihari & Prem Mandir timings, Sedan/Innova/Tempo Traveller fare, and 2D/1N family packages.",
-    "seoTitle": "Delhi to Mathura Vrindavan Cab Tour – Fare & Temple Timings",
-    "seoDescription": "Book Delhi to Mathura Vrindavan cab tour from ₹3,800. Check 165 km Yamuna Expressway route, Banke Bihari & Prem Mandir darshan timings, and 2D/1N itinerary.",
-    "focusKeyword": "delhi to mathura vrindavan tour by car",
-    "secondaryKeywords": [
-      "delhi to mathura vrindavan cab fare",
-      "mathura vrindavan weekend package from delhi",
-      "banke bihari temple timings",
-      "prem mandir vrindavan light show timing"
-    ],
-    "contentSections": [
-      {
-        "heading": "Delhi to Mathura & Vrindavan Distance and Cab Cost",
-        "content": "Mathura and Vrindavan are just 3 hours from Delhi via the Yamuna Expressway (Vrindavan Exit / Raya Cut), making them India's most popular family pilgrimage weekend trip.",
-        "bulletPoints": [
-          "Distance: ~165 km to Vrindavan, ~180 km to Mathura via Yamuna Expressway",
-          "Drive Time: 2.5 to 3.5 hours depending on your Delhi/Noida/Gurugram pickup point",
-          "Same-Day AC Sedan (Dzire/Etios): ₹3,800 – ₹4,800 total round-trip cab",
-          "2D/1N AC SUV (Ertiga / Innova Crysta): ₹7,500 – ₹10,500 total cab (incl. Govardhan & Barsana)",
-          "12-Seater Tempo Traveller (Family Group): ₹11,500 – ₹14,500 for 2D/1N Braj circuit"
-        ]
-      },
-      {
-        "heading": "Must-Know Temple Darshan Timings in Vrindavan & Mathura",
-        "content": "Most Vrindavan temples close in the afternoon between 12:30 PM and 4:30 PM. Planning your route around darshan hours ensures you never wait outside closed gates.",
-        "bulletPoints": [
-          "Shri Banke Bihari Ji Temple (Vrindavan): Morning 7:45 AM – 12:00 PM (Summer) / 8:45 AM – 1:00 PM (Winter); Evening 5:30 PM – 9:30 PM",
-          "Prem Mandir (Vrindavan): Open 5:30 AM – 12:00 PM & 4:30 PM – 8:30 PM; musical fountain & lighting from 7:00 PM",
-          "ISKCON Sri Krishna Balaram Mandir: Morning 4:30 AM – 12:45 PM; Evening 4:30 PM – 8:30 PM",
-          "Shri Krishna Janmabhoomi (Mathura): 5:00 AM – 12:00 PM & 4:00 PM – 9:30 PM (phones/bags deposited in locker outside)",
-          "Nidhivan & Seva Kunj: Closes strictly at sunset (~5:30–6:30 PM)"
-        ]
-      },
-      {
-        "heading": "Recommended 2-Day / 1-Night Braj Darshan Itinerary",
-        "content": "A 2-day trip lets senior citizens and families cover Mathura, Vrindavan, Gokul, Govardhan, and Barsana comfortably.",
-        "bulletPoints": [
-          "Day 1: Morning pickup from Delhi -> Vrindavan arrival by 9:30 AM -> Banke Bihari Ji, ISKCON & Nidhivan -> Afternoon rest at hotel -> Evening Prem Mandir light show",
-          "Day 2: Morning Shri Krishna Janmabhoomi & Dwarkadhish Temple in Mathura -> Gokul (Raman Reti) -> Barsana (Radha Rani Temple) & Govardhan -> Drive back to Delhi by 9:00 PM"
-        ],
-        "highlightQuote": "Call or WhatsApp +91 80766 65782 for senior-citizen-friendly Mathura Vrindavan family cab + hotel packages."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
-      "dev-deepawali-kashi-package-varanasi-3d2n"
-    ],
-    "faqs": [
-      {
-        "question": "Can we cover Mathura and Vrindavan in one day from Delhi?",
-        "answer": "Yes. Leaving Delhi at 6:00 AM lets you visit Banke Bihari Ji and Krishna Janmabhoomi in the morning session, rest during afternoon temple closure, attend Prem Mandir's evening light show at 7:00 PM, and return to Delhi by 11:00 PM."
-      },
-      {
-        "question": "Are cars allowed right up to Banke Bihari Temple?",
-        "answer": "No, private vehicles are restricted inside the narrow old-town lanes of Vrindavan. Your cab drops you at the nearest permitted parking zone (around 800m–1.2 km away), where e-rickshaws are easily available."
-      },
-      {
-        "question": "What is the best season to visit Mathura and Vrindavan?",
-        "answer": "October to March offers the best weather for temple walking and parikrama. Holi in Barsana/Vrindavan and Janmashtami in August/September are iconic peak festivals requiring advance hotel & cab booking."
-      }
     ]
   },
   {
@@ -1745,92 +1484,6 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
-    "slug": "delhi-to-outstation-cab-tempo-traveller-fare-per-km-guide",
-    "destinationSlug": "rajasthan",
-    "destinationName": "Rajasthan",
-    "title": "Outstation Cab & Tempo Traveller Fare from Delhi (Per-KM Rate Guide 2027)",
-    "subtitle": "Complete vehicle-wise per-km rates for Dzire Sedan, Ertiga, Innova Crysta, 12/17-Seater Tempo Traveller & Force Urbania from Delhi NCR.",
-    "readTime": "7 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/rajasthan/1.jpg",
-    "category": "Cost Breakdown",
-    "excerpt": "Planning an outstation road trip from Delhi? Compare per-km cab rates for Sedan, Innova Crysta & Tempo Traveller, 250 km/day billing rules, driver allowance, and all-inclusive tour packages.",
-    "seoTitle": "Outstation Cab & Tempo Traveller Fare from Delhi (Per KM)",
-    "seoDescription": "Check 2027 Delhi outstation cab & Tempo Traveller per-km rates: Sedan ₹12/km, Innova Crysta ₹20/km, 12-Seater ₹24/km. Transparent tolls & driver charges.",
-    "focusKeyword": "outstation cab fare from delhi per km",
-    "secondaryKeywords": [
-      "tempo traveller rent per km delhi",
-      "innova crysta outstation rate delhi",
-      "delhi to rajasthan cab package",
-      "private cab tour package india"
-    ],
-    "contentSections": [
-      {
-        "heading": "Outstation Cab & Tempo Traveller Per-KM Rates from Delhi",
-        "content": "Outstation car and Tempo Traveller rentals from Delhi NCR (to Jaipur, Udaipur, Shimla, Manali, Nainital, Haridwar, Agra, and Khatu Shyam Ji) follow a standard per-kilometer rate with a minimum 250 km/day average billing rule.",
-        "bulletPoints": [
-          "AC Sedan (Swift Dzire / Toyota Etios — up to 4 Guests): ₹11 – ₹13 per km (Min. 250 km/day)",
-          "AC SUV (Maruti Ertiga — up to 6 Guests): ₹15 – ₹17 per km (Min. 250 km/day)",
-          "Toyota Innova Crysta (6+1 Guests, Captain Seats): ₹19 – ₹22 per km (Min. 250 km/day)",
-          "9 / 12-Seater Standard AC Tempo Traveller: ₹22 – ₹25 per km (Min. 250 km/day)",
-          "16 / 17-Seater AC Tempo Traveller: ₹24 – ₹27 per km (Min. 250 km/day)",
-          "Force Urbania Luxury Van (14 / 17 Seater): ₹32 – ₹36 per km (Min. 250 km/day)"
-        ]
-      },
-      {
-        "heading": "How Total Outstation Trip Cost Is Calculated (No Hidden Charges)",
-        "content": "Understanding the billing formula prevents last-minute surprises at check-out. You can choose either a per-km billing plan or an all-inclusive fixed tour package with hotels.",
-        "bulletPoints": [
-          "Formula: Total Cab Cost = (Total KM × Per-KM Rate) + Driver Allowance + Toll, Parking & State Border Tax",
-          "Minimum KM Rule: Even if a day's driving is 150 km, outstation billing averages 250 km per calendar day (e.g., 3 days = 750 km minimum)",
-          "Driver Allowance (DA): ₹400/day for Sedans/SUVs and ₹500/day for Tempo Travellers (covers driver meals & overnight stay)",
-          "State Entry Tax & Tolls: Haryana, UP, Rajasthan, Himachal, and Uttarakhand border taxes + FASTag tolls are charged at actuals on receipt—or bundled 100% into a fixed Safar Trails quote"
-        ]
-      },
-      {
-        "heading": "Sample All-Inclusive Cab Packages from Delhi",
-        "content": "Want fixed pricing with verified hotels and sightseeing included? Here are our most-booked Delhi NCR outstation routes.",
-        "bulletPoints": [
-          "Delhi – Agra – Fatehpur Sikri (Same Day Sedan): ₹4,500 – ₹5,500 total cab",
-          "Delhi – Jaipur – Pushkar / Ajmer (3D/2N Sedan + 3★ Hotel): From ₹7,999 per person",
-          "Delhi – Shimla or Manali (5D/4N Cab + Hotel + Breakfast & Dinner): From ₹9,499 per person",
-          "Delhi – Golden Triangle 5D/4N (Delhi, Agra, Jaipur with Private Cab): From ₹14,999 per person",
-          "Delhi – Royal Rajasthan 7D/6N (Jaipur, Jodhpur, Jaisalmer, Udaipur): From ₹18,999 per person"
-        ],
-        "highlightQuote": "Call or WhatsApp Safar Trails on +91 80766 65782 for a fixed, zero-surprise outstation cab or full family tour quote in 15 minutes."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "royal-rajasthan-heritage-desert-dunes",
-      "rajasthan-heritage-tour",
-      "jaipur-ranthambore-royal-tiger-safari-4d3n",
-      "himachal-manali-solang-sissu-retreat"
-    ],
-    "faqs": [
-      {
-        "question": "What is the per-km rate for a 12-seater Tempo Traveller from Delhi?",
-        "answer": "A 12-seater AC Tempo Traveller from Delhi typically costs ₹22 to ₹25 per km with a 250 km/day minimum billing rule, plus ₹500/day driver allowance and actual tolls/state taxes."
-      },
-      {
-        "question": "Does Safar Trails include tolls, parking, and state tax in package quotes?",
-        "answer": "Yes. When you book a fixed tour package with Safar Trails, we give you an all-inclusive quote covering cab, fuel, driver allowance, tolls, state border taxes, and verified hotels so there are zero surprises on the road."
-      },
-      {
-        "question": "Which car is best for a 4-to-6 member family trip from Delhi to Himachal or Rajasthan?",
-        "answer": "For 4 guests with luggage, an Ertiga works well on highways, while a Toyota Innova Crysta (6+1) is the most comfortable choice for hill routes (Manali, Shimla, Nainital) and long Rajasthan circuits."
-      },
-      {
-        "question": "Are hill-route AC rules different for Manali, Shimla, and Mussoorie?",
-        "answer": "Yes. On steep mountain climbs, drivers turn off the AC temporarily to protect engine torque and prevent overheating, and keep it running smoothly on highways and plains."
-      }
-    ]
-  },
-  {
     "slug": "delhi-to-shimla-tour-package-price-distance-guide",
     "destinationSlug": "shimla",
     "destinationName": "Shimla",
@@ -1921,69 +1574,6 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
-    "slug": "delhi-to-vaishno-devi-katra-tour-package-cost-cab-train",
-    "destinationSlug": "kashmir",
-    "destinationName": "Kashmir",
-    "title": "Delhi to Vaishno Devi Katra Tour Package Cost: Vande Bharat, Cab & Helicopter",
-    "subtitle": "Complete 2027 Mata Vaishno Devi Yatra guide from Delhi covering Vande Bharat tickets, Katra hotels, helicopter/battery car fares & Shiv Khori add-on.",
-    "readTime": "6 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/kashmir/1.jpg",
-    "category": "Cost Breakdown",
-    "excerpt": "Planning Mata Vaishno Devi Yatra from Delhi? Compare Vande Bharat Express, Jammu flights, private cab cost (640 km), Katra–Sanjichhat helicopter price & 3D/2N family packages.",
-    "seoTitle": "Delhi to Vaishno Devi Katra Tour Package & Cost Guide 2027",
-    "seoDescription": "Delhi to Vaishno Devi Katra tour package cost guide: Vande Bharat vs cab (640 km), Katra hotel stays, helicopter fare & Shiv Khori 3D/2N itinerary.",
-    "focusKeyword": "delhi to vaishno devi katra tour package cost",
-    "secondaryKeywords": [
-      "vaishno devi yatra package from delhi",
-      "katra helicopter ticket price",
-      "delhi to katra cab fare",
-      "vaishno devi with shiv khori package"
-    ],
-    "contentSections": [
-      {
-        "heading": "How to Reach Katra (Vaishno Devi) from Delhi",
-        "content": "Shri Mata Vaishno Devi Katra is well connected by Vande Bharat Express, Jammu flights, and the Delhi–Amritsar–Katra highway.",
-        "bulletPoints": [
-          "By Vande Bharat Express: Departs New Delhi 6:00 AM, reaches Katra 2:00 PM (8 hours; Chair Car ~₹1,650, Executive ~₹3,000)",
-          "By Flight: Delhi to Jammu (1 hr 20 min) + 1.5-hour private cab (48 km) from Jammu Airport to Katra",
-          "By Private Cab / Tempo Traveller: ~640 km (11–12 hours via Ambala – Ludhiana – Jalandhar – Pathankot – Jammu – Katra)",
-          "RFID Yatra Parchi: Mandatory free registration at Katra Yatra counter or online via maavaishnodevi.org"
-        ]
-      },
-      {
-        "heading": "Vaishno Devi Package Cost, Helicopter & Bhairon Baba Ropeway",
-        "content": "Families and senior citizens can combineKatras' verified hotels with helicopter, battery car, or Shiv Khori transfers.",
-        "bulletPoints": [
-          "3D/2N Katra Family Package (3★ Hotel, Meals & Jammu/Katra Transfers): Starting ₹6,999 – ₹9,499 per person",
-          "4D/3N Vaishno Devi + Shiv Khori + Patnitop (with Private Cab): ₹10,999 – ₹13,999 per person",
-          "Katra – Sanjichhat Helicopter (Official Shrine Board Rate): ~₹2,100 one-way / ~₹4,200 round-trip per person",
-          "Bhairon Baba Cable Car (Bhawan to Bhairon Temple): ~₹100 per person (booked directly at counter)"
-        ],
-        "highlightQuote": "Call or WhatsApp +91 80766 65782 for customized Katra + Shiv Khori + Kashmir combo packages with verified stays."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "kashmir-escape-houseboat-bliss",
-      "kashmir-premium-escape"
-    ],
-    "faqs": [
-      {
-        "question": "Which train is fastest from Delhi to Vaishno Devi Katra?",
-        "answer": "The New Delhi – Shri Mata Vaishno Devi Katra Vande Bharat Express takes just 8 hours (6:00 AM departure, 2:00 PM arrival)."
-      },
-      {
-        "question": "Can we combine Vaishno Devi with a Kashmir tour package?",
-        "answer": "Yes! Many families take Vande Bharat or a cab to Katra for 2 nights, then continue by road via Patnitop/Banihal Tunnel to Srinagar for a 5–6 day Kashmir houseboat and Gulmarg tour."
-      }
-    ]
-  },
-  {
     "slug": "dubai-travel-guide-indian-tourists-visa-cost-best-time",
     "destinationSlug": "dubai",
     "destinationName": "Dubai",
@@ -2023,288 +1613,6 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "dubai-burj-khalifa-desert-safari-tour-5d4n"
-    ]
-  },
-  {
-    "slug": "first-time-rajasthan-guide-forts-deserts",
-    "destinationSlug": "rajasthan",
-    "destinationName": "Rajasthan",
-    "title": "Rajasthan Tour Package Guide: Explore Royal Rajasthan",
-    "subtitle": "A complete planning guide to forts, palaces, desert safaris, best seasons, and sensible pacing across the royal state.",
-    "readTime": "8 min read",
-    "author": {
-      "name": "SafarTrails Editorial Team",
-      "role": "Destination Specialist",
-      "avatar": "/favicon.svg"
-    },
-    "publishedDate": "2026-09-25T00:00:00Z",
-    "heroImage": "/content/guides/first-time-rajasthan-guide-forts-deserts/1.jpg",
-    "category": "Itinerary",
-    "excerpt": "If you're looking for a Rajasthan tour package, the state rewards travelers who plan around its distances and its climate — how to connect forts, lakes, and desert towns without wasting days on the road.",
-    "seoTitle": "Rajasthan First-Timer Guide 2027 – Forts, Deserts & Cost",
-    "seoDescription": "Plan your Rajasthan tour circuit across Jaipur, Jodhpur, Jaisalmer Thar Desert & Udaipur lakes—ideal route order, Oct–Mar weather & package prices.",
-    "contentSections": [
-      {
-        "heading": "Why plan Rajasthan with a structured itinerary",
-        "content": "If you're looking for a Rajasthan tour package, the short answer is this: the state rewards travelers who plan around its distances and its heat. Rajasthan is large, its top cities are spread across hundreds of kilometers, and a good package connects together forts, lakes, and desert towns without wasting your days on the road. This guide walks through what a well-built Rajasthan trip actually looks like, what it should include, when to go, and how to avoid the planning mistakes that trip up first-time visitors."
-      },
-      {
-        "heading": "Places Covered in a Rajasthan Tour Package",
-        "content": "A well-planned circuit balances cultural sightseeing with comfortable driving times between cities.",
-        "bulletPoints": [
-          "Jaipur — the Pink City, where most itineraries begin or end with strong air and rail connectivity. Amber Fort, City Palace, Hawa Mahal, and Jantar Mantar are standard stops.",
-          "Udaipur — built around Lake Pichola, usually the most romantic and photogenic stop with City Palace, Jag Mandir, and sunset boat rides.",
-          "Jodhpur — the Blue City, centered on Mehrangarh Fort towering 400 feet over indigo-painted old town alleyways and Jaswant Thada.",
-          "Jaisalmer — deep in the Thar Desert with its living Golden Sandstone Fort, Patwon Ki Haveli, and luxury Swiss desert camps with camel/jeep safaris at Sam Sand Dunes.",
-          "Pushkar & Bikaner — Pushkar offers sacred lake ghats and the world-famous camel fair; Bikaner offers the gilded Junagarh Fort and camel breeding farms.",
-          "Mount Abu — Rajasthan's sole hill station, featuring the intricate marble Dilwara Jain temples."
-        ]
-      },
-      {
-        "heading": "Best Time to Plan Your Rajasthan Trip",
-        "content": "Rajasthan has a desert climate with wide daily temperature variations. October to March is generally the most comfortable time to visit with pleasant sunny days and cool evenings. December and January can be particularly cold at night in desert areas like Jaisalmer and Bikaner, so warm layers are essential. April to June brings intense summer heat, while July to September brings monsoon rains with lower tourist crowds and greener landscapes."
-      },
-      {
-        "heading": "What is Included and Excluded in a Quality Package",
-        "content": "Standard packages from Safar Trails cover comfortable accommodation (heritage havelis or premium hotels), private AC vehicle with dedicated driver for interstate transfers and local sightseeing, airport/station pickups and drops, daily breakfast (and dinner on desert/heritage plans), and 24x7 support. Monument entry tickets, camera fees, adventure activities, lunches, and personal expenses are budgeted separately."
-      },
-      {
-        "heading": "Transportation and Sightseeing Pacing",
-        "content": "Private vehicle transfers are the most practical way to travel between cities in Rajasthan, where intercity drives take 4 to 6 hours. Having a dedicated car and driver for the entire trip eliminates the hassle of renegotiating local taxis in every city. Limit sightseeing to two major attractions per day so the journey never feels rushed."
-      },
-      {
-        "heading": "Frequently Asked Questions",
-        "content": "How many days do I need? A meaningful trip covering 3 to 4 major cities needs 6 to 7 days. Is Rajasthan safe for solo female travelers and families? Yes, it is one of India's most established tourism circuits; dedicated private transport provides reliable peace of mind."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "royal-rajasthan-heritage-desert-dunes",
-      "udaipur-tour-package-city-palace-lake-pichola-3d2n"
-    ]
-  },
-  {
-    "slug": "goa-beyond-beaches-offbeat-secrets",
-    "destinationSlug": "goa",
-    "destinationName": "Goa",
-    "title": "Goa Beyond Beaches: 9 Offbeat Islands, Spice Farms & Heritage Secrets",
-    "subtitle": "Step away from crowded shacks into free Mandovi island ferries, Portuguese mansions, freshwater springs, and quiet mangrove kayaking.",
-    "readTime": "7 min read",
-    "author": {
-      "name": "Rohan Deshmukh",
-      "role": "Coastal Travel Curator",
-      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "November 2026",
-    "heroImage": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1200&auto=format&fit=crop",
-    "category": "Offbeat",
-    "excerpt": "Think Goa is only Baga Beach and nightclubs? Explore 9 quiet heritage and nature gems—from Divar Island ferry rides and Chorao mangrove kayaking to South Goa Portuguese mansions and hidden cliff viewpoints.",
-    "seoTitle": "Offbeat Goa Guide: 9 Hidden Islands, Backwaters & Heritage",
-    "seoDescription": "Discover Goa beyond party beaches: Divar Island car ferry, Chorao mangrove kayaking, Chandor Braganza House, Cabo de Rama Fort & South Goa secret beaches.",
-    "contentSections": [
-      {
-        "heading": "Quick Answer: Best Offbeat Goa Spots by Region",
-        "content": "Even during peak December–January season, half of Goa remains wonderfully calm if you step 15 minutes inland or cross into South Goa and the Mandovi river islands.",
-        "bulletPoints": [
-          "North & Central Islands: Divar Island, Chorao Bird Sanctuary, Fontainhas Latin Quarter.",
-          "East & Hinterland: Ponda Spice Plantations, Netravali Bubble Lake, Tambdi Surla 12th-century temple.",
-          "South Goa Coast & Heritage: Chandor Braganza Mansion, Cabo de Rama Cliff Fort, Kakolem & Butterfly Beach."
-        ]
-      },
-      {
-        "heading": "1–5: River Islands, Mangroves & Latin Lanes",
-        "content": "Take the free vehicle ferry from Ribandar or Old Goa onto Divar Island to cycle past emerald paddy fields and hilltop Our Lady of Compassion Church. Next door on Chorao Island, book a 6:30 AM guided kayak paddle into Dr. Salim Ali Bird Sanctuary where kingfishers and otters glide silently under mangrove tunnels.",
-        "bulletPoints": [
-          "Fontainhas (Panjim): Walk pastel-yellow Portuguese lanes early morning before bakeries open.",
-          "Netravali Budbudyachi Tali: Natural bubbling freshwater pond tucked deep inside South Goa forests.",
-          "Tambdi Surla Mahadev Temple: Goa's oldest surviving basalt Shiva temple inside Bhagwan Mahaveer Sanctuary."
-        ]
-      },
-      {
-        "heading": "6–9: South Goa Mansions & Secret Coves",
-        "content": "South Goa rewards slow travellers with 400-year-old Indo-Portuguese aristocratic homes like Menezes Braganza House in Chandor, dramatic coastal sunsets from Cabo de Rama Fort, and peaceful kayak trips out from Palolem to secluded Butterfly Beach.",
-        "bulletPoints": [
-          "Getting Around: Pre-book a private chauffeur cab for full-day South/Hinterland loops since app taxis do not operate freely across Goa.",
-          "Best Offbeat Months: October to March for calm coastal kayaks; July to September for lush spice farms and Dudhsagar forest drives."
-        ],
-        "highlightQuote": "Cross the Mandovi River by ferry to Divar Island at sunrise for the quietest Portuguese village roads in Goa."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "romantic-goa-boutique-beach-backwater",
-      "goa-premium-holiday"
-    ]
-  },
-  {
-    "slug": "goa-tour-package-guide-north-south-cost-season",
-    "destinationSlug": "goa",
-    "destinationName": "Goa",
-    "title": "Goa Tour Package Guide: North vs South, Cost & Season",
-    "subtitle": "How many days you actually need, which half of Goa to stay in, and what a package leaves out.",
-    "readTime": "8 min read",
-    "author": {
-      "name": "SafarTrails Editorial Team",
-      "role": "Destination Specialist",
-      "avatar": "/favicon.svg"
-    },
-    "publishedDate": "2026-09-24T00:00:00Z",
-    "heroImage": "/content/destinations/goa/1.jpg",
-    "category": "Cost Breakdown",
-    "excerpt": "North Goa or South, how many days you actually need, what a package includes and what it leaves out, and when to go — before you compare two quotes.",
-    "seoTitle": "Goa Travel Guide 2027 – North vs South, Cost & Best Time",
-    "seoDescription": "North Goa nightlife vs South Goa beaches: compare resort areas, how many days you need, Oct–Mar season & 4D–5D package costs from ₹12,999.",
-    "contentSections": [
-      {
-        "heading": "The one decision that shapes a Goa package: North or South",
-        "content": "Most Goa packages run three to six days, and weekend travellers often book 2N/3D. What varies most between operators is not the hotel but how the trip is split. North Goa — Baga, Calangute, Anjuna, Candolim — is where the nightlife, the markets and the water sports are. South Goa — Palolem, Colva, Benaulim — is quieter, less crowded and more resort-shaped. A well-planned package usually gives you a taste of both rather than committing to one side. Group size matters too: couples and small groups tend towards private cabs and boutique stays, families and larger groups towards tempo travellers and mid-range hotels near the main beach belt.",
-        "highlightQuote": "Three to four days covers North Goa properly. If South Goa is also on your list, plan five days or it will feel rushed."
-      },
-      {
-        "heading": "Places a Goa package usually covers",
-        "content": "Not every package covers all of these, and the honest ones tell you which are in before you pay.",
-        "bulletPoints": [
-          "Baga and Calangute — the busiest stretch: water sports, beach shacks, nightlife",
-          "Candolim and Sinquerim — quieter than Baga, resorts and casual dining",
-          "Anjuna and Vagator — flea markets, clifftop viewpoints, a more laid-back crowd",
-          "Old Goa — the Basilica of Bom Jesus and Se Cathedral, a UNESCO World Heritage Site",
-          "Panaji — the state capital, the Fontainhas Latin Quarter and the Mandovi riverfront",
-          "Dona Paula and the Mandovi river — where the sunset cruises run from",
-          "South Goa beaches — Colva, Benaulim and Palolem, usually added at four days or more",
-          "Dudhsagar Waterfalls — a long drive and often a jeep safari through the forest section; best in and just after the monsoon"
-        ]
-      },
-      {
-        "heading": "A four-night, five-day Goa shape",
-        "content": "Day 1: arrive, check in, Calangute and Baga Beach, evening free. Day 2: North Goa — Fort Aguada, Candolim Beach, Anjuna, Vagator and Chapora Fort. Day 3: the heritage and southern run — Basilica of Bom Jesus, Se Cathedral, Dona Paula, Miramar and Colva Beach. Day 4: a full day at leisure, with optional water sports or a dolphin trip, and time for the markets. Day 5: breakfast, check-out and the drop at the airport or station. Safar Trails' own Goa trips are linked below and follow this shape, adjusted for your dates and how much of each side you want."
-      },
-      {
-        "heading": "Best time to go",
-        "content": "Goa works all year, but the trip changes completely with the season.",
-        "bulletPoints": [
-          "November to February — peak season. Pleasant weather, every shack open, the markets and events running on schedule. Also the most expensive, so book ahead, especially around Christmas and New Year.",
-          "March to May — warmer and more humid, but better hotel rates and smaller crowds.",
-          "June to September — monsoon. Many shacks close and water sports pause, but the rivers and waterfalls, Dudhsagar included, are at their most dramatic. A greener, quieter trip rather than a beach one.",
-          "October — a transition month. The rain tapers off and shacks begin reopening, though the first half can still be unpredictable."
-        ]
-      },
-      {
-        "heading": "How to reach Goa",
-        "content": "By air: Dabolim Airport near Vasco da Gama, and the newer Manohar International Airport (Mopa) in the north. They are at opposite ends of the state, so pick the one that matches where you are staying. By train: the Konkan Railway connects to Mumbai and on towards Mangalore, and the South Western line runs through Madgaon (Margao), which is the station most visitors use. By road: national highways from Mumbai, Pune and Bangalore, with overnight buses a common budget option. Airport or station pickup is arranged as part of the package, along with transport for the rest of the trip."
-      },
-      {
-        "heading": "What a Goa package costs",
-        "content": "There is no single fixed price, and any number you see online is a starting point rather than a quote. What actually moves it: the season, since peak (November to February) costs noticeably more than the off-season; the hotel category, where a guesthouse and a four-star beach resort are worlds apart; group size, because per-person cost falls as transport is shared; the number of nights; and the inclusions, since a package with water sports, a cruise or a Dudhsagar day trip built in costs more than a stay-and-sightseeing one. Rather than quote a generic figure, the useful thing is a quote against your real dates and hotel preference."
-      },
-      {
-        "heading": "Included, and not included",
-        "content": "Most standard Goa packages include hotel accommodation for the nights booked, breakfast (confirm the exact meal plan), airport or railway station transfers, the local sightseeing in the itinerary, and a private or shared cab depending on the tier. The exclusions are where the surprises live.",
-        "bulletPoints": [
-          "Flights and train tickets",
-          "Lunch and dinner, unless specifically mentioned",
-          "Entry fees at forts, churches and museums",
-          "Water sports and adventure activities — usually paid add-ons at the beach, even when the itinerary mentions them",
-          "Alcohol and personal expenses",
-          "The Dudhsagar jeep safari, unless it is written into the itinerary",
-          "GST and other applicable taxes"
-        ],
-        "highlightQuote": "This list varies by operator. Ask for a written breakdown before you confirm anything."
-      },
-      {
-        "heading": "Where you stay matters more in Goa than most places",
-        "content": "Budget stays are guesthouses and 2-star hotels, usually a short walk from the main beaches. Mid-range is 3-star with a pool and a better location, which is what most families take. Premium is the 4- and 5-star beach resorts, concentrated around Candolim, Sinquerim and South Goa. Beach access and the distance to nightlife or quiet change street by street here, so be specific about the kind of area you want rather than only the star rating."
-      },
-      {
-        "heading": "Getting around",
-        "content": "Goa is compact and transport is one of the easier parts to plan. Private cabs for airport transfers and full-day sightseeing are the standard in an organised package. Self-drive scooters and bikes are popular with independent travellers but are not usually part of a package, and an Indian driving licence or an international permit is legally required. Ferries across the Mandovi and Zuari are a practical and scenic shortcut between some points. Ride-hailing apps work in the main tourist belts and are unreliable outside them. One thing worth clarifying before you travel: private transport in a package normally covers point-to-point sightseeing and transfers rather than being on call all day."
-      },
-      {
-        "heading": "Who Goa suits, and what to book",
-        "content": "Couples do well with North Goa's beach resorts plus two quieter nights in the south — a good split between energy and downtime. Families are better off in a mid-range hotel near a calmer beach like Candolim or Colva, with a lighter sightseeing pace that leaves room for the pool. Friends and groups head for the Baga–Calangute belt, where nightlife, water sports and shared accommodation are easiest to arrange. First-time visitors get more out of a package that covers both halves, because Goa is a good deal more than the party image it carries."
-      },
-      {
-        "heading": "Practical tips",
-        "content": "Six things worth knowing before you book.",
-        "bulletPoints": [
-          "Book well ahead for November to February, especially Christmas and New Year",
-          "Carry sunscreen and light cotton clothing whatever the season",
-          "Water sports operators vary in safety standards — use the ones with visible licensing and life jackets",
-          "Check whether the hotel is on the beach or a few streets back; it changes both price and convenience",
-          "In the monsoon, confirm which shacks and activities are actually open before finalising anything",
-          "Carry cash for smaller vendors and the local markets"
-        ]
-      },
-      {
-        "heading": "Common questions",
-        "content": "How many days are enough? Three to four for North Goa; at least five if you want South Goa as well. North or South for a first trip? Neither is objectively better — North for beaches, nightlife and markets, South for quiet beaches and resort stays, and both if time allows. A 2N/3D package is a North Goa weekend: hotel, breakfast, airport transfer, two or three beaches and one heritage or market stop, with no room for the south. A 3N/4D covers North Goa properly. A 4N/5D is the right length for both halves — two or three days north, one or two south, with a day for water sports or a cruise. Are water sports included? Generally no; they are paid add-ons at the beach even when the itinerary names them. Do packages include flights? Not usually, though they can be bundled in on request."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "romantic-goa-boutique-beach-backwater",
-      "goa-premium-holiday"
-    ]
-  },
-  {
-    "slug": "innova-crysta-outstation-cab-fare-delhi-per-km-rate",
-    "destinationSlug": "rajasthan",
-    "destinationName": "Rajasthan",
-    "title": "Innova Crysta Outstation Cab Fare from Delhi: Per-KM Rate & Tour Packages",
-    "subtitle": "2027 Toyota Innova Crysta (6+1 & 7+1) rental rates from Delhi NCR for Rajasthan, Manali, Shimla, Kashmir pickup, and Chardham Yatra.",
-    "readTime": "5 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/rajasthan/1.jpg",
-    "category": "Cost Breakdown",
-    "excerpt": "Book a Toyota Innova Crysta for outstation trips from Delhi. Check exact per-km fare (₹19–₹22/km), 250 km/day limit, driver allowance, and fixed Jaipur, Agra, Manali & Chardham cab rates.",
-    "seoTitle": "Innova Crysta Outstation Fare Delhi – Per-KM Rate & Packages",
-    "seoDescription": "Toyota Innova Crysta outstation cab from Delhi at ₹19–₹22/km. Compare 6+1 captain seat fares for Jaipur, Agra, Manali, Nainital & Chardham Yatra.",
-    "focusKeyword": "innova crysta outstation cab fare delhi",
-    "secondaryKeywords": [
-      "innova crysta per km rate delhi",
-      "delhi to jaipur innova crysta fare",
-      "delhi to manali innova crysta cost",
-      "7 seater cab for outstation delhi"
-    ],
-    "contentSections": [
-      {
-        "heading": "Toyota Innova Crysta Outstation Rates from Delhi NCR",
-        "content": "For 4 to 6 family members with suitcases, the Toyota Innova Crysta (6+1 Captain Seats or 7+1 Bench) is India's gold-standard highway and mountain SUV.",
-        "bulletPoints": [
-          "Innova Crysta Per-KM Rate (Outstation): ₹19 – ₹22 per km (Min. 250 km/day)",
-          "Driver Allowance (DA): ₹400 – ₹500 per day",
-          "Toyota Innova Hycross (Hybrid): ₹22 – ₹25 per km",
-          "Maruti Ertiga (Budget 6-Seater Alternative): ₹15 – ₹17 per km"
-        ]
-      },
-      {
-        "heading": "Estimated Innova Crysta Total Cab Cost on Top Delhi Routes",
-        "content": "Here is what a round-trip Innova Crysta typically costs on popular North India circuits (excluding or including tolls/state taxes based on your quote preference).",
-        "bulletPoints": [
-          "Delhi – Agra Same-Day Return: ₹6,800 – ₹8,500",
-          "Delhi – Jaipur 2D/1N or 3D/2N: ₹11,500 – ₹14,500",
-          "Delhi – Nainital or Mussoorie 3D/2N: ₹13,500 – ₹16,500",
-          "Delhi – Shimla / Manali 5D/4N: ₹22,000 – ₹26,500",
-          "Delhi – Golden Triangle 5D/4N (Agra + Jaipur): ₹21,000 – ₹25,000"
-        ],
-        "highlightQuote": "Call or WhatsApp +91 80766 65782 for a verified Innova Crysta with an experienced hill & highway chauffeur."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "royal-rajasthan-heritage-desert-dunes",
-      "jaipur-ranthambore-royal-tiger-safari-4d3n",
-      "himachal-manali-solang-sissu-retreat"
-    ],
-    "faqs": [
-      {
-        "question": "How many passengers and bags fit comfortably in an Innova Crysta?",
-        "answer": "An Innova Crysta (6+1 captain seats) comfortably seats 6 passengers plus driver, with roof-carrier support if you are carrying 5–6 large suitcases for a 5+ day trip."
-      },
-      {
-        "question": "What is the minimum km per day for Innova Crysta outstation rental?",
-        "answer": "Like all North India outstation cabs, Innova Crysta billing uses a 250 km/day minimum average, plus ₹400–₹500/day driver allowance and actual tolls/state taxes."
-      }
     ]
   },
   {
@@ -2363,326 +1671,6 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
-    "slug": "kashmir-trip-cost-guide-2026",
-    "destinationSlug": "kashmir",
-    "destinationName": "Kashmir",
-    "title": "How Much Does a Kashmir Trip Actually Cost? (2027 Budget Breakdown)",
-    "subtitle": "Transparent realistic costs for flights, hotels, cabs, houseboat stays, gondola tickets & food.",
-    "readTime": "8 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "November 2026",
-    "heroImage": "/content/guides/kashmir-trip-cost-guide-2026/0.avif",
-    "category": "Cost Breakdown",
-    "excerpt": "Planning a trip to Kashmir in 2027 but confused by wild online quotes? Here is the exact, honest budget breakdown for Budget, Mid-Range, and Luxury travelers for a 6-day holiday.",
-    "seoTitle": "Kashmir Trip Cost Breakdown 2027 – Flights, Stays & Cab",
-    "seoDescription": "How much does a 6-day Kashmir trip cost in 2027? Itemized budget for Srinagar flights, 3★–5★ hotels, Dal Lake houseboat & private cab from ₹17,499.",
-    "contentSections": [
-      {
-        "heading": "Cost Component 1: Flights to Srinagar (SXR)",
-        "content": "Direct flights from Delhi or Mumbai generally fluctuate by season. Booking 45-60 days in advance yields the most reliable rates.",
-        "bulletPoints": [
-          "Delhi - Srinagar Return: ₹6,500 – ₹11,000 per person",
-          "Mumbai / Bengaluru - Srinagar Return: ₹9,500 – ₹16,000 per person"
-        ]
-      },
-      {
-        "heading": "Cost Component 2: Stays & Houseboats (Per Night for 2 People)",
-        "content": "Kashmir offers an array of stays from authentic homestays to five-star mountain resorts.",
-        "bulletPoints": [
-          "Standard 3★ Hotel / Cozy Cottage: ₹2,200 – ₹3,800 / night",
-          "Deluxe 4★ Mountain Resort with central heating: ₹4,500 – ₹8,500 / night",
-          "Heritage Cedarwood Houseboat (Dal/Nigeen): ₹3,500 – ₹9,000 / night",
-          "Ultra Luxury 5★ (Khyber Gulmarg / Vivanta Srinagar): ₹18,000 – ₹45,000 / night"
-        ]
-      },
-      {
-        "heading": "Cost Component 3: Private Dedicated Cab & Transfers",
-        "content": "Due to scenic mountain distances, having a dedicated cab with a verified local chauffeur is standard and ensures complete comfort.",
-        "bulletPoints": [
-          "Sedan (Dzire/Etios) for 6 Days: ₹14,000 – ₹18,000 total (includes fuel, driver & tolls)",
-          "SUV (Innova/Crysta) for 6 Days: ₹20,000 – ₹26,000 total"
-        ]
-      },
-      {
-        "heading": "Summary: Total Estimated Cost for 2 People (6 Days / 5 Nights)",
-        "content": "Excluding airfare, a comfortable mid-range holiday (3-4★ stays, private cab, daily breakfast & dinner, houseboat night) typically costs ₹34,000 to ₹48,000 total (approx. ₹17,000–₹24,000 per person).",
-        "highlightQuote": "SafarTrails provides transparent, bundled pricing with zero hidden surcharges on ground."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "kashmir-escape-houseboat-bliss",
-      "kashmir-honeymoon-package-luxury-houseboat",
-      "kashmir-premium-escape"
-    ]
-  },
-  {
-    "slug": "kerala-5-day-itinerary-munnar-alleppey",
-    "destinationSlug": "kerala",
-    "destinationName": "Kerala",
-    "title": "The Perfect 5-Day & 6-Day Kerala Itinerary: Munnar Tea Hills to Alleppey Houseboat",
-    "subtitle": "Hour-by-hour Western Ghats waterfall stops, Munnar sightseeing timings, Thekkady optional loop, and private Alleppey houseboat boarding rules.",
-    "readTime": "7 min read",
-    "author": {
-      "name": "Dr. Priya Nair",
-      "role": "Heritage & Wellness Specialist, Kochi",
-      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "November 2026",
-    "heroImage": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=1200&auto=format&fit=crop",
-    "category": "Itinerary",
-    "excerpt": "Detailed day-by-day Kerala route planning from Kochi Airport through Cheeyappara Waterfalls, Munnar tea gardens, and Thekkady spice estates to sleeping aboard a private Alleppey houseboat.",
-    "seoTitle": "5-Day & 6-Day Kerala Itinerary – Munnar to Alleppey Guide",
-    "seoDescription": "Day-by-day Kerala itinerary from Kochi to Munnar tea hills, Thekkady & Alleppey private houseboat cruise. Timings, AC rules, driving hours & trip cost.",
-    "contentSections": [
-      {
-        "heading": "Quick Answer: Best Way to Pace 5–6 Days in Kerala",
-        "content": "Fly into Kochi Airport (COK) before 11:00 AM so you reach Munnar by late afternoon (130 km, ~4 hrs). Spend 2 nights in Munnar, 1 night in Thekkady (if doing a 6D/5N loop) or drive directly to Alleppey for 1 overnight private houseboat night, and finish near Fort Kochi before your return flight.",
-        "bulletPoints": [
-          "Day 1: Kochi Airport → Athirappilly (optional morning flight) or Cheeyappara & Valara Falls → Munnar.",
-          "Day 2: Eravikulam National Park (Rajamalai) → Tea Museum → Mattupetty Dam & Echo Point.",
-          "Day 3: Scenic cardamom-hills drive Munnar → Thekkady (Periyar Lake boat safari & spice walk).",
-          "Day 4: Thekkady → Alleppey boarding at 12:00 PM sharp for backwater cruise & overnight houseboat stay.",
-          "Day 5/6: 9:00 AM disembarkation → Fort Kochi Chinese Fishing Nets & Jew Town → COK Departure."
-        ]
-      },
-      {
-        "heading": "Alleppey Houseboat Timings, Meals & AC Rules Explained",
-        "content": "Unlike hotels, traditional Kerala Kettuvallam houseboats run strictly on backwater navigation timings. Boarding begins between 12:00 PM and 12:30 PM, cruising Vembanad canals until 5:30 PM when boats anchor along calm village banks (per Kerala Inland Vessel law, motors pause overnight so fishermen can cast nets).",
-        "bulletPoints": [
-          "Meals Included: Fresh welcome drink, traditional Kerala lunch (rice, sambar, avial, thoran, Karimeen fish fry on request), evening banana fritters + tea, dinner, and breakfast.",
-          "Deluxe vs Premium AC: Deluxe boats run bedroom AC from 9:00 PM to 6:00 AM; Premium/Luxury boats provide full 24-hour AC including glass-walled dining lounges."
-        ]
-      },
-      {
-        "heading": "Realistic Kerala Trip Cost (5D/4N & 6D/5N)",
-        "content": "A 6D/5N Kochi–Munnar–Thekkady–Alleppey trip with 4★ hotels, 1 night private houseboat with all meals, and a dedicated private AC sedan starts around ₹15,999 per person on twin sharing.",
-        "bulletPoints": [
-          "Eravikulam Booking Tip: Book Nilgiri Tahr park slots online 7 days early during weekends and December holidays.",
-          "Motion Sickness Note: Keep mild motion-sickness tablets handy for winding Kochi–Munnar ghat hairpins."
-        ],
-        "highlightQuote": "Land at Kochi before 11:00 AM and board your Alleppey houseboat by 12:00 PM sharp to get all 5.5 hours of daytime canal cruising."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "kerala-nature-munnar-alleppey-houseboat",
-      "kerala-complete-holiday"
-    ]
-  },
-  {
-    "slug": "kerala-honeymoon-guide-houseboat-munnar-pool-villa",
-    "destinationSlug": "kerala",
-    "destinationName": "Kerala",
-    "title": "Kerala Honeymoon Guide: Private Pool Villas, Houseboats & Best Months",
-    "subtitle": "How to pick between Munnar mist resorts, Alleppey vs Kumarakom houseboats, and Marari beach villas for your honeymoon.",
-    "readTime": "7 min read",
-    "author": {
-      "name": "Dr. Priya Nair",
-      "role": "Heritage & Wellness Specialist, Kochi",
-      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "November 2026",
-    "heroImage": "/content/destinations/kerala/2.avif",
-    "category": "Honeymoon",
-    "excerpt": "Planning a Kerala honeymoon? Compare Alleppey vs Kumarakom backwaters, private pool villas in Munnar, candlelight houseboat upgrades, and couple budget breakdowns.",
-    "seoTitle": "Kerala Honeymoon Guide 2027 – Pool Villas & Houseboats",
-    "seoDescription": "Complete Kerala honeymoon guide: Munnar pool villas, Alleppey vs Kumarakom private houseboat comparison, romantic beaches & 6-day to 10-day costs.",
-    "contentSections": [
-      {
-        "heading": "Quick Answer: Ideal Kerala Honeymoon Route & Cost",
-        "content": "For a 6-day honeymoon, spend 2 nights in a Munnar tea-estate or private pool villa, 1 night in Thekkady spice hills, 1 romantic night aboard a 1-bedroom private Alleppey/Kumarakom houseboat, and 1 night by Fort Kochi or Marari Beach. For 8–10 days, extend south to Kovalam and Varkala cliffs.",
-        "bulletPoints": [
-          "Standard Couple Budget (6D/5N 4★ + Private Houseboat): ₹32,000 – ₹45,000 per couple excluding flights.",
-          "Luxury Honeymoon Budget (Pool Villas + Premium Full-AC Houseboat): ₹65,000 – ₹1,20,000 per couple.",
-          "Best Honeymoon Months: September to March (crisp 12°C–24°C Munnar mornings & sunny beaches)."
-        ]
-      },
-      {
-        "heading": "Alleppey vs Kumarakom: Which Backwater Base Suits Couples?",
-        "content": "Alleppey offers winding narrow village canals lined with toddy palms and paddy fields, making daytime cruising lively and scenic. Kumarakom sits along wider, ultra-quiet stretches of Vembanad Lake bordered by 5-star lakefront resorts—ideal if privacy and spa luxury top your wishlist.",
-        "bulletPoints": [
-          "Tip for Couples: Always specify a PRIVATE 1-bedroom Premium houseboat with full-time AC and private sundeck rather than shared houseboats.",
-          "Honeymoon Add-Ons: Floral bed decoration, honeymoon cake, and candlelit dinner on deck."
-        ]
-      },
-      {
-        "heading": "Romantic Stays: Munnar Pool Villas & Marari / Kovalam Coast",
-        "content": "Instead of staying inside crowded Munnar town, choose resorts around Chinnakanal, Suryanelli, or Pallivasal where valleys plunge dramatically beneath misty balconies. End with quiet coastal breezes at Marari Beach (just 30 mins from Alleppey) or Kovalam lighthouse coves.",
-        "bulletPoints": [
-          "Monsoon Honeymoon Secret (June–August): Luxury pool villas drop 30–40% in tariff while waterfalls roar.",
-          "Packing Note: Carry light woolens for chilly Munnar evenings even in winter/spring."
-        ],
-        "highlightQuote": "Book a 1-bedroom Premium full-AC houseboat in Alleppey or Kumarakom and pair it with a valley-view cottage in Chinnakanal, Munnar."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "kerala-nature-munnar-alleppey-houseboat",
-      "kerala-complete-holiday"
-    ]
-  },
-  {
-    "slug": "kerala-tour-package-guide-routes-cost-best-time",
-    "destinationSlug": "kerala",
-    "destinationName": "Kerala",
-    "title": "Kerala Tour Package Guide: Routes, Cost & Best Time",
-    "subtitle": "Kochi, Munnar, Thekkady and Alleppey — how the route works, what it costs, and how to shape it around your dates.",
-    "readTime": "8 min read",
-    "author": {
-      "name": "SafarTrails Editorial Team",
-      "role": "Destination Specialist",
-      "avatar": "/favicon.svg"
-    },
-    "publishedDate": "2026-09-24T00:00:00Z",
-    "heroImage": "/content/destinations/kerala/1.jpg",
-    "category": "Cost Breakdown",
-    "excerpt": "Kochi, Munnar, Thekkady and Alleppey — what a Kerala tour package covers, what it costs, when to go, and how to shape the route around your own dates.",
-    "seoTitle": "Kerala Travel Guide 2027 – Routes, Houseboat & Cost",
-    "seoDescription": "Plan Kochi, Munnar, Thekkady & Alleppey backwater houseboats: ideal route order, Sept–Mar peak season, private AC cab options & trip budget.",
-    "contentSections": [
-      {
-        "heading": "What a Kerala tour package actually covers",
-        "content": "A Kerala trip is usually a hill station, the backwaters and a coastal or heritage town, spread across four to eight days depending on how much you want to see. Most travellers combine Kochi, Munnar, Thekkady and Alleppey into one loop, and the order can be reversed or trimmed to fit your flights. The parts that make up a package are the same everywhere; what changes is the hotel category, the vehicle and how much is inside the price.",
-        "bulletPoints": [
-          "Accommodation across 3-star, 4-star or 5-star properties, chosen to your budget",
-          "Private transport for sightseeing and the drives between towns, sized to the group",
-          "Meals as per the plan — breakfast in most packages, the rest optional",
-          "Sightseeing at each stop, planned around the days you have",
-          "A houseboat night in Alleppey or Kumarakom, where the itinerary includes one",
-          "Route, hotels, vehicle and activities all adjustable"
-        ],
-        "highlightQuote": "Popular route: Kochi – Munnar – Thekkady – Alleppey. Best for couples, families and groups; four to eight days."
-      },
-      {
-        "heading": "The four places most itineraries are built from",
-        "content": "Almost every Kerala package is some arrangement of these four, and knowing what each one is for makes it much easier to decide what to drop when you are short of days.",
-        "bulletPoints": [
-          "Kochi — usually the start or the end. Fort Kochi's colonial streets, the Chinese fishing nets, and an easy coastal pace to arrive into or leave from.",
-          "Munnar — the best-known hill station. Tea gardens, cool weather, viewpoints and waterfalls; comfortably two days.",
-          "Thekkady — Periyar Wildlife Sanctuary and the spice plantations. The nature-focused break in the middle of the trip.",
-          "Alleppey — the backwaters, and the houseboat night that is the single most requested thing in any Kerala package."
-        ],
-        "highlightQuote": "With more days you can add Kumarakom, Wayanad, Kovalam, Varkala, Vagamon or Bekal."
-      },
-      {
-        "heading": "A five-day Kerala route, day by day",
-        "content": "Day 1: arrive in Kochi and drive up to Munnar, watching the landscape change as you climb; evening free. Day 2: a full day in Munnar — tea gardens, viewpoints, waterfalls, with time to stop for photographs. Day 3: Munnar to Thekkady through more hill country, with a spice plantation visit or an evening activity depending on arrival time. Day 4: Thekkady to Alleppey, check into the houseboat or a backwater-facing hotel, and cruise the canals into the evening. Day 5: back to Kochi for your flight or train. That is a shape, not a fixed booking — it stretches, shortens and rearranges, and Safar Trails' own Kerala trips are linked below."
-      },
-      {
-        "heading": "Best time to visit Kerala",
-        "content": "There is no single best month; it depends on whether you are optimising for weather, price or quiet.",
-        "bulletPoints": [
-          "October to February — the most comfortable window for sightseeing, cooler and drier in both the hills and the backwaters. It is also the busiest, so hotels and houseboats fill early.",
-          "March to May — warmer, especially in the lowlands and on the water, but fewer crowds. Munnar stays pleasant through it.",
-          "June to September — the monsoon. Everything is greener, it is the season people come for Ayurveda, and rates are lowest. Heavy rain can move a schedule, so keep the plan loose."
-        ]
-      },
-      {
-        "heading": "How to reach Kerala",
-        "content": "By air: Kerala has four airports — Cochin, Trivandrum, Calicut and Kannur. Which one suits you depends on the route; Cochin is usually right if the trip starts with Kochi and Munnar. By train: Ernakulam (Kochi), Thiruvananthapuram, Kozhikode and Kottayam are the main stations, well connected to most Indian cities. By road: Kerala is easy to reach from Tamil Nadu and Karnataka if you are driving in."
-      },
-      {
-        "heading": "What a Kerala package costs, and why there is no single number",
-        "content": "Price moves with travel dates, number of travellers, nights, hotel category, vehicle type, which destinations are in, the meal plan, whether a houseboat is included, and any activities added. Packages usually tier into three: Budget, with 3-star stays, a standard vehicle and the essential sightseeing; Premium, with 4-star hotels and slightly better transport; and Luxury, with 5-star resorts, higher-end houseboats and a more curated trip. A generic figure would be wrong for most people, which is why it is quoted against your actual dates, group and hotel preference instead."
-      },
-      {
-        "heading": "Included, and not included",
-        "content": "Worth reading before you pay rather than after. A Kerala package typically covers accommodation for the nights booked, breakfast as per the meal plan, private transport for sightseeing and the intercity drives, airport or station transfers, the sightseeing in the finalised itinerary, and the driver, parking and toll charges.",
-        "bulletPoints": [
-          "Not included: flights and train tickets",
-          "Lunch and dinner, unless the meal plan says otherwise",
-          "Monument and attraction entry tickets",
-          "Adventure and optional activities",
-          "Camera or video charges at sightseeing spots",
-          "Travel insurance, personal expenses, and any sightseeing beyond the agreed itinerary",
-          "GST and applicable taxes, where not stated as included"
-        ],
-        "highlightQuote": "You get the exact inclusions and exclusions in writing before you confirm. If a quote will not give you that list, that is the answer."
-      },
-      {
-        "heading": "Hotels, vehicles and what fits your group",
-        "content": "Accommodation runs Standard (3-star and comfortable value stays), Premium (4-star hotels and resorts with more amenities) and Luxury (5-star resorts and premium houseboats). Actual hotels depend on availability, dates, location and budget. Transport is chosen by group size — a sedan for couples and small groups, an SUV for families, a tempo traveller for a larger group travelling together — and covers airport and station transfers plus the drives between Kochi, Munnar, Thekkady and Alleppey."
-      },
-      {
-        "heading": "Who Kerala suits, and how the plan changes",
-        "content": "Couples: hill-station stays, a houseboat night and a private vehicle make it an easy, unhurried trip. Honeymooners: Munnar's tea-garden resorts and the Alleppey houseboats, at a slower pace. Families: comfortable hotels, short drives and a flexible sightseeing rhythm, adjustable for young children or elderly parents. Friends and groups: a bigger vehicle and the freedom to add or drop stops. Senior travellers: fewer hours in the car, more time in each place."
-      },
-      {
-        "heading": "Practical tips",
-        "content": "Small things that make a Kerala trip go smoothly.",
-        "bulletPoints": [
-          "Book hotels and houseboats early in peak season — they genuinely run out.",
-          "Keep the plan flexible through the monsoon.",
-          "Pack light, breathable clothing, and rain protection from June to September.",
-          "Do not over-pack the itinerary. Kerala is better slow.",
-          "Confirm houseboat timings, meals and cabin type before you travel.",
-          "Carry original ID, comfortable footwear and some cash for small purchases."
-        ]
-      },
-      {
-        "heading": "Common questions",
-        "content": "How many days? Five to seven covers Kochi, Munnar, Thekkady and Alleppey comfortably; a seven-day version leaves room for Kumarakom, Wayanad or a coastal stop like Varkala. Two days is really only enough for one region — Kochi with a short backwater run, or Munnar on its own. For couples, Munnar plus Alleppey is the combination that works, with a beach stop added if you want one. Flights are not included by default, but they can be added to the quote if you would rather book everything together — send your departure city and dates. Travelling by train works just as well: the itinerary is planned around your arrival and departure stations, with transfers included."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "kerala-nature-munnar-alleppey-houseboat",
-      "kerala-complete-holiday"
-    ]
-  },
-  {
-    "slug": "ladakh-trip-cost-permits-packing-guide",
-    "destinationSlug": "ladakh",
-    "destinationName": "Ladakh",
-    "title": "Ladakh Trip Cost, Inner Line Permits & AMS Acclimatization Guide",
-    "subtitle": "Transparent budget breakdown for Leh flights, SUV/Innova vs bike packages, Ladakh Environment Fees, and high-altitude safety.",
-    "readTime": "8 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "November 2026",
-    "heroImage": "/content/destinations/ladakh/2.jpg",
-    "category": "Cost Breakdown",
-    "excerpt": "How much does a 6-day Leh Ladakh package cost in 2027? Get itemized SUV, stay, flight, and permit fees—plus the essential 48-hour Leh acclimatization protocol.",
-    "seoTitle": "Ladakh Trip Cost & Permits Guide 2027 – Flights, Cab & AMS",
-    "seoDescription": "Complete Leh Ladakh budget breakdown for 2027: package prices from ₹22,999, Inner Line Permit & Environment Fee rules, oxygen safety & packing list.",
-    "contentSections": [
-      {
-        "heading": "Quick Answer: What Does a 6-Day Ladakh Trip Cost?",
-        "content": "Excluding flights, a comfortable 6 Days / 5 Nights Leh–Nubra–Pangong land package with 3★/4★ Leh hotels, Nubra boutique Swiss camps, Pangong cottages, breakfast & dinner, and a private SUV (Innova/Xylo/Scorpio) costs roughly ₹22,999 to ₹29,500 per person on twin sharing.",
-        "bulletPoints": [
-          "Round-Trip Flights (Delhi–Leh–Delhi): ₹8,500 – ₹17,000 if booked 45–60 days early.",
-          "Private Ladakh Union SUV (6 Days Leh–Nubra–Pangong–Leh): Included inside curated packages (otherwise ₹26,000–₹32,000 total vehicle charter).",
-          "Bike Rental Option (Himalayan 450 / RE 350): ₹1,800 – ₹2,500/day excluding fuel & backup van."
-        ]
-      },
-      {
-        "heading": "Ladakh Permits, Environment Fee & Postpaid SIM Rules",
-        "content": "Indian nationals need the Ladakh Environment & Wildlife Protection Fee (ILP clearance) to cross Khardung La into Nubra Valley, Pangong Tso, Turtuk, and Hanle. Foreign nationals require a Protected Area Permit (PAP) issued via a registered agency for groups of 2 or more.",
-        "bulletPoints": [
-          "Valid ID: Carry physical Aadhaar, Passport, or Voter ID with photocopies for Tangste, South Pullu & Khalsar checkpoints.",
-          "SIM Cards: Only POSTPAID Airtel, Jio, and BSNL connections work in Ladakh; prepaid SIMs from outside J&K/Ladakh have zero network.",
-          "Cash Availability: Withdraw sufficient cash in Leh Market before driving to Nubra or Pangong where card machines fail."
-        ]
-      },
-      {
-        "heading": "48-Hour Acclimatization & Essential Packing Checklist",
-        "content": "Leh Airport sits at 11,500 ft. Never drive straight up to Khardung La or Pangong Tso on Day 1. Follow a strict Day 1 complete rest rule in Leh, hydrate 4+ liters daily, and keep Day 2 light around Sangam and Hall of Fame before sleeping in lower-altitude Nubra Valley (10,000 ft) on Day 3.",
-        "bulletPoints": [
-          "Mandatory Layers: Thermal innerwear, fleece jacket, windproof outer shell, woolen cap, UV-400 sunglasses, SPF 50+ lip balm & sunscreen.",
-          "Medical Prep: Consult your physician regarding Diamox (Acetazolamide) dosage and pack portable oxygen cans for high passes."
-        ],
-        "highlightQuote": "Always fly into Leh, rest 24–36 hours at 11,500 ft, and visit Nubra Valley BEFORE sleeping at 14,270 ft Pangong Lake."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "ladakh-pangong-nubra-khardungla"
-    ]
-  },
-  {
     "slug": "manali-honeymoon-package-from-delhi-cost-guide",
     "destinationSlug": "manali",
     "destinationName": "Manali",
@@ -2724,58 +1712,6 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "himachal-manali-solang-sissu-retreat",
       "shimla-manali-honeymoon-package-delhi-6d5n"
-    ]
-  },
-  {
-    "slug": "manali-shimla-first-timer-guide-himachal",
-    "destinationSlug": "himachal-pradesh",
-    "destinationName": "Himachal Pradesh",
-    "title": "Shimla, Manali & Kasol Tour Guide: Best Routes, Stays & Tips",
-    "subtitle": "How to plan the quintessential Himachal holiday across colonial heritage, alpine adventures, Atal Tunnel, and serene Parvati Valley.",
-    "readTime": "8 min read",
-    "author": {
-      "name": "SafarTrails Editorial Team",
-      "role": "Destination Specialist",
-      "avatar": "/favicon.svg"
-    },
-    "publishedDate": "2026-09-25T00:00:00Z",
-    "heroImage": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=1200&auto=format&fit=crop",
-    "category": "Itinerary",
-    "excerpt": "Planning a holiday in Himachal Pradesh? A Shimla Manali Kasol tour package gives you a mix of colonial charm, snowy valleys, adventure sports, and riverside tranquility in one seamless trip.",
-    "seoTitle": "Shimla, Manali & Kasol Guide 2027 – Routes, Snow & Stays",
-    "seoDescription": "Plan a Himachal road trip from Delhi or Chandigarh covering Shimla, Kufri, Solang Valley, Atal Tunnel Sissu & Kasol—best months, stays & package cost.",
-    "contentSections": [
-      {
-        "heading": "Why Choose a Combined Shimla, Manali & Kasol Tour",
-        "content": "Planning a holiday in Himachal Pradesh but finding it difficult to choose the right places? A Shimla Manali Kasol tour package gives you a mix of beautiful hill stations, peaceful valleys, adventure activities, and memorable mountain experiences in one trip. With Safar Trails, you explore the colonial heritage of Shimla, the high-altitude adventure of Manali, and the serene riverside ambiance of Kasol in Parvati Valley with a thoughtfully planned itinerary and dedicated private transport."
-      },
-      {
-        "heading": "Highlights of Each Destination",
-        "content": "Each destination brings a unique flavor to your mountain holiday.",
-        "bulletPoints": [
-          "Shimla (Queen of Hills) — The Ridge, Mall Road, neo-Gothic Christ Church, Jakhu Temple panoramas, and scenic pine forests of Kufri and Green Valley.",
-          "Manali — Wooden Hadimba Temple, old cedar groves of Van Vihar, natural hot sulphur springs at Vashisht, bohemian Old Manali cafés, and snow excursions to Solang Valley.",
-          "Atal Tunnel & Sissu — Drive through the 9.02 km engineering marvel into Lahaul Valley to witness dramatic trans-Himalayan landscapes and waterfalls.",
-          "Kasol & Manikaran — Parvati Valley pine trails, peaceful Chalal village walk, and holy Manikaran Sahib gurudwara with natural thermal hot springs."
-        ]
-      },
-      {
-        "heading": "Best Time to Visit Himachal",
-        "content": "Summer (March to June) brings pleasant weather, clear mountain skies, and ideal sightseeing conditions. Winter (October to February) is the favorite season for snow enthusiasts, with snowfall possible in Kufri, Solang, and Sissu. Monsoon (July to September) offers lush green landscapes with lower hotel rates, though mountain road conditions should always be checked."
-      },
-      {
-        "heading": "Transportation & Inclusions",
-        "content": "Standard packages from Safar Trails include private AC vehicle transfers from Delhi or Chandigarh for the entire circuit, verified 3★/4★ mountain accommodations, daily breakfast and dinner, driver allowances, toll and parking charges, and 24x7 on-ground assistance."
-      },
-      {
-        "heading": "Frequently Asked Questions",
-        "content": "How many days are recommended? A 6 Nights / 7 Days itinerary (2N Shimla, 2N Manali, 2N Kasol) provides the ideal balance without rushing. Is the trip suitable for families and honeymooners? Yes, stays and pace can be customized with special inclusions like candlelight dinners or spacious family suites."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "shimla-manali-kasol-tour-package-7d6n",
-      "himachal-manali-solang-sissu-retreat",
-      "shimla-tour-package-kufri-mall-road-3d2n"
     ]
   },
   {
@@ -2873,60 +1809,6 @@ export const guidesData: TravelGuide[] = [
       "kashmir-honeymoon-package-luxury-houseboat",
       "shimla-manali-honeymoon-package-delhi-6d5n",
       "kashmir-premium-escape"
-    ]
-  },
-  {
-    "slug": "meghalaya-assam-first-timer-guide-northeast",
-    "destinationSlug": "northeast-india",
-    "destinationName": "Northeast India",
-    "title": "Meghalaya & Assam Travel Guide: Cherrapunjee, Dawki, Kaziranga & Permits",
-    "subtitle": "Complete route timing, Shillong–Dawki–Kaziranga logistics, cost breakdown, and seasonal tips for first-time Northeast travellers.",
-    "readTime": "7 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "/favicon.svg"
-    },
-    "publishedDate": "November 2026",
-    "heroImage": "/content/guides/meghalaya-assam-first-timer-guide-northeast/0.jpg",
-    "category": "Itinerary",
-    "excerpt": "Planning Meghalaya and Assam for the first time? Get the exact 6-day Guwahati–Shillong–Cherrapunjee–Dawki–Kaziranga route, Inner Line Permit rules, Umngot River crystal-water season, and realistic cab-plus-stay costs.",
-    "seoTitle": "Meghalaya & Assam Guide 2027 – Shillong, Dawki & Kaziranga",
-    "seoDescription": "First-timer Meghalaya & Assam travel guide: best months for crystal Dawki river, Kaziranga jeep safaris, Cherrapunjee waterfalls, ILP rules & trip cost.",
-    "contentSections": [
-      {
-        "heading": "Quick Answer: Best Route & Season for Meghalaya + Assam",
-        "content": "Fly into Guwahati Airport (GAU), spend 1 night in Shillong, 2 nights in Cherrapunjee (Sohra), 1 night near Dawki/Mawlynnong, and add 2 nights at Kaziranga National Park (open November to April). Visit October to April for crystal-clear emerald waters on the Umngot River in Dawki and comfortable waterfall trails; visit June to September if you want roaring monsoon waterfalls in Sohra.",
-        "bulletPoints": [
-          "Best Months for Clear Dawki River: November to March (calm water, glass-bottom boat visibility).",
-          "Best Months for Kaziranga Rhino Safari: November to April (park closes May–October).",
-          "Ideal Trip Duration: 6 Days / 5 Nights for Meghalaya alone; 8 Days / 7 Nights with Kaziranga.",
-          "Estimated Ground Package Cost: ₹18,999 – ₹24,500 per person including private SUV, stays & breakfast."
-        ]
-      },
-      {
-        "heading": "Stop-by-Stop Breakdown: Shillong, Cherrapunjee, Dawki & Kaziranga",
-        "content": "Guwahati sits just 3 hours uphill from Shillong, with Umiam Lake greeting you along the pine-fringed highway. From Shillong, base yourself in Sohra (Cherrapunjee) to cover Nohkalikai Falls, Seven Sisters Falls, Mawsmai Caves, Wei Sawdong, and the Nongriat Double Decker Living Root Bridge trek (3,500 steps round trip—start before 7:30 AM).",
-        "bulletPoints": [
-          "Laitlum Canyons & Krang Suri Falls: Combine Krang Suri's turquoise plunge pool with clean village Mawlynnong.",
-          "Dawki (Umngot River): Morning 8 AM–11 AM boating offers the clearest reflection photography before midday breeze.",
-          "Kaziranga National Park: Book Central (Kohora) or Western (Bagori) zone early-morning jeep safaris 3 weeks ahead."
-        ]
-      },
-      {
-        "heading": "Permits, Cash & Practical Tips for Northeast First-Timers",
-        "content": "Indian nationals do NOT require an Inner Line Permit (ILP) for Assam or Meghalaya. You only need an ILP when extending into Arunachal Pradesh (Tawang/Ziro), Nagaland, Mizoram, or Manipur, or a Protected Area Permit (PAP) for high-altitude border zones like Nathula and Gurudongmar in Sikkim.",
-        "bulletPoints": [
-          "Footwear: Carry high-grip waterproof trekking shoes for mossy root-bridge stone steps.",
-          "Timing Note: Sun rises around 4:45–5:30 AM and sets early (4:30–5:15 PM) across Northeast India; start sightseeing by 8:00 AM.",
-          "Cash & Network: Jio and Airtel work across Shillong and Sohra, while Dawki/border villages lose signal—carry ₹3,000–₹5,000 cash for boating and local entry fees."
-        ],
-        "highlightQuote": "Start Nongriat Double Decker trek before 7:30 AM and visit Dawki between November and March for floating-boat clarity."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "meghalaya-living-root-bridges-dawki-shillong",
-      "sikkim-explorer"
     ]
   },
   {
@@ -3094,6 +1976,743 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "sikkim-nathula-permit-lachung-gurudongmar-travel-guide",
+    "destinationSlug": "sikkim",
+    "destinationName": "Sikkim",
+    "title": "Sikkim Travel Guide: Nathula Pass Permits, Lachung Snow & Best Season",
+    "subtitle": "Avoid last-minute permit rejections at Gangtok—exact ID card rules, Tsomgo & Yumthang best months, and Darjeeling add-ons.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/packages/sikkim-explorer/hero.jpg",
+    "category": "Best Time",
+    "excerpt": "Planning Gangtok, Tsomgo Lake, Nathula Pass, or Lachung–Yumthang Valley? Read Sikkim's strict Voter ID/Passport permit rules, open days, snow months, and 6-day package costs.",
+    "seoTitle": "Sikkim Guide 2027 – Nathula Permits, Lachung Snow & Cost",
+    "seoDescription": "Complete Sikkim guide: why Aadhaar isn't enough for Nathula/North Sikkim permits, Wed–Sun Nathula hours, Yumthang bloom & 6D/5N cost from ₹15,999.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: Sikkim Permit Rules That Catch First-Timers Off Guard",
+        "content": "Restricted areas like Tsomgo Lake, Nathula Pass (14,140 ft), Lachung/Yumthang Valley, and Lachen/Gurudongmar Lake require Protected Area Permits arranged through a registered Sikkim operator—and local Army checkpoints frequently reject Aadhaar and PAN cards.",
+        "bulletPoints": [
+          "Mandatory IDs for Adults: Original Passport OR Voter ID OR Driving License + 4 passport-size photographs.",
+          "Children Under 18: Original Birth Certificate or School ID + Passport (if held) + 4 photos.",
+          "Nathula Closed Days: Closed every Monday & Tuesday (only open Wednesday–Sunday for Indian nationals; foreign nationals not permitted at Nathula)."
+        ]
+      },
+      {
+        "heading": "When to Visit for Snow vs Rhododendron Blooms & Kanchenjunga",
+        "content": "Sikkim shines in two golden windows: Spring (March–May) fills Yumthang's Shingba Sanctuary with scarlet rhododendrons while Zero Point & Nathula still hold snow; Autumn–Early Winter (October–December) gives razor-sharp Kanchenjunga sunrises over Gangtok and Darjeeling.",
+        "bulletPoints": [
+          "6D/5N Gangtok + Darjeeling Cost: From ₹15,999/person ex-Bagdogra (IXB) or NJP.",
+          "6D/5N Gangtok + Lachung + Yumthang Cost: From ₹16,999/person including permits, stays & meals."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "sikkim-explorer",
+      "gangtok-darjeeling-himalayan-duo-6d5n"
+    ]
+  },
+  {
+    "slug": "thailand-vs-vietnam-indian-travellers-budget-visa-guide",
+    "destinationSlug": "thailand",
+    "destinationName": "Thailand",
+    "title": "Thailand vs Vietnam for Indians (2027): Cost, Visa, Food & Weather Compared",
+    "subtitle": "Choosing your next international trip? Side-by-side comparison of Phuket–Krabi beaches vs Ha Long Bay & Da Nang highlights.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/thailand/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Torn between Thailand and Vietnam? Compare 6-day package prices, visa rules for Indians, vegetarian food options, nightlife vs culture, and best months for both.",
+    "seoTitle": "Thailand vs Vietnam 2027 – Cost, Visa & Best Season",
+    "seoDescription": "Side-by-side Thailand vs Vietnam guide for Indian travellers: 6-day package costs, e-Visa vs visa exemption, veg food, beaches, cruises & best season.",
+    "contentSections": [
+      {
+        "heading": "Quick Comparison: Thailand vs Vietnam at a Glance",
+        "content": "Pick Thailand (Phuket, Krabi & Bangkok) if you want effortless turquoise beach lagoons, speedboat island-hopping, mega shopping malls, and zero visa paperwork under active visa-exemption rules. Pick Vietnam (Hanoi, Ha Long Bay & Da Nang–Hoi An) if you love scenic limestone bay cruises, historic lantern towns, cable-car mountains (Ba Na Hills Golden Bridge), and cultural coffee streets.",
+        "bulletPoints": [
+          "6D/5N Land Package Starting Price: Thailand from ₹27,999/person | Vietnam from ₹34,999/person.",
+          "Flight Time & Cost from India: 3.5–4.5 hrs (~₹16,000–₹24,000 return Thailand; ~₹18,000–₹27,000 return Vietnam).",
+          "Visa Formalities: Thailand offers streamlined visa-exempt entry (+ digital arrival card) | Vietnam requires ~USD 25 online e-Visa (3–5 working days).",
+          "Indian Vegetarian Dining: Both offer abundant Indian restaurants in Phuket, Bangkok, Hanoi, Da Nang & Hoi An."
+        ]
+      },
+      {
+        "heading": "Which Destination Suits Honeymooners vs Families vs Friends?",
+        "content": "Couples celebrating milestones often adore Vietnam’s romantic Ha Long overnight balcony cruises and lantern-lit Hoi An evenings, OR Krabi’s quiet cliff resorts in Thailand. Friend groups and families seeking water sports, easy nightlife, and theme parks (Safari World / Phi Phi snorkeling) tend to get maximum instant fun in Thailand.",
+        "bulletPoints": [
+          "Best Weather Window Thailand (Phuket/Krabi): November to April.",
+          "Best Weather Window Vietnam (Hanoi + Da Nang): February to April & September to November."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "thailand-bangkok-phuket-krabi-island-tour-6d5n",
+      "vietnam-hanoi-halong-bay-danang-bana-hills-6d5n"
+    ]
+  },
+  {
+    "slug": "best-places-to-visit-in-kashmir-first-trip",
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "Best Places to Visit in Kashmir for First-Time Travelers",
+    "subtitle": "The places worth your time, when to go, and how to plan without stress on your first trip to Kashmir.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "SafarTrails Editorial Team",
+      "role": "Destination Specialist",
+      "avatar": "/favicon.svg"
+    },
+    "publishedDate": "2026-11-02T00:00:00Z",
+    "heroImage": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=800&h=450&auto=format&fit=crop",
+    "category": "Blog",
+    "excerpt": "Explore the best places to visit in Kashmir, including Srinagar, Gulmarg, Pahalgam and Sonamarg. Discover travel tips and plan your first trip.",
+    "contentSections": [
+      {
+        "heading": "Srinagar: Start Here",
+        "content": "Most Kashmir trips begin in Srinagar, and it deserves at least two nights. Take a shikara ride on Dal Lake early in the morning, when the water is still and the floating vegetable boats are out. Spend one night on a houseboat, even if you usually avoid touristy things. The rooms are cozy, the food is homemade, and people remember it long after the trip.\n\nSet aside an afternoon for the Mughal Gardens. Shalimar Bagh, Nishat Bagh and Chashme Shahi are close enough to see in one go. After that, walk through the old city for shawls, saffron and walnut wood crafts. Bargain politely, and ask what is truly handmade.",
+        "image": "https://images.pexels.com/photos/29090768/pexels-photo-29090768.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&fit=crop"
+      },
+      {
+        "heading": "Gulmarg: Green Meadows or Fresh Snow",
+        "content": "Gulmarg is around two hours from Srinagar by road. The Gulmarg Gondola lifts you high above the slopes, and on a clear day the views are worth the wait in line. Come in winter for skiing and snow play, or in summer for flower-covered meadows and pony rides. Book gondola tickets online in advance, because queues get long in peak season.",
+        "image": "https://images.pexels.com/photos/26110236/pexels-photo-26110236.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&fit=crop"
+      },
+      {
+        "heading": "Pahalgam and Betaab Valley",
+        "content": "Pahalgam sits beside the Lidder River and feels slower and greener than the city. Use it as a base for Betaab Valley, Aru Valley and Chandanwari. Stay two nights if you enjoy easy walks, and give yourself time to just sit by the river with a cup of kahwa.",
+        "image": "https://images.pexels.com/photos/37241100/pexels-photo-37241100.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&fit=crop"
+      },
+      {
+        "heading": "Sonamarg: The Meadow of Gold",
+        "content": "Sonamarg means \"meadow of gold,\" and in late spring the name makes sense. The main draw is the trip toward Thajiwas Glacier, which you can do on foot or by pony. Most travelers visit Sonamarg as a day trip from Srinagar. The road also leads toward Ladakh and can close after heavy snow, so check conditions before you leave.",
+        "image": "https://images.unsplash.com/photo-1598091383021-15ddea10925d?q=80&w=800&h=450&auto=format&fit=crop"
+      },
+      {
+        "heading": "Offbeat Picks: Doodhpathri, Yusmarg and Gurez",
+        "content": "If crowds bother you, Doodhpathri and Yusmarg are calm meadows within a few hours of Srinagar. They suit families and anyone who wants a slow, quiet day. Gurez Valley is remote and beautiful, but it takes more planning. Access rules can change, so confirm permits and road status before you commit."
+      },
+      {
+        "heading": "Tulip Garden and the Lakes",
+        "content": "The Tulip Garden in Srinagar blooms roughly from late March to April, though the exact dates shift with the weather. If spring is your plan, ask your tour operator for the current bloom status. For a slower itinerary, Wular Lake and Mansar Lake are peaceful places to break up a long drive.",
+        "image": "https://images.pexels.com/photos/31777310/pexels-photo-31777310.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&fit=crop"
+      },
+      {
+        "heading": "Best Time to Visit Kashmir",
+        "content": "Each season gives you a distinct and memorable experience across the valley:",
+        "bulletPoints": [
+          "Spring (March to May): Tulips in bloom, mild weather, and fewer crowds early on.",
+          "Summer (June to August): Green alpine meadows, trekking trails, and comfortable daytime temperatures.",
+          "Autumn (September to November): Golden chinar leaves, apple harvests, and crisp clear skies.",
+          "Winter (December to February): Deep snow, skiing in Gulmarg, and a serene, quiet Dal Lake."
+        ]
+      },
+      {
+        "heading": "How Many Days Do You Need?",
+        "content": "Five to six days is a comfortable plan for Srinagar, Gulmarg, Pahalgam and Sonamarg. Four days works if you are happy to move quickly. If you want offbeat places or a relaxed pace, plan for seven days."
+      },
+      {
+        "heading": "Quick Travel Tips",
+        "content": "Practical essentials to ensure a seamless holiday in Kashmir:",
+        "bulletPoints": [
+          "Pack layers even in summer, because mountain evenings turn cool quickly.",
+          "Carry a valid government photo ID and sufficient cash for small local shops.",
+          "Mobile connectivity: Prepaid SIM cards from other Indian states often do not work in Kashmir, so ensure you carry a postpaid connection.",
+          "Check official travel advisories and weather forecasts before departing, and start intercity road trips early in the day."
+        ]
+      },
+      {
+        "heading": "Why Book a Kashmir Tour Package With Us",
+        "content": "Planning Kashmir independently means coordinating private cabs, houseboats, hotels, and changing mountain road conditions. A verified tour package takes that stress off your plate. With Safar Trails, you get:",
+        "bulletPoints": [
+          "Experienced local drivers who know the mountain roads and weather patterns",
+          "Personally verified hotels and authentic luxury houseboats",
+          "Customized itineraries for couples, families, groups, and honeymooners",
+          "100% transparent pricing with no hidden or surprise charges",
+          "Dedicated on-trip support from our ground team throughout your journey"
+        ]
+      },
+      {
+        "heading": "Frequently Asked Questions",
+        "content": "Get answers to the most common questions about planning your first visit to Kashmir, from seasonal highlights and family travel to top destinations and ideal trip durations."
+      },
+      {
+        "heading": "1. What are the best places to visit in Kashmir in winter?",
+        "content": "Winter transforms Kashmir into a breathtaking snowy wonderland, offering magnificent views and thrilling winter sports. Key highlights include:",
+        "bulletPoints": [
+          "Gulmarg: World-famous for its pristine powder snow, premium skiing, and the iconic Gulmarg Gondola ride offering panoramic views of snow-capped peaks.",
+          "Pahalgam: Features snow-covered pine forests, serene riverbanks, and scenic winter treks around Aru and Betaab Valleys.",
+          "Srinagar & Dal Lake: Experience tranquil Shikara rides on mist-shrouded waters and comfortable cozy stays in luxury houseboats.",
+          "Sonamarg: Known as the \"Meadow of Gold\", perfect for witnessing dramatic winter snowscapes."
+        ]
+      },
+      {
+        "heading": "2. What are the best places to visit in Kashmir with family?",
+        "content": "Kashmir offers welcoming and easy-to-navigate experiences tailored for families traveling with children or elders:",
+        "bulletPoints": [
+          "Srinagar: Enjoy historic Mughal Gardens (Shalimar Bagh, Nishat Bagh) and gentle Shikara rides on Dal Lake.",
+          "Pahalgam: Safe horse riding trails, easy riverside walks along the Lidder River, and picnicking in Betaab Valley.",
+          "Gulmarg: Family-friendly cable car rides (Gondola Phase 1) and introductory sledding activities."
+        ]
+      },
+      {
+        "heading": "3. What are the top 5 tourist places in Kashmir?",
+        "content": "The five essential destinations that define the Kashmir experience are:",
+        "bulletPoints": [
+          "Srinagar: The summer capital, famous for houseboats, Shikaras, and heritage gardens.",
+          "Gulmarg: Premier hill station renowned for high-altitude Gondola rides and skiing slopes.",
+          "Pahalgam: Picturesque valley known as the valley of shepherds, surrounded by lush pine woods.",
+          "Sonamarg: Gateway to Thajiwas Glacier and alpine trekking adventures.",
+          "Doodhpathri: An unspoiled alpine meadow featuring rolling green pastures and rushing streams."
+        ]
+      },
+      {
+        "heading": "4. What are some unique places to visit in Kashmir?",
+        "content": "For travelers seeking off-the-beaten-path experiences away from main crowds:",
+        "bulletPoints": [
+          "Gurez Valley: A secluded valley with traditional wooden homes and dramatic mountain backdrops.",
+          "Doodhpathri (\"Valley of Milk\"): Serene pastures and clear mountain rivers offering calm natural beauty.",
+          "Yusmarg: Known as the \"Meadow of Jesus\", perfect for quiet nature walks and trekking.",
+          "Sinthan Top: A high mountain pass offering 360-degree snow views year-round."
+        ]
+      },
+      {
+        "heading": "5. What are the most beautiful places to visit in Kashmir in January?",
+        "content": "January brings peak winter snow across the region, making these locations magical:",
+        "bulletPoints": [
+          "Gulmarg Phase 2 Gondola: Experience deep snow layers and alpine peaks at Mt. Apharwat.",
+          "Betaab Valley in Pahalgam: Striking contrast of turquoise rivers amidst heavy snowfall.",
+          "Dal Lake (Srinagar): Frequently freezes along the edges in January, creating serene winter photography opportunities."
+        ]
+      },
+      {
+        "heading": "6. Is 2 days enough for a Kashmir trip?",
+        "content": "No, 2 days is generally too brief to fully experience Kashmir due to travel times between destinations. While a 2-day trip allows for a quick visit to Srinagar (Dal Lake and Mughal Gardens), exploring key highlights like Gulmarg or Pahalgam ideally requires a minimum of 5 to 7 days."
+      },
+      {
+        "heading": "7. Is Pahalgam better or Gulmarg?",
+        "content": "Both offer unique attractions depending on your travel preferences:",
+        "bulletPoints": [
+          "Gulmarg: Ideal for adventure enthusiasts, snow sports, skiing, and high-altitude cable car rides.",
+          "Pahalgam: Best suited for relaxing stays, pine valley views, river walks, and gentle family outings."
+        ]
+      },
+      {
+        "heading": "8. Which place in Kashmir is the most beautiful?",
+        "content": "Beauty in Kashmir varies by region and season. Pahalgam is celebrated for its verdant valleys and peaceful rivers, Gulmarg for snow-capped peaks and meadows, and Srinagar for its timeless charm on Dal Lake. Unspoiled locations like Doodhpathri and Gurez are often considered the most pristine.",
+        "highlightQuote": "Kashmir is the kind of place that looks better in person than in any photo. Once you know the best places to visit, the next step is choosing your dates."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-escape-houseboat-bliss",
+      "kashmir-premium-escape"
+    ],
+    "seoTitle": "Best Places to Visit in Kashmir for First-Time Travelers",
+    "seoDescription": "Explore the best places to visit in Kashmir, including Srinagar, Gulmarg, Pahalgam and Sonamarg. Discover travel tips and plan your first trip.",
+    "focusKeyword": "best places to visit in Kashmir",
+    "secondaryKeywords": [
+      "Kashmir tourist places",
+      "Places to visit in Kashmir",
+      "Kashmir travel guide",
+      "Kashmir trip itinerary",
+      "Best time to visit Kashmir",
+      "Kashmir sightseeing places",
+      "Kashmir tourism"
+    ],
+    "robots": "index, follow",
+    "canonical": "https://safartrails.co.in/guides/best-places-to-visit-in-kashmir-first-trip/"
+  },
+  {
+    "slug": "best-time-for-chardham-yatra",
+    "destinationSlug": "chardham-yatra",
+    "destinationName": "Chardham Yatra",
+    "title": "Best Time for Chardham Yatra: Season-by-Season Guide (2027)",
+    "subtitle": "From peak summer darshan crowds to golden post-monsoon skies — find the ideal window for your Yamunotri, Gangotri, Kedarnath & Badrinath pilgrimage.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Priya Rawat",
+      "role": "Senior Pilgrimage Travel Specialist, Uttarakhand",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "https://images.unsplash.com/photo-1601821139366-eb14f3628e26?q=80&w=1200&auto=format&fit=crop",
+    "category": "Best Time",
+    "excerpt": "The ideal time for the Chardham Yatra depends on temple opening dates, weather conditions, road accessibility, crowd levels and official travel advisories. Here is a season-by-season breakdown to help you plan.",
+    "seoTitle": "Best Time for Chardham Yatra 2027 – Season & Weather Guide",
+    "seoDescription": "When to plan Yamunotri, Gangotri, Kedarnath & Badrinath in 2027: compare May–June summer crowds, monsoon advisories & Sept–Oct clear mountain skies.",
+    "contentSections": [
+      {
+        "heading": "Summer Season (May–June): Peak Pilgrimage Window",
+        "content": "May and June are among the most popular months for Chardham Yatra. The weather is generally pleasant and suitable for travelling through the Himalayan region. However, these months can experience higher pilgrim crowds, especially during weekends and holidays.",
+        "bulletPoints": [
+          "Ideal for: First-time pilgrims, families, senior citizens.",
+          "Expect: Pleasant daytime weather with cooler evenings at higher altitudes.",
+          "SafarTrails Pro-Tip: Advance hotel and transport bookings are strongly recommended for this window."
+        ]
+      },
+      {
+        "heading": "Monsoon Season (July–August): Proceed with Flexibility",
+        "content": "July and August bring heavy rainfall to Uttarakhand, which may cause landslides, road blockages and travel delays in some areas. Pilgrims should be prepared for changing weather and follow official travel advisories.",
+        "bulletPoints": [
+          "Ideal for: Pilgrims comfortable with a flexible itinerary.",
+          "Expect: Heavy rainfall, possible road disruptions and route delays.",
+          "SafarTrails Pro-Tip: Build extra buffer days into your itinerary during the monsoon season."
+        ]
+      },
+      {
+        "heading": "Post-Monsoon Season (September–October): Clear Skies, Fewer Crowds",
+        "content": "September and October are generally considered a favourable period for the Chardham Yatra, with clearer skies, cooler weather and beautiful Himalayan views. Road conditions usually improve after the monsoon, although temperatures can drop at higher altitudes.",
+        "bulletPoints": [
+          "Ideal for: Pilgrims seeking clearer views and comparatively lighter crowds.",
+          "Expect: Cooler temperatures, especially at Kedarnath and Badrinath.",
+          "SafarTrails Pro-Tip: Booking in advance is still recommended as this remains a popular season."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
+      "chardham-yatra-premium"
+    ]
+  },
+  {
+    "slug": "best-time-to-visit-ladakh-leh-pangong-guide",
+    "destinationSlug": "ladakh",
+    "destinationName": "Ladakh",
+    "title": "Best Time to Visit Ladakh: Month-by-Month Guide for Pangong, Nubra & Khardung La",
+    "subtitle": "Compare May–June snow walls, July–August emerald lakes, September golden valleys, and winter frozen Pangong.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "/content/destinations/ladakh/1.jpg",
+    "category": "Best Time",
+    "excerpt": "When should you book Leh Ladakh? See exact monthly weather, Manali–Leh & Srinagar–Leh highway opening schedules, Pangong Tso color shifts, and when to visit for snow vs smooth riding.",
+    "seoTitle": "Best Time to Visit Ladakh 2027 – Month-by-Month & Passes",
+    "seoDescription": "Month-by-month Leh Ladakh travel guide: highway opening dates, Khardung La & Chang La snow, Pangong Tso weather & best season for families or bikers.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: When is the Best Time to Visit Leh Ladakh?",
+        "content": "The best overall season for Leh Ladakh is May to September, when both the Manali–Leh and Srinagar–Leh highways stay open, Khardung La and Chang La passes remain motorable, and Pangong Tso reflects vivid cobalt blues under sunny 12°C–24°C skies.",
+        "bulletPoints": [
+          "Best for First-Timers, Families & Photographers: Late May, June, and September (sunny skies, lower rain risk, active camps).",
+          "Best for Bikers & Full Highway Road Trips: Mid-June to mid-September (all mountain passes clear).",
+          "Best for Snow Walls at Passes: May to early June (high passes framed by freshly cleared snow).",
+          "Best for Winter Frozen Pangong & Snow Leopards: January to February (flights only; -15°C nights)."
+        ]
+      },
+      {
+        "heading": "May to June vs July to August: Choosing Your Summer Window",
+        "content": "May and June are peak family months with crisp blue skies and 6-foot snow walls still lining Khardung La (17,582 ft) and Chang La. July and August bring slightly warmer days (up to 26°C in Leh) and blooming apricot orchards, though occasional Himachal monsoon landslides can delay the Manali highway—flying directly into Leh (IXL) bypasses highway rain altogether.",
+        "bulletPoints": [
+          "April & Early May Bonus: Sham Valley apricot blossoms paint Indus river villages pink and white.",
+          "Monsoon Safety Note: Srinagar–Leh and Manali–Leh approaches see rain delays in July–August; Leh town itself sits in a rain shadow."
+        ]
+      },
+      {
+        "heading": "September to October: Golden Poplar Valleys & Clear Skies",
+        "content": "September is arguably photographers' favorite month in Ladakh. Crowds thin out, poplar trees along the Indus turn brilliant gold, skies stay razor-sharp for Milky Way astrophotography at Hanle and Pangong, and passes remain comfortably open through early October before winter snow returns.",
+        "bulletPoints": [
+          "Daytime Leh Temps (Sept): 10°C to 19°C; Pangong lakeside nights drop near 0°C.",
+          "Book Early: October sees camps around Pangong Tso begin shutting down for winter."
+        ],
+        "highlightQuote": "For clear skies, vivid Pangong reflections, and manageable crowds, late May–June and September are Ladakh's sweet spots."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "ladakh-pangong-nubra-khardungla"
+    ]
+  },
+  {
+    "slug": "chardham-yatra-package-cost-guide-2026",
+    "destinationSlug": "chardham-yatra",
+    "destinationName": "Chardham Yatra",
+    "title": "Chardham Yatra Package Cost 2027: Helicopter vs Road & What’s Included",
+    "subtitle": "A transparent breakdown of what drives your Chardham Yatra package cost, plus exactly what’s included and excluded.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "https://images.unsplash.com/photo-1724432799555-6414c4a669b9?q=80&w=1200&auto=format&fit=crop",
+    "category": "Cost Breakdown",
+    "excerpt": "The cost of a Chardham Yatra package depends on the itinerary, travel dates, number of travellers and the level of services selected. Here is exactly what drives the price, and what’s included in your package.",
+    "seoTitle": "Chardham Yatra Package Cost 2027 – Road vs Helicopter",
+    "seoDescription": "Transparent 2027 Chardham Yatra budget guide: Haridwar road packages from ₹24,999 vs helicopter & VIP darshan options, hotel tiers & inclusions.",
+    "contentSections": [
+      {
+        "heading": "What Affects Your Chardham Yatra Package Cost",
+        "content": "At Safar Trails, packages can be customised according to your travel requirements, preferred accommodation and transportation. The final package cost may vary based on several factors.",
+        "bulletPoints": [
+          "Number of Travellers: Pricing depends on the total number of adults and children travelling.",
+          "Travel Dates: Peak season, weekends and holidays may affect hotel and transport rates.",
+          "Number of Days: Longer itineraries generally have higher accommodation and transportation costs.",
+          "Vehicle Type: Sedan, SUV, Tempo Traveller or other vehicles can be selected according to group size.",
+          "Hotel Category: Budget, standard, deluxe and premium accommodation options have different rates.",
+          "Meal Plan, Pickup & Drop Location, and whether you travel Private or in a Group.",
+          "Additional Services: Helicopter services, pony/palki arrangements and special transfers may involve additional charges."
+        ]
+      },
+      {
+        "heading": "What’s Included in the Package",
+        "content": "Depending on the package selected, your Chardham Yatra typically includes the following services.",
+        "bulletPoints": [
+          "Accommodation in selected hotels, guesthouses or camps as mentioned in the itinerary",
+          "Transportation as per the selected vehicle and itinerary, with an experienced driver",
+          "Sightseeing & transfers mentioned in the itinerary, plus pickup & drop",
+          "Meals such as breakfast and dinner, where specifically mentioned",
+          "Travel assistance and pilgrimage route coordination throughout the journey"
+        ]
+      },
+      {
+        "heading": "What’s Not Included",
+        "content": "Unless specifically included, the following expenses are generally not covered in the package.",
+        "bulletPoints": [
+          "Personal expenses, additional meals, and entry fees or permits where applicable",
+          "Additional sightseeing or activities not included in the confirmed itinerary",
+          "Travel or medical insurance unless specifically mentioned",
+          "Pony, palki and helicopter services unless specifically included",
+          "Unforeseen expenses due to weather, road closures or circumstances beyond our control"
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
+      "chardham-yatra-premium"
+    ]
+  },
+  {
+    "slug": "goa-beyond-beaches-offbeat-secrets",
+    "destinationSlug": "goa",
+    "destinationName": "Goa",
+    "title": "Goa Beyond Beaches: 9 Offbeat Islands, Spice Farms & Heritage Secrets",
+    "subtitle": "Step away from crowded shacks into free Mandovi island ferries, Portuguese mansions, freshwater springs, and quiet mangrove kayaking.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Rohan Deshmukh",
+      "role": "Coastal Travel Curator",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1200&auto=format&fit=crop",
+    "category": "Offbeat",
+    "excerpt": "Think Goa is only Baga Beach and nightclubs? Explore 9 quiet heritage and nature gems—from Divar Island ferry rides and Chorao mangrove kayaking to South Goa Portuguese mansions and hidden cliff viewpoints.",
+    "seoTitle": "Offbeat Goa Guide: 9 Hidden Islands, Backwaters & Heritage",
+    "seoDescription": "Discover Goa beyond party beaches: Divar Island car ferry, Chorao mangrove kayaking, Chandor Braganza House, Cabo de Rama Fort & South Goa secret beaches.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: Best Offbeat Goa Spots by Region",
+        "content": "Even during peak December–January season, half of Goa remains wonderfully calm if you step 15 minutes inland or cross into South Goa and the Mandovi river islands.",
+        "bulletPoints": [
+          "North & Central Islands: Divar Island, Chorao Bird Sanctuary, Fontainhas Latin Quarter.",
+          "East & Hinterland: Ponda Spice Plantations, Netravali Bubble Lake, Tambdi Surla 12th-century temple.",
+          "South Goa Coast & Heritage: Chandor Braganza Mansion, Cabo de Rama Cliff Fort, Kakolem & Butterfly Beach."
+        ]
+      },
+      {
+        "heading": "1–5: River Islands, Mangroves & Latin Lanes",
+        "content": "Take the free vehicle ferry from Ribandar or Old Goa onto Divar Island to cycle past emerald paddy fields and hilltop Our Lady of Compassion Church. Next door on Chorao Island, book a 6:30 AM guided kayak paddle into Dr. Salim Ali Bird Sanctuary where kingfishers and otters glide silently under mangrove tunnels.",
+        "bulletPoints": [
+          "Fontainhas (Panjim): Walk pastel-yellow Portuguese lanes early morning before bakeries open.",
+          "Netravali Budbudyachi Tali: Natural bubbling freshwater pond tucked deep inside South Goa forests.",
+          "Tambdi Surla Mahadev Temple: Goa's oldest surviving basalt Shiva temple inside Bhagwan Mahaveer Sanctuary."
+        ]
+      },
+      {
+        "heading": "6–9: South Goa Mansions & Secret Coves",
+        "content": "South Goa rewards slow travellers with 400-year-old Indo-Portuguese aristocratic homes like Menezes Braganza House in Chandor, dramatic coastal sunsets from Cabo de Rama Fort, and peaceful kayak trips out from Palolem to secluded Butterfly Beach.",
+        "bulletPoints": [
+          "Getting Around: Pre-book a private chauffeur cab for full-day South/Hinterland loops since app taxis do not operate freely across Goa.",
+          "Best Offbeat Months: October to March for calm coastal kayaks; July to September for lush spice farms and Dudhsagar forest drives."
+        ],
+        "highlightQuote": "Cross the Mandovi River by ferry to Divar Island at sunrise for the quietest Portuguese village roads in Goa."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "romantic-goa-boutique-beach-backwater",
+      "goa-premium-holiday"
+    ]
+  },
+  {
+    "slug": "kashmir-trip-cost-guide-2026",
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "How Much Does a Kashmir Trip Actually Cost? (2027 Budget Breakdown)",
+    "subtitle": "Transparent realistic costs for flights, hotels, cabs, houseboat stays, gondola tickets & food.",
+    "readTime": "8 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "/content/guides/kashmir-trip-cost-guide-2026/0.avif",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning a trip to Kashmir in 2027 but confused by wild online quotes? Here is the exact, honest budget breakdown for Budget, Mid-Range, and Luxury travelers for a 6-day holiday.",
+    "seoTitle": "Kashmir Trip Cost Breakdown 2027 – Flights, Stays & Cab",
+    "seoDescription": "How much does a 6-day Kashmir trip cost in 2027? Itemized budget for Srinagar flights, 3★–5★ hotels, Dal Lake houseboat & private cab from ₹17,499.",
+    "contentSections": [
+      {
+        "heading": "Cost Component 1: Flights to Srinagar (SXR)",
+        "content": "Direct flights from Delhi or Mumbai generally fluctuate by season. Booking 45-60 days in advance yields the most reliable rates.",
+        "bulletPoints": [
+          "Delhi - Srinagar Return: ₹6,500 – ₹11,000 per person",
+          "Mumbai / Bengaluru - Srinagar Return: ₹9,500 – ₹16,000 per person"
+        ]
+      },
+      {
+        "heading": "Cost Component 2: Stays & Houseboats (Per Night for 2 People)",
+        "content": "Kashmir offers an array of stays from authentic homestays to five-star mountain resorts.",
+        "bulletPoints": [
+          "Standard 3★ Hotel / Cozy Cottage: ₹2,200 – ₹3,800 / night",
+          "Deluxe 4★ Mountain Resort with central heating: ₹4,500 – ₹8,500 / night",
+          "Heritage Cedarwood Houseboat (Dal/Nigeen): ₹3,500 – ₹9,000 / night",
+          "Ultra Luxury 5★ (Khyber Gulmarg / Vivanta Srinagar): ₹18,000 – ₹45,000 / night"
+        ]
+      },
+      {
+        "heading": "Cost Component 3: Private Dedicated Cab & Transfers",
+        "content": "Due to scenic mountain distances, having a dedicated cab with a verified local chauffeur is standard and ensures complete comfort.",
+        "bulletPoints": [
+          "Sedan (Dzire/Etios) for 6 Days: ₹14,000 – ₹18,000 total (includes fuel, driver & tolls)",
+          "SUV (Innova/Crysta) for 6 Days: ₹20,000 – ₹26,000 total"
+        ]
+      },
+      {
+        "heading": "Summary: Total Estimated Cost for 2 People (6 Days / 5 Nights)",
+        "content": "Excluding airfare, a comfortable mid-range holiday (3-4★ stays, private cab, daily breakfast & dinner, houseboat night) typically costs ₹34,000 to ₹48,000 total (approx. ₹17,000–₹24,000 per person).",
+        "highlightQuote": "SafarTrails provides transparent, bundled pricing with zero hidden surcharges on ground."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-escape-houseboat-bliss",
+      "kashmir-honeymoon-package-luxury-houseboat",
+      "kashmir-premium-escape"
+    ]
+  },
+  {
+    "slug": "kerala-5-day-itinerary-munnar-alleppey",
+    "destinationSlug": "kerala",
+    "destinationName": "Kerala",
+    "title": "The Perfect 5-Day & 6-Day Kerala Itinerary: Munnar Tea Hills to Alleppey Houseboat",
+    "subtitle": "Hour-by-hour Western Ghats waterfall stops, Munnar sightseeing timings, Thekkady optional loop, and private Alleppey houseboat boarding rules.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Dr. Priya Nair",
+      "role": "Heritage & Wellness Specialist, Kochi",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=1200&auto=format&fit=crop",
+    "category": "Itinerary",
+    "excerpt": "Detailed day-by-day Kerala route planning from Kochi Airport through Cheeyappara Waterfalls, Munnar tea gardens, and Thekkady spice estates to sleeping aboard a private Alleppey houseboat.",
+    "seoTitle": "5-Day & 6-Day Kerala Itinerary – Munnar to Alleppey Guide",
+    "seoDescription": "Day-by-day Kerala itinerary from Kochi to Munnar tea hills, Thekkady & Alleppey private houseboat cruise. Timings, AC rules, driving hours & trip cost.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: Best Way to Pace 5–6 Days in Kerala",
+        "content": "Fly into Kochi Airport (COK) before 11:00 AM so you reach Munnar by late afternoon (130 km, ~4 hrs). Spend 2 nights in Munnar, 1 night in Thekkady (if doing a 6D/5N loop) or drive directly to Alleppey for 1 overnight private houseboat night, and finish near Fort Kochi before your return flight.",
+        "bulletPoints": [
+          "Day 1: Kochi Airport → Athirappilly (optional morning flight) or Cheeyappara & Valara Falls → Munnar.",
+          "Day 2: Eravikulam National Park (Rajamalai) → Tea Museum → Mattupetty Dam & Echo Point.",
+          "Day 3: Scenic cardamom-hills drive Munnar → Thekkady (Periyar Lake boat safari & spice walk).",
+          "Day 4: Thekkady → Alleppey boarding at 12:00 PM sharp for backwater cruise & overnight houseboat stay.",
+          "Day 5/6: 9:00 AM disembarkation → Fort Kochi Chinese Fishing Nets & Jew Town → COK Departure."
+        ]
+      },
+      {
+        "heading": "Alleppey Houseboat Timings, Meals & AC Rules Explained",
+        "content": "Unlike hotels, traditional Kerala Kettuvallam houseboats run strictly on backwater navigation timings. Boarding begins between 12:00 PM and 12:30 PM, cruising Vembanad canals until 5:30 PM when boats anchor along calm village banks (per Kerala Inland Vessel law, motors pause overnight so fishermen can cast nets).",
+        "bulletPoints": [
+          "Meals Included: Fresh welcome drink, traditional Kerala lunch (rice, sambar, avial, thoran, Karimeen fish fry on request), evening banana fritters + tea, dinner, and breakfast.",
+          "Deluxe vs Premium AC: Deluxe boats run bedroom AC from 9:00 PM to 6:00 AM; Premium/Luxury boats provide full 24-hour AC including glass-walled dining lounges."
+        ]
+      },
+      {
+        "heading": "Realistic Kerala Trip Cost (5D/4N & 6D/5N)",
+        "content": "A 6D/5N Kochi–Munnar–Thekkady–Alleppey trip with 4★ hotels, 1 night private houseboat with all meals, and a dedicated private AC sedan starts around ₹15,999 per person on twin sharing.",
+        "bulletPoints": [
+          "Eravikulam Booking Tip: Book Nilgiri Tahr park slots online 7 days early during weekends and December holidays.",
+          "Motion Sickness Note: Keep mild motion-sickness tablets handy for winding Kochi–Munnar ghat hairpins."
+        ],
+        "highlightQuote": "Land at Kochi before 11:00 AM and board your Alleppey houseboat by 12:00 PM sharp to get all 5.5 hours of daytime canal cruising."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kerala-nature-munnar-alleppey-houseboat",
+      "kerala-complete-holiday"
+    ]
+  },
+  {
+    "slug": "kerala-honeymoon-guide-houseboat-munnar-pool-villa",
+    "destinationSlug": "kerala",
+    "destinationName": "Kerala",
+    "title": "Kerala Honeymoon Guide: Private Pool Villas, Houseboats & Best Months",
+    "subtitle": "How to pick between Munnar mist resorts, Alleppey vs Kumarakom houseboats, and Marari beach villas for your honeymoon.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Dr. Priya Nair",
+      "role": "Heritage & Wellness Specialist, Kochi",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "/content/destinations/kerala/2.avif",
+    "category": "Honeymoon",
+    "excerpt": "Planning a Kerala honeymoon? Compare Alleppey vs Kumarakom backwaters, private pool villas in Munnar, candlelight houseboat upgrades, and couple budget breakdowns.",
+    "seoTitle": "Kerala Honeymoon Guide 2027 – Pool Villas & Houseboats",
+    "seoDescription": "Complete Kerala honeymoon guide: Munnar pool villas, Alleppey vs Kumarakom private houseboat comparison, romantic beaches & 6-day to 10-day costs.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: Ideal Kerala Honeymoon Route & Cost",
+        "content": "For a 6-day honeymoon, spend 2 nights in a Munnar tea-estate or private pool villa, 1 night in Thekkady spice hills, 1 romantic night aboard a 1-bedroom private Alleppey/Kumarakom houseboat, and 1 night by Fort Kochi or Marari Beach. For 8–10 days, extend south to Kovalam and Varkala cliffs.",
+        "bulletPoints": [
+          "Standard Couple Budget (6D/5N 4★ + Private Houseboat): ₹32,000 – ₹45,000 per couple excluding flights.",
+          "Luxury Honeymoon Budget (Pool Villas + Premium Full-AC Houseboat): ₹65,000 – ₹1,20,000 per couple.",
+          "Best Honeymoon Months: September to March (crisp 12°C–24°C Munnar mornings & sunny beaches)."
+        ]
+      },
+      {
+        "heading": "Alleppey vs Kumarakom: Which Backwater Base Suits Couples?",
+        "content": "Alleppey offers winding narrow village canals lined with toddy palms and paddy fields, making daytime cruising lively and scenic. Kumarakom sits along wider, ultra-quiet stretches of Vembanad Lake bordered by 5-star lakefront resorts—ideal if privacy and spa luxury top your wishlist.",
+        "bulletPoints": [
+          "Tip for Couples: Always specify a PRIVATE 1-bedroom Premium houseboat with full-time AC and private sundeck rather than shared houseboats.",
+          "Honeymoon Add-Ons: Floral bed decoration, honeymoon cake, and candlelit dinner on deck."
+        ]
+      },
+      {
+        "heading": "Romantic Stays: Munnar Pool Villas & Marari / Kovalam Coast",
+        "content": "Instead of staying inside crowded Munnar town, choose resorts around Chinnakanal, Suryanelli, or Pallivasal where valleys plunge dramatically beneath misty balconies. End with quiet coastal breezes at Marari Beach (just 30 mins from Alleppey) or Kovalam lighthouse coves.",
+        "bulletPoints": [
+          "Monsoon Honeymoon Secret (June–August): Luxury pool villas drop 30–40% in tariff while waterfalls roar.",
+          "Packing Note: Carry light woolens for chilly Munnar evenings even in winter/spring."
+        ],
+        "highlightQuote": "Book a 1-bedroom Premium full-AC houseboat in Alleppey or Kumarakom and pair it with a valley-view cottage in Chinnakanal, Munnar."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kerala-nature-munnar-alleppey-houseboat",
+      "kerala-complete-holiday"
+    ]
+  },
+  {
+    "slug": "ladakh-trip-cost-permits-packing-guide",
+    "destinationSlug": "ladakh",
+    "destinationName": "Ladakh",
+    "title": "Ladakh Trip Cost, Inner Line Permits & AMS Acclimatization Guide",
+    "subtitle": "Transparent budget breakdown for Leh flights, SUV/Innova vs bike packages, Ladakh Environment Fees, and high-altitude safety.",
+    "readTime": "8 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "/content/destinations/ladakh/2.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "How much does a 6-day Leh Ladakh package cost in 2027? Get itemized SUV, stay, flight, and permit fees—plus the essential 48-hour Leh acclimatization protocol.",
+    "seoTitle": "Ladakh Trip Cost & Permits Guide 2027 – Flights, Cab & AMS",
+    "seoDescription": "Complete Leh Ladakh budget breakdown for 2027: package prices from ₹22,999, Inner Line Permit & Environment Fee rules, oxygen safety & packing list.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: What Does a 6-Day Ladakh Trip Cost?",
+        "content": "Excluding flights, a comfortable 6 Days / 5 Nights Leh–Nubra–Pangong land package with 3★/4★ Leh hotels, Nubra boutique Swiss camps, Pangong cottages, breakfast & dinner, and a private SUV (Innova/Xylo/Scorpio) costs roughly ₹22,999 to ₹29,500 per person on twin sharing.",
+        "bulletPoints": [
+          "Round-Trip Flights (Delhi–Leh–Delhi): ₹8,500 – ₹17,000 if booked 45–60 days early.",
+          "Private Ladakh Union SUV (6 Days Leh–Nubra–Pangong–Leh): Included inside curated packages (otherwise ₹26,000–₹32,000 total vehicle charter).",
+          "Bike Rental Option (Himalayan 450 / RE 350): ₹1,800 – ₹2,500/day excluding fuel & backup van."
+        ]
+      },
+      {
+        "heading": "Ladakh Permits, Environment Fee & Postpaid SIM Rules",
+        "content": "Indian nationals need the Ladakh Environment & Wildlife Protection Fee (ILP clearance) to cross Khardung La into Nubra Valley, Pangong Tso, Turtuk, and Hanle. Foreign nationals require a Protected Area Permit (PAP) issued via a registered agency for groups of 2 or more.",
+        "bulletPoints": [
+          "Valid ID: Carry physical Aadhaar, Passport, or Voter ID with photocopies for Tangste, South Pullu & Khalsar checkpoints.",
+          "SIM Cards: Only POSTPAID Airtel, Jio, and BSNL connections work in Ladakh; prepaid SIMs from outside J&K/Ladakh have zero network.",
+          "Cash Availability: Withdraw sufficient cash in Leh Market before driving to Nubra or Pangong where card machines fail."
+        ]
+      },
+      {
+        "heading": "48-Hour Acclimatization & Essential Packing Checklist",
+        "content": "Leh Airport sits at 11,500 ft. Never drive straight up to Khardung La or Pangong Tso on Day 1. Follow a strict Day 1 complete rest rule in Leh, hydrate 4+ liters daily, and keep Day 2 light around Sangam and Hall of Fame before sleeping in lower-altitude Nubra Valley (10,000 ft) on Day 3.",
+        "bulletPoints": [
+          "Mandatory Layers: Thermal innerwear, fleece jacket, windproof outer shell, woolen cap, UV-400 sunglasses, SPF 50+ lip balm & sunscreen.",
+          "Medical Prep: Consult your physician regarding Diamox (Acetazolamide) dosage and pack portable oxygen cans for high passes."
+        ],
+        "highlightQuote": "Always fly into Leh, rest 24–36 hours at 11,500 ft, and visit Nubra Valley BEFORE sleeping at 14,270 ft Pangong Lake."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "ladakh-pangong-nubra-khardungla"
+    ]
+  },
+  {
+    "slug": "meghalaya-assam-first-timer-guide-northeast",
+    "destinationSlug": "northeast-india",
+    "destinationName": "Northeast India",
+    "title": "Meghalaya & Assam Travel Guide: Cherrapunjee, Dawki, Kaziranga & Permits",
+    "subtitle": "Complete route timing, Shillong–Dawki–Kaziranga logistics, cost breakdown, and seasonal tips for first-time Northeast travellers.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "/favicon.svg"
+    },
+    "publishedDate": "November 2026",
+    "heroImage": "/content/guides/meghalaya-assam-first-timer-guide-northeast/0.jpg",
+    "category": "Itinerary",
+    "excerpt": "Planning Meghalaya and Assam for the first time? Get the exact 6-day Guwahati–Shillong–Cherrapunjee–Dawki–Kaziranga route, Inner Line Permit rules, Umngot River crystal-water season, and realistic cab-plus-stay costs.",
+    "seoTitle": "Meghalaya & Assam Guide 2027 – Shillong, Dawki & Kaziranga",
+    "seoDescription": "First-timer Meghalaya & Assam travel guide: best months for crystal Dawki river, Kaziranga jeep safaris, Cherrapunjee waterfalls, ILP rules & trip cost.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: Best Route & Season for Meghalaya + Assam",
+        "content": "Fly into Guwahati Airport (GAU), spend 1 night in Shillong, 2 nights in Cherrapunjee (Sohra), 1 night near Dawki/Mawlynnong, and add 2 nights at Kaziranga National Park (open November to April). Visit October to April for crystal-clear emerald waters on the Umngot River in Dawki and comfortable waterfall trails; visit June to September if you want roaring monsoon waterfalls in Sohra.",
+        "bulletPoints": [
+          "Best Months for Clear Dawki River: November to March (calm water, glass-bottom boat visibility).",
+          "Best Months for Kaziranga Rhino Safari: November to April (park closes May–October).",
+          "Ideal Trip Duration: 6 Days / 5 Nights for Meghalaya alone; 8 Days / 7 Nights with Kaziranga.",
+          "Estimated Ground Package Cost: ₹18,999 – ₹24,500 per person including private SUV, stays & breakfast."
+        ]
+      },
+      {
+        "heading": "Stop-by-Stop Breakdown: Shillong, Cherrapunjee, Dawki & Kaziranga",
+        "content": "Guwahati sits just 3 hours uphill from Shillong, with Umiam Lake greeting you along the pine-fringed highway. From Shillong, base yourself in Sohra (Cherrapunjee) to cover Nohkalikai Falls, Seven Sisters Falls, Mawsmai Caves, Wei Sawdong, and the Nongriat Double Decker Living Root Bridge trek (3,500 steps round trip—start before 7:30 AM).",
+        "bulletPoints": [
+          "Laitlum Canyons & Krang Suri Falls: Combine Krang Suri's turquoise plunge pool with clean village Mawlynnong.",
+          "Dawki (Umngot River): Morning 8 AM–11 AM boating offers the clearest reflection photography before midday breeze.",
+          "Kaziranga National Park: Book Central (Kohora) or Western (Bagori) zone early-morning jeep safaris 3 weeks ahead."
+        ]
+      },
+      {
+        "heading": "Permits, Cash & Practical Tips for Northeast First-Timers",
+        "content": "Indian nationals do NOT require an Inner Line Permit (ILP) for Assam or Meghalaya. You only need an ILP when extending into Arunachal Pradesh (Tawang/Ziro), Nagaland, Mizoram, or Manipur, or a Protected Area Permit (PAP) for high-altitude border zones like Nathula and Gurudongmar in Sikkim.",
+        "bulletPoints": [
+          "Footwear: Carry high-grip waterproof trekking shoes for mossy root-bridge stone steps.",
+          "Timing Note: Sun rises around 4:45–5:30 AM and sets early (4:30–5:15 PM) across Northeast India; start sightseeing by 8:00 AM.",
+          "Cash & Network: Jio and Airtel work across Shillong and Sohra, while Dawki/border villages lose signal—carry ₹3,000–₹5,000 cash for boating and local entry fees."
+        ],
+        "highlightQuote": "Start Nongriat Double Decker trek before 7:30 AM and visit Dawki between November and March for floating-boat clarity."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "meghalaya-living-root-bridges-dawki-shillong",
+      "sikkim-explorer"
+    ]
+  },
+  {
     "slug": "rishikesh-mussoorie-corbett-weekend-guide",
     "destinationSlug": "uttarakhand",
     "destinationName": "Uttarakhand",
@@ -3145,48 +2764,6 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
-    "slug": "sikkim-nathula-permit-lachung-gurudongmar-travel-guide",
-    "destinationSlug": "sikkim",
-    "destinationName": "Sikkim",
-    "title": "Sikkim Travel Guide: Nathula Pass Permits, Lachung Snow & Best Season",
-    "subtitle": "Avoid last-minute permit rejections at Gangtok—exact ID card rules, Tsomgo & Yumthang best months, and Darjeeling add-ons.",
-    "readTime": "7 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "December 2026",
-    "heroImage": "/content/packages/sikkim-explorer/hero.jpg",
-    "category": "Best Time",
-    "excerpt": "Planning Gangtok, Tsomgo Lake, Nathula Pass, or Lachung–Yumthang Valley? Read Sikkim's strict Voter ID/Passport permit rules, open days, snow months, and 6-day package costs.",
-    "seoTitle": "Sikkim Guide 2027 – Nathula Permits, Lachung Snow & Cost",
-    "seoDescription": "Complete Sikkim guide: why Aadhaar isn't enough for Nathula/North Sikkim permits, Wed–Sun Nathula hours, Yumthang bloom & 6D/5N cost from ₹15,999.",
-    "contentSections": [
-      {
-        "heading": "Quick Answer: Sikkim Permit Rules That Catch First-Timers Off Guard",
-        "content": "Restricted areas like Tsomgo Lake, Nathula Pass (14,140 ft), Lachung/Yumthang Valley, and Lachen/Gurudongmar Lake require Protected Area Permits arranged through a registered Sikkim operator—and local Army checkpoints frequently reject Aadhaar and PAN cards.",
-        "bulletPoints": [
-          "Mandatory IDs for Adults: Original Passport OR Voter ID OR Driving License + 4 passport-size photographs.",
-          "Children Under 18: Original Birth Certificate or School ID + Passport (if held) + 4 photos.",
-          "Nathula Closed Days: Closed every Monday & Tuesday (only open Wednesday–Sunday for Indian nationals; foreign nationals not permitted at Nathula)."
-        ]
-      },
-      {
-        "heading": "When to Visit for Snow vs Rhododendron Blooms & Kanchenjunga",
-        "content": "Sikkim shines in two golden windows: Spring (March–May) fills Yumthang's Shingba Sanctuary with scarlet rhododendrons while Zero Point & Nathula still hold snow; Autumn–Early Winter (October–December) gives razor-sharp Kanchenjunga sunrises over Gangtok and Darjeeling.",
-        "bulletPoints": [
-          "6D/5N Gangtok + Darjeeling Cost: From ₹15,999/person ex-Bagdogra (IXB) or NJP.",
-          "6D/5N Gangtok + Lachung + Yumthang Cost: From ₹16,999/person including permits, stays & meals."
-        ]
-      }
-    ],
-    "relatedPackageSlugs": [
-      "sikkim-explorer",
-      "gangtok-darjeeling-himalayan-duo-6d5n"
-    ]
-  },
-  {
     "slug": "spiti-valley-road-trip-itinerary-permits-cost-guide",
     "destinationSlug": "spiti-valley",
     "destinationName": "Spiti Valley",
@@ -3234,128 +2811,6 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "spiti-valley-kaza-chandratal-road-trip-7d6n"
-    ]
-  },
-  {
-    "slug": "tempo-traveller-on-rent-delhi-price-per-km-9-12-17-20-seater",
-    "destinationSlug": "himachal-pradesh",
-    "destinationName": "Himachal Pradesh",
-    "title": "Tempo Traveller on Rent in Delhi: 9, 12, 17 & 20 Seater Price Per KM (2027)",
-    "subtitle": "Complete Delhi NCR outstation Tempo Traveller & Force Urbania rate card for Manali, Shimla, Rajasthan, Chardham Yatra & weekend family trips.",
-    "readTime": "6 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/himachal-pradesh/1.jpg",
-    "category": "Cost Breakdown",
-    "excerpt": "Looking for a 9, 12, 17, or 20-seater Tempo Traveller on rent in Delhi? Compare exact per-km rates (₹22–₹35/km), Force Urbania fares, 250 km/day billing, and driver allowance.",
-    "seoTitle": "Tempo Traveller Rent in Delhi – 9/12/17/20 Seater Per-KM Rate",
-    "seoDescription": "Rent a 9, 12, 17, or 20-seater Tempo Traveller or Force Urbania in Delhi from ₹22/km. Transparent driver allowance, tolls & all-inclusive group tour packages.",
-    "focusKeyword": "tempo traveller on rent in delhi price per km",
-    "secondaryKeywords": [
-      "12 seater tempo traveller rent delhi",
-      "17 seater tempo traveller rate per km delhi",
-      "force urbania rent in delhi per km",
-      "delhi to manali tempo traveller cost"
-    ],
-    "contentSections": [
-      {
-        "heading": "Delhi Tempo Traveller & Force Urbania Rate Card (Outstation)",
-        "content": "For family groups, corporate offsites, wedding guests, and Chardham or Himachal trips from Delhi NCR, a pushback-seat AC Tempo Traveller is far more economical and fun than booking 2–3 separate SUVs.",
-        "bulletPoints": [
-          "9-Seater / 12-Seater Standard AC Tempo Traveller: ₹22 – ₹25 per km (Min. 250 km/day)",
-          "12-Seater Maharaja (1x1 Luxury Pushback Seats): ₹25 – ₹27 per km (Min. 250 km/day)",
-          "16-Seater / 17-Seater AC Tempo Traveller: ₹24 – ₹27 per km (Min. 250 km/day)",
-          "20-Seater / 26-Seater Large Tempo Traveller: ₹27 – ₹30 per km (Min. 250 km/day)",
-          "Force Urbania Luxury Van (14 / 17 Seater, Dual AC & Suspension): ₹32 – ₹36 per km (Min. 250 km/day)"
-        ]
-      },
-      {
-        "heading": "Outstation Billing Rules, Driver Allowance & Taxes",
-        "content": "Every outstation Tempo Traveller booking from Delhi follows standard North India transport rules—check these upfront so there are zero disputes during the trip.",
-        "bulletPoints": [
-          "Minimum Daily Limit: 250 km per calendar day (e.g., 4-day Manali trip = minimum 1,000 km billed)",
-          "Driver Allowance (Bhatta): ₹500 per day for Tempo Travellers and ₹600/day for Force Urbania",
-          "State Border Taxes, Tolls & Parking: Charged at actuals on receipt, or 100% bundled into a fixed Safar Trails quote",
-          "Hill AC Policy: On steep Himalayan climbs (Manali, Shimla, Mussoorie, Kedarnath route), AC is switched off temporarily to protect engine pull"
-        ]
-      },
-      {
-        "heading": "Popular Fixed Tempo Traveller Packages from Delhi",
-        "content": "Prefer one fixed price covering vehicle, tolls, state tax, and verified hotels?",
-        "bulletPoints": [
-          "Delhi – Haridwar – Rishikesh (2D/1N, 12-Seater): ₹14,500 – ₹17,500 total vehicle",
-          "Delhi – Khatu Shyam Ji – Salasar Balaji (2D/1N, 12-Seater): ₹16,500 – ₹19,500 total vehicle",
-          "Delhi – Shimla or Manali (4D/3N – 5D/4N, 12-Seater): ₹28,500 – ₹36,500 total vehicle",
-          "Delhi – Chardham Yatra (10D/9N, 12-Seater): Custom all-inclusive group quotes starting ₹18,500/person with hotels"
-        ],
-        "highlightQuote": "Call or WhatsApp Safar Trails on +91 80766 65782 for clean, verified 9/12/17/20-seater Tempo Travellers and Force Urbania quotes in 15 minutes."
-      }
-    ],
-    "relatedPackageSlugs": [
-      "himachal-manali-solang-sissu-retreat",
-      "shimla-manali-kasol-tour-package-7d6n",
-      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n"
-    ],
-    "faqs": [
-      {
-        "question": "What is the 12-seater Tempo Traveller rate per km from Delhi?",
-        "answer": "A standard 12-seater AC Tempo Traveller from Delhi costs ₹22 to ₹25 per km (₹25–₹27/km for 1x1 Maharaja seats) with a 250 km/day minimum billing rule and ₹500/day driver allowance."
-      },
-      {
-        "question": "Is Force Urbania available for Manali and Rajasthan trips from Delhi?",
-        "answer": "Yes! Safar Trails provides 14-seater and 17-seater Force Urbania vans from Delhi NCR at ₹32–₹36/km, ideal for senior citizens and corporate groups seeking extra legroom and smoother hill suspension."
-      },
-      {
-        "question": "Can we book a Tempo Traveller with hotels included in one package?",
-        "answer": "Yes, we offer both vehicle-only outstation rentals and complete group tour packages combining Tempo Traveller, verified hotels, breakfast/dinner, tolls, and state taxes in one transparent invoice."
-      }
-    ]
-  },
-  {
-    "slug": "thailand-vs-vietnam-indian-travellers-budget-visa-guide",
-    "destinationSlug": "thailand",
-    "destinationName": "Thailand",
-    "title": "Thailand vs Vietnam for Indians (2027): Cost, Visa, Food & Weather Compared",
-    "subtitle": "Choosing your next international trip? Side-by-side comparison of Phuket–Krabi beaches vs Ha Long Bay & Da Nang highlights.",
-    "readTime": "7 min read",
-    "author": {
-      "name": "Aditi Sharma",
-      "role": "Head of Travel Planning, SafarTrails",
-      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
-    },
-    "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/thailand/1.jpg",
-    "category": "Cost Breakdown",
-    "excerpt": "Torn between Thailand and Vietnam? Compare 6-day package prices, visa rules for Indians, vegetarian food options, nightlife vs culture, and best months for both.",
-    "seoTitle": "Thailand vs Vietnam 2027 – Cost, Visa & Best Season",
-    "seoDescription": "Side-by-side Thailand vs Vietnam guide for Indian travellers: 6-day package costs, e-Visa vs visa exemption, veg food, beaches, cruises & best season.",
-    "contentSections": [
-      {
-        "heading": "Quick Comparison: Thailand vs Vietnam at a Glance",
-        "content": "Pick Thailand (Phuket, Krabi & Bangkok) if you want effortless turquoise beach lagoons, speedboat island-hopping, mega shopping malls, and zero visa paperwork under active visa-exemption rules. Pick Vietnam (Hanoi, Ha Long Bay & Da Nang–Hoi An) if you love scenic limestone bay cruises, historic lantern towns, cable-car mountains (Ba Na Hills Golden Bridge), and cultural coffee streets.",
-        "bulletPoints": [
-          "6D/5N Land Package Starting Price: Thailand from ₹27,999/person | Vietnam from ₹34,999/person.",
-          "Flight Time & Cost from India: 3.5–4.5 hrs (~₹16,000–₹24,000 return Thailand; ~₹18,000–₹27,000 return Vietnam).",
-          "Visa Formalities: Thailand offers streamlined visa-exempt entry (+ digital arrival card) | Vietnam requires ~USD 25 online e-Visa (3–5 working days).",
-          "Indian Vegetarian Dining: Both offer abundant Indian restaurants in Phuket, Bangkok, Hanoi, Da Nang & Hoi An."
-        ]
-      },
-      {
-        "heading": "Which Destination Suits Honeymooners vs Families vs Friends?",
-        "content": "Couples celebrating milestones often adore Vietnam’s romantic Ha Long overnight balcony cruises and lantern-lit Hoi An evenings, OR Krabi’s quiet cliff resorts in Thailand. Friend groups and families seeking water sports, easy nightlife, and theme parks (Safari World / Phi Phi snorkeling) tend to get maximum instant fun in Thailand.",
-        "bulletPoints": [
-          "Best Weather Window Thailand (Phuket/Krabi): November to April.",
-          "Best Weather Window Vietnam (Hanoi + Da Nang): February to April & September to November."
-        ]
-      }
-    ],
-    "relatedPackageSlugs": [
-      "thailand-bangkok-phuket-krabi-island-tour-6d5n",
-      "vietnam-hanoi-halong-bay-danang-bana-hills-6d5n"
     ]
   },
   {
@@ -3458,6 +2913,561 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
       "dev-deepawali-kashi-package-varanasi-3d2n"
+    ]
+  },
+  {
+    "slug": "andaman-islands-guide-beaches-diving-ferries",
+    "destinationSlug": "andaman",
+    "destinationName": "Andaman & Nicobar",
+    "title": "Andaman Tour Package Guide: Best Deals, Islands & Activities",
+    "subtitle": "Everything you need to know about planning an island vacation — Port Blair, Havelock, Neil Island, scuba diving, and inter-island catamaran transfers.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "SafarTrails Editorial Team",
+      "role": "Destination Specialist",
+      "avatar": "/favicon.svg"
+    },
+    "publishedDate": "2026-09-25T00:00:00Z",
+    "heroImage": "/content/destinations/andaman/1.jpg",
+    "category": "Itinerary",
+    "excerpt": "Planning an island holiday is easy with an Andaman Tour Package combining beach resorts, ferry transfers, scuba diving, and historical sightseeing across Port Blair, Havelock, and Neil.",
+    "seoTitle": "Andaman Travel Guide 2027 – Islands, Scuba & Ferry",
+    "seoDescription": "Complete Andaman tour guide: Port Blair, Havelock Radhanagar Beach, Neil Island, Makruzz ferry timings, scuba diving & 6D/5N costs from ₹22,999.",
+    "contentSections": [
+      {
+        "heading": "Why Choose an Andaman Tour Package?",
+        "content": "Planning an island holiday is easy with an Andaman Tour Package that combines hotels, sightseeing, transfers, and activities in one plan. Whether travelling with family, friends, or your partner, you can choose a package that fits your budget. Enjoy beautiful beaches, clear waters, peaceful islands, exciting activities, and a memorable vacation without the stress of detailed planning. Planning hotels, transportation, sightseeing, and inter-island ferry transfers independently can be confusing, especially if you are visiting Andaman for the first time."
+      },
+      {
+        "heading": "Top Islands and Places to Visit in Andaman",
+        "content": "An ideal Andaman holiday combines historical discovery in Port Blair with tropical relaxation on outer islands.",
+        "bulletPoints": [
+          "Port Blair — the starting point, home to historic Cellular Jail, the evening Light & Sound show, Corbyn's Cove Beach, and lively seafood markets.",
+          "Havelock Island (Swaraj Dweep) — world-famous for Radhanagar Beach (Beach No. 7), clear turquoise waters, and vibrant scuba diving and snorkeling at Elephant Beach.",
+          "Neil Island (Shaheed Dweep) — a serene, quieter island renowned for its natural living coral bridge (Howrah Bridge), shallow-water swimming at Bharatpur Beach, and Laxmanpur sunset vistas."
+        ]
+      },
+      {
+        "heading": "Top Activities to Enjoy in Andaman",
+        "content": "Scuba diving is one of the most popular experiences in Andaman with certified instructors and thriving marine life. Snorkeling at Elephant Beach offers a simpler way to view colorful reefs. Travelers also enjoy sea walks, glass-bottom boat rides, and relaxing sunset strolls on powder-soft beaches."
+      },
+      {
+        "heading": "What is Included in an Andaman Tour Package?",
+        "content": "A comprehensive package from Safar Trails covers beachfront resort stays, daily breakfast, airport transfers, luxury catamaran cruise tickets (Makruzz/Nautika), private AC cabs on each island, Cellular Jail entry passes, and dedicated on-ground coordinators at all ferry jetties."
+      },
+      {
+        "heading": "Best Time to Visit & Money-Saving Tips",
+        "content": "October to May is the ideal travel season with calm seas and clear skies. To save money, book 60–90 days ahead to secure affordable flight fares to Port Blair, choose combo packages bundling ferry tickets and transfers, and travel during October or early March to avoid peak holiday hotel surcharges."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "andaman-turquoise-havelock-scuba-dream"
+    ]
+  },
+  {
+    "slug": "first-time-rajasthan-guide-forts-deserts",
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Rajasthan Tour Package Guide: Explore Royal Rajasthan",
+    "subtitle": "A complete planning guide to forts, palaces, desert safaris, best seasons, and sensible pacing across the royal state.",
+    "readTime": "8 min read",
+    "author": {
+      "name": "SafarTrails Editorial Team",
+      "role": "Destination Specialist",
+      "avatar": "/favicon.svg"
+    },
+    "publishedDate": "2026-09-25T00:00:00Z",
+    "heroImage": "/content/guides/first-time-rajasthan-guide-forts-deserts/1.jpg",
+    "category": "Itinerary",
+    "excerpt": "If you're looking for a Rajasthan tour package, the state rewards travelers who plan around its distances and its climate — how to connect forts, lakes, and desert towns without wasting days on the road.",
+    "seoTitle": "Rajasthan First-Timer Guide 2027 – Forts, Deserts & Cost",
+    "seoDescription": "Plan your Rajasthan tour circuit across Jaipur, Jodhpur, Jaisalmer Thar Desert & Udaipur lakes—ideal route order, Oct–Mar weather & package prices.",
+    "contentSections": [
+      {
+        "heading": "Why plan Rajasthan with a structured itinerary",
+        "content": "If you're looking for a Rajasthan tour package, the short answer is this: the state rewards travelers who plan around its distances and its heat. Rajasthan is large, its top cities are spread across hundreds of kilometers, and a good package connects together forts, lakes, and desert towns without wasting your days on the road. This guide walks through what a well-built Rajasthan trip actually looks like, what it should include, when to go, and how to avoid the planning mistakes that trip up first-time visitors."
+      },
+      {
+        "heading": "Places Covered in a Rajasthan Tour Package",
+        "content": "A well-planned circuit balances cultural sightseeing with comfortable driving times between cities.",
+        "bulletPoints": [
+          "Jaipur — the Pink City, where most itineraries begin or end with strong air and rail connectivity. Amber Fort, City Palace, Hawa Mahal, and Jantar Mantar are standard stops.",
+          "Udaipur — built around Lake Pichola, usually the most romantic and photogenic stop with City Palace, Jag Mandir, and sunset boat rides.",
+          "Jodhpur — the Blue City, centered on Mehrangarh Fort towering 400 feet over indigo-painted old town alleyways and Jaswant Thada.",
+          "Jaisalmer — deep in the Thar Desert with its living Golden Sandstone Fort, Patwon Ki Haveli, and luxury Swiss desert camps with camel/jeep safaris at Sam Sand Dunes.",
+          "Pushkar & Bikaner — Pushkar offers sacred lake ghats and the world-famous camel fair; Bikaner offers the gilded Junagarh Fort and camel breeding farms.",
+          "Mount Abu — Rajasthan's sole hill station, featuring the intricate marble Dilwara Jain temples."
+        ]
+      },
+      {
+        "heading": "Best Time to Plan Your Rajasthan Trip",
+        "content": "Rajasthan has a desert climate with wide daily temperature variations. October to March is generally the most comfortable time to visit with pleasant sunny days and cool evenings. December and January can be particularly cold at night in desert areas like Jaisalmer and Bikaner, so warm layers are essential. April to June brings intense summer heat, while July to September brings monsoon rains with lower tourist crowds and greener landscapes."
+      },
+      {
+        "heading": "What is Included and Excluded in a Quality Package",
+        "content": "Standard packages from Safar Trails cover comfortable accommodation (heritage havelis or premium hotels), private AC vehicle with dedicated driver for interstate transfers and local sightseeing, airport/station pickups and drops, daily breakfast (and dinner on desert/heritage plans), and 24x7 support. Monument entry tickets, camera fees, adventure activities, lunches, and personal expenses are budgeted separately."
+      },
+      {
+        "heading": "Transportation and Sightseeing Pacing",
+        "content": "Private vehicle transfers are the most practical way to travel between cities in Rajasthan, where intercity drives take 4 to 6 hours. Having a dedicated car and driver for the entire trip eliminates the hassle of renegotiating local taxis in every city. Limit sightseeing to two major attractions per day so the journey never feels rushed."
+      },
+      {
+        "heading": "Frequently Asked Questions",
+        "content": "How many days do I need? A meaningful trip covering 3 to 4 major cities needs 6 to 7 days. Is Rajasthan safe for solo female travelers and families? Yes, it is one of India's most established tourism circuits; dedicated private transport provides reliable peace of mind."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "royal-rajasthan-heritage-desert-dunes",
+      "udaipur-tour-package-city-palace-lake-pichola-3d2n"
+    ]
+  },
+  {
+    "slug": "manali-shimla-first-timer-guide-himachal",
+    "destinationSlug": "himachal-pradesh",
+    "destinationName": "Himachal Pradesh",
+    "title": "Shimla, Manali & Kasol Tour Guide: Best Routes, Stays & Tips",
+    "subtitle": "How to plan the quintessential Himachal holiday across colonial heritage, alpine adventures, Atal Tunnel, and serene Parvati Valley.",
+    "readTime": "8 min read",
+    "author": {
+      "name": "SafarTrails Editorial Team",
+      "role": "Destination Specialist",
+      "avatar": "/favicon.svg"
+    },
+    "publishedDate": "2026-09-25T00:00:00Z",
+    "heroImage": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=1200&auto=format&fit=crop",
+    "category": "Itinerary",
+    "excerpt": "Planning a holiday in Himachal Pradesh? A Shimla Manali Kasol tour package gives you a mix of colonial charm, snowy valleys, adventure sports, and riverside tranquility in one seamless trip.",
+    "seoTitle": "Shimla, Manali & Kasol Guide 2027 – Routes, Snow & Stays",
+    "seoDescription": "Plan a Himachal road trip from Delhi or Chandigarh covering Shimla, Kufri, Solang Valley, Atal Tunnel Sissu & Kasol—best months, stays & package cost.",
+    "contentSections": [
+      {
+        "heading": "Why Choose a Combined Shimla, Manali & Kasol Tour",
+        "content": "Planning a holiday in Himachal Pradesh but finding it difficult to choose the right places? A Shimla Manali Kasol tour package gives you a mix of beautiful hill stations, peaceful valleys, adventure activities, and memorable mountain experiences in one trip. With Safar Trails, you explore the colonial heritage of Shimla, the high-altitude adventure of Manali, and the serene riverside ambiance of Kasol in Parvati Valley with a thoughtfully planned itinerary and dedicated private transport."
+      },
+      {
+        "heading": "Highlights of Each Destination",
+        "content": "Each destination brings a unique flavor to your mountain holiday.",
+        "bulletPoints": [
+          "Shimla (Queen of Hills) — The Ridge, Mall Road, neo-Gothic Christ Church, Jakhu Temple panoramas, and scenic pine forests of Kufri and Green Valley.",
+          "Manali — Wooden Hadimba Temple, old cedar groves of Van Vihar, natural hot sulphur springs at Vashisht, bohemian Old Manali cafés, and snow excursions to Solang Valley.",
+          "Atal Tunnel & Sissu — Drive through the 9.02 km engineering marvel into Lahaul Valley to witness dramatic trans-Himalayan landscapes and waterfalls.",
+          "Kasol & Manikaran — Parvati Valley pine trails, peaceful Chalal village walk, and holy Manikaran Sahib gurudwara with natural thermal hot springs."
+        ]
+      },
+      {
+        "heading": "Best Time to Visit Himachal",
+        "content": "Summer (March to June) brings pleasant weather, clear mountain skies, and ideal sightseeing conditions. Winter (October to February) is the favorite season for snow enthusiasts, with snowfall possible in Kufri, Solang, and Sissu. Monsoon (July to September) offers lush green landscapes with lower hotel rates, though mountain road conditions should always be checked."
+      },
+      {
+        "heading": "Transportation & Inclusions",
+        "content": "Standard packages from Safar Trails include private AC vehicle transfers from Delhi or Chandigarh for the entire circuit, verified 3★/4★ mountain accommodations, daily breakfast and dinner, driver allowances, toll and parking charges, and 24x7 on-ground assistance."
+      },
+      {
+        "heading": "Frequently Asked Questions",
+        "content": "How many days are recommended? A 6 Nights / 7 Days itinerary (2N Shimla, 2N Manali, 2N Kasol) provides the ideal balance without rushing. Is the trip suitable for families and honeymooners? Yes, stays and pace can be customized with special inclusions like candlelight dinners or spacious family suites."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "shimla-manali-kasol-tour-package-7d6n",
+      "himachal-manali-solang-sissu-retreat",
+      "shimla-tour-package-kufri-mall-road-3d2n"
+    ]
+  },
+  {
+    "slug": "darjeeling-tour-package-guide-best-time-places-cost",
+    "destinationSlug": "northeast-india",
+    "destinationName": "Darjeeling",
+    "title": "Darjeeling Tour Package Guide: Best Time, Places & Cost",
+    "subtitle": "What to see, when to go, how to get there, and what a package should actually include.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "SafarTrails Editorial Team",
+      "role": "Destination Specialist",
+      "avatar": "/favicon.svg"
+    },
+    "publishedDate": "2026-09-24T00:00:00Z",
+    "heroImage": "/content/destinations/darjeeling/1.jpg",
+    "category": "Itinerary",
+    "excerpt": "When to go, what to see, how to reach Darjeeling, and what a tour package should really include — Tiger Hill, the toy train, Batasia Loop and the tea gardens.",
+    "seoTitle": "Darjeeling Travel Guide 2027 – Tiger Hill, Cost & Time",
+    "seoDescription": "Plan a Darjeeling trip: Tiger Hill Kanchenjunga sunrise, Batasia Loop, Toy Train, tea estates, Bagdogra cab transfers & package costs from ₹12,500.",
+    "contentSections": [
+      {
+        "heading": "Why plan Darjeeling as a package rather than piece by piece",
+        "content": "Darjeeling is one of India's most charming hill stations — misty mountains, tea gardens, colonial-era streets, and on a clear morning, the Himalayas. It is also a place where the logistics eat the holiday if you let them: the drive up from Bagdogra, a cab for sightseeing that is spread across hillsides, a Tiger Hill start that means leaving the hotel at four in the morning. A package exists to take that off your plate. Stays, transfers and the sightseeing order are arranged in advance, so what you spend your time on is the hills rather than the arranging.",
+        "highlightQuote": "The transfer from Bagdogra is three to four hours of winding mountain road. Treat it as part of the trip, not a chore before it."
+      },
+      {
+        "heading": "Best time to visit Darjeeling",
+        "content": "The season decides what you actually get to see, and in Darjeeling that mostly means whether Kanchenjunga is out or behind cloud. Autumn and spring are what most travellers pick, for good reason.",
+        "bulletPoints": [
+          "March to May — spring. Pleasant weather, flowers out, comfortable for sightseeing.",
+          "June to September — monsoon. Heavy rain and occasional landslides on the hill roads, but the hills are at their greenest and rates are at their lowest.",
+          "October to November — the clearest mountain views of the year, pleasant temperatures, and the busiest booking window.",
+          "December to February — cold, quiet, and lovely if you want the cosy version. Snow is possible but never promised."
+        ]
+      },
+      {
+        "heading": "Top places to visit in Darjeeling",
+        "content": "A first trip to Darjeeling tends to cover the same handful of places, and they are on the list because they earn it.",
+        "bulletPoints": [
+          "Tiger Hill — the sunrise viewpoint. You leave in the dark; on a clear day the Himalayan peaks light up one after another.",
+          "Batasia Loop — where the Darjeeling Himalayan Railway spirals through the hills, with a war memorial and mountain views at the same stop.",
+          "Darjeeling Himalayan Railway — the toy train, a UNESCO World Heritage listing, and the best-known thing about the town.",
+          "Himalayan Mountaineering Institute — the history of Himalayan climbing, next to the zoo and worth an hour.",
+          "Padmaja Naidu Himalayan Zoological Park — snow leopards and red pandas; the one children ask about afterwards.",
+          "Japanese Peace Pagoda — quiet, and one of the better views back over the town.",
+          "Happy Valley Tea Estate — how Darjeeling tea is actually made, in the gardens it comes from."
+        ]
+      },
+      {
+        "heading": "How many days do you need, and which package length",
+        "content": "Three to four days cover the main attractions at a relaxed pace, which is the honest answer to the question people ask most. A 2 nights / 3 days package suits a short break and covers Tiger Hill, Batasia Loop, the Mountaineering Institute and the local markets. A 3 nights / 4 days package leaves room for a tea estate and an unhurried day. For a longer Himalayan trip, Darjeeling pairs naturally with Gangtok, adding Sikkim to the same journey. There are also versions shaped for couples, families, groups and honeymooners — the difference is usually pace and hotel, not the sightseeing list."
+      },
+      {
+        "heading": "What a Darjeeling package usually includes — and what it does not",
+        "content": "Inclusions vary between operators, which is exactly why they are worth reading before you pay rather than after. A typical package covers:",
+        "bulletPoints": [
+          "Hotel accommodation, usually with daily breakfast",
+          "Airport or railway station transfers",
+          "Local sightseeing by private or shared vehicle",
+          "Driver or on-trip assistance",
+          "Pickup and drop-off"
+        ],
+        "highlightQuote": "Entry tickets, the toy train ticket, permits, extra meals and personal spending are commonly excluded. Ask about those four before you compare two prices."
+      },
+      {
+        "heading": "What a Darjeeling tour package costs",
+        "content": "Price moves with season, hotel category, group size, trip length, whether the vehicle is private or shared, and which activities are inside the price rather than outside it. Budget packages lean on affordable hotels and shared transport; premium ones on better stays, a private vehicle and a flexible itinerary. Comparing two packages on price alone is how people end up surprised — compare the itinerary, where the hotel actually is, the transport, the inclusions and the cancellation terms, and the cheaper one often stops looking cheaper."
+      },
+      {
+        "heading": "How to reach Darjeeling",
+        "content": "Bagdogra Airport is the nearest airport, connected to most major Indian cities, and the road up to Darjeeling takes three to four hours from there. New Jalpaiguri (NJP) is the nearest major railway station, with taxis and shared vehicles for the same climb. From Siliguri the drive is popular in its own right — winding mountain roads, tea gardens on both sides, and the temperature dropping as you go."
+      },
+      {
+        "heading": "Things to do, and what to eat",
+        "content": "Beyond the viewpoints: an early start for the Tiger Hill sunrise, a toy train ride, a walk around Chowrasta, a monastery or two, and time in the tea gardens. The food leans Tibetan and Nepali — momos everywhere, thukpa when it is cold, and the old bakeries for everything in between. And Darjeeling tea, which is worth drinking where it is grown. For photographers the mix of colonial buildings, market colour, mist and mountain is hard to beat."
+      },
+      {
+        "heading": "Practical tips before you go",
+        "content": "None of this is complicated, and all of it saves a bad morning.",
+        "bulletPoints": [
+          "Pack for the season, in layers. Evenings are cold even outside winter.",
+          "Start early, especially for viewpoints — Tiger Hill means leaving around 4am.",
+          "Keep the plan flexible. Mountain weather changes faster than an itinerary can.",
+          "In peak season, book the hotel and the vehicle well ahead.",
+          "Carry shoes you can walk slopes in. Several attractions involve uneven ground.",
+          "Respect local communities, carry your litter out, and travel lightly."
+        ]
+      },
+      {
+        "heading": "How to choose between two packages",
+        "content": "Start from what matters to your group: couples usually want a relaxed pace and a view from the room, families want short drives and a convenient hotel. Then compare the same six things across both quotes.",
+        "bulletPoints": [
+          "Nights and days, counted the same way",
+          "Hotel category and, more importantly, where it is",
+          "Private vehicle or shared",
+          "Which sightseeing is inside the price",
+          "Meals included",
+          "Cancellation and change terms, and any charge that only appears later"
+        ],
+        "highlightQuote": "A transparent itinerary is the whole point. If you cannot tell what you are paying for, that is the answer."
+      },
+      {
+        "heading": "A sample four-day shape",
+        "content": "Day 1: arrive, check in, and walk Chowrasta and Mall Road. Day 2: Tiger Hill for sunrise, then Batasia Loop, the Mountaineering Institute and the local attractions. Day 3: a tea estate, the toy train, the Peace Pagoda, evening free. Day 4: breakfast, souvenirs and the onward drive. That is a shape rather than a booking — Safar Trails' own Darjeeling trip runs 5 days and 4 nights from Bagdogra and is linked below, and either can be adjusted for your dates and pace."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "darjeeling-tour-package-tiger-hill-toy-train-5d4n"
+    ]
+  },
+  {
+    "slug": "goa-tour-package-guide-north-south-cost-season",
+    "destinationSlug": "goa",
+    "destinationName": "Goa",
+    "title": "Goa Tour Package Guide: North vs South, Cost & Season",
+    "subtitle": "How many days you actually need, which half of Goa to stay in, and what a package leaves out.",
+    "readTime": "8 min read",
+    "author": {
+      "name": "SafarTrails Editorial Team",
+      "role": "Destination Specialist",
+      "avatar": "/favicon.svg"
+    },
+    "publishedDate": "2026-09-24T00:00:00Z",
+    "heroImage": "/content/destinations/goa/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "North Goa or South, how many days you actually need, what a package includes and what it leaves out, and when to go — before you compare two quotes.",
+    "seoTitle": "Goa Travel Guide 2027 – North vs South, Cost & Best Time",
+    "seoDescription": "North Goa nightlife vs South Goa beaches: compare resort areas, how many days you need, Oct–Mar season & 4D–5D package costs from ₹12,999.",
+    "contentSections": [
+      {
+        "heading": "The one decision that shapes a Goa package: North or South",
+        "content": "Most Goa packages run three to six days, and weekend travellers often book 2N/3D. What varies most between operators is not the hotel but how the trip is split. North Goa — Baga, Calangute, Anjuna, Candolim — is where the nightlife, the markets and the water sports are. South Goa — Palolem, Colva, Benaulim — is quieter, less crowded and more resort-shaped. A well-planned package usually gives you a taste of both rather than committing to one side. Group size matters too: couples and small groups tend towards private cabs and boutique stays, families and larger groups towards tempo travellers and mid-range hotels near the main beach belt.",
+        "highlightQuote": "Three to four days covers North Goa properly. If South Goa is also on your list, plan five days or it will feel rushed."
+      },
+      {
+        "heading": "Places a Goa package usually covers",
+        "content": "Not every package covers all of these, and the honest ones tell you which are in before you pay.",
+        "bulletPoints": [
+          "Baga and Calangute — the busiest stretch: water sports, beach shacks, nightlife",
+          "Candolim and Sinquerim — quieter than Baga, resorts and casual dining",
+          "Anjuna and Vagator — flea markets, clifftop viewpoints, a more laid-back crowd",
+          "Old Goa — the Basilica of Bom Jesus and Se Cathedral, a UNESCO World Heritage Site",
+          "Panaji — the state capital, the Fontainhas Latin Quarter and the Mandovi riverfront",
+          "Dona Paula and the Mandovi river — where the sunset cruises run from",
+          "South Goa beaches — Colva, Benaulim and Palolem, usually added at four days or more",
+          "Dudhsagar Waterfalls — a long drive and often a jeep safari through the forest section; best in and just after the monsoon"
+        ]
+      },
+      {
+        "heading": "A four-night, five-day Goa shape",
+        "content": "Day 1: arrive, check in, Calangute and Baga Beach, evening free. Day 2: North Goa — Fort Aguada, Candolim Beach, Anjuna, Vagator and Chapora Fort. Day 3: the heritage and southern run — Basilica of Bom Jesus, Se Cathedral, Dona Paula, Miramar and Colva Beach. Day 4: a full day at leisure, with optional water sports or a dolphin trip, and time for the markets. Day 5: breakfast, check-out and the drop at the airport or station. Safar Trails' own Goa trips are linked below and follow this shape, adjusted for your dates and how much of each side you want."
+      },
+      {
+        "heading": "Best time to go",
+        "content": "Goa works all year, but the trip changes completely with the season.",
+        "bulletPoints": [
+          "November to February — peak season. Pleasant weather, every shack open, the markets and events running on schedule. Also the most expensive, so book ahead, especially around Christmas and New Year.",
+          "March to May — warmer and more humid, but better hotel rates and smaller crowds.",
+          "June to September — monsoon. Many shacks close and water sports pause, but the rivers and waterfalls, Dudhsagar included, are at their most dramatic. A greener, quieter trip rather than a beach one.",
+          "October — a transition month. The rain tapers off and shacks begin reopening, though the first half can still be unpredictable."
+        ]
+      },
+      {
+        "heading": "How to reach Goa",
+        "content": "By air: Dabolim Airport near Vasco da Gama, and the newer Manohar International Airport (Mopa) in the north. They are at opposite ends of the state, so pick the one that matches where you are staying. By train: the Konkan Railway connects to Mumbai and on towards Mangalore, and the South Western line runs through Madgaon (Margao), which is the station most visitors use. By road: national highways from Mumbai, Pune and Bangalore, with overnight buses a common budget option. Airport or station pickup is arranged as part of the package, along with transport for the rest of the trip."
+      },
+      {
+        "heading": "What a Goa package costs",
+        "content": "There is no single fixed price, and any number you see online is a starting point rather than a quote. What actually moves it: the season, since peak (November to February) costs noticeably more than the off-season; the hotel category, where a guesthouse and a four-star beach resort are worlds apart; group size, because per-person cost falls as transport is shared; the number of nights; and the inclusions, since a package with water sports, a cruise or a Dudhsagar day trip built in costs more than a stay-and-sightseeing one. Rather than quote a generic figure, the useful thing is a quote against your real dates and hotel preference."
+      },
+      {
+        "heading": "Included, and not included",
+        "content": "Most standard Goa packages include hotel accommodation for the nights booked, breakfast (confirm the exact meal plan), airport or railway station transfers, the local sightseeing in the itinerary, and a private or shared cab depending on the tier. The exclusions are where the surprises live.",
+        "bulletPoints": [
+          "Flights and train tickets",
+          "Lunch and dinner, unless specifically mentioned",
+          "Entry fees at forts, churches and museums",
+          "Water sports and adventure activities — usually paid add-ons at the beach, even when the itinerary mentions them",
+          "Alcohol and personal expenses",
+          "The Dudhsagar jeep safari, unless it is written into the itinerary",
+          "GST and other applicable taxes"
+        ],
+        "highlightQuote": "This list varies by operator. Ask for a written breakdown before you confirm anything."
+      },
+      {
+        "heading": "Where you stay matters more in Goa than most places",
+        "content": "Budget stays are guesthouses and 2-star hotels, usually a short walk from the main beaches. Mid-range is 3-star with a pool and a better location, which is what most families take. Premium is the 4- and 5-star beach resorts, concentrated around Candolim, Sinquerim and South Goa. Beach access and the distance to nightlife or quiet change street by street here, so be specific about the kind of area you want rather than only the star rating."
+      },
+      {
+        "heading": "Getting around",
+        "content": "Goa is compact and transport is one of the easier parts to plan. Private cabs for airport transfers and full-day sightseeing are the standard in an organised package. Self-drive scooters and bikes are popular with independent travellers but are not usually part of a package, and an Indian driving licence or an international permit is legally required. Ferries across the Mandovi and Zuari are a practical and scenic shortcut between some points. Ride-hailing apps work in the main tourist belts and are unreliable outside them. One thing worth clarifying before you travel: private transport in a package normally covers point-to-point sightseeing and transfers rather than being on call all day."
+      },
+      {
+        "heading": "Who Goa suits, and what to book",
+        "content": "Couples do well with North Goa's beach resorts plus two quieter nights in the south — a good split between energy and downtime. Families are better off in a mid-range hotel near a calmer beach like Candolim or Colva, with a lighter sightseeing pace that leaves room for the pool. Friends and groups head for the Baga–Calangute belt, where nightlife, water sports and shared accommodation are easiest to arrange. First-time visitors get more out of a package that covers both halves, because Goa is a good deal more than the party image it carries."
+      },
+      {
+        "heading": "Practical tips",
+        "content": "Six things worth knowing before you book.",
+        "bulletPoints": [
+          "Book well ahead for November to February, especially Christmas and New Year",
+          "Carry sunscreen and light cotton clothing whatever the season",
+          "Water sports operators vary in safety standards — use the ones with visible licensing and life jackets",
+          "Check whether the hotel is on the beach or a few streets back; it changes both price and convenience",
+          "In the monsoon, confirm which shacks and activities are actually open before finalising anything",
+          "Carry cash for smaller vendors and the local markets"
+        ]
+      },
+      {
+        "heading": "Common questions",
+        "content": "How many days are enough? Three to four for North Goa; at least five if you want South Goa as well. North or South for a first trip? Neither is objectively better — North for beaches, nightlife and markets, South for quiet beaches and resort stays, and both if time allows. A 2N/3D package is a North Goa weekend: hotel, breakfast, airport transfer, two or three beaches and one heritage or market stop, with no room for the south. A 3N/4D covers North Goa properly. A 4N/5D is the right length for both halves — two or three days north, one or two south, with a day for water sports or a cruise. Are water sports included? Generally no; they are paid add-ons at the beach even when the itinerary names them. Do packages include flights? Not usually, though they can be bundled in on request."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "romantic-goa-boutique-beach-backwater",
+      "goa-premium-holiday"
+    ]
+  },
+  {
+    "slug": "kerala-tour-package-guide-routes-cost-best-time",
+    "destinationSlug": "kerala",
+    "destinationName": "Kerala",
+    "title": "Kerala Tour Package Guide: Routes, Cost & Best Time",
+    "subtitle": "Kochi, Munnar, Thekkady and Alleppey — how the route works, what it costs, and how to shape it around your dates.",
+    "readTime": "8 min read",
+    "author": {
+      "name": "SafarTrails Editorial Team",
+      "role": "Destination Specialist",
+      "avatar": "/favicon.svg"
+    },
+    "publishedDate": "2026-09-24T00:00:00Z",
+    "heroImage": "/content/destinations/kerala/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Kochi, Munnar, Thekkady and Alleppey — what a Kerala tour package covers, what it costs, when to go, and how to shape the route around your own dates.",
+    "seoTitle": "Kerala Travel Guide 2027 – Routes, Houseboat & Cost",
+    "seoDescription": "Plan Kochi, Munnar, Thekkady & Alleppey backwater houseboats: ideal route order, Sept–Mar peak season, private AC cab options & trip budget.",
+    "contentSections": [
+      {
+        "heading": "What a Kerala tour package actually covers",
+        "content": "A Kerala trip is usually a hill station, the backwaters and a coastal or heritage town, spread across four to eight days depending on how much you want to see. Most travellers combine Kochi, Munnar, Thekkady and Alleppey into one loop, and the order can be reversed or trimmed to fit your flights. The parts that make up a package are the same everywhere; what changes is the hotel category, the vehicle and how much is inside the price.",
+        "bulletPoints": [
+          "Accommodation across 3-star, 4-star or 5-star properties, chosen to your budget",
+          "Private transport for sightseeing and the drives between towns, sized to the group",
+          "Meals as per the plan — breakfast in most packages, the rest optional",
+          "Sightseeing at each stop, planned around the days you have",
+          "A houseboat night in Alleppey or Kumarakom, where the itinerary includes one",
+          "Route, hotels, vehicle and activities all adjustable"
+        ],
+        "highlightQuote": "Popular route: Kochi – Munnar – Thekkady – Alleppey. Best for couples, families and groups; four to eight days."
+      },
+      {
+        "heading": "The four places most itineraries are built from",
+        "content": "Almost every Kerala package is some arrangement of these four, and knowing what each one is for makes it much easier to decide what to drop when you are short of days.",
+        "bulletPoints": [
+          "Kochi — usually the start or the end. Fort Kochi's colonial streets, the Chinese fishing nets, and an easy coastal pace to arrive into or leave from.",
+          "Munnar — the best-known hill station. Tea gardens, cool weather, viewpoints and waterfalls; comfortably two days.",
+          "Thekkady — Periyar Wildlife Sanctuary and the spice plantations. The nature-focused break in the middle of the trip.",
+          "Alleppey — the backwaters, and the houseboat night that is the single most requested thing in any Kerala package."
+        ],
+        "highlightQuote": "With more days you can add Kumarakom, Wayanad, Kovalam, Varkala, Vagamon or Bekal."
+      },
+      {
+        "heading": "A five-day Kerala route, day by day",
+        "content": "Day 1: arrive in Kochi and drive up to Munnar, watching the landscape change as you climb; evening free. Day 2: a full day in Munnar — tea gardens, viewpoints, waterfalls, with time to stop for photographs. Day 3: Munnar to Thekkady through more hill country, with a spice plantation visit or an evening activity depending on arrival time. Day 4: Thekkady to Alleppey, check into the houseboat or a backwater-facing hotel, and cruise the canals into the evening. Day 5: back to Kochi for your flight or train. That is a shape, not a fixed booking — it stretches, shortens and rearranges, and Safar Trails' own Kerala trips are linked below."
+      },
+      {
+        "heading": "Best time to visit Kerala",
+        "content": "There is no single best month; it depends on whether you are optimising for weather, price or quiet.",
+        "bulletPoints": [
+          "October to February — the most comfortable window for sightseeing, cooler and drier in both the hills and the backwaters. It is also the busiest, so hotels and houseboats fill early.",
+          "March to May — warmer, especially in the lowlands and on the water, but fewer crowds. Munnar stays pleasant through it.",
+          "June to September — the monsoon. Everything is greener, it is the season people come for Ayurveda, and rates are lowest. Heavy rain can move a schedule, so keep the plan loose."
+        ]
+      },
+      {
+        "heading": "How to reach Kerala",
+        "content": "By air: Kerala has four airports — Cochin, Trivandrum, Calicut and Kannur. Which one suits you depends on the route; Cochin is usually right if the trip starts with Kochi and Munnar. By train: Ernakulam (Kochi), Thiruvananthapuram, Kozhikode and Kottayam are the main stations, well connected to most Indian cities. By road: Kerala is easy to reach from Tamil Nadu and Karnataka if you are driving in."
+      },
+      {
+        "heading": "What a Kerala package costs, and why there is no single number",
+        "content": "Price moves with travel dates, number of travellers, nights, hotel category, vehicle type, which destinations are in, the meal plan, whether a houseboat is included, and any activities added. Packages usually tier into three: Budget, with 3-star stays, a standard vehicle and the essential sightseeing; Premium, with 4-star hotels and slightly better transport; and Luxury, with 5-star resorts, higher-end houseboats and a more curated trip. A generic figure would be wrong for most people, which is why it is quoted against your actual dates, group and hotel preference instead."
+      },
+      {
+        "heading": "Included, and not included",
+        "content": "Worth reading before you pay rather than after. A Kerala package typically covers accommodation for the nights booked, breakfast as per the meal plan, private transport for sightseeing and the intercity drives, airport or station transfers, the sightseeing in the finalised itinerary, and the driver, parking and toll charges.",
+        "bulletPoints": [
+          "Not included: flights and train tickets",
+          "Lunch and dinner, unless the meal plan says otherwise",
+          "Monument and attraction entry tickets",
+          "Adventure and optional activities",
+          "Camera or video charges at sightseeing spots",
+          "Travel insurance, personal expenses, and any sightseeing beyond the agreed itinerary",
+          "GST and applicable taxes, where not stated as included"
+        ],
+        "highlightQuote": "You get the exact inclusions and exclusions in writing before you confirm. If a quote will not give you that list, that is the answer."
+      },
+      {
+        "heading": "Hotels, vehicles and what fits your group",
+        "content": "Accommodation runs Standard (3-star and comfortable value stays), Premium (4-star hotels and resorts with more amenities) and Luxury (5-star resorts and premium houseboats). Actual hotels depend on availability, dates, location and budget. Transport is chosen by group size — a sedan for couples and small groups, an SUV for families, a tempo traveller for a larger group travelling together — and covers airport and station transfers plus the drives between Kochi, Munnar, Thekkady and Alleppey."
+      },
+      {
+        "heading": "Who Kerala suits, and how the plan changes",
+        "content": "Couples: hill-station stays, a houseboat night and a private vehicle make it an easy, unhurried trip. Honeymooners: Munnar's tea-garden resorts and the Alleppey houseboats, at a slower pace. Families: comfortable hotels, short drives and a flexible sightseeing rhythm, adjustable for young children or elderly parents. Friends and groups: a bigger vehicle and the freedom to add or drop stops. Senior travellers: fewer hours in the car, more time in each place."
+      },
+      {
+        "heading": "Practical tips",
+        "content": "Small things that make a Kerala trip go smoothly.",
+        "bulletPoints": [
+          "Book hotels and houseboats early in peak season — they genuinely run out.",
+          "Keep the plan flexible through the monsoon.",
+          "Pack light, breathable clothing, and rain protection from June to September.",
+          "Do not over-pack the itinerary. Kerala is better slow.",
+          "Confirm houseboat timings, meals and cabin type before you travel.",
+          "Carry original ID, comfortable footwear and some cash for small purchases."
+        ]
+      },
+      {
+        "heading": "Common questions",
+        "content": "How many days? Five to seven covers Kochi, Munnar, Thekkady and Alleppey comfortably; a seven-day version leaves room for Kumarakom, Wayanad or a coastal stop like Varkala. Two days is really only enough for one region — Kochi with a short backwater run, or Munnar on its own. For couples, Munnar plus Alleppey is the combination that works, with a beach stop added if you want one. Flights are not included by default, but they can be added to the quote if you would rather book everything together — send your departure city and dates. Travelling by train works just as well: the itinerary is planned around your arrival and departure stations, with transfers included."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kerala-nature-munnar-alleppey-houseboat",
+      "kerala-complete-holiday"
+    ]
+  },
+  {
+    "slug": "best-time-to-visit-kashmir",
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "Best Time to Visit Kashmir: Month-by-Month Guide for Snow, Tulips & Chinar",
+    "subtitle": "From sub-zero ski slopes in Gulmarg to 1.5 million blooming tulips in Srinagar, find your ideal season.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Tariq Mir",
+      "role": "Senior Destination Specialist, Srinagar",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "January 2026",
+    "heroImage": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=1200&auto=format&fit=crop",
+    "category": "Best Time",
+    "excerpt": "The best time to visit Kashmir depends on your travel goals: March to May offers blooming flowers and the Indira Gandhi Tulip Garden, June to August provides cool summer weather for families, September to November showcases golden Chinar leaves, and December to February brings heavy snowfall and Gulmarg skiing.",
+    "seoTitle": "Best Time to Visit Kashmir 2027 – Snow, Tulips & Months",
+    "seoDescription": "Month-by-month Kashmir travel guide: Dec–Feb Gulmarg snowfall, late Mar–Apr Tulip Festival, Jun–Aug meadows & Sept–Nov golden Chinar leaves.",
+    "contentSections": [
+      {
+        "heading": "Quick Answer: When is the Best Time to Visit Kashmir?",
+        "content": "Overall, the best time to visit Kashmir is from March to October for pleasant sightseeing, blooming meadows, and family holidays, and from December to February for snow lovers, honeymooners, and skiing in Gulmarg. Temperatures range from -8°C in peak winter to 28°C during mid-summer.",
+        "bulletPoints": [
+          "Best for Snow & Skiing: December, January, February (Gulmarg, Sonamarg, Pahalgam).",
+          "Best for Flowers & Tulip Garden: Late March to late April (Srinagar).",
+          "Best for Families & Summer Relief: May, June, July, August (All valleys pleasant).",
+          "Best for Romantic Autumn Scenery: September, October, November (Golden Chinar trees & apple harvest).",
+          "Average Package Cost: Custom 6-day itineraries range from ₹16,999 to ₹24,500 per person including private cab, stays, and Dal Lake houseboat."
+        ]
+      },
+      {
+        "heading": "Spring (March to May): The Grand Bloom & Tulip Festival",
+        "content": "Spring is Kashmir’s most colorful awakening. The snow begins to melt in the lower valleys, filling rivers with fresh mountain run-off. Asia’s largest Tulip Garden (Indira Gandhi Memorial Tulip Garden in Srinagar) opens from late March to late April with over 60 varieties of vibrant tulips.",
+        "bulletPoints": [
+          "Ideal for: Couples, flower enthusiasts, family vacations.",
+          "Expected Weather: 10°C to 20°C with crisp sunlit days and cool evenings.",
+          "SafarTrails Pro-Tip: Book flights and houseboats at least 6 weeks ahead for the Tulip Festival period."
+        ]
+      },
+      {
+        "heading": "Summer (June to August): Pleasant Escapes & Green Meadows",
+        "content": "When the plains of North and West India experience scorching heat, Kashmir remains a refreshing sanctuary. The higher altitude meadows of Betaab Valley, Aru, and Doodhpathri turn lush emerald green.",
+        "bulletPoints": [
+          "Ideal for: Summer family holidays, river rafting in Pahalgam, trekking to Great Lakes.",
+          "Expected Weather: 15°C to 28°C.",
+          "Highlights: Shikara rides in pleasant breezes, pony rides in Baisaran, trout fishing."
+        ]
+      },
+      {
+        "heading": "Autumn (September to November): Golden Chinar Leaves & Apple Harvest",
+        "content": "Autumn is Kashmir’s most romantic, photographic season. The leaves of ancient Chinar trees transform into fiery copper, gold, and amber. Orchards in Sopore and Shopian are laden with crisp red Kashmiri apples.",
+        "bulletPoints": [
+          "Ideal for: Photography tours, honeymooners seeking fewer crowds, foodies.",
+          "Expected Weather: 8°C to 20°C with minimal rainfall and crystal-clear skies."
+        ]
+      },
+      {
+        "heading": "Winter (December to February): Snow Wonderland & Gulmarg Skiing",
+        "content": "Kashmir transforms into a winter wonderland. Srinagar receives intermittent snowfall, while Gulmarg, Pahalgam, and Sonamarg become snow-clad wonderlands. Gulmarg Gondola Phase 2 allows access to world-class deep powder skiing.",
+        "bulletPoints": [
+          "Ideal for: Snow lovers, skiers, winter honeymooners.",
+          "Expected Weather: -8°C to 6°C.",
+          "Must Pack: Thermal base layers, waterproof insulated snow boots, windproof jackets, and woolen gloves."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-escape-houseboat-bliss",
+      "kashmir-honeymoon-package-luxury-houseboat",
+      "kashmir-premium-escape"
     ]
   }
 ];

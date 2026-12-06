@@ -255,6 +255,7 @@ export interface Destination {
 
 export interface TravelGuide {
   slug: string;
+  displayOrder?: number;
   destinationSlug: string;
   destinationName: string;
   title: string;
