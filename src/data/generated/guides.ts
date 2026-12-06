@@ -27,7 +27,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/himachal-pradesh/1.jpg",
+    "heroImage": "/content/guides/tempo-traveller-on-rent-delhi-price-per-km-9-12-17-20-seater/0.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Looking for a 9, 12, 17, or 20-seater Tempo Traveller on rent in Delhi? Compare exact per-km rates (₹22–₹35/km), Force Urbania fares, 250 km/day billing, and driver allowance.",
     "seoTitle": "Tempo Traveller Rent in Delhi – 9/12/17/20 Seater Per-KM Rate",
@@ -107,7 +107,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "heroImage": "/content/guides/innova-crysta-outstation-cab-fare-delhi-per-km-rate/0.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Book a Toyota Innova Crysta for outstation trips from Delhi. Check exact per-km fare (₹19–₹22/km), 250 km/day limit, driver allowance, and fixed Jaipur, Agra, Manali & Chardham cab rates.",
     "seoTitle": "Innova Crysta Outstation Fare Delhi – Per-KM Rate & Packages",
@@ -173,7 +173,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "heroImage": "/content/guides/delhi-to-outstation-cab-tempo-traveller-fare-per-km-guide/0.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning an outstation road trip from Delhi? Compare per-km cab rates for Sedan, Innova Crysta & Tempo Traveller, 250 km/day billing rules, driver allowance, and all-inclusive tour packages.",
     "seoTitle": "Outstation Cab & Tempo Traveller Fare from Delhi (Per KM)",
@@ -260,7 +260,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "heroImage": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/0.jpg",
     "category": "Itinerary",
     "excerpt": "Planning a Delhi to Haridwar & Rishikesh weekend trip? Check 220 km expressway drive time, Sedan/Innova/Tempo Traveller cab cost, Ganga Aarti timings, and 3D/2N packages.",
     "seoTitle": "Delhi to Haridwar & Rishikesh Cab Fare – Distance & 2D/1N Plan",
@@ -325,7 +325,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/kashmir/1.jpg",
+    "heroImage": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/2.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Mata Vaishno Devi Yatra from Delhi? Compare Vande Bharat Express, Jammu flights, private cab cost (640 km), Katra–Sanjichhat helicopter price & 3D/2N family packages.",
     "seoTitle": "Delhi to Vaishno Devi Katra Tour Package & Cost Guide 2027",
@@ -389,7 +389,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/himachal-pradesh/1.jpg",
+    "heroImage": "/content/destinations/himachal-pradesh/3.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Dharamshala, McLeodGanj & Dalhousie from Delhi? Check 485 km road distance, Volvo vs private Sedan/Innova cab cost, Khajjiar sightseeing, and 5D/4N packages from ₹11,499.",
     "seoTitle": "Delhi to Dharamshala & Dalhousie Tour Package from ₹11,499",
@@ -454,7 +454,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/jaipur/1.jpg",
+    "heroImage": "/content/guides/delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost/0.jpg",
     "category": "Itinerary",
     "excerpt": "Planning a Delhi to Agra Taj Mahal trip by car? Check Yamuna Expressway distance (230 km), same-day Sedan/Innova cab cost, Taj Mahal ticket prices, and Friday closure rules.",
     "seoTitle": "Delhi to Agra Taj Mahal Tour by Car – Cab Fare & Itinerary",
@@ -534,7 +534,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/varanasi/1.jpg",
+    "heroImage": "/content/guides/delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost/0.jpg",
     "category": "Itinerary",
     "excerpt": "Planning a Braj Darshan from Delhi? Check Delhi to Mathura Vrindavan distance (165 km), Banke Bihari & Prem Mandir timings, Sedan/Innova/Tempo Traveller fare, and 2D/1N family packages.",
     "seoTitle": "Delhi to Mathura Vrindavan Cab Tour – Fare & Temple Timings",
@@ -612,7 +612,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "heroImage": "/content/guides/delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost/0.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Khatu Shyam Ji & Salasar Balaji darshan from Delhi? Check exact highway distance (275 km), Sedan/Innova/Tempo Traveller cab fare, darshan timings, and 2D/1N circuit plan.",
     "seoTitle": "Delhi to Khatu Shyam Ji & Salasar Balaji Cab Cost & Guide",
@@ -689,7 +689,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/varanasi/1.jpg",
+    "heroImage": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/ganga-aarti.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning an Ayodhya Ram Mandir & Kashi Yatra from Delhi? Compare Vande Bharat, direct flights, private cab route via Agra–Lucknow Expressway, and 5D/4N packages from ₹14,999/person.",
     "seoTitle": "Ayodhya Ram Mandir & Varanasi Tour Package from ₹14,999",
@@ -848,7 +848,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/coorg-chikmagalur/1.jpg",
+    "heroImage": "/content/destinations/kerala/4.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Complete Bangalore to Coorg & Chikmagalur road trip cost guide: 250 km expressway route, Sedan/Innova cab fare, coffee estate stays & 5D/4N packages from ₹13,999.",
     "seoTitle": "Bangalore to Coorg & Chikmagalur Package from ₹13,999 – Cab",
@@ -901,7 +901,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/kerala/1.jpg",
+    "heroImage": "/content/destinations/kerala/2.avif",
     "category": "Cost Breakdown",
     "excerpt": "Planning Kerala from Bangalore? Compare private cab road trip, BLR–COK flight & overnight train to Ernakulam, Alleppey houseboat rates & 6D/5N packages from ₹15,999.",
     "seoTitle": "Bangalore to Kerala Tour Package from ₹15,999 – Route & Cost",
@@ -955,7 +955,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "heroImage": "/content/destinations/rajasthan/3.jpg",
     "category": "Itinerary",
     "excerpt": "Explore India's Golden Triangle (Delhi – Agra – Jaipur) in 4 to 5 days. Check expressway distances, private Sedan/Innova cab cost, Taj Mahal timings & packages.",
     "seoTitle": "Golden Triangle Tour (Delhi Agra Jaipur) Cost & 5D/4N Plan",
@@ -1147,7 +1147,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "heroImage": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/1.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning a Delhi to Jim Corbett weekend safari? Check exact road distance (245 km), Jeep safari zone permit charges, private cab cost & 3D/2N resort packages.",
     "seoTitle": "Delhi to Jim Corbett Safari Package Cost & Resort Guide",
@@ -1251,7 +1251,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/himachal-pradesh/1.jpg",
+    "heroImage": "/content/destinations/himachal-pradesh/2.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Complete Delhi to Kasol, Manikaran & Manali trip cost guide: 515 km highway route via Bhuntar, Volvo vs cab pricing, riverside stays & packages from ₹15,999.",
     "seoTitle": "Delhi to Kasol & Manali Tour Package from ₹15,999 – Route",
@@ -1396,7 +1396,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "heroImage": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/lake-valley-view.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Delhi to Mussoorie & Dhanaulti? Check 290 km driving time, Sedan vs Innova cab fare, Landour cafes, Mall Road stays & 3D/2N weekend packages.",
     "seoTitle": "Delhi to Mussoorie & Dhanaulti Package Cost – 290 km Cab",
@@ -1450,7 +1450,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "heroImage": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/naini-lake.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Check Delhi to Nainital (300 km), Rishikesh (240 km), and Mussoorie (290 km) cab fares, Kainchi Dham darshan timings & weekend packages starting ₹7,999/person.",
     "seoTitle": "Delhi to Nainital & Rishikesh Package from ₹7,999 – Cab Cost",
@@ -1782,7 +1782,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/kashmir/3.jpg",
+    "heroImage": "/content/destinations/kashmir/4.jpg",
     "category": "Honeymoon",
     "excerpt": "Manali or Kashmir for your honeymoon? Compare couple budgets (₹31k vs ₹44k land packages), snowfall reliability, Dal Lake houseboats vs Manali orchard cottages & travel time.",
     "seoTitle": "Manali vs Kashmir Honeymoon 2027 – Cost, Snow & Stays",
@@ -1824,7 +1824,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/goa/1.jpg",
+    "heroImage": "/content/destinations/goa/2.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Mumbai to Goa? Compare Vande Bharat Express train, 1h 15m flight to Mopa/Dabolim, NH66 road trip & boutique beach packages starting ₹12,999/person.",
     "seoTitle": "Mumbai to Goa Tour Package from ₹12,999 – Train, Flight & Stay",
@@ -1933,7 +1933,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/manali/1.jpg",
+    "heroImage": "/content/destinations/himachal-pradesh/5.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Travelling from Mumbai to Manali? Compare flying into Chandigarh (IXC) vs Delhi (DEL) vs Bhuntar (KUU), private cab transfer cost & Manali packages from ₹9,499.",
     "seoTitle": "Mumbai to Manali Tour Package from ₹9,499 – Flight & Route",
@@ -2296,7 +2296,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "November 2026",
-    "heroImage": "/content/destinations/ladakh/1.jpg",
+    "heroImage": "/content/destinations/ladakh/2.jpg",
     "category": "Best Time",
     "excerpt": "When should you book Leh Ladakh? See exact monthly weather, Manali–Leh & Srinagar–Leh highway opening schedules, Pangong Tso color shifts, and when to visit for snow vs smooth riding.",
     "seoTitle": "Best Time to Visit Ladakh 2027 – Month-by-Month & Passes",
