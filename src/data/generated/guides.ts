@@ -1023,6 +1023,134 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "delhi-to-dharamshala-dalhousie-khajjiar-tour-package-cost",
+    "destinationSlug": "himachal-pradesh",
+    "destinationName": "Himachal Pradesh",
+    "title": "Delhi to Dharamshala, McLeodGanj & Dalhousie Tour Cost & Cab Guide",
+    "subtitle": "485 km Kangra–Chamba circuit — complete 5D/4N itinerary, Triund, Khajjiar Mini Switzerland & private cab/Volvo fares from Delhi.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/himachal-pradesh/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Dharamshala, McLeodGanj & Dalhousie from Delhi? Check 485 km road distance, Volvo vs private Sedan/Innova cab cost, Khajjiar sightseeing, and 5D/4N packages from ₹11,499.",
+    "seoTitle": "Delhi to Dharamshala & Dalhousie Tour Package from ₹11,499",
+    "seoDescription": "Book Delhi to Dharamshala, McLeodGanj & Dalhousie tour from ₹11,499/person. Check 485 km route, Sedan/Innova cab fare, Khajjiar & 5D/4N itinerary.",
+    "focusKeyword": "delhi to dharamshala dalhousie tour package cost",
+    "secondaryKeywords": [
+      "dharamshala mcleodganj dalhousie itinerary 5 days",
+      "delhi to dharamshala cab fare",
+      "khajjiar dalhousie tour from delhi",
+      "himachal tour package from delhi"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Dharamshala & Dalhousie Distance & Route",
+        "content": "Dharamshala, McLeodGanj, and Dalhousie offer pine forests, Tibetan monasteries, cricket stadium views, and Khajjiar's lush meadows—far calmer than crowded Shimla or Manali.",
+        "bulletPoints": [
+          "Delhi to Dharamshala / McLeodGanj: ~485 km (9.5–10.5 hours via Chandigarh – Una – Kangra)",
+          "Dharamshala to Dalhousie: ~120 km (3.5–4 hours)",
+          "Dalhousie to Khajjiar (Mini Switzerland): ~22 km (45 minutes)",
+          "Nearest Airport / Railhead: Gaggal Airport (Kangra, 15 km) & Pathankot Cantt (85 km)"
+        ]
+      },
+      {
+        "heading": "Package & Private Cab Cost from Delhi",
+        "content": "You can travel by overnight AC Volvo to McLeodGanj + local cab, or book a dedicated Sedan/Innova from Delhi for the complete Kangra–Chamba loop.",
+        "bulletPoints": [
+          "5D/4N Dharamshala + Dalhousie + Khajjiar (Volvo + 3★ Hotels + Breakfast & Dinner): ₹11,499 – ₹14,500 per person",
+          "5D/4N Private Sedan Cab Package (2–4 Guests, Door-to-Door from Delhi): ₹14,999 – ₹18,500 per person",
+          "Private Innova Crysta Cab Only (5 Days Round-Trip from Delhi): ₹24,000 – ₹28,500 total cab",
+          "7D/6N Complete Amritsar + Dharamshala + Dalhousie Combo: Starting ₹17,999 per person"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom Dharamshala, McLeodGanj, Dalhousie & Amritsar packages."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "himachal-adventure-tour",
+      "shimla-manali-kasol-tour-package-7d6n",
+      "himachal-manali-solang-sissu-retreat"
+    ],
+    "faqs": [
+      {
+        "question": "How many days are ideal for Dharamshala and Dalhousie together?",
+        "answer": "5 Days / 4 Nights (2 nights in Dharamshala/McLeodGanj and 2 nights in Dalhousie including Khajjiar) is the ideal duration from Delhi."
+      },
+      {
+        "question": "Can we add Golden Temple Amritsar on a Dalhousie trip?",
+        "answer": "Yes! Pathankot/Dalhousie connects easily to Amritsar (200 km / 4 hrs), making a 6D/5N or 7D/6N Amritsar + Dalhousie + Dharamshala circuit very popular."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-haridwar-rishikesh-cab-fare-tour-package-cost",
+    "destinationSlug": "uttarakhand",
+    "destinationName": "Uttarakhand",
+    "title": "Delhi to Haridwar & Rishikesh Tour by Car: Distance, Cab Fare & 2D/1N Plan",
+    "subtitle": "220 km via Delhi–Meerut Expressway in 4.5 hours — complete guide to Har Ki Pauri Ganga Aarti, Laxman Jhula, river rafting & cab packages.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "category": "Itinerary",
+    "excerpt": "Planning a Delhi to Haridwar & Rishikesh weekend trip? Check 220 km expressway drive time, Sedan/Innova/Tempo Traveller cab cost, Ganga Aarti timings, and 3D/2N packages.",
+    "seoTitle": "Delhi to Haridwar & Rishikesh Cab Fare – Distance & 2D/1N Plan",
+    "seoDescription": "Book Delhi to Haridwar & Rishikesh cab tour from ₹5,500. Check 220 km Delhi-Meerut Expressway time, Ganga Aarti, river rafting & 3D/2N packages.",
+    "focusKeyword": "delhi to haridwar rishikesh cab fare",
+    "secondaryKeywords": [
+      "delhi to haridwar distance by car",
+      "delhi to rishikesh tour package cost",
+      "har ki pauri ganga aarti timings",
+      "rishikesh river rafting cost"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Haridwar & Rishikesh Distance & Drive Time",
+        "content": "Thanks to the Delhi–Meerut Expressway (NE3) and Muzaffarnagar–Roorkee highway, Haridwar and Rishikesh are now a smooth 4.5 to 5-hour drive from Delhi NCR.",
+        "bulletPoints": [
+          "Delhi to Haridwar: ~220 km (4.5 hours via Meerut Expressway – Roorkee)",
+          "Haridwar to Rishikesh: ~25 km (45 minutes)",
+          "By Train: Vande Bharat / Shatabdi Express from New Delhi to Haridwar (~4 hrs 15 min)",
+          "Har Ki Pauri Evening Ganga Aarti: ~5:30 PM – 6:30 PM in Winter; ~6:30 PM – 7:15 PM in Summer"
+        ]
+      },
+      {
+        "heading": "Private Cab & Package Cost from Delhi",
+        "content": "Choose between a weekend cab-only rental or an all-inclusive hotel + rafting + sightseeing package.",
+        "bulletPoints": [
+          "Same-Day Haridwar Return (AC Sedan): ₹5,200 – ₹6,200 total cab",
+          "2D/1N Haridwar & Rishikesh (AC Sedan): ₹6,800 – ₹8,200 total cab",
+          "2D/1N Haridwar & Rishikesh (Innova Crysta): ₹10,500 – ₹12,500 total cab",
+          "3D/2N Complete Uttarakhand Package (Rishikesh + Mussoorie / Corbett): Starting ₹7,999 per person with 3★ stays & meals"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for Haridwar, Rishikesh, Mussoorie & Chardham Yatra cab packages."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "uttarakhand-rishikesh-mussoorie-corbett",
+      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
+      "auli-himalayan-retreat"
+    ],
+    "faqs": [
+      {
+        "question": "How long does it take from Delhi to Haridwar by car?",
+        "answer": "It takes around 4.5 hours (220 km) via the Delhi–Meerut Expressway, though Friday evenings and peak Kanwar/festival weekends can take 5.5–6 hours."
+      },
+      {
+        "question": "What is the best time for Rishikesh river rafting?",
+        "answer": "River rafting in Rishikesh (Shivpuri to Nim Beach, 16 km) is open from late September to June, and remains closed during July–August monsoon months."
+      }
+    ]
+  },
+  {
     "slug": "delhi-to-jaipur-udaipur-tour-package-cost-distance",
     "destinationSlug": "rajasthan",
     "destinationName": "Rajasthan",
@@ -1793,6 +1921,69 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "delhi-to-vaishno-devi-katra-tour-package-cost-cab-train",
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "Delhi to Vaishno Devi Katra Tour Package Cost: Vande Bharat, Cab & Helicopter",
+    "subtitle": "Complete 2027 Mata Vaishno Devi Yatra guide from Delhi covering Vande Bharat tickets, Katra hotels, helicopter/battery car fares & Shiv Khori add-on.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/kashmir/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Mata Vaishno Devi Yatra from Delhi? Compare Vande Bharat Express, Jammu flights, private cab cost (640 km), Katra–Sanjichhat helicopter price & 3D/2N family packages.",
+    "seoTitle": "Delhi to Vaishno Devi Katra Tour Package & Cost Guide 2027",
+    "seoDescription": "Delhi to Vaishno Devi Katra tour package cost guide: Vande Bharat vs cab (640 km), Katra hotel stays, helicopter fare & Shiv Khori 3D/2N itinerary.",
+    "focusKeyword": "delhi to vaishno devi katra tour package cost",
+    "secondaryKeywords": [
+      "vaishno devi yatra package from delhi",
+      "katra helicopter ticket price",
+      "delhi to katra cab fare",
+      "vaishno devi with shiv khori package"
+    ],
+    "contentSections": [
+      {
+        "heading": "How to Reach Katra (Vaishno Devi) from Delhi",
+        "content": "Shri Mata Vaishno Devi Katra is well connected by Vande Bharat Express, Jammu flights, and the Delhi–Amritsar–Katra highway.",
+        "bulletPoints": [
+          "By Vande Bharat Express: Departs New Delhi 6:00 AM, reaches Katra 2:00 PM (8 hours; Chair Car ~₹1,650, Executive ~₹3,000)",
+          "By Flight: Delhi to Jammu (1 hr 20 min) + 1.5-hour private cab (48 km) from Jammu Airport to Katra",
+          "By Private Cab / Tempo Traveller: ~640 km (11–12 hours via Ambala – Ludhiana – Jalandhar – Pathankot – Jammu – Katra)",
+          "RFID Yatra Parchi: Mandatory free registration at Katra Yatra counter or online via maavaishnodevi.org"
+        ]
+      },
+      {
+        "heading": "Vaishno Devi Package Cost, Helicopter & Bhairon Baba Ropeway",
+        "content": "Families and senior citizens can combineKatras' verified hotels with helicopter, battery car, or Shiv Khori transfers.",
+        "bulletPoints": [
+          "3D/2N Katra Family Package (3★ Hotel, Meals & Jammu/Katra Transfers): Starting ₹6,999 – ₹9,499 per person",
+          "4D/3N Vaishno Devi + Shiv Khori + Patnitop (with Private Cab): ₹10,999 – ₹13,999 per person",
+          "Katra – Sanjichhat Helicopter (Official Shrine Board Rate): ~₹2,100 one-way / ~₹4,200 round-trip per person",
+          "Bhairon Baba Cable Car (Bhawan to Bhairon Temple): ~₹100 per person (booked directly at counter)"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for customized Katra + Shiv Khori + Kashmir combo packages with verified stays."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-escape-houseboat-bliss",
+      "kashmir-premium-escape"
+    ],
+    "faqs": [
+      {
+        "question": "Which train is fastest from Delhi to Vaishno Devi Katra?",
+        "answer": "The New Delhi – Shri Mata Vaishno Devi Katra Vande Bharat Express takes just 8 hours (6:00 AM departure, 2:00 PM arrival)."
+      },
+      {
+        "question": "Can we combine Vaishno Devi with a Kashmir tour package?",
+        "answer": "Yes! Many families take Vande Bharat or a cab to Katra for 2 nights, then continue by road via Patnitop/Banihal Tunnel to Srinagar for a 5–6 day Kashmir houseboat and Gulmarg tour."
+      }
+    ]
+  },
+  {
     "slug": "dubai-travel-guide-indian-tourists-visa-cost-best-time",
     "destinationSlug": "dubai",
     "destinationName": "Dubai",
@@ -2049,6 +2240,71 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "romantic-goa-boutique-beach-backwater",
       "goa-premium-holiday"
+    ]
+  },
+  {
+    "slug": "innova-crysta-outstation-cab-fare-delhi-per-km-rate",
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Innova Crysta Outstation Cab Fare from Delhi: Per-KM Rate & Tour Packages",
+    "subtitle": "2027 Toyota Innova Crysta (6+1 & 7+1) rental rates from Delhi NCR for Rajasthan, Manali, Shimla, Kashmir pickup, and Chardham Yatra.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Book a Toyota Innova Crysta for outstation trips from Delhi. Check exact per-km fare (₹19–₹22/km), 250 km/day limit, driver allowance, and fixed Jaipur, Agra, Manali & Chardham cab rates.",
+    "seoTitle": "Innova Crysta Outstation Fare Delhi – Per-KM Rate & Packages",
+    "seoDescription": "Toyota Innova Crysta outstation cab from Delhi at ₹19–₹22/km. Compare 6+1 captain seat fares for Jaipur, Agra, Manali, Nainital & Chardham Yatra.",
+    "focusKeyword": "innova crysta outstation cab fare delhi",
+    "secondaryKeywords": [
+      "innova crysta per km rate delhi",
+      "delhi to jaipur innova crysta fare",
+      "delhi to manali innova crysta cost",
+      "7 seater cab for outstation delhi"
+    ],
+    "contentSections": [
+      {
+        "heading": "Toyota Innova Crysta Outstation Rates from Delhi NCR",
+        "content": "For 4 to 6 family members with suitcases, the Toyota Innova Crysta (6+1 Captain Seats or 7+1 Bench) is India's gold-standard highway and mountain SUV.",
+        "bulletPoints": [
+          "Innova Crysta Per-KM Rate (Outstation): ₹19 – ₹22 per km (Min. 250 km/day)",
+          "Driver Allowance (DA): ₹400 – ₹500 per day",
+          "Toyota Innova Hycross (Hybrid): ₹22 – ₹25 per km",
+          "Maruti Ertiga (Budget 6-Seater Alternative): ₹15 – ₹17 per km"
+        ]
+      },
+      {
+        "heading": "Estimated Innova Crysta Total Cab Cost on Top Delhi Routes",
+        "content": "Here is what a round-trip Innova Crysta typically costs on popular North India circuits (excluding or including tolls/state taxes based on your quote preference).",
+        "bulletPoints": [
+          "Delhi – Agra Same-Day Return: ₹6,800 – ₹8,500",
+          "Delhi – Jaipur 2D/1N or 3D/2N: ₹11,500 – ₹14,500",
+          "Delhi – Nainital or Mussoorie 3D/2N: ₹13,500 – ₹16,500",
+          "Delhi – Shimla / Manali 5D/4N: ₹22,000 – ₹26,500",
+          "Delhi – Golden Triangle 5D/4N (Agra + Jaipur): ₹21,000 – ₹25,000"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for a verified Innova Crysta with an experienced hill & highway chauffeur."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "royal-rajasthan-heritage-desert-dunes",
+      "jaipur-ranthambore-royal-tiger-safari-4d3n",
+      "himachal-manali-solang-sissu-retreat"
+    ],
+    "faqs": [
+      {
+        "question": "How many passengers and bags fit comfortably in an Innova Crysta?",
+        "answer": "An Innova Crysta (6+1 captain seats) comfortably seats 6 passengers plus driver, with roof-carrier support if you are carrying 5–6 large suitcases for a 5+ day trip."
+      },
+      {
+        "question": "What is the minimum km per day for Innova Crysta outstation rental?",
+        "answer": "Like all North India outstation cabs, Innova Crysta billing uses a 250 km/day minimum average, plus ₹400–₹500/day driver allowance and actual tolls/state taxes."
+      }
     ]
   },
   {
@@ -2978,6 +3234,85 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "spiti-valley-kaza-chandratal-road-trip-7d6n"
+    ]
+  },
+  {
+    "slug": "tempo-traveller-on-rent-delhi-price-per-km-9-12-17-20-seater",
+    "destinationSlug": "himachal-pradesh",
+    "destinationName": "Himachal Pradesh",
+    "title": "Tempo Traveller on Rent in Delhi: 9, 12, 17 & 20 Seater Price Per KM (2027)",
+    "subtitle": "Complete Delhi NCR outstation Tempo Traveller & Force Urbania rate card for Manali, Shimla, Rajasthan, Chardham Yatra & weekend family trips.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/himachal-pradesh/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Looking for a 9, 12, 17, or 20-seater Tempo Traveller on rent in Delhi? Compare exact per-km rates (₹22–₹35/km), Force Urbania fares, 250 km/day billing, and driver allowance.",
+    "seoTitle": "Tempo Traveller Rent in Delhi – 9/12/17/20 Seater Per-KM Rate",
+    "seoDescription": "Rent a 9, 12, 17, or 20-seater Tempo Traveller or Force Urbania in Delhi from ₹22/km. Transparent driver allowance, tolls & all-inclusive group tour packages.",
+    "focusKeyword": "tempo traveller on rent in delhi price per km",
+    "secondaryKeywords": [
+      "12 seater tempo traveller rent delhi",
+      "17 seater tempo traveller rate per km delhi",
+      "force urbania rent in delhi per km",
+      "delhi to manali tempo traveller cost"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi Tempo Traveller & Force Urbania Rate Card (Outstation)",
+        "content": "For family groups, corporate offsites, wedding guests, and Chardham or Himachal trips from Delhi NCR, a pushback-seat AC Tempo Traveller is far more economical and fun than booking 2–3 separate SUVs.",
+        "bulletPoints": [
+          "9-Seater / 12-Seater Standard AC Tempo Traveller: ₹22 – ₹25 per km (Min. 250 km/day)",
+          "12-Seater Maharaja (1x1 Luxury Pushback Seats): ₹25 – ₹27 per km (Min. 250 km/day)",
+          "16-Seater / 17-Seater AC Tempo Traveller: ₹24 – ₹27 per km (Min. 250 km/day)",
+          "20-Seater / 26-Seater Large Tempo Traveller: ₹27 – ₹30 per km (Min. 250 km/day)",
+          "Force Urbania Luxury Van (14 / 17 Seater, Dual AC & Suspension): ₹32 – ₹36 per km (Min. 250 km/day)"
+        ]
+      },
+      {
+        "heading": "Outstation Billing Rules, Driver Allowance & Taxes",
+        "content": "Every outstation Tempo Traveller booking from Delhi follows standard North India transport rules—check these upfront so there are zero disputes during the trip.",
+        "bulletPoints": [
+          "Minimum Daily Limit: 250 km per calendar day (e.g., 4-day Manali trip = minimum 1,000 km billed)",
+          "Driver Allowance (Bhatta): ₹500 per day for Tempo Travellers and ₹600/day for Force Urbania",
+          "State Border Taxes, Tolls & Parking: Charged at actuals on receipt, or 100% bundled into a fixed Safar Trails quote",
+          "Hill AC Policy: On steep Himalayan climbs (Manali, Shimla, Mussoorie, Kedarnath route), AC is switched off temporarily to protect engine pull"
+        ]
+      },
+      {
+        "heading": "Popular Fixed Tempo Traveller Packages from Delhi",
+        "content": "Prefer one fixed price covering vehicle, tolls, state tax, and verified hotels?",
+        "bulletPoints": [
+          "Delhi – Haridwar – Rishikesh (2D/1N, 12-Seater): ₹14,500 – ₹17,500 total vehicle",
+          "Delhi – Khatu Shyam Ji – Salasar Balaji (2D/1N, 12-Seater): ₹16,500 – ₹19,500 total vehicle",
+          "Delhi – Shimla or Manali (4D/3N – 5D/4N, 12-Seater): ₹28,500 – ₹36,500 total vehicle",
+          "Delhi – Chardham Yatra (10D/9N, 12-Seater): Custom all-inclusive group quotes starting ₹18,500/person with hotels"
+        ],
+        "highlightQuote": "Call or WhatsApp Safar Trails on +91 80766 65782 for clean, verified 9/12/17/20-seater Tempo Travellers and Force Urbania quotes in 15 minutes."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "himachal-manali-solang-sissu-retreat",
+      "shimla-manali-kasol-tour-package-7d6n",
+      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n"
+    ],
+    "faqs": [
+      {
+        "question": "What is the 12-seater Tempo Traveller rate per km from Delhi?",
+        "answer": "A standard 12-seater AC Tempo Traveller from Delhi costs ₹22 to ₹25 per km (₹25–₹27/km for 1x1 Maharaja seats) with a 250 km/day minimum billing rule and ₹500/day driver allowance."
+      },
+      {
+        "question": "Is Force Urbania available for Manali and Rajasthan trips from Delhi?",
+        "answer": "Yes! Safar Trails provides 14-seater and 17-seater Force Urbania vans from Delhi NCR at ₹32–₹36/km, ideal for senior citizens and corporate groups seeking extra legroom and smoother hill suspension."
+      },
+      {
+        "question": "Can we book a Tempo Traveller with hotels included in one package?",
+        "answer": "Yes, we offer both vehicle-only outstation rentals and complete group tour packages combining Tempo Traveller, verified hotels, breakfast/dinner, tolls, and state taxes in one transparent invoice."
+      }
     ]
   },
   {
