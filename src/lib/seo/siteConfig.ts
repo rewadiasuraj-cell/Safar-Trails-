@@ -117,6 +117,7 @@ export const reviewLink = (): string => GOOGLE_REVIEW_URL || GOOGLE_MAPS_URL;
 export const SOCIAL_PROFILES = [
   'https://www.facebook.com/profile.php?id=61594559510760',
   'https://www.instagram.com/safartrails_india/',
+  'https://www.youtube.com/@safartrails_india',
 ];
 
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`;
