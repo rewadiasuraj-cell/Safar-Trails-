@@ -36,7 +36,7 @@ export function travelAgencySchema(): JsonLd {
     '@type': 'TravelAgency',
     '@id': ORGANIZATION_ID,
     name: BRAND_NAME,
-    alternateName: 'SafarTrails',
+    alternateName: ['SafarTrails', 'Safar Trails India', 'Safar Trails New Delhi'],
     slogan: BRAND_TAGLINE,
     url: SITE_URL,
     logo: `${SITE_URL}/logo.svg`,
@@ -119,7 +119,8 @@ export function webSiteSchema(): JsonLd {
     '@type': 'WebSite',
     '@id': WEBSITE_ID,
     url: SITE_URL,
-    name: `${BRAND_NAME} — Holiday Packages & AI Trip Planner`,
+    name: `${BRAND_NAME} — Custom India Tour Packages & AI Trip Planner`,
+    alternateName: ['SafarTrails', 'Safar Trails India', 'safartrails.co.in'],
     publisher: { '@id': ORGANIZATION_ID },
     potentialAction: {
       '@type': 'SearchAction',

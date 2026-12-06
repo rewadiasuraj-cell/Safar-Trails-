@@ -151,12 +151,12 @@ function withSiteNav(
 const STATIC_PAGES: StaticPageSpec[] = [
   {
     path: '/',
-    title: 'Custom India Tour Packages – AI Trip Planner | Safar Trails',
+    title: 'Safar Trails – Custom India Tour Packages & AI Trip Planner',
     description:
-      'Book custom India & abroad tour packages from ₹7,500. AI plans, real travel experts perfect. Verified stays, 24x7 support. Get a free quote!',
+      'Safar Trails (safartrails.co.in) — India\'s trusted travel agency for custom Kashmir, Manali, Rajasthan & Kerala tour packages from ₹7,500. Get a free quote!',
     keywords:
-      'India tour packages, private cab tour India, Delhi to Manali tour package, Kashmir tour packages, Rajasthan tour packages from Delhi, Kerala houseboat tour, AI trip planner India, Safar Trails',
-    h1: 'Custom India Tour Packages · AI Plans, Experts Perfect — Your Journey. Our Passion.',
+      'Safar Trails, SafarTrails, Safar Trails India, Safar Trails New Delhi, safartrails.co.in, India tour packages, private cab tour India, Delhi to Manali tour package, Kashmir tour packages, Rajasthan tour packages from Delhi',
+    h1: 'Safar Trails — Custom India Tour Packages & AI Trip Planner',
     intro:
       'Safar Trails builds hand-planned holiday packages across India — Kashmir houseboats, Kerala backwaters, Himachal road trips, Rajasthan forts, Andaman beaches and the Chardham Yatra. Every itinerary starts from your dates, budget and travel style, is checked by a destination specialist, and comes with verified stays, trained drivers and 24x7 on-trip support. Travel with Trust.',
     sections: [
@@ -304,7 +304,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/about-us',
-    title: 'About Safar Trails – Travel with Trust',
+    title: 'Safar Trails – Official India Travel Agency (New Delhi)',
     description:
       'About Safar Trails: New Delhi travel agency crafting hand-planned India & global tours with verified stays, transparent pricing and 24x7 WhatsApp support.',
     h1: 'About Safar Trails — Travel with Trust',
