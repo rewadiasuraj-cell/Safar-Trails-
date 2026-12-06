@@ -16,6 +16,7 @@
 import { destinationsData } from '../../data/destinationsData';
 import { guidesData } from '../../data/guidesData';
 import { packagesData } from '../../data/packagesData';
+import { generalFaqs } from '../../data/reviewsAndTrustData';
 import { Destination, Package, TravelGuide } from '../../types';
 import { DEFAULT_OG_IMAGE, absoluteUrl } from './siteConfig';
 import {
@@ -23,6 +24,7 @@ import {
   buildGraph,
   faqSchema,
   guideArticleSchema,
+  itemListSchema,
   JsonLd,
   touristDestinationSchema,
   touristTripSchema,
@@ -80,9 +82,12 @@ interface StaticPageSpec {
   path: string;
   title: string;
   description: string;
+  keywords?: string;
   h1: string;
   intro: string;
   sections?: ContentSection[];
+  faqs?: { question: string; answer: string }[];
+  extraSchema?: () => (JsonLd | null)[];
   priority: number;
   changefreq: RouteSeo['changefreq'];
   robots?: string;
@@ -149,6 +154,8 @@ const STATIC_PAGES: StaticPageSpec[] = [
     title: 'Custom India Tour Packages – AI Trip Planner | Safar Trails',
     description:
       'Book custom India & abroad tour packages from ₹7,500. AI plans, real travel experts perfect. Verified stays, 24x7 support. Get a free quote!',
+    keywords:
+      'India tour packages, private cab tour India, Delhi to Manali tour package, Kashmir tour packages, Rajasthan tour packages from Delhi, Kerala houseboat tour, AI trip planner India, Safar Trails',
     h1: 'Custom India Tour Packages · AI Plans, Experts Perfect — Your Journey. Our Passion.',
     intro:
       'Safar Trails builds hand-planned holiday packages across India — Kashmir houseboats, Kerala backwaters, Himachal road trips, Rajasthan forts, Andaman beaches and the Chardham Yatra. Every itinerary starts from your dates, budget and travel style, is checked by a destination specialist, and comes with verified stays, trained drivers and 24x7 on-trip support. Travel with Trust.',
@@ -188,6 +195,16 @@ const STATIC_PAGES: StaticPageSpec[] = [
         ],
       },
     ],
+    faqs: generalFaqs,
+    extraSchema: () => [
+      itemListSchema(
+        'Popular India & International Tour Destinations',
+        destinationsData.slice(0, 12).map((destination) => ({
+          name: `${destination.name} Tour Packages`,
+          url: `/destinations/${destination.slug}`,
+        })),
+      ),
+    ],
     priority: 1.0,
     changefreq: 'daily',
   },
@@ -196,9 +213,20 @@ const STATIC_PAGES: StaticPageSpec[] = [
     title: 'India & Global Tour Packages by Destination | Safar Trails',
     description:
       'Browse 23+ Safar Trails destinations from ₹7,500 — Kashmir, Kerala, Goa, Rajasthan, Himachal, Spiti, Sikkim, Dubai, Bali, Thailand & Vietnam.',
+    keywords:
+      'India travel destinations, Kashmir Rajasthan Himachal Kerala Goa Ladakh Spiti, international holiday destinations from India, Safar Trails destinations',
     h1: 'India & International Destinations',
     intro:
       'Every Safar Trails destination page carries practical detail: when to go, what a trip actually costs, visa & permit rules, where to stay, how to reach, and customisable packages.',
+    extraSchema: () => [
+      itemListSchema(
+        'All Safar Trails Destinations',
+        destinationsData.map((destination) => ({
+          name: `${destination.name} Tour Packages`,
+          url: `/destinations/${destination.slug}`,
+        })),
+      ),
+    ],
     priority: 0.9,
     changefreq: 'weekly',
   },
@@ -207,6 +235,8 @@ const STATIC_PAGES: StaticPageSpec[] = [
     title: 'India & Global Holiday Packages – Curated Tours | Safar Trails',
     description:
       'Compare 38+ curated India & global holiday packages from ₹7,500 with day-wise itineraries, verified stays & clear pricing. Customise to your dates!',
+    keywords:
+      'India holiday packages, outstation cab tour packages, Delhi to Shimla Manali Rajasthan Kashmir packages, custom family honeymoon tours',
     h1: 'India & Global Holiday Packages',
     intro:
       'Each package below is a starting point, not a fixed menu. Day counts, hotel categories, transport and add-ons can all be adjusted — tell us your dates and we will send a revised itinerary with pricing.',
@@ -215,6 +245,15 @@ const STATIC_PAGES: StaticPageSpec[] = [
     // crawlable HTML, which left most packages with a single inbound internal
     // link and three with none at all.
     relatedLinks: allPackageLinks(),
+    extraSchema: () => [
+      itemListSchema(
+        'All Safar Trails Holiday Packages',
+        packagesData.map((pkg) => ({
+          name: pkg.title,
+          url: `/tour-packages/${pkg.slug}`,
+        })),
+      ),
+    ],
     priority: 0.9,
     changefreq: 'weekly',
   },
@@ -245,10 +284,21 @@ const STATIC_PAGES: StaticPageSpec[] = [
     title: 'India Travel Guides – Costs, Seasons & Tips | Safar Trails',
     description:
       'Season-by-season India travel guides, realistic trip cost breakdowns and itineraries for Kashmir, Kerala, Goa, Rajasthan, Himachal & Northeast.',
+    keywords:
+      'India travel guides, Delhi to Manali distance cost, Kashmir trip cost guide, Rajasthan road trip guide, cab vs Volvo cost India',
     h1: 'India Travel Guides',
     intro:
       'Written by the specialists who plan these trips every week: when to visit, what a trip really costs, how many days each region deserves, and the mistakes first-timers make.',
     relatedLinks: allGuideLinks(),
+    extraSchema: () => [
+      itemListSchema(
+        'Safar Trails India Route & Travel Guides',
+        guidesData.map((guide) => ({
+          name: guide.title,
+          url: `/guides/${guide.slug}`,
+        })),
+      ),
+    ],
     priority: 0.8,
     changefreq: 'weekly',
   },
@@ -355,23 +405,26 @@ const DESTINATION_TITLE_OVERRIDES: Record<string, string> = {
 
 function staticRoute(spec: StaticPageSpec): RouteSeo {
   const isHome = spec.path === '/';
+  const faqs = spec.faqs ?? [];
+  const extraBlocks: (JsonLd | null)[] = [
+    ...(isHome ? [] : [breadcrumbSchema([HOME_CRUMB, { name: spec.h1, path: spec.path }])]),
+    faqSchema(faqs),
+    ...(spec.extraSchema ? spec.extraSchema() : []),
+  ];
   return {
     path: spec.path,
     title: spec.title,
     description: fitDescription(spec.description),
     canonical: absoluteUrl(spec.path),
+    keywords: spec.keywords,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: 'website',
     robots: spec.robots ?? INDEX_FOLLOW,
-    jsonLd: organizationGraph(
-      isHome
-        ? []
-        : [breadcrumbSchema([HOME_CRUMB, { name: spec.h1, path: spec.path }])],
-    ),
+    jsonLd: organizationGraph(extraBlocks),
     h1: spec.h1,
     intro: spec.intro,
     sections: spec.sections ?? [],
-    faqs: [],
+    faqs,
     relatedLinks: withSiteNav(spec.path, spec.relatedLinks ?? topDestinationLinks()),
     priority: spec.priority,
     changefreq: spec.changefreq,
@@ -414,6 +467,7 @@ function destinationRoute(destination: Destination): RouteSeo {
       fitTitle(`${destination.name} Tour Packages`),
     description: fitDescription(destination.seoDescription || destination.shortDescription),
     canonical: absoluteUrl(path),
+    keywords: `${destination.name} tour packages, ${destination.name} travel guide, ${destination.name} holiday cost, ${destination.name} cab package, ${destination.state} tourism, Safar Trails`,
     ogImage: absoluteUrl(destination.heroImage),
     ogType: 'website',
     robots: INDEX_FOLLOW,
@@ -491,6 +545,7 @@ function packageRoute(pkg: Package): RouteSeo {
         `${pkg.overview} Starting ₹${pkg.startingPrice.toLocaleString('en-IN')} per person from ${pkg.startingCity}.`,
     ),
     canonical: absoluteUrl(path),
+    keywords: `${pkg.title}, ${pkg.destination} tour package from ${pkg.startingCity}, ${pkg.durationNights}N/${pkg.durationDays}D ${pkg.destination} package, ${pkg.tripType}, Safar Trails`,
     ogImage: absoluteUrl(pkg.heroImage),
     ogType: 'website',
     robots: INDEX_FOLLOW,
@@ -532,6 +587,15 @@ function packageRoute(pkg: Package): RouteSeo {
       ...(destination
         ? [{ label: `${destination.name} travel guide`, href: `/destinations/${destination.slug}` }]
         : []),
+      ...packagesData
+        .filter(
+          (other) =>
+            other.slug !== pkg.slug &&
+            (other.destinationSlug === pkg.destinationSlug ||
+              other.destination.toLowerCase() === pkg.destination.toLowerCase()),
+        )
+        .slice(0, 4)
+        .map((other) => ({ label: other.title, href: `/tour-packages/${other.slug}` })),
       ...guidesData
         .filter(
           (guide) =>
@@ -549,6 +613,17 @@ function packageRoute(pkg: Package): RouteSeo {
 function guideRoute(guide: TravelGuide): RouteSeo {
   const path = `/guides/${guide.slug}`;
   const kwList = [guide.focusKeyword, ...(guide.secondaryKeywords ?? [])].filter(Boolean);
+  const originMatch = guide.slug.match(/^(delhi|mumbai|bangalore)-to-/);
+  const originPrefix = originMatch ? `${originMatch[1]}-to-` : null;
+  const relatedGuides = guidesData
+    .filter(
+      (other) =>
+        other.slug !== guide.slug &&
+        (other.destinationSlug === guide.destinationSlug ||
+          (originPrefix !== null && other.slug.startsWith(originPrefix))),
+    )
+    .slice(0, 6);
+
   return {
     path,
     title: guide.seoTitle ?? fitTitle(guide.title.replace(/\s*\(\d{4}\)\s*$/, '')),
@@ -581,6 +656,7 @@ function guideRoute(guide: TravelGuide): RouteSeo {
         .map((slug) => packagesData.find((pkg) => pkg.slug === slug))
         .filter((pkg): pkg is Package => Boolean(pkg))
         .map((pkg) => ({ label: pkg.title, href: `/tour-packages/${pkg.slug}` })),
+      ...relatedGuides.map((other) => ({ label: other.title, href: `/guides/${other.slug}` })),
     ]),
     priority: 0.75,
     changefreq: 'monthly',

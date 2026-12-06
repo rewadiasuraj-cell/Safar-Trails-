@@ -49,6 +49,58 @@ export function travelAgencySchema(): JsonLd {
     address: { '@type': 'PostalAddress', ...POSTAL_ADDRESS },
     geo: { '@type': 'GeoCoordinates', latitude: GEO.latitude, longitude: GEO.longitude },
     areaServed: { '@type': 'Country', name: 'India' },
+    contactPoint: [
+      {
+        '@type': 'ContactPoint',
+        telephone: PRIMARY_PHONE,
+        contactType: 'customer service',
+        areaServed: 'IN',
+        availableLanguage: ['English', 'Hindi'],
+      },
+      {
+        '@type': 'ContactPoint',
+        telephone: PRIMARY_PHONE,
+        contactType: 'reservations',
+        areaServed: 'IN',
+        availableLanguage: ['English', 'Hindi'],
+      },
+    ],
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: [
+          'Monday',
+          'Tuesday',
+          'Wednesday',
+          'Thursday',
+          'Friday',
+          'Saturday',
+          'Sunday',
+        ],
+        opens: '00:00',
+        closes: '23:59',
+      },
+    ],
+    knowsAbout: [
+      'Custom India Tour Packages',
+      'Private Cab Outstation Tours from Delhi',
+      'Kashmir Houseboat & Gulmarg Tours',
+      'Manali, Shimla & Spiti Valley Road Trips',
+      'Rajasthan Heritage & Desert Tours',
+      'Kerala Backwater & Houseboat Holidays',
+      'Chardham Yatra & Pilgrimage Tours',
+    ],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Safar Trails Tour Packages & Private Cab Holidays',
+      itemListElement: [
+        { '@type': 'OfferCatalog', name: 'North India & Himalayan Road Trips' },
+        { '@type': 'OfferCatalog', name: 'Rajasthan & Golden Triangle Private Cab Tours' },
+        { '@type': 'OfferCatalog', name: 'Kashmir, Kerala & Goa Honeymoon Packages' },
+        { '@type': 'OfferCatalog', name: 'Chardham Yatra & Spiritual Circuits' },
+        { '@type': 'OfferCatalog', name: 'International Holiday Packages (Dubai, Bali, Thailand, Vietnam)' },
+      ],
+    },
     // Ties the site to the Google Business Profile listing, so Google reads the
     // two as one entity rather than two businesses with the same name.
     hasMap: GOOGLE_MAPS_URL,
@@ -248,6 +300,24 @@ function parsePublishedDate(raw: string): string | undefined {
   }
   const direct = new Date(raw);
   return Number.isNaN(direct.getTime()) ? undefined : direct.toISOString().slice(0, 10);
+}
+
+export function itemListSchema(
+  name: string,
+  items: { name: string; url: string }[],
+): JsonLd | null {
+  if (!items.length) return null;
+  return {
+    '@type': 'ItemList',
+    name,
+    numberOfItems: items.length,
+    itemListElement: items.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.name,
+      url: absoluteUrl(item.url),
+    })),
+  };
 }
 
 /** Wraps the page's blocks into one @graph document, the form Google prefers. */
