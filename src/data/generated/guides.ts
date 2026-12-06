@@ -823,6 +823,85 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost",
+    "destinationSlug": "jaipur",
+    "destinationName": "Jaipur",
+    "title": "Delhi to Agra Taj Mahal Tour by Car: Distance, Cab Cost & Same-Day Itinerary",
+    "subtitle": "230 km via Yamuna Expressway in 3.5 hours — complete guide to sunrise Taj Mahal tickets, cab fares, and Agra–Jaipur Golden Triangle add-ons.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/jaipur/1.jpg",
+    "category": "Itinerary",
+    "excerpt": "Planning a Delhi to Agra Taj Mahal trip by car? Check Yamuna Expressway distance (230 km), same-day Sedan/Innova cab cost, Taj Mahal ticket prices, and Friday closure rules.",
+    "seoTitle": "Delhi to Agra Taj Mahal Tour by Car – Cab Fare & Itinerary",
+    "seoDescription": "Delhi to Agra Taj Mahal same-day cab tour from ₹4,500. Check 230 km Yamuna Expressway drive time, ticket prices, sunrise timings & Golden Triangle upgrades.",
+    "focusKeyword": "delhi to agra taj mahal tour by car",
+    "secondaryKeywords": [
+      "delhi to agra cab fare",
+      "same day agra tour from delhi",
+      "taj mahal ticket price 2027",
+      "delhi agra jaipur tour by car"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Agra Distance, Route & Drive Time",
+        "content": "Agra is the fastest and smoothest weekend getaway from Delhi NCR via the 6-lane Yamuna Expressway, making both a same-day sunrise tour and an overnight Golden Triangle extension effortless.",
+        "bulletPoints": [
+          "Distance: ~230 km via Yamuna Expressway (Noida – Greater Noida – Mathura – Agra)",
+          "Drive Time: 3.5 to 4 hours one-way from South/Central Delhi or IGI Airport",
+          "Gatimaan Express Train Alternative: Departs Hazrat Nizamuddin 8:10 AM, reaches Agra Cantt 9:50 AM (1 hr 40 min)",
+          "Important Rule: Taj Mahal is CLOSED every Friday for general tourists"
+        ]
+      },
+      {
+        "heading": "Delhi to Agra Same-Day & 2-Day Private Cab Cost",
+        "content": "Private AC cab rates from Delhi to Agra depend on your vehicle class and whether you include Fatehpur Sikri or extend onward to Jaipur.",
+        "bulletPoints": [
+          "AC Sedan (Dzire / Etios — up to 4 Guests, Same-Day Return): ₹4,500 – ₹5,500 (approx. incl. toll & state tax)",
+          "AC SUV (Ertiga / Innova Crysta — up to 6 Guests, Same-Day Return): ₹6,800 – ₹8,500",
+          "12-Seater AC Tempo Traveller (Same-Day Group Tour): ₹10,500 – ₹12,500",
+          "Delhi – Agra – Jaipur 5D/4N Golden Triangle Package (Cab + 3★/4★ Hotels + Breakfast): Starting ₹14,999 per person"
+        ]
+      },
+      {
+        "heading": "Ideal Same-Day Sunrise Agra Itinerary from Delhi",
+        "content": "Starting early beats both expressway traffic and midday crowds at the Taj Mahal.",
+        "bulletPoints": [
+          "5:30 AM: Pickup from your Delhi/NCR hotel or home; drive via Yamuna Expressway",
+          "9:00 AM: Arrive in Agra, meet your ASI-approved local guide, and visit the Taj Mahal (tickets: ₹50 entry + ₹200 main mausoleum for Indians; ₹1,300 total for foreign nationals)",
+          "12:00 PM: Explore Agra Fort (UNESCO World Heritage Site) & enjoy lunch at a verified Agra restaurant",
+          "2:30 PM: Visit Itmad-ud-Daulah (Baby Taj) or Mehtab Bagh sunset viewpoint across the Yamuna",
+          "5:00 PM: Depart Agra via Yamuna Expressway; drop back in Delhi by 8:30–9:00 PM"
+        ],
+        "highlightQuote": "WhatsApp +91 80766 65782 for instant Delhi-to-Agra same-day cab booking or a custom Delhi–Agra–Jaipur Golden Triangle itinerary."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "jaipur-ranthambore-royal-tiger-safari-4d3n",
+      "royal-rajasthan-heritage-desert-dunes",
+      "rajasthan-heritage-tour"
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to leave Delhi for a same-day Taj Mahal tour?",
+        "answer": "Leaving Delhi between 5:00 AM and 6:00 AM is ideal—you reach Agra around 9:00 AM with pleasant weather, lighter queues, and plenty of time for Agra Fort and Mehtab Bagh before returning by 9:00 PM."
+      },
+      {
+        "question": "Is the Taj Mahal open on Fridays?",
+        "answer": "No, the Taj Mahal is closed every Friday for general visitors. All other Agra monuments including Agra Fort, Fatehpur Sikri, and Mehtab Bagh remain open."
+      },
+      {
+        "question": "Can we combine Mathura Vrindavan on the same Delhi to Agra cab trip?",
+        "answer": "Yes! Mathura and Vrindavan sit directly along the Yamuna Expressway route. Adding an evening stop at Prem Mandir or Banke Bihari Temple works best on an overnight 2D/1N Agra–Mathura cab trip."
+      }
+    ]
+  },
+  {
     "slug": "delhi-to-auli-chopta-uttarakhand-snow-trip-cost",
     "destinationSlug": "uttarakhand",
     "destinationName": "Uttarakhand",
@@ -865,6 +944,82 @@ export const guidesData: TravelGuide[] = [
       "auli-himalayan-retreat",
       "uttarakhand-rishikesh-mussoorie-corbett",
       "nainital-tour-package-naini-lake-mall-road-3d2n"
+    ]
+  },
+  {
+    "slug": "delhi-to-ayodhya-ram-mandir-varanasi-tour-package-cost",
+    "destinationSlug": "varanasi",
+    "destinationName": "Varanasi",
+    "title": "Delhi to Ayodhya Ram Mandir & Varanasi Tour Package Cost & Route Guide",
+    "subtitle": "Complete 2027 pilgrimage guide covering Ayodhya Ram Mandir darshan timings, Kashi Vishwanath Corridor, Prayagraj Sangam, flight/train/cab options & 5D/4N pricing.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/varanasi/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning an Ayodhya Ram Mandir & Kashi Yatra from Delhi? Compare Vande Bharat, direct flights, private cab route via Agra–Lucknow Expressway, and 5D/4N packages from ₹14,999/person.",
+    "seoTitle": "Ayodhya Ram Mandir & Varanasi Tour Package from ₹14,999",
+    "seoDescription": "Delhi to Ayodhya Ram Mandir & Varanasi tour cost from ₹14,999/person. Check darshan timings, Vande Bharat vs cab route, Prayagraj Sangam & 5D/4N itinerary.",
+    "focusKeyword": "delhi to ayodhya ram mandir varanasi tour package",
+    "secondaryKeywords": [
+      "ayodhya varanasi prayagraj tour cost",
+      "ram mandir darshan timings 2027",
+      "kashi vishwanath ayodhya package from delhi",
+      "delhi to ayodhya distance by road"
+    ],
+    "contentSections": [
+      {
+        "heading": "How to Reach Ayodhya & Varanasi from Delhi",
+        "content": "You can reach Ayodhya (Maharishi Valmiki International Airport) or Varanasi (Lal Bahadur Shastri Airport) in 1.5 hours by flight, or travel comfortably by Vande Bharat Express or private cab via the Agra–Lucknow–Purvanchal Expressways.",
+        "bulletPoints": [
+          "By Air: Direct Delhi -> Ayodhya (1 hr 20 min) or Delhi -> Varanasi (1 hr 25 min); return from the other city with a dedicated private cab between Ayodhya, Prayagraj & Varanasi",
+          "By Train: Vande Bharat Express (Delhi Anand Vihar -> Ayodhya Cantt in ~8 hrs; New Delhi -> Varanasi in ~8 hrs)",
+          "By Private Cab (Road Trip): Delhi -> Ayodhya is ~685 km (9.5–10.5 hrs via Yamuna, Agra–Lucknow & Purvanchal Expressways); Ayodhya -> Varanasi is ~215 km (4 hrs)",
+          "Recommended Triangle: Varanasi (2N) -> Prayagraj (day stop) -> Ayodhya (2N)"
+        ]
+      },
+      {
+        "heading": "Ayodhya Ram Mandir & Kashi Package Cost Breakdown",
+        "content": "Combining Varanasi, Prayagraj Triveni Sangam, and Ayodhya in a single 5D/4N circuit saves both hotel overlap and intercity cab cost.",
+        "bulletPoints": [
+          "5D/4N Kashi, Prayagraj & Ayodhya Package (3★ Hotels, Breakfast & Dinner, Private AC Cab): Starting ₹14,999 per person",
+          "4★ Heritage / Boutique Upgrade (with Sunrise Boat Ride & VIP Ghat Transfers): ₹21,500 – ₹26,500 per person",
+          "Short 3D/2N Varanasi & Sarnath Escape: Starting ₹11,999 per person",
+          "Private AC Sedan / Innova Crysta Ground Transfer Only (Ayodhya–Prayagraj–Varanasi 4 days): ₹14,500 – ₹21,000 total cab"
+        ]
+      },
+      {
+        "heading": "Darshan Timings & Senior-Citizen Tips",
+        "content": "Both Shri Ram Janmabhoomi Mandir and Kashi Vishwanath Corridor are well-organized, but luggage rules and aarti passes require planning ahead.",
+        "bulletPoints": [
+          "Ram Mandir Darshan Timings: Generally 7:00 AM – 11:30 AM & 2:00 PM – 7:00 PM (Shayan/Aarti passes via official SRJBTKshetra portal)",
+          "Electronics Rule: Mobile phones, smartwatches, belts, and bags are NOT allowed inside Ram Mandir or Kashi Vishwanath — free/paid lockers are provided outside",
+          "Best Experience in Varanasi: Book an early-morning sunrise boat from Assi Ghat to Manikarnika Ghat and attend evening Ganga Aarti at Dashashwamedh Ghat"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom senior-citizen-friendly Ayodhya, Prayagraj & Kashi tour packages."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
+      "dev-deepawali-kashi-package-varanasi-3d2n"
+    ],
+    "faqs": [
+      {
+        "question": "How many days are enough for Ayodhya, Prayagraj, and Varanasi together?",
+        "answer": "5 Days / 4 Nights (2 nights in Varanasi and 2 nights in Ayodhya, with a half-day stop at Prayagraj Triveni Sangam in between) is the ideal pace for families and senior citizens."
+      },
+      {
+        "question": "Are wheelchairs available at Ram Mandir Ayodhya and Kashi Vishwanath?",
+        "answer": "Yes, both temples provide wheelchair assistance at designated gates for senior citizens and differently-abled devotees. Our local coordinators help arrange smooth drop-off points."
+      },
+      {
+        "question": "What is the best time to visit Ayodhya and Varanasi?",
+        "answer": "October to March offers cool, pleasant weather for ghat walks and temple queues. Dev Deepawali (November), Maha Shivratri, and Ram Navami are peak spiritual festivals."
+      }
     ]
   },
   {
@@ -1109,6 +1264,82 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost",
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Delhi to Khatu Shyam Ji & Salasar Balaji Tour by Car: Distance & Cab Cost",
+    "subtitle": "275 km via NH48 & Rewari — complete 1-day & 2-day Khatu Shyam Ji, Salasar Balaji and Jeen Mata darshan guide with cab & Tempo Traveller rates.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Khatu Shyam Ji & Salasar Balaji darshan from Delhi? Check exact highway distance (275 km), Sedan/Innova/Tempo Traveller cab fare, darshan timings, and 2D/1N circuit plan.",
+    "seoTitle": "Delhi to Khatu Shyam Ji & Salasar Balaji Cab Cost & Guide",
+    "seoDescription": "Book Delhi to Khatu Shyam Ji & Salasar Balaji cab tour from ₹6,500. Check 275 km route, Sedan/Innova/Tempo Traveller rates & 2D/1N darshan itinerary.",
+    "focusKeyword": "delhi to khatu shyam ji cab fare",
+    "secondaryKeywords": [
+      "delhi to khatu shyam salasar balaji tour",
+      "khatu shyam ji distance from delhi",
+      "salasar balaji tempo traveller from delhi",
+      "khatu shyam ji darshan timings"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Khatu Shyam Ji & Salasar Balaji Distance & Route",
+        "content": "The Shekhawati spiritual triangle of Khatu Shyam Ji, Salasar Balaji, and Jeen Mata is one of North India's highest-demand weekend cab circuits from Delhi and Gurugram.",
+        "bulletPoints": [
+          "Delhi to Khatu Shyam Ji (Sikar, Rajasthan): ~275 km (5 to 5.5 hours via Gurugram – Behror – Kotputli – Neem Ka Thana – Ringas)",
+          "Khatu Shyam Ji to Salasar Balaji (Churu): ~105 km (2 hours via Sikar)",
+          "Khatu Shyam Ji to Jeen Mata Temple: ~28 km (45 minutes)",
+          "Total Round-Trip Circuit (Delhi – Khatu Shyam – Salasar – Delhi): ~680 km"
+        ]
+      },
+      {
+        "heading": "Cab & Tempo Traveller Rates for Khatu Shyam – Salasar Circuit",
+        "content": "Because the full Delhi – Khatu Shyam Ji – Salasar Balaji – Delhi round trip covers ~680 km, an overnight 2D/1N trip is both safer and more economical than rushing in one day.",
+        "bulletPoints": [
+          "AC Sedan (Dzire/Etios, 2D/1N Round-Trip): ₹7,800 – ₹9,200 (per-km + DA; tolls/state tax at actuals or fixed all-inclusive quote)",
+          "AC SUV (Ertiga / Innova Crysta, 2D/1N): ₹10,500 – ₹14,500",
+          "12-Seater AC Tempo Traveller (2D/1N Family Group): ₹16,500 – ₹19,500",
+          "Same-Day Only Khatu Shyam Ji (Sedan): ₹6,500 – ₹7,500"
+        ]
+      },
+      {
+        "heading": "Recommended 2-Day / 1-Night Darshan Plan",
+        "content": "Avoid Ekadashi and Saturday/Sunday peak queues when possible, or book early-morning aarti slots.",
+        "bulletPoints": [
+          "Day 1: Depart Delhi 5:30 AM -> Reach Khatu Shyam Ji by 11:00 AM -> Darshan at Khatu Shyam Ji Temple & Shyam Kund -> Afternoon drive to Jeen Mata Temple -> Overnight stay near Khatu or Sikar",
+          "Day 2: Early morning drive to Salasar Balaji (2 hrs) -> Darshan & prasad -> Return via Sikar – Neem Ka Thana – Gurugram to Delhi by 8:00 PM"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 to book a verified Sedan, Innova Crysta, or 12/17-Seater Tempo Traveller from Delhi to Khatu Shyam Ji & Salasar Balaji."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "rajasthan-heritage-tour",
+      "royal-rajasthan-heritage-desert-dunes",
+      "jaipur-ranthambore-royal-tiger-safari-4d3n"
+    ],
+    "faqs": [
+      {
+        "question": "How long does it take to reach Khatu Shyam Ji from Delhi by car?",
+        "answer": "It takes about 5 to 5.5 hours (275 km) via NH48 (Gurugram–Behror–Kotputli–Ringas). Starting before 6:00 AM helps avoid Gurugram–Manesar highway traffic."
+      },
+      {
+        "question": "Is online darshan registration required for Khatu Shyam Ji?",
+        "answer": "Online slot registration on the official Shri Shyam Mandir Committee portal is recommended during Ekadashi, Phalgun Mela, and busy weekends to reduce queue wait times."
+      },
+      {
+        "question": "Can we add Jaipur or Mehandipur Balaji on the same trip?",
+        "answer": "Yes! Khatu Shyam Ji is only ~80 km from Jaipur, so many families extend this 2-day pilgrimage into a 3D/2N Khatu Shyam Ji + Salasar + Jaipur package."
+      }
+    ]
+  },
+  {
     "slug": "delhi-to-ladakh-road-trip-cost-distance-guide",
     "destinationSlug": "ladakh",
     "destinationName": "Ladakh",
@@ -1209,6 +1440,83 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost",
+    "destinationSlug": "varanasi",
+    "destinationName": "Varanasi",
+    "title": "Delhi to Mathura Vrindavan Tour by Car: Distance, Temple Timings & Cab Cost",
+    "subtitle": "165 km via Yamuna Expressway — complete 1-day & 2-day Mathura, Vrindavan, Govardhan and Barsana darshan guide with private cab fares.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/varanasi/1.jpg",
+    "category": "Itinerary",
+    "excerpt": "Planning a Braj Darshan from Delhi? Check Delhi to Mathura Vrindavan distance (165 km), Banke Bihari & Prem Mandir timings, Sedan/Innova/Tempo Traveller fare, and 2D/1N family packages.",
+    "seoTitle": "Delhi to Mathura Vrindavan Cab Tour – Fare & Temple Timings",
+    "seoDescription": "Book Delhi to Mathura Vrindavan cab tour from ₹3,800. Check 165 km Yamuna Expressway route, Banke Bihari & Prem Mandir darshan timings, and 2D/1N itinerary.",
+    "focusKeyword": "delhi to mathura vrindavan tour by car",
+    "secondaryKeywords": [
+      "delhi to mathura vrindavan cab fare",
+      "mathura vrindavan weekend package from delhi",
+      "banke bihari temple timings",
+      "prem mandir vrindavan light show timing"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Mathura & Vrindavan Distance and Cab Cost",
+        "content": "Mathura and Vrindavan are just 3 hours from Delhi via the Yamuna Expressway (Vrindavan Exit / Raya Cut), making them India's most popular family pilgrimage weekend trip.",
+        "bulletPoints": [
+          "Distance: ~165 km to Vrindavan, ~180 km to Mathura via Yamuna Expressway",
+          "Drive Time: 2.5 to 3.5 hours depending on your Delhi/Noida/Gurugram pickup point",
+          "Same-Day AC Sedan (Dzire/Etios): ₹3,800 – ₹4,800 total round-trip cab",
+          "2D/1N AC SUV (Ertiga / Innova Crysta): ₹7,500 – ₹10,500 total cab (incl. Govardhan & Barsana)",
+          "12-Seater Tempo Traveller (Family Group): ₹11,500 – ₹14,500 for 2D/1N Braj circuit"
+        ]
+      },
+      {
+        "heading": "Must-Know Temple Darshan Timings in Vrindavan & Mathura",
+        "content": "Most Vrindavan temples close in the afternoon between 12:30 PM and 4:30 PM. Planning your route around darshan hours ensures you never wait outside closed gates.",
+        "bulletPoints": [
+          "Shri Banke Bihari Ji Temple (Vrindavan): Morning 7:45 AM – 12:00 PM (Summer) / 8:45 AM – 1:00 PM (Winter); Evening 5:30 PM – 9:30 PM",
+          "Prem Mandir (Vrindavan): Open 5:30 AM – 12:00 PM & 4:30 PM – 8:30 PM; musical fountain & lighting from 7:00 PM",
+          "ISKCON Sri Krishna Balaram Mandir: Morning 4:30 AM – 12:45 PM; Evening 4:30 PM – 8:30 PM",
+          "Shri Krishna Janmabhoomi (Mathura): 5:00 AM – 12:00 PM & 4:00 PM – 9:30 PM (phones/bags deposited in locker outside)",
+          "Nidhivan & Seva Kunj: Closes strictly at sunset (~5:30–6:30 PM)"
+        ]
+      },
+      {
+        "heading": "Recommended 2-Day / 1-Night Braj Darshan Itinerary",
+        "content": "A 2-day trip lets senior citizens and families cover Mathura, Vrindavan, Gokul, Govardhan, and Barsana comfortably.",
+        "bulletPoints": [
+          "Day 1: Morning pickup from Delhi -> Vrindavan arrival by 9:30 AM -> Banke Bihari Ji, ISKCON & Nidhivan -> Afternoon rest at hotel -> Evening Prem Mandir light show",
+          "Day 2: Morning Shri Krishna Janmabhoomi & Dwarkadhish Temple in Mathura -> Gokul (Raman Reti) -> Barsana (Radha Rani Temple) & Govardhan -> Drive back to Delhi by 9:00 PM"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for senior-citizen-friendly Mathura Vrindavan family cab + hotel packages."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
+      "dev-deepawali-kashi-package-varanasi-3d2n"
+    ],
+    "faqs": [
+      {
+        "question": "Can we cover Mathura and Vrindavan in one day from Delhi?",
+        "answer": "Yes. Leaving Delhi at 6:00 AM lets you visit Banke Bihari Ji and Krishna Janmabhoomi in the morning session, rest during afternoon temple closure, attend Prem Mandir's evening light show at 7:00 PM, and return to Delhi by 11:00 PM."
+      },
+      {
+        "question": "Are cars allowed right up to Banke Bihari Temple?",
+        "answer": "No, private vehicles are restricted inside the narrow old-town lanes of Vrindavan. Your cab drops you at the nearest permitted parking zone (around 800m–1.2 km away), where e-rickshaws are easily available."
+      },
+      {
+        "question": "What is the best season to visit Mathura and Vrindavan?",
+        "answer": "October to March offers the best weather for temple walking and parikrama. Holi in Barsana/Vrindavan and Janmashtami in August/September are iconic peak festivals requiring advance hotel & cab booking."
+      }
+    ]
+  },
+  {
     "slug": "delhi-to-mussoorie-dhanaulti-tour-package-cost",
     "destinationSlug": "uttarakhand",
     "destinationName": "Uttarakhand",
@@ -1306,6 +1614,92 @@ export const guidesData: TravelGuide[] = [
       "nainital-tour-package-naini-lake-mall-road-3d2n",
       "uttarakhand-rishikesh-mussoorie-corbett",
       "auli-himalayan-retreat"
+    ]
+  },
+  {
+    "slug": "delhi-to-outstation-cab-tempo-traveller-fare-per-km-guide",
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Outstation Cab & Tempo Traveller Fare from Delhi (Per-KM Rate Guide 2027)",
+    "subtitle": "Complete vehicle-wise per-km rates for Dzire Sedan, Ertiga, Innova Crysta, 12/17-Seater Tempo Traveller & Force Urbania from Delhi NCR.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning an outstation road trip from Delhi? Compare per-km cab rates for Sedan, Innova Crysta & Tempo Traveller, 250 km/day billing rules, driver allowance, and all-inclusive tour packages.",
+    "seoTitle": "Outstation Cab & Tempo Traveller Fare from Delhi (Per KM)",
+    "seoDescription": "Check 2027 Delhi outstation cab & Tempo Traveller per-km rates: Sedan ₹12/km, Innova Crysta ₹20/km, 12-Seater ₹24/km. Transparent tolls & driver charges.",
+    "focusKeyword": "outstation cab fare from delhi per km",
+    "secondaryKeywords": [
+      "tempo traveller rent per km delhi",
+      "innova crysta outstation rate delhi",
+      "delhi to rajasthan cab package",
+      "private cab tour package india"
+    ],
+    "contentSections": [
+      {
+        "heading": "Outstation Cab & Tempo Traveller Per-KM Rates from Delhi",
+        "content": "Outstation car and Tempo Traveller rentals from Delhi NCR (to Jaipur, Udaipur, Shimla, Manali, Nainital, Haridwar, Agra, and Khatu Shyam Ji) follow a standard per-kilometer rate with a minimum 250 km/day average billing rule.",
+        "bulletPoints": [
+          "AC Sedan (Swift Dzire / Toyota Etios — up to 4 Guests): ₹11 – ₹13 per km (Min. 250 km/day)",
+          "AC SUV (Maruti Ertiga — up to 6 Guests): ₹15 – ₹17 per km (Min. 250 km/day)",
+          "Toyota Innova Crysta (6+1 Guests, Captain Seats): ₹19 – ₹22 per km (Min. 250 km/day)",
+          "9 / 12-Seater Standard AC Tempo Traveller: ₹22 – ₹25 per km (Min. 250 km/day)",
+          "16 / 17-Seater AC Tempo Traveller: ₹24 – ₹27 per km (Min. 250 km/day)",
+          "Force Urbania Luxury Van (14 / 17 Seater): ₹32 – ₹36 per km (Min. 250 km/day)"
+        ]
+      },
+      {
+        "heading": "How Total Outstation Trip Cost Is Calculated (No Hidden Charges)",
+        "content": "Understanding the billing formula prevents last-minute surprises at check-out. You can choose either a per-km billing plan or an all-inclusive fixed tour package with hotels.",
+        "bulletPoints": [
+          "Formula: Total Cab Cost = (Total KM × Per-KM Rate) + Driver Allowance + Toll, Parking & State Border Tax",
+          "Minimum KM Rule: Even if a day's driving is 150 km, outstation billing averages 250 km per calendar day (e.g., 3 days = 750 km minimum)",
+          "Driver Allowance (DA): ₹400/day for Sedans/SUVs and ₹500/day for Tempo Travellers (covers driver meals & overnight stay)",
+          "State Entry Tax & Tolls: Haryana, UP, Rajasthan, Himachal, and Uttarakhand border taxes + FASTag tolls are charged at actuals on receipt—or bundled 100% into a fixed Safar Trails quote"
+        ]
+      },
+      {
+        "heading": "Sample All-Inclusive Cab Packages from Delhi",
+        "content": "Want fixed pricing with verified hotels and sightseeing included? Here are our most-booked Delhi NCR outstation routes.",
+        "bulletPoints": [
+          "Delhi – Agra – Fatehpur Sikri (Same Day Sedan): ₹4,500 – ₹5,500 total cab",
+          "Delhi – Jaipur – Pushkar / Ajmer (3D/2N Sedan + 3★ Hotel): From ₹7,999 per person",
+          "Delhi – Shimla or Manali (5D/4N Cab + Hotel + Breakfast & Dinner): From ₹9,499 per person",
+          "Delhi – Golden Triangle 5D/4N (Delhi, Agra, Jaipur with Private Cab): From ₹14,999 per person",
+          "Delhi – Royal Rajasthan 7D/6N (Jaipur, Jodhpur, Jaisalmer, Udaipur): From ₹18,999 per person"
+        ],
+        "highlightQuote": "Call or WhatsApp Safar Trails on +91 80766 65782 for a fixed, zero-surprise outstation cab or full family tour quote in 15 minutes."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "royal-rajasthan-heritage-desert-dunes",
+      "rajasthan-heritage-tour",
+      "jaipur-ranthambore-royal-tiger-safari-4d3n",
+      "himachal-manali-solang-sissu-retreat"
+    ],
+    "faqs": [
+      {
+        "question": "What is the per-km rate for a 12-seater Tempo Traveller from Delhi?",
+        "answer": "A 12-seater AC Tempo Traveller from Delhi typically costs ₹22 to ₹25 per km with a 250 km/day minimum billing rule, plus ₹500/day driver allowance and actual tolls/state taxes."
+      },
+      {
+        "question": "Does Safar Trails include tolls, parking, and state tax in package quotes?",
+        "answer": "Yes. When you book a fixed tour package with Safar Trails, we give you an all-inclusive quote covering cab, fuel, driver allowance, tolls, state border taxes, and verified hotels so there are zero surprises on the road."
+      },
+      {
+        "question": "Which car is best for a 4-to-6 member family trip from Delhi to Himachal or Rajasthan?",
+        "answer": "For 4 guests with luggage, an Ertiga works well on highways, while a Toyota Innova Crysta (6+1) is the most comfortable choice for hill routes (Manali, Shimla, Nainital) and long Rajasthan circuits."
+      },
+      {
+        "question": "Are hill-route AC rules different for Manali, Shimla, and Mussoorie?",
+        "answer": "Yes. On steep mountain climbs, drivers turn off the AC temporarily to protect engine torque and prevent overheating, and keep it running smoothly on highways and plains."
+      }
     ]
   },
   {
