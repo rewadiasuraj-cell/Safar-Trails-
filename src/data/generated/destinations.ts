@@ -14,6 +14,458 @@ import { Destination } from '../../types';
 
 export const destinationsData: Destination[] = [
   {
+    "slug": "manali",
+    "displayOrder": 1,
+    "name": "Manali",
+    "tagline": "Apple Orchards, the Atal Tunnel to Lahaul & Solang Valley Adventure",
+    "state": "Himachal Pradesh",
+    "heroImage": "/content/destinations/manali/2.avif",
+    "cardImage": "/content/destinations/manali/2.avif",
+    "shortDescription": "Solang Valley paragliding, the 9 km Atal Tunnel through to Sissu in Lahaul, the wooden Hadimba temple in deep cedar forest, and Old Manali's cafés along the Beas.",
+    "fullOverview": "Manali sits at the head of the Kullu valley, where the apple orchards stop and the high Himalaya begins. It is the base for most of what people come to Himachal for: Solang Valley for paragliding and the ropeway, Rohtang and the Atal Tunnel for snow, Parvati Valley and Kasol a couple of hours south. The town itself splits in two — Old Manali with its cafés and guesthouses above the river, and the busier main Manali around the Mall. It is roughly 12 to 14 hours by road from Delhi, or about 8 from Chandigarh, which is why most itineraries build in a night at Shimla on the way up rather than driving it in one go.",
+    "bestTime": "March to June (pleasant, and the busiest family season) | December to February (cold, with snow around Solang and through the Atal Tunnel) | July to September brings the monsoon — the Kullu–Manali highway is landslide-prone, so check conditions before travelling",
+    "temperatureRange": "-4°C - 25°C",
+    "startingPrice": 14499,
+    "idealDays": "5 to 6 Days",
+    "highlights": [
+      "Solang Valley — paragliding, zorbing, the ropeway and snow activities in season",
+      "The 9.02 km Atal Tunnel through to Sissu and the Lahaul valley beyond",
+      "Hadimba Devi Temple, a 16th-century wooden temple in cedar forest",
+      "Vashisht hot sulphur springs and the old temple above them",
+      "Old Manali's cafés, and the Manu Temple walk above the village",
+      "Kasol, Manikaran Sahib and the Parvati Valley, an easy add-on to the south"
+    ],
+    "howToReach": {
+      "air": "Bhuntar (Kullu–Manali Airport, KUU) is the closest at about 50 km, but it has few flights and they are weather-dependent in winter. Chandigarh (IXC) is the reliable option — about 310 km, with a road transfer of roughly 8 hours.",
+      "rail": "There is no railway station at Manali. Chandigarh and Ambala are the practical railheads; Joginder Nagar's narrow-gauge line is scenic but too slow to be useful for most trips.",
+      "road": "Roughly 530 km and 12 to 14 hours from Delhi, or about 8 hours from Chandigarh, up the Kullu valley along the Beas. Volvo buses run overnight from Delhi; most package travellers split the drive with a night at Shimla."
+    },
+    "topAttractions": [
+      {
+        "name": "Solang Valley",
+        "description": "About 13 km from town, and the centre of Manali's adventure sports — paragliding, zorbing and the ropeway in summer, snow activities in winter. Operators charge on the spot, so agree the price before you start.",
+        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=600&auto=format&fit=crop"
+      },
+      {
+        "name": "Atal Tunnel & Sissu",
+        "description": "The 9.02 km tunnel under the Rohtang ridge opens into Lahaul — a completely different, barer landscape on the far side. Sissu and its waterfall sit just beyond. Unlike Rohtang, the tunnel usually stays open through winter.",
+        "image": "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=600&auto=format&fit=crop"
+      },
+      {
+        "name": "Hadimba Devi Temple",
+        "description": "A four-tiered wooden temple from 1553, set in a deodar forest a short walk from the Mall. Quietest early in the morning, before the tour groups arrive.",
+        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=600&auto=format&fit=crop"
+      },
+      {
+        "name": "Vashisht Hot Springs",
+        "description": "Natural sulphur springs across the river from Manali, with an old stone temple above them and public bathing tanks. Combines easily with the Old Manali afternoon.",
+        "image": "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=600&auto=format&fit=crop"
+      },
+      {
+        "name": "Old Manali",
+        "description": "Up the hill from the main town — guesthouses, cafés and the Manu Temple walk, on a slower street than the Mall. Most of its cafés shut down between December and February.",
+        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=600&auto=format&fit=crop"
+      },
+      {
+        "name": "Rohtang Pass",
+        "description": "At about 3,980 m, usually open May to November and closed by snow the rest of the year. Entry needs an NGT permit with a strict daily vehicle quota, so it has to be arranged in advance.",
+        "image": "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=600&auto=format&fit=crop"
+      },
+      {
+        "name": "Kasol & Manikaran Sahib",
+        "description": "Parvati Valley, about 3 hours south. Manikaran Sahib Gurudwara has natural hot springs and a langar; Kasol is the riverside village travellers stop in. Usually added on the drive back.",
+        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=600&auto=format&fit=crop"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Standard 3★ Hotels",
+        "priceRange": "₹2,500 – ₹4,500 / night",
+        "recommendation": "Fine for a shorter trip. Check that heating is actually included from November onwards — many list it and then charge for a room heater."
+      },
+      {
+        "category": "Orchard Resorts & Cottages",
+        "priceRange": "₹4,500 – ₹10,000 / night",
+        "recommendation": "What most package travellers end up in. Set back among the apple orchards rather than on the main road, which is the difference worth paying for in peak season."
+      },
+      {
+        "category": "Luxury Resorts & Riverside Properties",
+        "priceRange": "₹9,000 – ₹25,000 / night",
+        "recommendation": "Heated pools, spas and river-facing rooms. Book months ahead for New Year and the May–June holidays."
+      }
+    ],
+    "travelTips": [
+      "Rohtang Pass needs an NGT permit and the daily vehicle quota is strictly limited — it has to be booked in advance, and the pass is closed on Tuesdays for maintenance.",
+      "The Atal Tunnel is the dependable way to reach snow. It usually stays open when Rohtang is shut, so a winter trip that promises snow should be planning around Sissu, not Rohtang.",
+      "Adventure activities at Solang are paid to the operators directly and are not part of any package price. Agree the rate before you start, not after.",
+      "Rohtang and Sissu are high enough that altitude affects some people. Go up slowly, keep water on you, and do not plan anything strenuous the same day.",
+      "Avoid July to September if you can. The Kullu–Manali highway is landslide-prone in the monsoon and delays are common.",
+      "Carry warm clothing from October onwards, and proper shoes if there is any chance of snow — the rental gear at Solang is basic.",
+      "Book early for New Year and the May–June school holidays. These are the most expensive and most crowded weeks of the year in Manali."
+    ],
+    "faqs": [
+      {
+        "question": "How many days do you need for Manali?",
+        "answer": "Five to six days works best from Delhi, because the road journey is 12 to 14 hours each way. That gives you a night at Shimla on the way up, two or three days in Manali for Solang, the Atal Tunnel and local sightseeing, and Kasol on the way back. Four nights starting from Chandigarh is the shortest version we would actually recommend."
+      },
+      {
+        "question": "Is there a Manali tour package from Delhi?",
+        "answer": "Yes — our 6-day package picks up in Delhi or Chandigarh and drops you back, so the road journey both ways is already included, by private AC vehicle with a mountain driver. Fuel, tolls, parking and driver allowances are covered. If you would rather come by Volvo bus and start the tour in Manali, we can quote that version instead."
+      },
+      {
+        "question": "What does a Manali package cost?",
+        "answer": "Our 4-day package starts at ₹9,499 per person on twin sharing, including tax — just under ₹19,000 for a couple — for 3 nights with breakfast and dinner and a private cab from Delhi and back. The final figure moves with your dates, hotel category, group size and vehicle. Packages advertised around ₹5,000 are usually 2-day trips on a shared bus with basic rooms and no meals — a different product, and worth knowing before you compare."
+      },
+      {
+        "question": "When can we see snow in Manali?",
+        "answer": "Snow usually falls in Manali town from late December through February, and lies longer at Solang and beyond the Atal Tunnel at Sissu. Nobody can promise it on specific dates. What we can do is tell you what the forecast looks like before you commit, and plan the Sissu day rather than Rohtang — the tunnel stays open when the pass does not."
+      },
+      {
+        "question": "Is Rohtang Pass always open?",
+        "answer": "No. It is usually open from around May to November and closed by snow for the rest of the year, and it needs an NGT permit with a limited daily vehicle quota that must be arranged in advance. It is also shut on Tuesdays for maintenance. For a winter trip, the Atal Tunnel to Sissu is the reliable alternative."
+      },
+      {
+        "question": "Is Manali good for a family?",
+        "answer": "Yes, and it is one of the trips families book most. The sightseeing — Hadimba, Vashisht, Old Manali, Solang — sits at an unhurried pace, and the stays are orchard resorts with breakfast and dinner. Travelling with elderly parents or small children, tell us and we will space the driving days out and pick hotels with easier access."
+      },
+      {
+        "question": "Is Manali good for a honeymoon?",
+        "answer": "It works well for couples. Transport is a private vehicle rather than a shared coach, the resorts sit among the orchards rather than on the main road, and the Atal Tunnel drive into Lahaul is the day most couples remember. A candlelight dinner, room decoration or a premium cottage can be added — ask when you enquire."
+      },
+      {
+        "question": "Can a Manali package be customised?",
+        "answer": "Yes. Nights, hotel category, vehicle and sightseeing are all adjustable, and the trip can start from Chandigarh instead of Delhi. For groups of six or more we switch to a tempo traveller, which usually lowers the per-head cost. Send your dates, headcount and budget and you will get an itemised quote rather than a fixed menu."
+      }
+    ],
+    "seoTitle": "Manali Travel Guide | Places to Visit, Best Time & Cost",
+    "seoDescription": "Plan a Manali trip — Solang Valley, the Atal Tunnel to Sissu, Hadimba Temple and Old Manali, how to reach, best time to visit and what a package costs. From ₹14,499."
+  },
+  {
+    "slug": "uttarakhand",
+    "displayOrder": 2,
+    "name": "Uttarakhand",
+    "tagline": "Devbhoomi — Ganga Aarti, Clifftop Hill Stations & Tiger Safaris",
+    "state": "Uttarakhand",
+    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "cardImage": "/content/destinations/uttarakhand/1.jpg",
+    "shortDescription": "White water river rafting in Rishikesh, mesmerizing evening Ganga Aarti at Triveni Ghat, scenic walks in Mussoorie, and tiger safaris in Jim Corbett.",
+    "fullOverview": "From the adrenaline rush of Grade IV rapids in Rishikesh and tranquil yoga ashrams along the sacred Ganges to the misty colonial promenades of Mussoorie and Nainital’s emerald lakes, Uttarakhand balances rejuvenation with thrilling mountain wilderness.",
+    "bestTime": "October to June (Great for rafting & hill stations) | November to February (Jim Corbett tiger safaris & Auli skiing)",
+    "temperatureRange": "5°C - 30°C",
+    "startingPrice": 11999,
+    "idealDays": "4 to 7 Days",
+    "rating": 4.9,
+    "reviewCount": 1530,
+    "isTrending": true,
+    "highlights": [
+      "16 km White Water River Rafting through Shivpuri to Rishikesh with cliff jumping",
+      "Soulful sunset Ganga Aarti ceremony at Parmarth Niketan / Triveni Ghat",
+      "Open 4x4 Jeep Safari in Jim Corbett National Park (Bijrani / Dhikala zone)",
+      "Scenic cable car ride to Gun Hill and Kempty Falls in Mussoorie",
+      "Yachting and boating on mango-shaped Naini Lake"
+    ],
+    "howToReach": {
+      "air": "Jolly Grant Airport, Dehradun (DED) with daily direct flights from Delhi, Mumbai, Bengaluru, and Hyderabad.",
+      "rail": "Haridwar (HW), Dehradun (DDN), and Kathgodam (KGM) stations.",
+      "road": "Smooth 4-5 hour drive from Delhi-NCR via Delhi-Meerut Expressway."
+    },
+    "topAttractions": [
+      {
+        "name": "Rishikesh & Ganga Riverbank",
+        "description": "Global capital of Yoga, iconic suspension bridges (Lakshman & Ram Jhula), and cafes.",
+        "image": "/Places-in-Uttarakhand.jpg"
+      },
+      {
+        "name": "Jim Corbett Tiger Reserve",
+        "description": "India’s oldest national park known for Royal Bengal Tigers, wild elephants, and rich birdlife.",
+        "image": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?q=80&w=600&auto=format&fit=crop"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Riverside Glamping Camps (Rishikesh)",
+        "priceRange": "₹2,500 – ₹6,000 / night (all meals & bonfire)",
+        "recommendation": "Luxury tents with AC, pool, volleyball, and private river stream access."
+      },
+      {
+        "category": "Wilderness Jungle Lodges (Jim Corbett)",
+        "priceRange": "₹5,000 – ₹15,000 / night",
+        "recommendation": "Nestled on the banks of Kosi River with naturalist-led birding walks."
+      }
+    ],
+    "travelTips": [
+      "Corbett safari permits for Dhikala and Bijrani zones open 45 days in advance and sell out rapidly.",
+      "River rafting is closed during peak monsoon months (July to mid-September) for safety."
+    ],
+    "faqs": [
+      {
+        "question": "Is Uttarakhand suitable for weekend getaways from Delhi?",
+        "answer": "Yes, destinations like Rishikesh, Mussoorie, Jim Corbett, and Nainital are accessible in a 4 to 6-hour drive from Delhi NCR, making them ideal 3D/2N weekend breaks."
+      }
+    ],
+    "seoTitle": "Uttarakhand Tour Packages 2027 | Rishikesh Rafting, Mussoorie & Corbett Safaris",
+    "seoDescription": "Book Uttarakhand holiday packages with river rafting in Rishikesh, luxury jungle safaris in Corbett, and hill station stays in Mussoorie & Nainital."
+  },
+  {
+    "slug": "kashmir",
+    "displayOrder": 3,
+    "name": "Kashmir",
+    "tagline": "Heaven on Earth — Shikaras, Snow Peaks & Pine Valleys",
+    "state": "Jammu & Kashmir",
+    "heroImage": "/content/destinations/kashmir/1.jpg",
+    "cardImage": "/content/destinations/kashmir/1.jpg",
+    "shortDescription": "Gliding on Dal Lake in a wooden shikara, skiing down Apharwat peak in Gulmarg, and sipping hot Kahwa in Pahalgam valleys.",
+    "fullOverview": "Kashmir remains India’s most breathtaking alpine sanctuary. From the tranquil waters of Dal Lake and Mughal gardens of Srinagar to the snow bowl of Gulmarg and the roaring Lidder River in Pahalgam, Kashmir offers an ethereal experience for honeymooners, families, and mountain lovers alike.",
+    "bestTime": "April to October (Flowers & Lush Green) | December to February (Snow & Skiing)",
+    "temperatureRange": "Summer: 12°C - 28°C | Winter: -5°C - 8°C",
+    "startingPrice": 16999,
+    "idealDays": "5 to 7 Days",
+    "rating": 4.9,
+    "reviewCount": 1420,
+    "isTrending": true,
+    "highlights": [
+      "Overnight stay in a heritage cedarwood Houseboat on Nigeen / Dal Lake",
+      "Gondola Cable Car Ride to Phase 1 & Phase 2 (13,780 ft) in Gulmarg",
+      "Pony rides to Baisaran Valley (\"Mini Switzerland\") in Pahalgam",
+      "Thajiwas Glacier sledge ride & Sindh river view in Sonamarg",
+      "Authentic Wazwan cuisine tasting and aromatic Kashmiri Kahwa"
+    ],
+    "howToReach": {
+      "air": "Sheikh ul-Alam International Airport (SXR), Srinagar has direct daily flights from Delhi, Mumbai, Bengaluru, and Chandigarh.",
+      "rail": "Jammu Tawi (JAT) and Udhampur (UHP) railway stations (approx. 6-7 hours scenic highway drive or Vande Bharat to Katra).",
+      "road": "National Highway 44 connects Srinagar with Jammu and Punjab via the world-class Chenani-Nashri & Banihal Qazigund tunnels."
+    },
+    "topAttractions": [
+      {
+        "name": "Dal & Nigeen Lake",
+        "description": "Iconic water bodies dotted with floating vegetable markets, lotus blossoms, and luxury houseboats.",
+        "image": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=600&auto=format&fit=crop"
+      },
+      {
+        "name": "Gulmarg Gondola & Apharwat",
+        "description": "Asia’s highest cable car taking you into pristine powder snow at 4,000+ meters altitude.",
+        "image": "/content/destinations/kashmir/3.jpg"
+      },
+      {
+        "name": "Betaab & Aru Valley, Pahalgam",
+        "description": "Verdant riverbanks surrounded by dense deodar forests, ideal for trekking and quiet picnics.",
+        "image": "https://images.unsplash.com/photo-1643449415972-87d4cfe882a1?q=80&w=600&auto=format&fit=crop"
+      },
+      {
+        "name": "Sonamarg & Thajiwas Glacier",
+        "description": "The Golden Meadow known for snow activities, crystal streams, and gateway to Ladakh.",
+        "image": "https://images.unsplash.com/photo-1726828628576-c9b4f3ba231d?q=80&w=600&auto=format&fit=crop"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Heritage Dal Lake Houseboats",
+        "priceRange": "₹3,500 – ₹9,500 / night",
+        "recommendation": "Handcrafted walnut wood interiors with dedicated Butler & Shikara pickup."
+      },
+      {
+        "category": "4★ & 5★ Mountain Resorts (Gulmarg & Pahalgam)",
+        "priceRange": "₹6,500 – ₹18,000 / night",
+        "recommendation": "Central heating, pine valley balconies, spa, and heated buffet halls."
+      },
+      {
+        "category": "Cozy Boutique Cottages",
+        "priceRange": "₹2,500 – ₹5,000 / night",
+        "recommendation": "Perfect for families and small groups wanting warm local Kashmiri hospitality."
+      }
+    ],
+    "travelTips": [
+      "Book Gulmarg Gondola Phase 2 tickets at least 3-4 weeks in advance on the official JK Tourism portal.",
+      "Carry postpaid SIM cards (Airtel, Jio, or BSNL) as prepaid SIMs outside J&K do not work in the valley.",
+      "Always dress in layers, especially when heading up Apharwat peak or Sonamarg glacier.",
+      "Carry cash for local pony rides and sledging as mobile network in deep valleys can be intermittent."
+    ],
+    "faqs": [
+      {
+        "question": "Is Kashmir safe for family and couple trips?",
+        "answer": "Yes, Kashmir is overwhelmingly warm and welcoming for tourists. Thousands of families and couples travel smoothly year-round. SafarTrails partners with vetted local chauffeurs and verified hotels."
+      },
+      {
+        "question": "How many days are recommended for a complete Kashmir trip?",
+        "answer": "A 6-day / 5-night itinerary is optimal to comfortably explore Srinagar, Gulmarg, Pahalgam, and Sonamarg without feeling rushed."
+      },
+      {
+        "question": "What is the estimated cost per person for a Kashmir package?",
+        "answer": "A comfortable 6D/5N package with 3-4 star stays, private sanitized cab, breakfast, dinner, and houseboat stay starts around ₹16,999 to ₹24,500 per person on twin sharing."
+      }
+    ],
+    "seoTitle": "Kashmir Tour Packages 2027 | Custom Itineraries with Houseboat & Cab",
+    "seoDescription": "Handcrafted Kashmir holiday packages with Dal Lake houseboats, Gulmarg gondola, Pahalgam valleys, and 24/7 concierge assistance."
+  },
+  {
+    "slug": "kerala",
+    "displayOrder": 4,
+    "name": "Kerala",
+    "tagline": "God’s Own Country — Backwaters, Tea Hills & Ayurvedic Spas",
+    "state": "Kerala",
+    "heroImage": "/content/destinations/kerala/1.jpg",
+    "cardImage": "/content/destinations/kerala/1.jpg",
+    "shortDescription": "Cruising through Alleppey backwaters on a private Kettuvallam houseboat, walking rolling tea estates in Munnar, and wildlife safaris in Thekkady.",
+    "fullOverview": "Kerala weaves lush nature, tranquil waterways, and ancient wellness traditions into a restorative holiday. Discover misty mountain plantations in Munnar, spice groves and bamboo rafting in Periyar, serene village backwaters in Kumarakom, and clifftop sunsets at Varkala.",
+    "bestTime": "September to March (Pleasant climate) | June to August (Monsoon Ayurveda & Waterfalls)",
+    "temperatureRange": "18°C - 32°C",
+    "startingPrice": 15499,
+    "idealDays": "5 to 7 Days",
+    "rating": 4.9,
+    "reviewCount": 1890,
+    "isTrending": true,
+    "highlights": [
+      "Overnight cruise in a private air-conditioned Houseboat with traditional Kerala Karimeen meals",
+      "Stroll through emerald tea gardens and visit Tea Museum in Munnar",
+      "Boat safari on Periyar Lake inside Thekkady Wildlife Sanctuary",
+      "Watch Kathakali dance and Kalaripayattu martial arts live performances",
+      "Authentic Ayurvedic rejuvenation massage with herbal oils"
+    ],
+    "howToReach": {
+      "air": "Cochin International Airport (COK) or Trivandrum International Airport (TRV).",
+      "rail": "Ernakulam Junction (ERS) and Aluva stations offer seamless connectivity to Munnar and Alleppey.",
+      "road": "Well-maintained state highways linking Kochi to Munnar (approx. 3.5 hrs scenic hill drive)."
+    },
+    "topAttractions": [
+      {
+        "name": "Alleppey & Kumarakom Backwaters",
+        "description": "Vast network of canals, paddy fields, and coconut groves navigated by wooden houseboats.",
+        "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=600&auto=format&fit=crop"
+      },
+      {
+        "name": "Munnar Tea Gardens & Eravikulam",
+        "description": "Rolling mist-shrouded green hills home to the endangered Nilgiri Tahr and Anamudi peak.",
+        "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=600&auto=format&fit=crop"
+      },
+      {
+        "name": "Varkala Clifftop Beach",
+        "description": "Unique red laterite cliffs bordering the Arabian Sea with bohemian cafes and yoga retreats.",
+        "image": "/content/destinations/kerala/4.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Deluxe & Premium Houseboats",
+        "priceRange": "₹7,500 – ₹16,000 / night (all meals included)",
+        "recommendation": "Dedicated chef, captain, and engine operator with private sundeck."
+      },
+      {
+        "category": "Misty Hill Resorts & Treehouses",
+        "priceRange": "₹4,500 – ₹12,000 / night",
+        "recommendation": "Immersed in Munnar tea plantations with private valley views."
+      }
+    ],
+    "travelTips": [
+      "Houseboats operate with AC in bedrooms from 9 PM to 6 AM unless full-time AC is booked in advance.",
+      "Vegetarian and Jain meals can be fully arranged with prior notice on houseboats and resorts.",
+      "Wear modest attire when visiting holy temples like Padmanabhaswamy Temple in Trivandrum."
+    ],
+    "faqs": [
+      {
+        "question": "What is the classic route for a 6-day Kerala holiday?",
+        "answer": "The most popular route is Kochi (1N) → Munnar (2N) → Thekkady (1N) → Alleppey Houseboat (1N) → Departure from Kochi. It balances misty tea hills, wildlife safaris, and tranquil backwaters."
+      },
+      {
+        "question": "What is the average cost of a Kerala tour package?",
+        "answer": "A comfortable 6D/5N Kerala package with 3-4 star stays, private sanitized cab, breakfast, and a private Alleppey houseboat stay with all meals starts around ₹15,499 to ₹22,000 per person on twin sharing."
+      },
+      {
+        "question": "What is the best time to visit Kerala?",
+        "answer": "September to March offers pleasant weather ideal for backwaters, hills, and beaches. For Ayurvedic rejuvenation and monsoon waterfalls, June to August is best."
+      },
+      {
+        "question": "How do private houseboats in Alleppey work?",
+        "answer": "Safar Trails books 100% private houseboats equipped with private bedrooms, ensuite bathrooms, dedicated chef, captain, and sundeck. All meals (lunch, evening tea/snacks, dinner, breakfast) are prepared fresh on board."
+      }
+    ],
+    "seoTitle": "Kerala Tour Packages 2027 | Munnar Hills, Alleppey Houseboat & Spice Tours",
+    "seoDescription": "Explore Kerala holiday packages with private houseboat cruises, Munnar tea plantation stays, Periyar wildlife tours, and customized transfers."
+  },
+  {
+    "slug": "rajasthan",
+    "displayOrder": 5,
+    "name": "Rajasthan",
+    "tagline": "Land of Maharajas — Royal Palaces, Golden Forts & Desert Safaris",
+    "state": "Rajasthan",
+    "heroImage": "/content/destinations/rajasthan/1.jpg",
+    "cardImage": "/content/destinations/rajasthan/1.jpg",
+    "shortDescription": "Majestic hill forts of Jaipur, romantic lake palaces of Udaipur, blue alleyways of Jodhpur, and starlit camel safaris on Jaisalmer dunes.",
+    "fullOverview": "Rajasthan is an opulent tapestry of royal legacy, vibrant folk traditions, and timeless desert landscapes. Walk through towering sandstone ramparts, take boat rides on shimmering Lake Pichola, sleep under Thar desert constellations in luxury Swiss tents, and relish authentic Rajasthani Dal Baati Churma.",
+    "bestTime": "October to March (Pleasant, crisp winter weather)",
+    "temperatureRange": "10°C - 28°C in winter",
+    "startingPrice": 14999,
+    "idealDays": "6 to 9 Days",
+    "rating": 4.9,
+    "reviewCount": 1650,
+    "isTrending": true,
+    "highlights": [
+      "Sunset Boat Ride on Lake Pichola overlooking Udaipur City Palace and Jag Mandir",
+      "Desert Jeep Safari, camel ride, and folk Kalbeliya dance on Sam Sand Dunes, Jaisalmer",
+      "Amber Fort elephant/jeep ascent and Hawa Mahal photo stop in the Pink City Jaipur",
+      "Walk through the massive Mehrangarh Fort towering above the Blue City Jodhpur",
+      "Stay in a restored royal Haveli or heritage Palace hotel"
+    ],
+    "howToReach": {
+      "air": "Jaipur International Airport (JAI), Udaipur Maharana Pratap Airport (UDR), or Jodhpur Airport (JDH).",
+      "rail": "Extensive superfast and Vande Bharat connections from Delhi, Mumbai, Ahmedabad, and Kolkata.",
+      "road": "Smooth Delhi-Mumbai Expressway and national highways offer rapid road transit."
+    },
+    "topAttractions": [
+      {
+        "name": "Udaipur City Palace & Lake Pichola",
+        "description": "Vast architectural marvel blending Rajasthani and Mughal styles on the lake shore.",
+        "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?q=80&w=600&auto=format&fit=crop"
+      },
+      {
+        "name": "Jaisalmer Golden Fort & Sam Sand Dunes",
+        "description": "Living sandstone fort and undulating Thar desert with evening campfires and stargazing.",
+        "image": "/content/destinations/rajasthan/4.avif"
+      },
+      {
+        "name": "Jaipur Amber Fort & Jal Mahal",
+        "description": "Grand hilltop fortress with the Sheesh Mahal (Mirror Palace) and water-encircled palace.",
+        "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245?q=80&w=600&auto=format&fit=crop"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Heritage Havelis & Royal Palaces",
+        "priceRange": "₹4,500 – ₹25,000 / night",
+        "recommendation": "Intricate jharokhas, courtyards, traditional thali dining, and antique decor."
+      },
+      {
+        "category": "Luxury Desert Swiss Camps",
+        "priceRange": "₹3,500 – ₹9,000 / night (includes folk show & buffet)",
+        "recommendation": "Sam Sand Dunes with private attached baths, bonfire, and stargazing."
+      }
+    ],
+    "travelTips": [
+      "Winter nights in Jaisalmer desert can drop below 8°C; pack warm jackets or shawls.",
+      "Purchase composite entry tickets at monuments in Jaipur to save time at ticket counters.",
+      "Hire authorized government-approved guides at major forts for authentic historical storytelling."
+    ],
+    "faqs": [
+      {
+        "question": "Which cities should be covered in a 7-day Rajasthan trip?",
+        "answer": "A balanced 7-day royal circuit covers Jaipur (2N) → Jodhpur (2N) → Udaipur (2N) for palaces and lakes, or Jaipur (2N) → Jodhpur (1N) → Jaisalmer (2N) → Bikaner (1N) for fortresses and desert sand dunes."
+      },
+      {
+        "question": "What is the estimated cost of a Rajasthan tour package?",
+        "answer": "A comfortable 7D/6N royal Rajasthan package with heritage haveli stays, private sanitized cab, breakfast, sightseeing, and a luxury Thar desert camp stay with cultural dance and dinner starts around ₹18,999 to ₹28,000 per person on twin sharing."
+      },
+      {
+        "question": "What is the best time to visit Rajasthan?",
+        "answer": "October to March is the ideal season when the days are pleasantly warm and nights are crisp and cool, perfect for desert safaris and fort explorations."
+      },
+      {
+        "question": "What is included in the Jaisalmer desert camp stay?",
+        "answer": "Safar Trails desert packages at Sam Sand Dunes include private luxury Swiss tent with attached bathroom, evening camel / jeep dune safari, sunset photography, traditional Rajasthani folk dance, bonfire, and authentic buffet dinner."
+      }
+    ],
+    "seoTitle": "Rajasthan Tour Packages 2027 | Jaipur, Udaipur, Jaisalmer Desert Camps",
+    "seoDescription": "Experience royal Rajasthan with curated tour packages. Heritage stays, desert safaris, private chauffeur cabs, and customized family/honeymoon itineraries."
+  },
+  {
     "slug": "andaman",
     "name": "Andaman & Nicobar",
     "tagline": "Emerald Isles — Coral Reefs, Turquoise Lagoons & White Sands",
@@ -748,179 +1200,6 @@ export const destinationsData: Destination[] = [
     "seoDescription": "Book 4D/3N Jaipur & Ranthambore packages from ₹13,999 ex-Delhi/Jaipur. Includes Amer Fort, Hawa Mahal, tiger safari assistance & private AC cab."
   },
   {
-    "slug": "kashmir",
-    "name": "Kashmir",
-    "tagline": "Heaven on Earth — Shikaras, Snow Peaks & Pine Valleys",
-    "state": "Jammu & Kashmir",
-    "heroImage": "/content/destinations/kashmir/1.jpg",
-    "cardImage": "/content/destinations/kashmir/1.jpg",
-    "shortDescription": "Gliding on Dal Lake in a wooden shikara, skiing down Apharwat peak in Gulmarg, and sipping hot Kahwa in Pahalgam valleys.",
-    "fullOverview": "Kashmir remains India’s most breathtaking alpine sanctuary. From the tranquil waters of Dal Lake and Mughal gardens of Srinagar to the snow bowl of Gulmarg and the roaring Lidder River in Pahalgam, Kashmir offers an ethereal experience for honeymooners, families, and mountain lovers alike.",
-    "bestTime": "April to October (Flowers & Lush Green) | December to February (Snow & Skiing)",
-    "temperatureRange": "Summer: 12°C - 28°C | Winter: -5°C - 8°C",
-    "startingPrice": 16999,
-    "idealDays": "5 to 7 Days",
-    "rating": 4.9,
-    "reviewCount": 1420,
-    "isTrending": true,
-    "highlights": [
-      "Overnight stay in a heritage cedarwood Houseboat on Nigeen / Dal Lake",
-      "Gondola Cable Car Ride to Phase 1 & Phase 2 (13,780 ft) in Gulmarg",
-      "Pony rides to Baisaran Valley (\"Mini Switzerland\") in Pahalgam",
-      "Thajiwas Glacier sledge ride & Sindh river view in Sonamarg",
-      "Authentic Wazwan cuisine tasting and aromatic Kashmiri Kahwa"
-    ],
-    "howToReach": {
-      "air": "Sheikh ul-Alam International Airport (SXR), Srinagar has direct daily flights from Delhi, Mumbai, Bengaluru, and Chandigarh.",
-      "rail": "Jammu Tawi (JAT) and Udhampur (UHP) railway stations (approx. 6-7 hours scenic highway drive or Vande Bharat to Katra).",
-      "road": "National Highway 44 connects Srinagar with Jammu and Punjab via the world-class Chenani-Nashri & Banihal Qazigund tunnels."
-    },
-    "topAttractions": [
-      {
-        "name": "Dal & Nigeen Lake",
-        "description": "Iconic water bodies dotted with floating vegetable markets, lotus blossoms, and luxury houseboats.",
-        "image": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=600&auto=format&fit=crop"
-      },
-      {
-        "name": "Gulmarg Gondola & Apharwat",
-        "description": "Asia’s highest cable car taking you into pristine powder snow at 4,000+ meters altitude.",
-        "image": "/content/destinations/kashmir/3.jpg"
-      },
-      {
-        "name": "Betaab & Aru Valley, Pahalgam",
-        "description": "Verdant riverbanks surrounded by dense deodar forests, ideal for trekking and quiet picnics.",
-        "image": "https://images.unsplash.com/photo-1643449415972-87d4cfe882a1?q=80&w=600&auto=format&fit=crop"
-      },
-      {
-        "name": "Sonamarg & Thajiwas Glacier",
-        "description": "The Golden Meadow known for snow activities, crystal streams, and gateway to Ladakh.",
-        "image": "https://images.unsplash.com/photo-1726828628576-c9b4f3ba231d?q=80&w=600&auto=format&fit=crop"
-      }
-    ],
-    "stayCategories": [
-      {
-        "category": "Heritage Dal Lake Houseboats",
-        "priceRange": "₹3,500 – ₹9,500 / night",
-        "recommendation": "Handcrafted walnut wood interiors with dedicated Butler & Shikara pickup."
-      },
-      {
-        "category": "4★ & 5★ Mountain Resorts (Gulmarg & Pahalgam)",
-        "priceRange": "₹6,500 – ₹18,000 / night",
-        "recommendation": "Central heating, pine valley balconies, spa, and heated buffet halls."
-      },
-      {
-        "category": "Cozy Boutique Cottages",
-        "priceRange": "₹2,500 – ₹5,000 / night",
-        "recommendation": "Perfect for families and small groups wanting warm local Kashmiri hospitality."
-      }
-    ],
-    "travelTips": [
-      "Book Gulmarg Gondola Phase 2 tickets at least 3-4 weeks in advance on the official JK Tourism portal.",
-      "Carry postpaid SIM cards (Airtel, Jio, or BSNL) as prepaid SIMs outside J&K do not work in the valley.",
-      "Always dress in layers, especially when heading up Apharwat peak or Sonamarg glacier.",
-      "Carry cash for local pony rides and sledging as mobile network in deep valleys can be intermittent."
-    ],
-    "faqs": [
-      {
-        "question": "Is Kashmir safe for family and couple trips?",
-        "answer": "Yes, Kashmir is overwhelmingly warm and welcoming for tourists. Thousands of families and couples travel smoothly year-round. SafarTrails partners with vetted local chauffeurs and verified hotels."
-      },
-      {
-        "question": "How many days are recommended for a complete Kashmir trip?",
-        "answer": "A 6-day / 5-night itinerary is optimal to comfortably explore Srinagar, Gulmarg, Pahalgam, and Sonamarg without feeling rushed."
-      },
-      {
-        "question": "What is the estimated cost per person for a Kashmir package?",
-        "answer": "A comfortable 6D/5N package with 3-4 star stays, private sanitized cab, breakfast, dinner, and houseboat stay starts around ₹16,999 to ₹24,500 per person on twin sharing."
-      }
-    ],
-    "seoTitle": "Kashmir Tour Packages 2027 | Custom Itineraries with Houseboat & Cab",
-    "seoDescription": "Handcrafted Kashmir holiday packages with Dal Lake houseboats, Gulmarg gondola, Pahalgam valleys, and 24/7 concierge assistance."
-  },
-  {
-    "slug": "kerala",
-    "name": "Kerala",
-    "tagline": "God’s Own Country — Backwaters, Tea Hills & Ayurvedic Spas",
-    "state": "Kerala",
-    "heroImage": "/content/destinations/kerala/1.jpg",
-    "cardImage": "/content/destinations/kerala/1.jpg",
-    "shortDescription": "Cruising through Alleppey backwaters on a private Kettuvallam houseboat, walking rolling tea estates in Munnar, and wildlife safaris in Thekkady.",
-    "fullOverview": "Kerala weaves lush nature, tranquil waterways, and ancient wellness traditions into a restorative holiday. Discover misty mountain plantations in Munnar, spice groves and bamboo rafting in Periyar, serene village backwaters in Kumarakom, and clifftop sunsets at Varkala.",
-    "bestTime": "September to March (Pleasant climate) | June to August (Monsoon Ayurveda & Waterfalls)",
-    "temperatureRange": "18°C - 32°C",
-    "startingPrice": 15499,
-    "idealDays": "5 to 7 Days",
-    "rating": 4.9,
-    "reviewCount": 1890,
-    "isTrending": true,
-    "highlights": [
-      "Overnight cruise in a private air-conditioned Houseboat with traditional Kerala Karimeen meals",
-      "Stroll through emerald tea gardens and visit Tea Museum in Munnar",
-      "Boat safari on Periyar Lake inside Thekkady Wildlife Sanctuary",
-      "Watch Kathakali dance and Kalaripayattu martial arts live performances",
-      "Authentic Ayurvedic rejuvenation massage with herbal oils"
-    ],
-    "howToReach": {
-      "air": "Cochin International Airport (COK) or Trivandrum International Airport (TRV).",
-      "rail": "Ernakulam Junction (ERS) and Aluva stations offer seamless connectivity to Munnar and Alleppey.",
-      "road": "Well-maintained state highways linking Kochi to Munnar (approx. 3.5 hrs scenic hill drive)."
-    },
-    "topAttractions": [
-      {
-        "name": "Alleppey & Kumarakom Backwaters",
-        "description": "Vast network of canals, paddy fields, and coconut groves navigated by wooden houseboats.",
-        "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=600&auto=format&fit=crop"
-      },
-      {
-        "name": "Munnar Tea Gardens & Eravikulam",
-        "description": "Rolling mist-shrouded green hills home to the endangered Nilgiri Tahr and Anamudi peak.",
-        "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=600&auto=format&fit=crop"
-      },
-      {
-        "name": "Varkala Clifftop Beach",
-        "description": "Unique red laterite cliffs bordering the Arabian Sea with bohemian cafes and yoga retreats.",
-        "image": "/content/destinations/kerala/4.jpg"
-      }
-    ],
-    "stayCategories": [
-      {
-        "category": "Deluxe & Premium Houseboats",
-        "priceRange": "₹7,500 – ₹16,000 / night (all meals included)",
-        "recommendation": "Dedicated chef, captain, and engine operator with private sundeck."
-      },
-      {
-        "category": "Misty Hill Resorts & Treehouses",
-        "priceRange": "₹4,500 – ₹12,000 / night",
-        "recommendation": "Immersed in Munnar tea plantations with private valley views."
-      }
-    ],
-    "travelTips": [
-      "Houseboats operate with AC in bedrooms from 9 PM to 6 AM unless full-time AC is booked in advance.",
-      "Vegetarian and Jain meals can be fully arranged with prior notice on houseboats and resorts.",
-      "Wear modest attire when visiting holy temples like Padmanabhaswamy Temple in Trivandrum."
-    ],
-    "faqs": [
-      {
-        "question": "What is the classic route for a 6-day Kerala holiday?",
-        "answer": "The most popular route is Kochi (1N) → Munnar (2N) → Thekkady (1N) → Alleppey Houseboat (1N) → Departure from Kochi. It balances misty tea hills, wildlife safaris, and tranquil backwaters."
-      },
-      {
-        "question": "What is the average cost of a Kerala tour package?",
-        "answer": "A comfortable 6D/5N Kerala package with 3-4 star stays, private sanitized cab, breakfast, and a private Alleppey houseboat stay with all meals starts around ₹15,499 to ₹22,000 per person on twin sharing."
-      },
-      {
-        "question": "What is the best time to visit Kerala?",
-        "answer": "September to March offers pleasant weather ideal for backwaters, hills, and beaches. For Ayurvedic rejuvenation and monsoon waterfalls, June to August is best."
-      },
-      {
-        "question": "How do private houseboats in Alleppey work?",
-        "answer": "Safar Trails books 100% private houseboats equipped with private bedrooms, ensuite bathrooms, dedicated chef, captain, and sundeck. All meals (lunch, evening tea/snacks, dinner, breakfast) are prepared fresh on board."
-      }
-    ],
-    "seoTitle": "Kerala Tour Packages 2027 | Munnar Hills, Alleppey Houseboat & Spice Tours",
-    "seoDescription": "Explore Kerala holiday packages with private houseboat cruises, Munnar tea plantation stays, Periyar wildlife tours, and customized transfers."
-  },
-  {
     "slug": "ladakh",
     "name": "Ladakh",
     "tagline": "Land of High Passes — Pangong Tso, Nubra Dunes & Ancient Monasteries",
@@ -988,132 +1267,6 @@ export const destinationsData: Destination[] = [
     ],
     "seoTitle": "Ladakh Tour Packages 2027 | Pangong Lake, Nubra Valley & Leh Monasteries",
     "seoDescription": "Handcrafted Leh Ladakh tour packages. Complete with acclimatization care, Nubra luxury camps, Pangong Tso stay, and Khardung La pass drive."
-  },
-  {
-    "slug": "manali",
-    "name": "Manali",
-    "tagline": "Apple Orchards, the Atal Tunnel to Lahaul & Solang Valley Adventure",
-    "state": "Himachal Pradesh",
-    "heroImage": "/content/destinations/manali/2.avif",
-    "cardImage": "/content/destinations/manali/2.avif",
-    "shortDescription": "Solang Valley paragliding, the 9 km Atal Tunnel through to Sissu in Lahaul, the wooden Hadimba temple in deep cedar forest, and Old Manali's cafés along the Beas.",
-    "fullOverview": "Manali sits at the head of the Kullu valley, where the apple orchards stop and the high Himalaya begins. It is the base for most of what people come to Himachal for: Solang Valley for paragliding and the ropeway, Rohtang and the Atal Tunnel for snow, Parvati Valley and Kasol a couple of hours south. The town itself splits in two — Old Manali with its cafés and guesthouses above the river, and the busier main Manali around the Mall. It is roughly 12 to 14 hours by road from Delhi, or about 8 from Chandigarh, which is why most itineraries build in a night at Shimla on the way up rather than driving it in one go.",
-    "bestTime": "March to June (pleasant, and the busiest family season) | December to February (cold, with snow around Solang and through the Atal Tunnel) | July to September brings the monsoon — the Kullu–Manali highway is landslide-prone, so check conditions before travelling",
-    "temperatureRange": "-4°C - 25°C",
-    "startingPrice": 14499,
-    "idealDays": "5 to 6 Days",
-    "highlights": [
-      "Solang Valley — paragliding, zorbing, the ropeway and snow activities in season",
-      "The 9.02 km Atal Tunnel through to Sissu and the Lahaul valley beyond",
-      "Hadimba Devi Temple, a 16th-century wooden temple in cedar forest",
-      "Vashisht hot sulphur springs and the old temple above them",
-      "Old Manali's cafés, and the Manu Temple walk above the village",
-      "Kasol, Manikaran Sahib and the Parvati Valley, an easy add-on to the south"
-    ],
-    "howToReach": {
-      "air": "Bhuntar (Kullu–Manali Airport, KUU) is the closest at about 50 km, but it has few flights and they are weather-dependent in winter. Chandigarh (IXC) is the reliable option — about 310 km, with a road transfer of roughly 8 hours.",
-      "rail": "There is no railway station at Manali. Chandigarh and Ambala are the practical railheads; Joginder Nagar's narrow-gauge line is scenic but too slow to be useful for most trips.",
-      "road": "Roughly 530 km and 12 to 14 hours from Delhi, or about 8 hours from Chandigarh, up the Kullu valley along the Beas. Volvo buses run overnight from Delhi; most package travellers split the drive with a night at Shimla."
-    },
-    "topAttractions": [
-      {
-        "name": "Solang Valley",
-        "description": "About 13 km from town, and the centre of Manali's adventure sports — paragliding, zorbing and the ropeway in summer, snow activities in winter. Operators charge on the spot, so agree the price before you start.",
-        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=600&auto=format&fit=crop"
-      },
-      {
-        "name": "Atal Tunnel & Sissu",
-        "description": "The 9.02 km tunnel under the Rohtang ridge opens into Lahaul — a completely different, barer landscape on the far side. Sissu and its waterfall sit just beyond. Unlike Rohtang, the tunnel usually stays open through winter.",
-        "image": "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=600&auto=format&fit=crop"
-      },
-      {
-        "name": "Hadimba Devi Temple",
-        "description": "A four-tiered wooden temple from 1553, set in a deodar forest a short walk from the Mall. Quietest early in the morning, before the tour groups arrive.",
-        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=600&auto=format&fit=crop"
-      },
-      {
-        "name": "Vashisht Hot Springs",
-        "description": "Natural sulphur springs across the river from Manali, with an old stone temple above them and public bathing tanks. Combines easily with the Old Manali afternoon.",
-        "image": "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=600&auto=format&fit=crop"
-      },
-      {
-        "name": "Old Manali",
-        "description": "Up the hill from the main town — guesthouses, cafés and the Manu Temple walk, on a slower street than the Mall. Most of its cafés shut down between December and February.",
-        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=600&auto=format&fit=crop"
-      },
-      {
-        "name": "Rohtang Pass",
-        "description": "At about 3,980 m, usually open May to November and closed by snow the rest of the year. Entry needs an NGT permit with a strict daily vehicle quota, so it has to be arranged in advance.",
-        "image": "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=600&auto=format&fit=crop"
-      },
-      {
-        "name": "Kasol & Manikaran Sahib",
-        "description": "Parvati Valley, about 3 hours south. Manikaran Sahib Gurudwara has natural hot springs and a langar; Kasol is the riverside village travellers stop in. Usually added on the drive back.",
-        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=600&auto=format&fit=crop"
-      }
-    ],
-    "stayCategories": [
-      {
-        "category": "Standard 3★ Hotels",
-        "priceRange": "₹2,500 – ₹4,500 / night",
-        "recommendation": "Fine for a shorter trip. Check that heating is actually included from November onwards — many list it and then charge for a room heater."
-      },
-      {
-        "category": "Orchard Resorts & Cottages",
-        "priceRange": "₹4,500 – ₹10,000 / night",
-        "recommendation": "What most package travellers end up in. Set back among the apple orchards rather than on the main road, which is the difference worth paying for in peak season."
-      },
-      {
-        "category": "Luxury Resorts & Riverside Properties",
-        "priceRange": "₹9,000 – ₹25,000 / night",
-        "recommendation": "Heated pools, spas and river-facing rooms. Book months ahead for New Year and the May–June holidays."
-      }
-    ],
-    "travelTips": [
-      "Rohtang Pass needs an NGT permit and the daily vehicle quota is strictly limited — it has to be booked in advance, and the pass is closed on Tuesdays for maintenance.",
-      "The Atal Tunnel is the dependable way to reach snow. It usually stays open when Rohtang is shut, so a winter trip that promises snow should be planning around Sissu, not Rohtang.",
-      "Adventure activities at Solang are paid to the operators directly and are not part of any package price. Agree the rate before you start, not after.",
-      "Rohtang and Sissu are high enough that altitude affects some people. Go up slowly, keep water on you, and do not plan anything strenuous the same day.",
-      "Avoid July to September if you can. The Kullu–Manali highway is landslide-prone in the monsoon and delays are common.",
-      "Carry warm clothing from October onwards, and proper shoes if there is any chance of snow — the rental gear at Solang is basic.",
-      "Book early for New Year and the May–June school holidays. These are the most expensive and most crowded weeks of the year in Manali."
-    ],
-    "faqs": [
-      {
-        "question": "How many days do you need for Manali?",
-        "answer": "Five to six days works best from Delhi, because the road journey is 12 to 14 hours each way. That gives you a night at Shimla on the way up, two or three days in Manali for Solang, the Atal Tunnel and local sightseeing, and Kasol on the way back. Four nights starting from Chandigarh is the shortest version we would actually recommend."
-      },
-      {
-        "question": "Is there a Manali tour package from Delhi?",
-        "answer": "Yes — our 6-day package picks up in Delhi or Chandigarh and drops you back, so the road journey both ways is already included, by private AC vehicle with a mountain driver. Fuel, tolls, parking and driver allowances are covered. If you would rather come by Volvo bus and start the tour in Manali, we can quote that version instead."
-      },
-      {
-        "question": "What does a Manali package cost?",
-        "answer": "Our 4-day package starts at ₹9,499 per person on twin sharing, including tax — just under ₹19,000 for a couple — for 3 nights with breakfast and dinner and a private cab from Delhi and back. The final figure moves with your dates, hotel category, group size and vehicle. Packages advertised around ₹5,000 are usually 2-day trips on a shared bus with basic rooms and no meals — a different product, and worth knowing before you compare."
-      },
-      {
-        "question": "When can we see snow in Manali?",
-        "answer": "Snow usually falls in Manali town from late December through February, and lies longer at Solang and beyond the Atal Tunnel at Sissu. Nobody can promise it on specific dates. What we can do is tell you what the forecast looks like before you commit, and plan the Sissu day rather than Rohtang — the tunnel stays open when the pass does not."
-      },
-      {
-        "question": "Is Rohtang Pass always open?",
-        "answer": "No. It is usually open from around May to November and closed by snow for the rest of the year, and it needs an NGT permit with a limited daily vehicle quota that must be arranged in advance. It is also shut on Tuesdays for maintenance. For a winter trip, the Atal Tunnel to Sissu is the reliable alternative."
-      },
-      {
-        "question": "Is Manali good for a family?",
-        "answer": "Yes, and it is one of the trips families book most. The sightseeing — Hadimba, Vashisht, Old Manali, Solang — sits at an unhurried pace, and the stays are orchard resorts with breakfast and dinner. Travelling with elderly parents or small children, tell us and we will space the driving days out and pick hotels with easier access."
-      },
-      {
-        "question": "Is Manali good for a honeymoon?",
-        "answer": "It works well for couples. Transport is a private vehicle rather than a shared coach, the resorts sit among the orchards rather than on the main road, and the Atal Tunnel drive into Lahaul is the day most couples remember. A candlelight dinner, room decoration or a premium cottage can be added — ask when you enquire."
-      },
-      {
-        "question": "Can a Manali package be customised?",
-        "answer": "Yes. Nights, hotel category, vehicle and sightseeing are all adjustable, and the trip can start from Chandigarh instead of Delhi. For groups of six or more we switch to a tempo traveller, which usually lowers the per-head cost. Send your dates, headcount and budget and you will get an itemised quote rather than a fixed menu."
-      }
-    ],
-    "seoTitle": "Manali Travel Guide | Places to Visit, Best Time & Cost",
-    "seoDescription": "Plan a Manali trip — Solang Valley, the Atal Tunnel to Sissu, Hadimba Temple and Old Manali, how to reach, best time to visit and what a package costs. From ₹14,499."
   },
   {
     "slug": "northeast-india",
@@ -1249,89 +1402,6 @@ export const destinationsData: Destination[] = [
     ],
     "seoTitle": "Ooty & Kodaikanal Tour Packages 2027 – Toy Train & Resorts",
     "seoDescription": "Book 5D/4N Ooty, Coonoor & Kodaikanal packages from ₹14,499 ex-Coimbatore/Bengaluru. Includes hill resorts, Toy Train option, tea gardens & private cab."
-  },
-  {
-    "slug": "rajasthan",
-    "name": "Rajasthan",
-    "tagline": "Land of Maharajas — Royal Palaces, Golden Forts & Desert Safaris",
-    "state": "Rajasthan",
-    "heroImage": "/content/destinations/rajasthan/1.jpg",
-    "cardImage": "/content/destinations/rajasthan/1.jpg",
-    "shortDescription": "Majestic hill forts of Jaipur, romantic lake palaces of Udaipur, blue alleyways of Jodhpur, and starlit camel safaris on Jaisalmer dunes.",
-    "fullOverview": "Rajasthan is an opulent tapestry of royal legacy, vibrant folk traditions, and timeless desert landscapes. Walk through towering sandstone ramparts, take boat rides on shimmering Lake Pichola, sleep under Thar desert constellations in luxury Swiss tents, and relish authentic Rajasthani Dal Baati Churma.",
-    "bestTime": "October to March (Pleasant, crisp winter weather)",
-    "temperatureRange": "10°C - 28°C in winter",
-    "startingPrice": 14999,
-    "idealDays": "6 to 9 Days",
-    "rating": 4.9,
-    "reviewCount": 1650,
-    "isTrending": true,
-    "highlights": [
-      "Sunset Boat Ride on Lake Pichola overlooking Udaipur City Palace and Jag Mandir",
-      "Desert Jeep Safari, camel ride, and folk Kalbeliya dance on Sam Sand Dunes, Jaisalmer",
-      "Amber Fort elephant/jeep ascent and Hawa Mahal photo stop in the Pink City Jaipur",
-      "Walk through the massive Mehrangarh Fort towering above the Blue City Jodhpur",
-      "Stay in a restored royal Haveli or heritage Palace hotel"
-    ],
-    "howToReach": {
-      "air": "Jaipur International Airport (JAI), Udaipur Maharana Pratap Airport (UDR), or Jodhpur Airport (JDH).",
-      "rail": "Extensive superfast and Vande Bharat connections from Delhi, Mumbai, Ahmedabad, and Kolkata.",
-      "road": "Smooth Delhi-Mumbai Expressway and national highways offer rapid road transit."
-    },
-    "topAttractions": [
-      {
-        "name": "Udaipur City Palace & Lake Pichola",
-        "description": "Vast architectural marvel blending Rajasthani and Mughal styles on the lake shore.",
-        "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?q=80&w=600&auto=format&fit=crop"
-      },
-      {
-        "name": "Jaisalmer Golden Fort & Sam Sand Dunes",
-        "description": "Living sandstone fort and undulating Thar desert with evening campfires and stargazing.",
-        "image": "/content/destinations/rajasthan/4.avif"
-      },
-      {
-        "name": "Jaipur Amber Fort & Jal Mahal",
-        "description": "Grand hilltop fortress with the Sheesh Mahal (Mirror Palace) and water-encircled palace.",
-        "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245?q=80&w=600&auto=format&fit=crop"
-      }
-    ],
-    "stayCategories": [
-      {
-        "category": "Heritage Havelis & Royal Palaces",
-        "priceRange": "₹4,500 – ₹25,000 / night",
-        "recommendation": "Intricate jharokhas, courtyards, traditional thali dining, and antique decor."
-      },
-      {
-        "category": "Luxury Desert Swiss Camps",
-        "priceRange": "₹3,500 – ₹9,000 / night (includes folk show & buffet)",
-        "recommendation": "Sam Sand Dunes with private attached baths, bonfire, and stargazing."
-      }
-    ],
-    "travelTips": [
-      "Winter nights in Jaisalmer desert can drop below 8°C; pack warm jackets or shawls.",
-      "Purchase composite entry tickets at monuments in Jaipur to save time at ticket counters.",
-      "Hire authorized government-approved guides at major forts for authentic historical storytelling."
-    ],
-    "faqs": [
-      {
-        "question": "Which cities should be covered in a 7-day Rajasthan trip?",
-        "answer": "A balanced 7-day royal circuit covers Jaipur (2N) → Jodhpur (2N) → Udaipur (2N) for palaces and lakes, or Jaipur (2N) → Jodhpur (1N) → Jaisalmer (2N) → Bikaner (1N) for fortresses and desert sand dunes."
-      },
-      {
-        "question": "What is the estimated cost of a Rajasthan tour package?",
-        "answer": "A comfortable 7D/6N royal Rajasthan package with heritage haveli stays, private sanitized cab, breakfast, sightseeing, and a luxury Thar desert camp stay with cultural dance and dinner starts around ₹18,999 to ₹28,000 per person on twin sharing."
-      },
-      {
-        "question": "What is the best time to visit Rajasthan?",
-        "answer": "October to March is the ideal season when the days are pleasantly warm and nights are crisp and cool, perfect for desert safaris and fort explorations."
-      },
-      {
-        "question": "What is included in the Jaisalmer desert camp stay?",
-        "answer": "Safar Trails desert packages at Sam Sand Dunes include private luxury Swiss tent with attached bathroom, evening camel / jeep dune safari, sunset photography, traditional Rajasthani folk dance, bonfire, and authentic buffet dinner."
-      }
-    ],
-    "seoTitle": "Rajasthan Tour Packages 2027 | Jaipur, Udaipur, Jaisalmer Desert Camps",
-    "seoDescription": "Experience royal Rajasthan with curated tour packages. Heritage stays, desert safaris, private chauffeur cabs, and customized family/honeymoon itineraries."
   },
   {
     "slug": "shimla",
@@ -1800,71 +1870,6 @@ export const destinationsData: Destination[] = [
     ],
     "seoTitle": "Udaipur Travel Guide 2027 – Lake Pichola, Palaces & Cost",
     "seoDescription": "Plan an Udaipur trip — City Palace, Lake Pichola sunset boat rides, Monsoon Palace, Kumbhalgarh excursion, best season and tour costs from ₹7,999."
-  },
-  {
-    "slug": "uttarakhand",
-    "name": "Uttarakhand",
-    "tagline": "Devbhoomi — Ganga Aarti, Clifftop Hill Stations & Tiger Safaris",
-    "state": "Uttarakhand",
-    "heroImage": "/content/destinations/uttarakhand/1.jpg",
-    "cardImage": "/content/destinations/uttarakhand/1.jpg",
-    "shortDescription": "White water river rafting in Rishikesh, mesmerizing evening Ganga Aarti at Triveni Ghat, scenic walks in Mussoorie, and tiger safaris in Jim Corbett.",
-    "fullOverview": "From the adrenaline rush of Grade IV rapids in Rishikesh and tranquil yoga ashrams along the sacred Ganges to the misty colonial promenades of Mussoorie and Nainital’s emerald lakes, Uttarakhand balances rejuvenation with thrilling mountain wilderness.",
-    "bestTime": "October to June (Great for rafting & hill stations) | November to February (Jim Corbett tiger safaris & Auli skiing)",
-    "temperatureRange": "5°C - 30°C",
-    "startingPrice": 11999,
-    "idealDays": "4 to 7 Days",
-    "rating": 4.9,
-    "reviewCount": 1530,
-    "isTrending": true,
-    "highlights": [
-      "16 km White Water River Rafting through Shivpuri to Rishikesh with cliff jumping",
-      "Soulful sunset Ganga Aarti ceremony at Parmarth Niketan / Triveni Ghat",
-      "Open 4x4 Jeep Safari in Jim Corbett National Park (Bijrani / Dhikala zone)",
-      "Scenic cable car ride to Gun Hill and Kempty Falls in Mussoorie",
-      "Yachting and boating on mango-shaped Naini Lake"
-    ],
-    "howToReach": {
-      "air": "Jolly Grant Airport, Dehradun (DED) with daily direct flights from Delhi, Mumbai, Bengaluru, and Hyderabad.",
-      "rail": "Haridwar (HW), Dehradun (DDN), and Kathgodam (KGM) stations.",
-      "road": "Smooth 4-5 hour drive from Delhi-NCR via Delhi-Meerut Expressway."
-    },
-    "topAttractions": [
-      {
-        "name": "Rishikesh & Ganga Riverbank",
-        "description": "Global capital of Yoga, iconic suspension bridges (Lakshman & Ram Jhula), and cafes.",
-        "image": "/Places-in-Uttarakhand.jpg"
-      },
-      {
-        "name": "Jim Corbett Tiger Reserve",
-        "description": "India’s oldest national park known for Royal Bengal Tigers, wild elephants, and rich birdlife.",
-        "image": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?q=80&w=600&auto=format&fit=crop"
-      }
-    ],
-    "stayCategories": [
-      {
-        "category": "Riverside Glamping Camps (Rishikesh)",
-        "priceRange": "₹2,500 – ₹6,000 / night (all meals & bonfire)",
-        "recommendation": "Luxury tents with AC, pool, volleyball, and private river stream access."
-      },
-      {
-        "category": "Wilderness Jungle Lodges (Jim Corbett)",
-        "priceRange": "₹5,000 – ₹15,000 / night",
-        "recommendation": "Nestled on the banks of Kosi River with naturalist-led birding walks."
-      }
-    ],
-    "travelTips": [
-      "Corbett safari permits for Dhikala and Bijrani zones open 45 days in advance and sell out rapidly.",
-      "River rafting is closed during peak monsoon months (July to mid-September) for safety."
-    ],
-    "faqs": [
-      {
-        "question": "Is Uttarakhand suitable for weekend getaways from Delhi?",
-        "answer": "Yes, destinations like Rishikesh, Mussoorie, Jim Corbett, and Nainital are accessible in a 4 to 6-hour drive from Delhi NCR, making them ideal 3D/2N weekend breaks."
-      }
-    ],
-    "seoTitle": "Uttarakhand Tour Packages 2027 | Rishikesh Rafting, Mussoorie & Corbett Safaris",
-    "seoDescription": "Book Uttarakhand holiday packages with river rafting in Rishikesh, luxury jungle safaris in Corbett, and hill station stays in Mussoorie & Nainital."
   },
   {
     "slug": "varanasi",

@@ -14,9 +14,142 @@ import { Package } from '../../types';
 
 export const packagesData: Package[] = [
   {
+    "id": "pkg-himachal-highs",
+    "slug": "himachal-manali-solang-sissu-retreat",
+    "displayOrder": 1,
+    "title": "Manali Tour Package",
+    "destination": "Manali, Himachal Pradesh",
+    "destinationSlug": "manali",
+    "state": "Himachal Pradesh",
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 9499,
+    "tripType": [
+      "Couple",
+      "Honeymoon",
+      "Family",
+      "Friends",
+      "Adventure"
+    ],
+    "hotelCategory": "Standard 3★",
+    "ratings": 4.9,
+    "reviewCount": 184,
+    "startingCity": "Delhi / Chandigarh",
+    "bestFor": "Couples, Families, Friends & Groups",
+    "heroImage": "/content/destinations/manali/2.avif",
+    "galleryImages": [
+      "/content/destinations/manali/2.avif",
+      "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=800&auto=format&fit=crop"
+    ],
+    "overview": "Discover the beauty of the Himalayas with SafarTrails’ best Manali tour packages, designed for unforgettable holidays filled with adventure, nature, and relaxation. Explore Manali’s stunning landscapes, snow-capped mountains, peaceful valleys, and charming local attractions. Our Manali tour packages are perfect for couples, families, friends, and solo travelers looking for a memorable getaway. From sightseeing at Solang Valley and Rohtang Pass to exploring Hadimba Temple and enjoying the vibrant atmosphere of Mall Road, experience the best of Manali with ease. Choose SafarTrails for comfortable stays, convenient travel arrangements, customizable itineraries, and memorable experiences at competitive prices.",
+    "highlights": [
+      "Pickup from Delhi / Chandigarh by private cab for the entire trip",
+      "Visit Hadimba Devi Temple, Manu Temple & Vashisht Village",
+      "Explore Van Vihar & scenic riverside walks along the Beas River",
+      "Adventure and snow views at Solang Valley",
+      "Drive through the engineering marvel Atal Tunnel with an excursion to Sissu in Lahaul Valley",
+      "Evenings at leisure exploring vibrant Mall Road and bohemian Old Manali cafés",
+      "Return journey via picturesque Kullu Valley with optional river rafting & shawl shopping",
+      "3 Nights comfortable hotel stay with daily breakfast and dinner included"
+    ],
+    "inclusions": [
+      "Hotel accommodation (3 Nights in Manali)",
+      "Breakfast and dinner",
+      "Private transportation from Delhi / Chandigarh and back",
+      "Arrival and departure transfers",
+      "Local sightseeing in Manali, Solang Valley & Sissu",
+      "Driver charges, fuel, toll and parking charges",
+      "Applicable taxes",
+      "24x7 trip assistance and on-ground support"
+    ],
+    "exclusions": [
+      "Flights, trains, or Volvo bus tickets",
+      "Lunch and mid-day snacks",
+      "Personal expenses, room service, and laundry",
+      "Adventure activity charges (paragliding, zorbing, river rafting, skiing)",
+      "Entry fees to monuments and parks",
+      "Travel insurance",
+      "Additional sightseeing beyond the confirmed itinerary",
+      "Rohtang Pass permit and local union taxi charges (if applicable)"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Chandigarh to Manali | Scenic Drive & Mall Road",
+        "location": "Manali",
+        "description": "Pickup from Delhi / Chandigarh by private cab. Enjoy a scenic journey through the Himalayan foothills along the Beas River to Manali. On arrival, check in to your hotel and unwind. In the evening, visit Mall Road and the Tibetan Monastery. Overnight stay in Manali.",
+        "stay": "Hotel in Manali",
+        "mealsIncluded": "Dinner",
+        "transfers": "Private Cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Manali Local Sightseeing | Hadimba, Manu Temple & Old Manali",
+        "location": "Manali",
+        "description": "After breakfast at the hotel, visit the famous wooden Hadimba Devi Temple surrounded by cedar forests, Manu Temple in Old Manali, and Vashisht Village with its natural hot sulphur springs. Spend the afternoon exploring Van Vihar nature park along the Beas River and enjoy the evening in Old Manali cafés and Mall Road.",
+        "stay": "Hotel in Manali",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Solang Valley & Sissu via Atal Tunnel",
+        "location": "Solang Valley & Sissu",
+        "description": "Breakfast at the hotel. Drive to Solang Valley for panoramic Himalayan mountain views and outdoor activities. Proceed through the Atal Tunnel under the Rohtang Pass into the dramatic landscapes of Lahaul Valley to visit Sissu and its alpine waterfall. Return to Manali by evening. Overnight stay in Manali.",
+        "stay": "Hotel in Manali",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Cab"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Manali to Delhi / Chandigarh via Kullu Valley | Departure",
+        "location": "Kullu & Departure",
+        "description": "Enjoy breakfast and complete hotel check-out. Drive towards Delhi / Chandigarh via Kullu Valley, with optional stops for river rafting, paragliding at Dobhi, and local shopping at Kullu shawl factories. Continue the return drive. Tour Ends with wonderful Himalayan memories.",
+        "stay": "—",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private Cab"
+      }
+    ],
+    "season": "All Season",
+    "isFeatured": true,
+    "isPopular": true,
+    "seoTitle": "Best Manali Tour Packages | Explore Manali with SafarTrails",
+    "seoDescription": "Discover the best Manali tour packages with SafarTrails. Enjoy comfortable stays, transportation, sightseeing, and unforgettable Himalayan experiences.",
+    "faqs": [
+      {
+        "question": "Why choose a Manali tour package with Safar Trails?",
+        "answer": "Traveling independently requires coordinating mountain cabs, hotel bookings, and sightseeing permits separately. Safar Trails combines verified 3★/4★ accommodation, dedicated private transport from Delhi/Chandigarh, curated sightseeing (Solang, Atal Tunnel, Sissu, Hadimba), and 24x7 concierge support into one transparent, hassle-free plan."
+      },
+      {
+        "question": "What is the best time to plan a Manali trip?",
+        "answer": "Summer (March to June) is ideal for pleasant weather, green valleys, and comfortable sightseeing. Winter (October to February) attracts travelers seeking snowfall, snow sports in Solang, and winter wonderland landscapes. Monsoon (July to September) brings lush greenery, though travelers should check weather conditions."
+      },
+      {
+        "question": "Manali tour package from Delhi — what does it include?",
+        "answer": "It includes pickup and drop from Delhi or Chandigarh by private AC cab with an experienced mountain driver, all fuel, toll and parking charges, 3 nights hotel accommodation in Manali with daily breakfast and dinner, and full local sightseeing including Solang Valley and Atal Tunnel to Sissu."
+      },
+      {
+        "question": "Is this Manali tour package suitable for families with children or elderly parents?",
+        "answer": "Yes. Staying in one hotel for all three nights eliminates the stress of packing and moving mid-trip. Sightseeing is spaced comfortably across two days, and vehicles remain at your disposal throughout."
+      },
+      {
+        "question": "Can honeymoon couples customize this package?",
+        "answer": "Yes. Couples can request special honeymoon inclusions like floral bed decorations, candlelight dinners, cake, and room upgrades to mountain-facing or balcony view rooms."
+      },
+      {
+        "question": "How much does a Manali tour package cost?",
+        "answer": "This package starts at ₹9,499 per person (approx. ₹20,000 per couple) including 3 nights hotel stay, private cab from Delhi/Chandigarh, breakfast, dinner, and all taxes. Rates can vary depending on hotel category (3★, 4★, or luxury resort) and season."
+      },
+      {
+        "question": "Can I add flights or Volvo bus tickets?",
+        "answer": "Yes. While the standard package includes private cab travel from Delhi or Chandigarh, we can quote customized packages with flights to Bhuntar/Kullu or Chandigarh, or semi-sleeper Volvo bus tickets from Delhi/Chandigarh."
+      }
+    ]
+  },
+  {
     "id": "pkg-nainital-3d2n",
     "slug": "nainital-tour-package-naini-lake-mall-road-3d2n",
-    "displayOrder": 1,
+    "displayOrder": 2,
     "badge": "Trending No.1",
     "title": "Nainital Escape – Scenic Getaway, Hotels & Sightseeing",
     "destination": "Nainital, Uttarakhand",
@@ -241,377 +374,598 @@ export const packagesData: Package[] = [
     ]
   },
   {
-    "id": "pkg-dev-deepawali-kashi-3d2n",
-    "slug": "dev-deepawali-kashi-package-varanasi-3d2n",
-    "displayOrder": 2,
-    "title": "Dev Deepawali Kashi Package",
-    "destination": "Varanasi, Uttar Pradesh",
-    "destinationSlug": "varanasi",
-    "state": "Uttar Pradesh",
-    "durationDays": 3,
-    "durationNights": 2,
-    "startingPrice": 11999,
-    "tripType": [
-      "Spiritual",
-      "Family",
-      "Couple",
-      "Group"
-    ],
-    "hotelCategory": "Standard 3★",
-    "ratings": 0,
-    "reviewCount": 0,
-    "startingCity": "Varanasi",
-    "bestFor": "Families, Couples, Groups & First-Time Visitors to Kashi",
-    "heroImage": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/hero.jpg",
-    "galleryImages": [
-      {
-        "src": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/ganga-aarti.jpg",
-        "caption": "Ganga Aarti, Varanasi"
-      }
-    ],
-    "overview": "Once a year Varanasi does something no other city can: every ghat along the river is lit with lakhs of diyas, and for one night the whole riverfront glows. That is Dev Deepawali on Kartik Purnima, and pictures genuinely do not do it justice. Safar Trails has put together a 3 days / 2 nights package from ₹11,999 per person so you are not booking hotels, cabs and boats separately in the busiest week of the year. Two nights in a hotel close to the ghats, a private cab for your pickup, drop and sightseeing, Ganga Aarti at Dashashwamedh Ghat, and a boat on the river on Dev Deepawali night itself — which is the part everyone books the trip for.",
-    "highlights": [
-      "Dev Deepawali night — the ghats lit end to end with lakhs of diyas",
-      "Boat on the Ganga on Dev Deepawali night, booked in advance rather than haggled for on the day",
-      "Ganga Aarti at Dashashwamedh Ghat",
-      "Kashi Vishwanath darshan",
-      "Sarnath — where the Buddha gave his first sermon, half an hour out of the city",
-      "A morning boat ride while the ghats are still quiet, which is when the photographs happen"
-    ],
-    "inclusions": [
-      "2 nights' hotel stay close to the ghats, with daily breakfast",
-      "Private cab for pickup, drop and local sightseeing",
-      "Boat ride on the Ganga on Dev Deepawali night",
-      "Ganga Aarti at Dashashwamedh Ghat",
-      "Safar Trails support team available throughout your trip"
-    ],
-    "exclusions": [
-      "Airfare or train fare to and from Varanasi",
-      "Lunch and dinner",
-      "Monument and temple entry fees, where applicable",
-      "Personal expenses, shopping and tips"
-    ],
-    "itinerary": [
-      {
-        "dayNumber": 1,
-        "title": "You Land, We Take Over",
-        "location": "Varanasi",
-        "description": "Straight from the airport or station to your hotel — no confusion, no haggling with local drivers. Check in, rest a while, and in the evening walk down to Dashashwamedh Ghat for the regular Ganga Aarti. It is a good warm-up for what is coming the next night.",
-        "morningActivity": "Airport or railway station pickup and hotel check-in",
-        "afternoonActivity": "Rest and settle in",
-        "eveningActivity": "Ganga Aarti at Dashashwamedh Ghat",
-        "stay": "Hotel near the ghats, Varanasi",
-        "mealsIncluded": "—",
-        "transfers": "Private Cab"
-      },
-      {
-        "dayNumber": 2,
-        "title": "The Big Night — Dev Deepawali",
-        "location": "Varanasi & Sarnath",
-        "description": "The morning starts slow with a boat ride while the ghats are still quiet, which is honestly the best time for photographs. Then Kashi Vishwanath darshan, and a short trip out to Sarnath. Come evening it is showtime: the ghats lit end to end, your boat waiting, and the Ganga Aarti happening right in front of you. This is the part everyone books the trip for.",
-        "morningActivity": "Early boat ride on a quiet river",
-        "afternoonActivity": "Kashi Vishwanath darshan, then Sarnath",
-        "eveningActivity": "Dev Deepawali — the lit ghats from your boat, and the Ganga Aarti",
-        "stay": "Hotel near the ghats, Varanasi",
-        "mealsIncluded": "Breakfast",
-        "transfers": "Private Cab & Boat"
-      },
-      {
-        "dayNumber": 3,
-        "title": "Heading Back",
-        "location": "Varanasi",
-        "description": "Breakfast, then some last-minute shopping if you want it — Banarasi sarees and brass idols both travel well as gifts. Drop at the airport or railway station after that. You leave with a phone full of photos and the kind of memories that stick.",
-        "morningActivity": "Breakfast and check-out",
-        "afternoonActivity": "Optional shopping, then the airport or station drop",
-        "eveningActivity": "—",
-        "stay": "—",
-        "mealsIncluded": "Breakfast",
-        "transfers": "Private Cab"
-      }
-    ],
-    "season": "Dev Deepawali — Kartik Purnima, 24 November 2026",
-    "seoTitle": "Dev Deepawali Kashi Package 2027 (3D/2N) – Ganga Boat",
-    "seoDescription": "Witness Dev Deepawali in Varanasi with Safar Trails — 3 Days 2 Nights from ₹11,999, including hotel, private cab and a Ganga boat ride on the big night.",
-    "faqs": [
-      {
-        "question": "When is Dev Deepawali 2026?",
-        "answer": "24 November 2026. It falls on Kartik Purnima, fifteen days after Diwali, and it is one night only — the trip is built around being in Varanasi on that evening."
-      },
-      {
-        "question": "What does ₹11,999 per person cover?",
-        "answer": "Two nights' hotel stay near the ghats with daily breakfast, a private cab for your pickup, drop and local sightseeing, the Ganga Aarti at Dashashwamedh Ghat, and a boat on the river on Dev Deepawali night. Flights and trains to Varanasi, lunch and dinner, temple entry fees and personal spending are not included."
-      },
-      {
-        "question": "Is the boat on Dev Deepawali night really included?",
-        "answer": "Yes, and it is the reason to book early. On that one night boats are the scarcest thing in the city and the rates asked at the ghat go through the roof. Yours is arranged in advance as part of the package."
-      },
-      {
-        "question": "How early should I book?",
-        "answer": "As early as you can. Hotels near the ghats and boats for Dev Deepawali night both sell out well before the date, and what is left in the last week is expensive and far from the river. Booking early is what keeps this trip at ₹11,999."
-      },
-      {
-        "question": "Is travel to Varanasi included?",
-        "answer": "No — flights and train tickets to and from Varanasi are yours to book. Everything from the airport or station onwards is ours. If you would like us to quote the tickets as well, tell us where you are starting from."
-      },
-      {
-        "question": "Can the itinerary be changed?",
-        "answer": "Yes. The hotel category, the number of nights and the sightseeing can all be adjusted — the one fixed point is being on the river on Dev Deepawali night. Tell us what you would rather do and we will quote it before you pay anything."
-      },
-      {
-        "question": "Is this suitable for elderly parents?",
-        "answer": "Largely yes, with one caution: Dev Deepawali night brings very large crowds to the ghats, and the lanes around Kashi Vishwanath are narrow and busy. The boat means you watch the lit ghats from the water rather than from inside the crowd, which is the easier way to see it. Tell us if anyone in the group has trouble with steps and we will plan around it."
-      }
-    ]
-  },
-  {
-    "id": "pkg-shimla-manali-kasol-7d6n",
-    "slug": "shimla-manali-kasol-tour-package-7d6n",
+    "id": "pkg-kashmir-escape",
+    "slug": "kashmir-escape-houseboat-bliss",
     "displayOrder": 3,
-    "title": "Shimla Manali Kasol Tour Package",
-    "destination": "Shimla, Manali & Kasol, Himachal Pradesh",
-    "destinationSlug": "himachal-pradesh",
-    "state": "Himachal Pradesh",
-    "durationDays": 7,
-    "durationNights": 6,
-    "startingPrice": 15999,
+    "badge": "Exclusive Deals",
+    "title": "Kashmir Tour Package: Explore Paradise with Exclusive Deals",
+    "destination": "Kashmir",
+    "destinationSlug": "kashmir",
+    "state": "Jammu & Kashmir",
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 17499,
+    "originalPrice": 22000,
     "tripType": [
-      "Family",
       "Couple",
+      "Family",
+      "Honeymoon",
       "Friends",
-      "Group",
-      "Adventure"
-    ],
-    "hotelCategory": "Standard 3★",
-    "ratings": 4.9,
-    "reviewCount": 194,
-    "startingCity": "Delhi",
-    "bestFor": "Families, Couples, Friends & Groups",
-    "heroImage": "/content/destinations/himachal-pradesh/3.jpg",
-    "galleryImages": [
-      "/content/destinations/himachal-pradesh/3.jpg",
-      "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=800&auto=format&fit=crop"
-    ],
-    "overview": "Planning a holiday in Himachal Pradesh but finding it difficult to choose the right places? A Shimla Manali Kasol tour package can give you a mix of beautiful hill stations, peaceful valleys, adventure activities, and memorable mountain experiences in one trip. With Safar Trails, a trusted Tour and Travel Agency, you can explore the charm of Shimla, the adventurous side of Manali, and the peaceful atmosphere of Kasol with a thoughtfully planned itinerary. Whether you are travelling with family, friends, your partner, or a group, we can help you plan a comfortable and enjoyable Himachal trip.",
-    "highlights": [
-      "6 Nights Accommodation (2N Shimla, 2N Manali, 2N Kasol)",
-      "Dedicated Private Cab from Delhi and back for all transfers & sightseeing",
-      "Shimla & Kufri Sightseeing (The Ridge, Mall Road, Christ Church, Jakhu Temple)",
-      "Manali Local Sightseeing (Hadimba Temple, Manu Temple, Vashisht, Van Vihar, Old Manali)",
-      "Solang Valley, engineering marvel Atal Tunnel & excursion to Sissu in Lahaul Valley",
-      "Kasol & Manikaran Sahib Gurudwara (hot springs) & Chalal riverside village walk",
-      "Daily breakfast and on-trip travel assistance",
-      "All toll, parking, and driver allowances included"
-    ],
-    "inclusions": [
-      "Hotel accommodation (6 Nights)",
-      "Transportation by private vehicle from Delhi and back",
-      "Pickup and drop-off at Delhi / Chandigarh",
-      "Local sightseeing across Shimla, Kufri, Manali, Solang, Sissu, Kasol, and Manikaran",
-      "Driver charges, fuel, toll and parking charges",
-      "Meal plans (Daily breakfast, with dinner options)",
-      "Travel assistance from Safar Trails"
-    ],
-    "exclusions": [
-      "Personal expenses and shopping",
-      "Additional activities and adventure activities (paragliding, rafting, zorbing)",
-      "Entry tickets and monument/park attraction charges",
-      "Meals not mentioned in the package",
-      "Expenses due to unexpected weather or road conditions",
-      "Special sightseeing requirements or additional services",
-      "Any other expenses not specifically mentioned in the package inclusions"
-    ],
-    "itinerary": [
-      {
-        "dayNumber": 1,
-        "title": "Delhi → Shimla | Scenic Drive & Mall Road",
-        "location": "Shimla",
-        "description": "Depart from Delhi by private cab and drive into the scenic foothills of the Himalayas. Arrival in Shimla, hotel check-in and evening visit to The Ridge, Mall Road & Christ Church. Overnight stay in Shimla.",
-        "stay": "Hotel in Shimla",
-        "mealsIncluded": "None on arrival day",
-        "transfers": "Private Cab"
-      },
-      {
-        "dayNumber": 2,
-        "title": "Shimla & Kufri Sightseeing",
-        "location": "Shimla & Kufri",
-        "description": "After breakfast, explore Kufri, Green Valley, Jakhu Temple on the hill crest, and enjoy free time in the evening at Mall Road. Overnight stay in Shimla.",
-        "stay": "Hotel in Shimla",
-        "mealsIncluded": "Breakfast",
-        "transfers": "Private Cab"
-      },
-      {
-        "dayNumber": 3,
-        "title": "Shimla → Manali | Scenic Valley Transfer",
-        "location": "Manali",
-        "description": "Scenic drive through the Himalayan valleys along the Beas and Satluj rivers. Check-in at your hotel in Manali and enjoy the evening at leisure along Mall Road. Overnight stay in Manali.",
-        "stay": "Hotel in Manali",
-        "mealsIncluded": "Breakfast",
-        "transfers": "Private Cab"
-      },
-      {
-        "dayNumber": 4,
-        "title": "Manali Local Sightseeing | Hadimba & Old Manali",
-        "location": "Manali",
-        "description": "Visit Hadimba Temple surrounded by cedar forests, Manu Temple in Old Manali, Vashisht Village with its sulphur baths, Van Vihar nature park & Old Manali. Overnight stay in Manali.",
-        "stay": "Hotel in Manali",
-        "mealsIncluded": "Breakfast",
-        "transfers": "Private Cab"
-      },
-      {
-        "dayNumber": 5,
-        "title": "Manali → Solang Valley → Atal Tunnel → Sissu → Kasol",
-        "location": "Solang, Sissu & Kasol",
-        "description": "Enjoy scenic Himalayan views at Solang Valley, drive through the Atal Tunnel into Lahaul to see Sissu waterfall, followed by a picturesque mountain journey to Kasol in Parvati Valley. Overnight stay in Kasol.",
-        "stay": "Hotel in Kasol",
-        "mealsIncluded": "Breakfast",
-        "transfers": "Private Cab"
-      },
-      {
-        "dayNumber": 6,
-        "title": "Kasol & Manikaran Sightseeing | Chalal Village",
-        "location": "Kasol & Manikaran",
-        "description": "Visit Manikaran Sahib gurudwara and natural thermal hot springs, and explore the peaceful pine-trail to Chalal Village. Spend the evening at leisure at Kasol Market and riverside cafés. Overnight stay in Kasol.",
-        "stay": "Hotel in Kasol",
-        "mealsIncluded": "Breakfast",
-        "transfers": "Private Cab"
-      },
-      {
-        "dayNumber": 7,
-        "title": "Kasol → Delhi | Departure",
-        "location": "Departure",
-        "description": "Check out and begin your return journey to Delhi by private cab, enjoying scenic valley views along the way. Trip Ends with unforgettable Himachal memories.",
-        "stay": "—",
-        "mealsIncluded": "Breakfast",
-        "transfers": "Private Cab"
-      }
-    ],
-    "season": "All Season",
-    "isFeatured": true,
-    "isPopular": true,
-    "seoTitle": "Shimla Manali Kasol Tour (7D/6N) – Atal Tunnel & Price",
-    "seoDescription": "Book 7D/6N Shimla, Manali & Kasol tour from Delhi at ₹15,999/person. Covers Kufri, Solang, Atal Tunnel Sissu, Kasol cafés, hotels, meals & private cab.",
-    "faqs": [
-      {
-        "question": "What is the best time to visit Shimla, Manali and Kasol?",
-        "answer": "Summer (March to June) is ideal for pleasant weather, green valley views, and sightseeing. Monsoon (July to September) offers lush landscapes though road conditions should be checked. Winter (October to February) is great for snow seekers, especially around Solang Valley and Sissu."
-      },
-      {
-        "question": "Who can book this Himachal tour?",
-        "answer": "This package is suitable for families, couples, friends, solo travellers, corporate groups, and private travel groups. Safar Trails customizes the itinerary and vehicle (sedan, SUV, or tempo traveller) based on your group size."
-      },
-      {
-        "question": "Can I customize the Shimla Manali Kasol tour package?",
-        "answer": "Yes. You can discuss your preferred travel dates, hotel categories (3★, 4★, boutique cottages), vehicle preference, and specific places you want to add or spend extra time in."
-      },
-      {
-        "question": "Are the Atal Tunnel and Rohtang Pass included?",
-        "answer": "The Atal Tunnel and Sissu waterfall are included on Day 5. Rohtang Pass can be added where accessible depending on the season, weather conditions, and local union permit rules."
-      },
-      {
-        "question": "How much does the 7D/6N Shimla Manali Kasol package cost?",
-        "answer": "This comprehensive 7-day/6-night package starts at approximately ₹15,999 per person (₹30,000–₹35,000 per couple) including 6 nights hotel stays, private cab for all 7 days from Delhi, daily breakfast, and sightseeing."
-      }
-    ]
-  },
-  {
-    "id": "pkg-golden-triangle-5d4n",
-    "displayOrder": 4,
-    "slug": "golden-triangle-delhi-agra-jaipur-tour-package-5d4n",
-    "title": "Golden Triangle Tour: Delhi, Agra Taj Mahal & Jaipur (5D/4N)",
-    "destination": "Delhi, Agra & Jaipur",
-    "destinationSlug": "rajasthan",
-    "state": "Rajasthan",
-    "durationDays": 5,
-    "durationNights": 4,
-    "startingPrice": 14999,
-    "originalPrice": 18500,
-    "tripType": [
-      "Family",
-      "Couple",
-      "Heritage"
+      "Nature"
     ],
     "hotelCategory": "Deluxe 4★",
     "ratings": 4.9,
-    "reviewCount": 94,
-    "startingCity": "Delhi NCR",
-    "bestFor": "Families, Couples & First-Time Heritage Travellers",
-    "heroImage": "/content/guides/delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost/0.jpg",
+    "reviewCount": 342,
+    "startingCity": "Srinagar (Airport Pickup)",
+    "bestFor": "Couples, Families, Honeymooners, Groups & Nature Lovers",
+    "heroImage": "/content/destinations/kashmir/1.jpg",
     "galleryImages": [
       {
-        "src": "/content/guides/delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost/0.jpg",
-        "caption": "Sunrise at Taj Mahal, Agra"
+        "src": "/content/destinations/kashmir/1.jpg",
+        "caption": "Dal Lake & Traditional Houseboats"
       },
       {
-        "src": "/content/destinations/rajasthan/1.jpg",
-        "caption": "Amber Fort & Jaipur Heritage Palaces"
+        "src": "/content/destinations/kashmir/4.jpg",
+        "caption": "Gulmarg Snow Slopes & Himalayan Winter Landscapes"
       },
       {
-        "src": "/content/destinations/rajasthan/3.jpg",
-        "caption": "Hawa Mahal, Pink City Jaipur"
+        "src": "/content/destinations/kashmir/5.jpg",
+        "caption": "Lush Valleys & Rivers of Pahalgam"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1598091383021-15ddea10925d?q=80&w=800&auto=format&fit=crop",
+        "caption": "Alpine Meadows of Sonamarg"
       }
     ],
-    "overview": "Experience India's most iconic heritage circuit—Delhi, Agra (Taj Mahal & Agra Fort), and Jaipur (Amber Fort, Hawa Mahal & City Palace)—in one seamless 5-day private cab tour with verified 3★/4★ hotels, daily breakfast, Yamuna Expressway transfers, and 24x7 Safar Trails WhatsApp support.",
+    "overview": "Discover the beauty of Kashmir with a holiday filled with stunning mountain views, peaceful lakes, lush green valleys, and memorable local experiences. Our Kashmir tour package options help you plan a trip that suits your budget, travel dates, and interests. Whether you are planning a family vacation, a romantic honeymoon, or an adventure with friends, Kashmir offers something special in every season. Explore famous destinations, choose comfortable hotels, and enjoy a well-planned itinerary with flexible travel options. Ready to plan your Kashmir holiday? Explore our packages and find the right trip for your next getaway.\n\nFirst time visiting the valley? Check our in-depth guide on the [Best Places to Visit in Kashmir for First-Time Travelers](/guides/best-places-to-visit-in-kashmir-first-trip) for seasonal recommendations and travel tips.",
+    "packageDurations": [
+      {
+        "duration": "3 Nights / 4 Days",
+        "description": "Perfect for a short holiday, this package focuses on Srinagar and its nearby attractions.",
+        "highlights": [
+          "Explore Srinagar's famous Mughal Gardens",
+          "Enjoy an optional Shikara ride on Dal Lake",
+          "Experience a traditional Kashmiri houseboat stay, if selected",
+          "Visit local markets and discover Kashmiri handicrafts"
+        ],
+        "bestFor": "Couples, short vacations, and first-time visitors"
+      },
+      {
+        "duration": "4 Nights / 5 Days",
+        "description": "Add another destination to your trip and enjoy a mix of city sightseeing and mountain scenery.",
+        "highlights": [
+          "Discover Srinagar and its beautiful lakes",
+          "Plan a day excursion to Gulmarg",
+          "Enjoy panoramic mountain views and optional Gondola rides",
+          "Spend time exploring local cuisine and markets"
+        ],
+        "bestFor": "Couples, families, and nature lovers"
+      },
+      {
+        "duration": "5 Nights / 6 Days",
+        "description": "A six-day holiday offers more time to explore Kashmir without rushing through every destination.",
+        "highlights": [
+          "Discover Srinagar's gardens, lakes, and cultural attractions",
+          "Visit Gulmarg for mountain views and seasonal activities",
+          "Explore Pahalgam's scenic surroundings",
+          "Include Sonamarg when road access, weather, and the itinerary permit"
+        ],
+        "bestFor": "Families, groups, and travelers who want a varied holiday"
+      },
+      {
+        "duration": "6 Nights / 7 Days",
+        "description": "If you prefer a relaxed trip, a seven-day itinerary gives you more flexibility for sightseeing and leisure.",
+        "highlights": [
+          "Spend additional time in Srinagar",
+          "Explore the landscapes around Gulmarg and Pahalgam",
+          "Plan a suitable excursion to Sonamarg",
+          "Enjoy optional activities and comfortable stays",
+          "Keep time for shopping, local food, and photography"
+        ],
+        "bestFor": "Extended holidays, photographers, and travelers who prefer a slower pace"
+      }
+    ],
     "highlights": [
-      "Sunrise Taj Mahal & UNESCO Agra Fort guided visit via Yamuna Expressway",
-      "Fatehpur Sikri Buland Darwaza en-route stop between Agra and Jaipur",
-      "Jaipur Amber Fort, Hawa Mahal, City Palace, Jantar Mantar & Jal Mahal",
-      "Dedicated private AC Sedan, Innova Crysta, or Tempo Traveller from Delhi NCR"
+      "Explore Srinagar's famous Mughal Gardens & Dal Lake Shikara ride",
+      "Traditional Kashmiri houseboat stay on peaceful waters",
+      "Gulmarg excursion with panoramic mountain views & optional Gondola ride",
+      "Pahalgam river valley exploration, Betaab Valley & Aru Valley",
+      "Sonamarg 'Meadow of Gold' and Thajiwas Glacier vistas",
+      "Taste authentic Kashmiri cuisine, Rogan Josh, Yakhni & warm Kahwa tea",
+      "Shop for traditional handicrafts, Pashmina shawls, carpets & papier-mâché",
+      "Flexible 5 Nights / 6 Days itinerary with private airport transfers and chauffeur"
     ],
     "inclusions": [
-      "4 Nights verified hotel stay (1N Delhi / 1N Agra / 2N Jaipur) on twin-sharing basis.",
-      "Daily Breakfast at all hotels.",
-      "Private AC Sedan/SUV/Tempo Traveller for the full 720 km Golden Triangle circuit.",
-      "All expressway tolls, state border taxes, parking & driver allowance (including tax)."
+      "Hotel or houseboat accommodation",
+      "Airport pickup and drop-off (Srinagar Airport)",
+      "Private or shared local transportation for all sightseeing",
+      "Sightseeing according to the agreed itinerary (Srinagar, Gulmarg, Pahalgam, Sonamarg)",
+      "Breakfast or other meals specified in the quotation",
+      "Assistance with travel arrangements and meet-and-greet on arrival",
+      "Optional activities that have been specifically included in your customized plan"
     ],
     "exclusions": [
-      "Monument entry tickets & camera fees at Taj Mahal, Agra Fort, and Amber Fort.",
-      "Lunches, dinners (unless upgraded to MAP) & personal expenses."
+      "Flights or train tickets to and from Srinagar",
+      "Entry tickets and activity charges",
+      "Gondola tickets and equipment rental",
+      "Meals not listed in the package quotation",
+      "Personal expenses, shopping, and souvenirs",
+      "Optional pony rides, sledges, and local union vehicles where applicable"
     ],
     "itinerary": [
       {
         "dayNumber": 1,
-        "title": "Delhi Sightseeing – India Gate, Qutub Minar & Humayun's Tomb",
-        "location": "New Delhi",
-        "description": "Pickup from Delhi Airport/Railway Station/Hotel. Cover India Gate, Rashtrapati Bhavan drive-past, Humayun's Tomb, Qutub Minar, and Lotus Temple. Overnight in Delhi."
+        "title": "Arrival in Srinagar & Dal Lake",
+        "location": "Srinagar & Dal Lake",
+        "description": "Arrival at Srinagar Airport. Meet and greet by a Safar Trails representative. Private transfer to your hotel or houseboat and check-in. Freshen up and relax after your journey.\n\nEnjoy an evening Shikara ride on Dal Lake. Explore the Dal Lake surroundings and enjoy leisure time along Boulevard Road. Dinner and overnight stay in Srinagar.",
+        "morningActivity": "Arrival at Srinagar Airport & meet and greet by Safar Trails representative",
+        "afternoonActivity": "Private transfer to hotel or houseboat, check-in & relax",
+        "eveningActivity": "Evening Shikara ride on Dal Lake & walk along Boulevard Road",
+        "stay": "Overnight Stay: Srinagar (Hotel or Traditional Houseboat)",
+        "mealsIncluded": "Dinner",
+        "transfers": "Private Chauffeur Airport Transfer",
+        "insiderTip": "Take in the peaceful reflections of the Zabarwan range during your sunset Shikara ride across Dal Lake."
       },
       {
         "dayNumber": 2,
-        "title": "Delhi to Agra via Yamuna Expressway – Agra Fort & Mehtab Bagh",
-        "location": "Agra",
-        "description": "Morning 3.5-hour drive via 6-lane Yamuna Expressway to Agra. Check in, visit Agra Fort (UNESCO World Heritage), and enjoy sunset views of the Taj Mahal from Mehtab Bagh."
+        "title": "Srinagar Local Sightseeing",
+        "location": "Srinagar",
+        "description": "Breakfast at the hotel. Visit Srinagar's famous Mughal Gardens: Nishat Bagh, Shalimar Bagh and Chashme Shahi.\n\nVisit Shankaracharya Temple, subject to access and timings. Visit Hazratbal Shrine and Pari Mahal. Enjoy local shopping at Srinagar market for authentic Kashmiri handicrafts, dry fruits, and souvenirs. Return to the hotel for dinner and overnight stay in Srinagar.",
+        "morningActivity": "Breakfast and visit to Mughal Gardens (Nishat Bagh, Shalimar Bagh, Chashme Shahi)",
+        "afternoonActivity": "Visit Shankaracharya Temple, Hazratbal Shrine & historic Pari Mahal",
+        "eveningActivity": "Local shopping at Srinagar market; return for dinner & overnight stay",
+        "stay": "Overnight Stay: Srinagar",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Chauffeur Cab",
+        "insiderTip": "Pari Mahal offers exceptional elevated views over Dal Lake and the Royal Springs golf course in the late afternoon."
       },
       {
         "dayNumber": 3,
-        "title": "Sunrise Taj Mahal – Fatehpur Sikri – Drive to Jaipur",
-        "location": "Jaipur",
-        "description": "Early sunrise visit to the Taj Mahal (closed Fridays), breakfast at hotel, then drive to Jaipur with a stop at UNESCO Fatehpur Sikri. Evening check-in at Jaipur."
+        "title": "Srinagar – Gulmarg – Srinagar",
+        "location": "Gulmarg & Srinagar",
+        "description": "Breakfast at the hotel. Drive to Gulmarg and enjoy scenic Himalayan landscapes along the way. Explore the beautiful Gulmarg meadow and spend leisure time amid the mountains.\n\nOptional: Gulmarg Gondola ride; tickets are subject to availability and weather conditions. Optional snow activities or pony ride, depending on season and local availability. Return to Srinagar for dinner and overnight stay.",
+        "morningActivity": "Breakfast and scenic mountain drive to Gulmarg",
+        "afternoonActivity": "Explore Gulmarg meadow; optional Gondola cable car ride (subject to tickets & weather)",
+        "eveningActivity": "Optional snow activities or nature walk; return to Srinagar for dinner",
+        "stay": "Overnight Stay: Srinagar",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Chauffeur Cab",
+        "insiderTip": "Gulmarg Gondola tickets sell out rapidly during peak seasons; book early online or confirm ticket assistance with our team."
       },
       {
         "dayNumber": 4,
-        "title": "Jaipur Full-Day Sightseeing – Amber Fort, Hawa Mahal & City Palace",
-        "location": "Jaipur",
-        "description": "Tour Amber Fort, Jal Mahal photo stop, City Palace Museum, Jantar Mantar, Hawa Mahal, and Johari Bazaar shopping. Optional evening Chokhi Dhani cultural dinner."
+        "title": "Srinagar – Pahalgam – Srinagar",
+        "location": "Pahalgam & Srinagar",
+        "description": "Breakfast at the hotel. Drive towards Pahalgam, enjoying views of the Kashmir Valley en route. Visit the saffron fields at Pampore, seasonal.\n\nExplore Betaab Valley and Aru Valley. Visit Chandanwari, subject to local vehicle rules, access restrictions and weather. Return towards Srinagar in the evening. Dinner and overnight stay in Srinagar.",
+        "morningActivity": "Breakfast and drive towards Pahalgam with stop at Pampore saffron fields",
+        "afternoonActivity": "Explore Betaab Valley, Aru Valley and scenic Lidder river banks",
+        "eveningActivity": "Visit Chandanwari (subject to access); drive back to Srinagar for dinner",
+        "stay": "Overnight Stay: Srinagar",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Chauffeur Cab (+ local union cab where required)",
+        "insiderTip": "Betaab Valley is surrounded by lush meadows and snow-covered peaks, named after the Bollywood hit film shot here."
       },
       {
         "dayNumber": 5,
-        "title": "Jaipur to Delhi Drop via Expressway",
-        "location": "New Delhi",
-        "description": "After breakfast, drive back to Delhi NCR (~4.5–5 hours) with drop at Delhi Airport, Railway Station, or home."
-      }
-    ],
-    "season": "October – March (Best weather) | Year-round",
-    "faqs": [
-      {
-        "question": "What is included in Safar Trails' 5D/4N Golden Triangle tour package?",
-        "answer": "Our ₹14,999/person starting package includes 4 nights in verified 3★/4★ hotels, daily breakfast, a dedicated private AC cab from Delhi NCR, Yamuna Expressway tolls, state border taxes, parking, and 24x7 WhatsApp support."
+        "title": "Srinagar – Sonamarg – Srinagar",
+        "location": "Sonamarg & Srinagar",
+        "description": "Breakfast at the hotel. Drive to Sonamarg, known as the “Meadow of Gold.” Enjoy scenic mountain views and leisure time in the valley.\n\nVisit the Thajiwas Glacier area, subject to weather and local access. Optional pony ride, subject to availability. Return to Srinagar for dinner and overnight stay.",
+        "morningActivity": "Breakfast and drive through scenic Sindh Valley to Sonamarg",
+        "afternoonActivity": "Leisure time in the meadow & excursion to Thajiwas Glacier area",
+        "eveningActivity": "Optional pony ride; return to Srinagar for dinner and overnight stay",
+        "stay": "Overnight Stay: Srinagar",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private Chauffeur Cab",
+        "insiderTip": "The drive along the Sindh River to Sonamarg passes through dramatic rocky gorges and alpine forests."
       },
       {
-        "question": "Can we upgrade the cab to an Innova Crysta or 12-Seater Tempo Traveller?",
-        "answer": "Yes! Families and groups of 5–12 guests can upgrade to a Toyota Innova Crysta or 12-seater AC Tempo Traveller on request."
+        "dayNumber": 6,
+        "title": "Departure from Srinagar",
+        "location": "Srinagar Departure",
+        "description": "Breakfast at the hotel. Check out from the hotel. Enjoy free time for shopping or leisure, depending on your flight schedule.\n\nPrivate transfer to Srinagar Airport. Depart with beautiful memories of Kashmir.",
+        "morningActivity": "Breakfast at hotel and check-out formalities",
+        "afternoonActivity": "Free time for shopping / leisure depending on flight schedule",
+        "eveningActivity": "Private transfer to Srinagar Airport; depart with beautiful memories",
+        "stay": "Tour concludes with memorable experiences",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private Airport Drop",
+        "insiderTip": "Arrive at Srinagar Airport at least 2.5 to 3 hours prior to departure due to multi-tier security procedures."
       }
     ],
-    "seoTitle": "Golden Triangle Tour Package 5D/4N from ₹14,999 | Safar Trails",
-    "seoDescription": "Book 5D/4N Delhi, Agra Taj Mahal & Jaipur Golden Triangle tour from ₹14,999/person with verified hotels, private AC cab & tolls included."
+    "topPlacesToVisit": [
+      {
+        "name": "Srinagar – Lakes, Gardens, and Local Culture",
+        "description": "Srinagar is an excellent starting point for a Kashmir holiday. Its lakes, gardens, traditional architecture, and local markets make it appealing to first-time visitors. Enjoy a Shikara ride on Dal Lake, walk through the Mughal Gardens, or explore shops selling Kashmiri handicrafts. You can also try regional dishes and warm Kahwa tea during your stay."
+      },
+      {
+        "name": "Gulmarg – Mountain Views and Snow Adventures",
+        "description": "Gulmarg is known for its mountain scenery, meadows, and winter sports. During the warmer months, visitors can enjoy green landscapes and outdoor excursions. In winter, snow can transform the area into a popular destination for seasonal activities. The Gulmarg Gondola offers spectacular views when operating. Tickets, weather conditions, and access should be checked before travel."
+      },
+      {
+        "name": "Pahalgam – Valleys and Riverside Scenery",
+        "description": "Pahalgam is a wonderful choice for travelers who enjoy peaceful landscapes and time outdoors. The surrounding area features rivers, forests, and mountain views. Depending on local access and your itinerary, you may visit places such as Betaab Valley or Aru Valley. Allow enough time for travel between attractions rather than trying to cover everything in a single day."
+      },
+      {
+        "name": "Sonamarg – An Alpine Escape",
+        "description": "Sonamarg is admired for its mountain scenery, open landscapes, and seasonal excursions. It is a rewarding addition for travelers who want to experience another side of Kashmir. Road conditions and seasonal restrictions can affect access, so confirm local arrangements before including Sonamarg in your plans."
+      },
+      {
+        "name": "Doodhpathri and Yusmarg – Peaceful Natural Landscapes",
+        "description": "For travelers looking beyond the best-known destinations, Doodhpathri and Yusmarg offer scenic surroundings and a quieter atmosphere. These locations can be considered for customized itineraries, depending on the time available, transport arrangements, and current road conditions."
+      }
+    ],
+    "thingsToDo": [
+      "Shikara ride: Take a relaxing ride across Dal Lake and enjoy views of the surrounding mountains and lakeside life.",
+      "Houseboat stay: Experience a traditional style of accommodation on Dal Lake or another designated lake area.",
+      "Gondola ride: Admire the mountain scenery around Gulmarg when the cable car is operating.",
+      "Snow activities: Depending on the season and local conditions, consider skiing, snowboarding, or playing in the snow.",
+      "Nature walks: Spend time exploring meadows and scenic surroundings at a comfortable pace.",
+      "Local food: Try Kashmiri specialties such as Rogan Josh, Yakhni, and Kahwa at suitable local establishments.",
+      "Shopping: Look for traditional handicrafts, carpets, papier-mâché products, and locally made souvenirs."
+    ],
+    "hotelsAndStays": "Choosing the right accommodation can make a noticeable difference to your trip. The ideal stay depends on your budget, preferred comfort level, sightseeing plans, and the people traveling with you.\n\n• Luxury Hotels: Luxury properties are suitable for travelers who value premium amenities, attentive service, and comfortable rooms. Some properties offer scenic views, restaurants, wellness facilities, or upscale dining.\n\n• Budget Hotels: Budget accommodation can help keep your overall holiday cost manageable. Compare room facilities, cleanliness, location, heating arrangements during colder months, and recent guest reviews before confirming a reservation.\n\n• Traditional Houseboats: A houseboat stay is a distinctive way to experience Dal Lake. Before booking, confirm the exact location, room category, meals, heating, transfer arrangements, and whether a Shikara transfer is included.\n\n• Resorts and Cottages: Resorts and cottages may appeal to travelers looking for a peaceful atmosphere away from busy town centers. Check road access, nearby restaurants, transport availability, and the distance to planned attractions.\n\n• Family and Couple-Friendly Stays: Families may prefer spacious rooms and convenient access to restaurants and sightseeing. Couples may look for privacy, scenic surroundings, and a comfortable setting for a relaxing holiday.\n\nAccommodation tip: Ask for the hotel names or confirmed category, room type, meal plan, and cancellation terms in writing before paying your booking amount.",
+    "bestTimeToVisit": [
+      {
+        "season": "Spring: March to May",
+        "description": "Spring brings blooming gardens, fresh greenery, and pleasant opportunities for sightseeing. It is a good period for visitors interested in gardens, photography, and exploring Srinagar."
+      },
+      {
+        "season": "Summer: June to August",
+        "description": "Summer is popular for family holidays, mountain scenery, and outdoor sightseeing. This season can be busy, so compare accommodation options and confirm bookings early."
+      },
+      {
+        "season": "Autumn: September to November",
+        "description": "Autumn brings beautiful seasonal colors to many landscapes. It is an appealing time for photography, scenic drives, and a more relaxed holiday, although conditions vary by destination."
+      },
+      {
+        "season": "Winter: December to February",
+        "description": "Winter attracts travelers hoping to experience snow and seasonal activities, particularly around Gulmarg. Temperatures can be low, and snowfall may affect roads and travel plans. Choose accommodation with suitable heating and check weather updates before departure."
+      }
+    ],
+    "whyChooseSafarTrails": [
+      "Clear pricing: Ask for a written quotation with taxes, inclusions, and exclusions.",
+      "Suitable accommodation: Check actual hotel details and room categories.",
+      "Flexible itineraries: Choose destinations and activities that fit your schedule.",
+      "Practical travel planning: Allow enough time for road journeys and sightseeing.",
+      "Responsive support: Confirm whom to contact if travel arrangements change.",
+      "Transparent booking terms: Review payment schedules, cancellation policies, and refund conditions."
+    ],
+    "finalCta": {
+      "title": "Plan Your Kashmir Holiday Today",
+      "subtitle": "Get a Free Quote | Customize Your Itinerary | Plan Your Kashmir Holiday",
+      "description": "Kashmir is a destination where beautiful landscapes, memorable local experiences, and peaceful stays come together. With the right itinerary, you can explore its famous attractions without making every day feel rushed. Compare the available packages, choose your preferred hotels, and tell us which places you want to visit. Contact our team with your travel dates, number of travelers, preferred hotel category, and trip duration to receive a package proposal with clear inclusions and pricing."
+    },
+    "season": "All Seasons (Spring, Summer, Autumn & Winter)",
+    "seoTitle": "Kashmir Tour Package (6D/5N) – Houseboat, Gulmarg & Cab",
+    "seoDescription": "Discover Kashmir with Safar Trails. 5 Nights / 6 Days covering Srinagar, Gulmarg, Pahalgam & Sonamarg with houseboat stay, private cab & meals.",
+    "faqs": [
+      {
+        "question": "How many days are enough for a Kashmir trip?",
+        "answer": "Five to seven days is a useful starting point for visiting Srinagar, Gulmarg, and Pahalgam, with time for an additional excursion if conditions and travel times allow. Shorter trips can focus on Srinagar and nearby attractions."
+      },
+      {
+        "question": "What is the cost of a Kashmir tour package?",
+        "answer": "The total cost depends on travel dates, group size, hotel category, transportation, meals, and activities. Request a personalized quotation based on your actual travel requirements instead of relying on a general price estimate."
+      },
+      {
+        "question": "Which destinations should I include in my Kashmir itinerary?",
+        "answer": "Srinagar, Gulmarg, and Pahalgam are popular starting choices. Sonamarg, Doodhpathri, and Yusmarg may also be suitable, depending on your available days and current access conditions."
+      },
+      {
+        "question": "Is a Kashmir tour package suitable for families?",
+        "answer": "Yes. Families can choose comfortable hotels, suitable transport, and a flexible sightseeing schedule. Consider travel time, weather, walking requirements, and children's needs when selecting destinations."
+      },
+      {
+        "question": "Can couples book a honeymoon package?",
+        "answer": "Yes. Couples can request romantic accommodation, a houseboat stay, scenic sightseeing, and optional experiences. Confirm privacy, room arrangements, meals, and any additional charges before booking."
+      },
+      {
+        "question": "Are flights included in the package price?",
+        "answer": "Flights are not automatically included. Check your quotation to see whether airfare, airport transfers, baggage-related costs, and other transport arrangements are covered."
+      },
+      {
+        "question": "Is the Gulmarg Gondola ride included?",
+        "answer": "Only if it is specifically listed in your package. Ticket availability and operating schedules may change, so verify the latest arrangements before traveling."
+      },
+      {
+        "question": "What should I pack for Kashmir?",
+        "answer": "Pack comfortable walking shoes, clothing suited to the season, a warm jacket, and rain protection where appropriate. Winter travelers should bring suitable thermal layers and check the expected conditions for each destination."
+      },
+      {
+        "question": "Can I customize my travel itinerary?",
+        "answer": "Yes, a customized itinerary can be designed around your travel dates, group size, preferred destinations, accommodation budget, and activity interests, subject to availability and local restrictions."
+      },
+      {
+        "question": "How can I confirm a hotel or houseboat booking?",
+        "answer": "Ask for written confirmation with the property name, location, room category, check-in dates, meal plan, payment terms, and cancellation conditions. Keep a copy of the confirmation for your journey."
+      },
+      {
+        "question": "Is Kashmir safe to visit?",
+        "answer": "Travel conditions can change. Review current official travel advisories, weather forecasts, local guidance, and road conditions before departure. Follow instructions from local authorities and your travel provider."
+      },
+      {
+        "question": "When should I book my Kashmir holiday?",
+        "answer": "Booking early can give you more accommodation and transport choices during busy travel periods. However, the right booking time depends on your dates, budget, and cancellation flexibility."
+      },
+      {
+        "question": "Which are the best places to visit on a first Kashmir trip?",
+        "answer": "Essential destinations include Srinagar with its Dal Lake houseboats and Mughal Gardens, Gulmarg for snow peaks and cable car rides, and Pahalgam for scenic river valleys. Check our dedicated Kashmir travel guide for complete first-time traveler tips."
+      }
+    ]
+  },
+  {
+    "id": "pkg-kerala-grand-nature",
+    "slug": "kerala-nature-munnar-alleppey-houseboat",
+    "displayOrder": 4,
+    "title": "Kerala Tour Package",
+    "badge": "Best Deals & Holiday Offers",
+    "destination": "Kerala",
+    "destinationSlug": "kerala",
+    "state": "Kerala",
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 15999,
+    "originalPrice": 19500,
+    "tripType": [
+      "Couple",
+      "Family",
+      "Friends",
+      "Honeymoon",
+      "Nature",
+      "Relaxation"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.8,
+    "reviewCount": 289,
+    "startingCity": "Cochin",
+    "bestFor": "Couples, Families, Friends & Leisure Travellers",
+    "heroImage": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=1200&auto=format&fit=crop",
+    "galleryImages": [
+      {
+        "src": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=800&auto=format&fit=crop",
+        "caption": "Munnar Tea Estates & Western Ghats Views"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=800&auto=format&fit=crop",
+        "caption": "Traditional Alleppey Backwater Houseboat Cruise"
+      },
+      {
+        "src": "/content/destinations/kerala/3.jpg",
+        "caption": "Lush Tea Plantations & Rolling Hills of Munnar"
+      }
+    ],
+    "overview": "The Kerala Tour Package is a 6-day journey covering four popular destinations: Cochin, Munnar, Thekkady, and Alleppey. Designed to combine nature, sightseeing, local culture, and relaxation, this itinerary offers a varied experience of Kerala in one convenient holiday.\n\nBegin your journey in Cochin and drive through scenic landscapes to Munnar, known for its tea plantations, waterfalls, and mountain views. Continue to Thekkady for a spice plantation experience and optional cultural performances. In Alleppey, enjoy a traditional Kerala houseboat stay surrounded by coconut palms, paddy fields, and tranquil backwaters. Finish your trip in Cochin with heritage sightseeing before departure.",
+    "packageDetails": [
+      {
+        "label": "Duration",
+        "value": "5 Nights / 6 Days"
+      },
+      {
+        "label": "Tour Route",
+        "value": "Cochin → Munnar → Thekkady → Alleppey → Cochin"
+      },
+      {
+        "label": "Arrival and Departure",
+        "value": "Cochin"
+      },
+      {
+        "label": "Accommodation",
+        "value": "Hotels and a traditional Kerala houseboat, as per the confirmed package"
+      },
+      {
+        "label": "Transfers",
+        "value": "Private transfers and sightseeing as confirmed"
+      },
+      {
+        "label": "Signature Experience",
+        "value": "Overnight houseboat stay in Alleppey"
+      },
+      {
+        "label": "Meals",
+        "value": "As selected in the package, with freshly prepared meals onboard the houseboat"
+      },
+      {
+        "label": "Ideal For",
+        "value": "Couples, families, friends, and leisure travellers"
+      }
+    ],
+    "highlights": [
+      "Munnar Drive: Enjoy tea gardens, waterfalls, and lush greenery.",
+      "Munnar Sightseeing: Visit Mattupetty Dam, Echo Point, and Kundala Lake.",
+      "Thekkady Experience: Explore spice plantations and Kerala’s culture.",
+      "Cultural Shows: Enjoy optional Kathakali or Kalaripayattu performances.",
+      "Alleppey Houseboat: Cruise through scenic backwaters and villages.",
+      "Cochin Tour: Discover Fort Kochi and the Chinese Fishing Nets.",
+      "Private Transfers: Enjoy convenient travel and sightseeing.",
+      "Relaxing Holiday: Experience Kerala’s nature, culture, and beauty in 6 days."
+    ],
+    "inclusions": [
+      "Accommodation: Hotel stays and a traditional Kerala houseboat as per confirmed package.",
+      "Private Transfers: Airport, intercity, and sightseeing transfers.",
+      "Sightseeing: Itinerary-based visits, subject to availability.",
+      "Houseboat Experience: Scenic backwater cruise with onboard meals.",
+      "Meals: As per your selected package (with freshly prepared meals onboard the houseboat)."
+    ],
+    "exclusions": [
+      "Flights & Train Tickets: Travel to and from Cochin.",
+      "Entry Fees: Attraction and museum tickets, unless included.",
+      "Optional Activities: Cultural shows (Kathakali, Kalaripayattu) and extra activities.",
+      "Personal Expenses: Shopping, tips, and laundry.",
+      "Additional Services: Extra meals, upgrades, and unlisted sightseeing.",
+      "Unforeseen Expenses: Weather-related or travel change costs, where applicable."
+    ],
+    "importantTravelInfo": [
+      "Hotel category, houseboat type, meal plan, entry fees, taxes, and cancellation terms should be confirmed in your final quotation. Services should be treated as included only when explicitly listed in the booking confirmation.",
+      "Visits to Cheeyappara and Valara Waterfalls, Tea Museum, and Mattancherry Palace are subject to available time, weather conditions, opening days, and timings.",
+      "Kathakali and Kalaripayattu cultural performances are optional experiences subject to availability and additional charges."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Cochin Arrival – Scenic Drive to Munnar",
+        "location": "Cochin to Munnar",
+        "description": "Arrive at Cochin International Airport or Railway Station, where a Safar Trails representative will welcome you and assist with your onward transfer to Munnar.\n\nEnjoy a scenic drive through Kerala's lush countryside, with views of green hills, waterfalls, and tea plantations along the route. En route, visit Cheeyappara and Valara Waterfalls, subject to available time and weather conditions.\n\nUpon arrival in Munnar, check in to your hotel and relax after the journey. Spend the evening at leisure.",
+        "morningActivity": "Arrival at Cochin International Airport or Railway Station & meet Safar Trails representative",
+        "afternoonActivity": "Scenic drive through Western Ghats, Cheeyappara & Valara Waterfalls (time/weather permitting)",
+        "eveningActivity": "Check in to your hotel in Munnar & evening at leisure",
+        "stay": "Munnar",
+        "mealsIncluded": "As selected in the package",
+        "transfers": "Private onward transfer to Munnar"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Munnar Local Sightseeing – Tea Gardens and Mountain Views",
+        "location": "Munnar",
+        "description": "After breakfast, proceed for a full day of sightseeing in Munnar.\n\nVisit Mattupetty Dam, Echo Point, and Kundala Lake, where you can enjoy scenic surroundings and panoramic views of the Western Ghats. Explore Munnar's beautiful tea gardens and discover the region's tea-growing heritage.\n\nYou may also visit a tea museum, subject to its opening days and timings.\n\nReturn to the hotel and enjoy a relaxed evening.",
+        "morningActivity": "Breakfast & visit to Mattupetty Dam, Echo Point, and Kundala Lake",
+        "afternoonActivity": "Explore Munnar's tea gardens & optional Tea Museum visit (subject to timings)",
+        "eveningActivity": "Return to hotel and enjoy a relaxed evening in Munnar",
+        "stay": "Munnar",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private sightseeing transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Munnar to Thekkady – Spice Plantation Experience",
+        "location": "Thekkady",
+        "description": "After breakfast, check out from your hotel and proceed towards Thekkady, enjoying a scenic drive through the Western Ghats.\n\nUpon arrival, check in to your hotel. Later, visit a spice plantation to learn about Kerala's famous spices and their cultivation.\n\nIn the evening, you may opt to attend a traditional Kathakali performance or Kalaripayattu show, subject to availability and additional charges.\n\nReturn to the hotel for dinner and an overnight stay.",
+        "morningActivity": "Breakfast, check out from Munnar hotel & scenic drive through Western Ghats to Thekkady",
+        "afternoonActivity": "Check-in at hotel and guided visit to a spice plantation",
+        "eveningActivity": "Optional traditional Kathakali or Kalaripayattu show; dinner at hotel",
+        "stay": "Thekkady",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private intercity transfer & sightseeing"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Thekkady to Alleppey – Kerala Houseboat Experience",
+        "location": "Alleppey Backwaters",
+        "description": "After breakfast, check out from your hotel and proceed towards Alleppey, famous for its scenic backwaters and traditional houseboats.\n\nUpon arrival, board your houseboat and begin a relaxing cruise through Kerala's beautiful waterways. Enjoy views of coconut palms, paddy fields, village life, and peaceful canals as you experience the charm of the backwaters.\n\nEnjoy freshly prepared meals onboard and spend the evening relaxing on the houseboat.",
+        "morningActivity": "Breakfast, check-out, and scenic transfer to Alleppey backwaters",
+        "afternoonActivity": "Board traditional Kerala houseboat & cruise through waterways, canals, and paddy fields",
+        "eveningActivity": "Freshly prepared dinner onboard and overnight stay on the houseboat",
+        "stay": "Alleppey Houseboat",
+        "mealsIncluded": "Freshly prepared meals onboard the houseboat",
+        "transfers": "Private transfer to Alleppey jetty & houseboat cruise"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Alleppey to Cochin – Heritage and City Sightseeing",
+        "location": "Cochin",
+        "description": "After breakfast, check out from the houseboat and proceed towards Cochin.\n\nExplore the historic charm of Fort Kochi, including the iconic Chinese Fishing Nets, St. Francis Church, and the heritage streets of the area.\n\nLater, visit Mattancherry Palace, subject to opening days and timings. Spend the evening at leisure, exploring local markets or shopping for souvenirs.\n\nCheck in to your hotel for dinner and an overnight stay.",
+        "morningActivity": "Breakfast on houseboat, check-out, and transfer to Cochin",
+        "afternoonActivity": "Explore Fort Kochi, Chinese Fishing Nets, St. Francis Church & Mattancherry Palace",
+        "eveningActivity": "Leisure time at local markets for souvenirs; check in to hotel for dinner",
+        "stay": "Cochin",
+        "mealsIncluded": "Breakfast & Dinner",
+        "transfers": "Private transfer & city sightseeing"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Cochin Departure",
+        "location": "Cochin Departure",
+        "description": "After breakfast, check out from your hotel. Depending on your departure schedule, enjoy some free time in Cochin.\n\nA private transfer will take you to Cochin International Airport or Railway Station for your onward journey.\n\nDepart with wonderful memories of Kerala's tea-covered hills, spice plantations, peaceful backwaters, and cultural heritage.\n\nYour Kerala holiday concludes with Safar Trails.",
+        "morningActivity": "Breakfast at hotel, check-out & optional free time depending on schedule",
+        "afternoonActivity": "Private transfer to Cochin International Airport or Railway Station for onward journey",
+        "eveningActivity": "Holiday concludes with memorable experiences of God's Own Country",
+        "stay": "Tour Concludes",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private departure transfer"
+      }
+    ],
+    "topPlacesToVisit": [
+      {
+        "name": "Cochin – Heritage, Culture and Coastal Charm",
+        "description": "Cochin (Kochi) combines historic architecture, local markets, and coastal scenery. Places to explore include Fort Kochi, Chinese Fishing Nets, St. Francis Church, Mattancherry Palace, and historic streets and local markets. Recommended experience: Explore Fort Kochi's heritage area and discover local crafts and souvenirs."
+      },
+      {
+        "name": "Munnar – Tea Plantations and Scenic Hills",
+        "description": "Munnar is known for its rolling tea gardens, misty mountain landscapes, and beautiful viewpoints. Places to explore include Mattupetty Dam, Echo Point, Kundala Lake, Munnar Tea Gardens, Tea Museum (subject to timings), and Cheeyappara and Valara Waterfalls en route. Recommended experience: Enjoy scenic drives and panoramic views across the tea-covered hills."
+      },
+      {
+        "name": "Thekkady – Spice Plantations and Cultural Experiences",
+        "description": "Thekkady introduces visitors to Kerala's spice-growing heritage and cultural traditions. Visit a spice plantation to learn about Kerala's famous spices, or opt for a traditional Kathakali performance or Kalaripayattu martial arts show (subject to availability)."
+      },
+      {
+        "name": "Alleppey – Backwaters and Traditional Houseboats",
+        "description": "Alleppey (Alappuzha) is famous for its tranquil backwaters, coconut-lined canals, and traditional houseboats. Experience highlights include an overnight houseboat stay, scenic backwater cruise, views of villages and paddy fields, and freshly prepared meals onboard as per the confirmed package."
+      }
+    ],
+    "thingsToDo": [
+      "Cruise through tranquil canals and paddy fields on an Alleppey houseboat",
+      "Enjoy freshly prepared traditional Kerala meals onboard the houseboat",
+      "Drive through misty hills and rolling tea plantations in Munnar",
+      "Visit Mattupetty Dam, Echo Point, and Kundala Lake in Munnar",
+      "Discover tea-growing heritage at a Munnar tea museum",
+      "See Cheeyappara and Valara Waterfalls along the hill route",
+      "Take a guided tour of a spice plantation in Thekkady",
+      "Attend optional Kathakali dance or Kalaripayattu martial arts performances",
+      "Watch the iconic Chinese Fishing Nets in Fort Kochi",
+      "Explore St. Francis Church and Mattancherry Palace heritage architecture",
+      "Shop for authentic Kerala spices, tea, and local handicrafts"
+    ],
+    "hotelsAndStays": "Accommodation: Hotels and a traditional Kerala houseboat, as per the confirmed package.\n\n• Curated Route Stays: 2 Nights in Munnar (Nights 1 & 2), 1 Night in Thekkady (Night 3), 1 Night in a traditional Alleppey Houseboat (Night 4), and 1 Night in Cochin (Night 5).\n• Authentic Houseboat Experience: An overnight houseboat stay surrounded by coconut palms, paddy fields, and tranquil backwaters with freshly prepared meals onboard.\n• Tailored Selection: Hotel category, houseboat type (deluxe or premium), meal plan, and room configurations are confirmed in your detailed quotation before booking.",
+    "faqs": [
+      {
+        "question": "How many days are enough for a Kerala tour?",
+        "answer": "A 5 Nights / 6 Days Kerala tour package gives you time to explore Cochin, Munnar, Thekkady, and Alleppey, including tea gardens, spice plantations, heritage sightseeing, and a houseboat stay."
+      },
+      {
+        "question": "Which destinations are covered in this Kerala holiday package?",
+        "answer": "The itinerary covers Cochin, Munnar, Thekkady, and Alleppey, starting and ending in Cochin."
+      },
+      {
+        "question": "Is a houseboat stay included in the Kerala tour package?",
+        "answer": "The itinerary includes a traditional houseboat stay in Alleppey. The houseboat category and exact meal arrangements should be confirmed in the final quotation."
+      },
+      {
+        "question": "Are meals included in the package?",
+        "answer": "Meals are provided according to the selected package plan. Freshly prepared meals are served onboard the houseboat as described in the itinerary. Confirm the exact hotel meal plan before booking."
+      },
+      {
+        "question": "Is this Kerala tour package suitable for families?",
+        "answer": "Yes, the itinerary may suit families looking for a mix of nature, sightseeing, cultural experiences, and a houseboat stay. Confirm room arrangements and any specific requirements when requesting a quote."
+      },
+      {
+        "question": "Can couples book this Kerala holiday package?",
+        "answer": "Yes. The scenic tea gardens of Munnar and the relaxing houseboat experience in Alleppey may appeal to couples planning a getaway."
+      },
+      {
+        "question": "Are Kathakali and Kalaripayattu shows included?",
+        "answer": "These performances are listed as optional experiences and are subject to availability. Ask Safar Trails whether tickets can be added to your package quotation."
+      },
+      {
+        "question": "Are flights included in the Kerala package?",
+        "answer": "Flights and train tickets are not listed as confirmed inclusions. Transfers to and from Cochin Airport or Railway Station are arranged as stated in your confirmed package."
+      },
+      {
+        "question": "Can I customise my Kerala tour itinerary?",
+        "answer": "You can enquire about travel dates, accommodation preferences, and additional requirements. Changes depend on availability and confirmation by Safar Trails."
+      },
+      {
+        "question": "How can I book a Kerala tour package with Safar Trails?",
+        "answer": "Share your travel dates, number of travellers, preferred accommodation, and room requirements. Safar Trails can provide a quotation for review before you confirm your booking."
+      }
+    ],
+    "whyChooseSafarTrails": [
+      "Well-Planned Itinerary: Explore Cochin, Munnar, Thekkady, and Alleppey in 6 days.",
+      "Convenient Travel: Enjoy organised stays, transfers, and sightseeing.",
+      "Houseboat Experience: Relax amid Alleppey's scenic backwaters.",
+      "Transparent Pricing: Know the inclusions, exclusions, and extra costs.",
+      "Personalised Planning: Customise your trip based on your dates and preferences.",
+      "Seamless Service: Safar Trails helps you enjoy a seamless Kerala holiday filled with nature, culture, and unforgettable experiences."
+    ],
+    "finalCta": {
+      "title": "Book Your Kerala Tour Package with Safar Trails",
+      "subtitle": "5 Nights / 6 Days • Cochin, Munnar, Thekkady & Alleppey",
+      "description": "Your Kerala Holiday Starts Here!\n\nExplore Munnar’s tea gardens, Thekkady’s spice plantations, Alleppey’s backwaters, and Cochin’s heritage with our 5 Nights / 6 Days Kerala Tour Package.\n\nEnjoy a memorable getaway with comfortable stays, sightseeing, and convenient travel arrangements planned by Safar Trails.\n\nReady to Explore Kerala? Share your travel dates, group size, and accommodation preferences to get your personalised tour quote.\n\nContact Safar Trails Today and Discover Kerala!",
+      "actionLabel": "Get Your Personalised Tour Quote"
+    },
+    "season": "September to March (Pleasant) & All Season",
+    "seoTitle": "Kerala Tour Package (6D/5N) – Munnar & Alleppey Houseboat",
+    "seoDescription": "Book 5N/6D Kerala tour package featuring Munnar tea hills, Thekkady spice plantations & luxury private Alleppey houseboat booking starting ₹15,999/person.",
+    "isFeatured": true,
+    "isPopular": true
   },
   {
     "id": "pkg-romantic-goa-boutique",
@@ -946,421 +1300,6 @@ export const packagesData: Package[] = [
     "isFeatured": true,
     "isPopular": true,
     "displayOrder": 4
-  },
-  {
-    "id": "pkg-haridwar-rishikesh-mussoorie-4d3n",
-    "displayOrder": 5,
-    "slug": "haridwar-rishikesh-mussoorie-weekend-tour-package-4d3n",
-    "title": "Haridwar, Rishikesh & Mussoorie Weekend Tour Package (4D/3N)",
-    "destination": "Haridwar, Rishikesh & Mussoorie",
-    "destinationSlug": "uttarakhand",
-    "state": "Uttarakhand",
-    "durationDays": 4,
-    "durationNights": 3,
-    "startingPrice": 9999,
-    "originalPrice": 12999,
-    "tripType": [
-      "Family",
-      "Weekend",
-      "Spiritual",
-      "Adventure"
-    ],
-    "hotelCategory": "Standard 3★",
-    "ratings": 4.9,
-    "reviewCount": 76,
-    "startingCity": "Delhi NCR",
-    "bestFor": "Delhi Weekend Families, Friends & Spiritual Travellers",
-    "heroImage": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/0.jpg",
-    "galleryImages": [
-      {
-        "src": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/0.jpg",
-        "caption": "Har Ki Pauri Evening Ganga Aarti, Haridwar"
-      },
-      {
-        "src": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/0.jpg",
-        "caption": "Rishikesh Ganga Ghats & Himalayan Foothills"
-      },
-      {
-        "src": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/lake-valley-view.jpg",
-        "caption": "Misty Mountain Valleys of Mussoorie"
-      }
-    ],
-    "overview": "Combine sacred Ganga Aarti in Haridwar, river rafting & Beatles Ashram in Rishikesh, and misty mountain views in Mussoorie in one refreshing 4-day getaway from Delhi NCR via the Delhi–Meerut Expressway—with verified hotels, meals, and a dedicated private cab.",
-    "highlights": [
-      "Evening Har Ki Pauri Ganga Aarti darshan in Haridwar",
-      "Rishikesh Ram Jhula, Parmarth Niketan Aarti & optional Shivpuri river rafting",
-      "Mussoorie Kempty Falls, Gun Hill ropeway, Camel's Back Road & Mall Road",
-      "Smooth 4.5-hour Delhi–Meerut Expressway pickup & drop in private AC cab"
-    ],
-    "inclusions": [
-      "3 Nights verified hotel stay (1N Haridwar/Rishikesh + 2N Mussoorie) on twin sharing.",
-      "Daily Breakfast & Dinner (MAP plan).",
-      "Private AC Sedan/SUV/Tempo Traveller from Delhi NCR for all 4 days.",
-      "All tolls, Uttarakhand state entry tax, parking & driver allowance (including tax)."
-    ],
-    "exclusions": [
-      "Rishikesh river rafting / bungee tickets & Gun Hill cable car tickets.",
-      "Lunches, temple VIP passes & personal expenses."
-    ],
-    "itinerary": [
-      {
-        "dayNumber": 1,
-        "title": "Delhi to Haridwar – Mansa Devi & Evening Har Ki Pauri Ganga Aarti",
-        "location": "Haridwar",
-        "description": "Morning pickup from Delhi NCR via Meerut Expressway (~4.5 hrs). Check in at Haridwar, visit Mansa Devi Temple, and attend the sacred sunset Ganga Aarti at Har Ki Pauri."
-      },
-      {
-        "dayNumber": 2,
-        "title": "Rishikesh Sightseeing & Drive to Mussoorie",
-        "location": "Mussoorie",
-        "description": "Morning drive to Rishikesh (45 mins). Explore Ram Jhula, Janaki Setu, Parmarth Niketan & optional Ganga rafting, then ascend scenic mountain roads to Mussoorie by evening."
-      },
-      {
-        "dayNumber": 3,
-        "title": "Mussoorie Full-Day Sightseeing – Kempty Falls, Company Garden & Mall Road",
-        "location": "Mussoorie",
-        "description": "Visit Kempty Falls, Company Garden, Gun Hill sunset viewpoint, and stroll along Mussoorie Mall Road."
-      },
-      {
-        "dayNumber": 4,
-        "title": "Mussoorie to Delhi Departure via Dehradun",
-        "location": "New Delhi",
-        "description": "After breakfast, check out and drive back to Delhi NCR (~6.5 hrs) with drop at your home, airport, or railway station."
-      }
-    ],
-    "season": "Year-round (Peak: March – June & Sept – Dec)",
-    "faqs": [
-      {
-        "question": "Is Rishikesh river rafting included in the 4D/3N package?",
-        "answer": "Hotel, breakfast, dinner, private cab, tolls, and taxes are included; river rafting (~₹600–₹1,000/person) can be added on spot or pre-booked from late September to June."
-      },
-      {
-        "question": "Can senior citizens comfortably do this Haridwar–Mussoorie itinerary?",
-        "answer": "Yes! We select ground-accessible or lift-equipped hotels near Har Ki Pauri and Mussoorie Mall Road with door-to-door private cab support."
-      }
-    ],
-    "seoTitle": "Haridwar, Rishikesh & Mussoorie Tour 4D/3N from ₹9,999 | Safar Trails",
-    "seoDescription": "Book 4D/3N Haridwar, Rishikesh & Mussoorie package from Delhi starting ₹9,999/person with hotels, meals, private cab & Ganga Aarti."
-  },
-  {
-    "id": "pkg-kashmir-escape",
-    "slug": "kashmir-escape-houseboat-bliss",
-    "displayOrder": 5,
-    "badge": "Exclusive Deals",
-    "title": "Kashmir Tour Package: Explore Paradise with Exclusive Deals",
-    "destination": "Kashmir",
-    "destinationSlug": "kashmir",
-    "state": "Jammu & Kashmir",
-    "durationDays": 6,
-    "durationNights": 5,
-    "startingPrice": 17499,
-    "originalPrice": 22000,
-    "tripType": [
-      "Couple",
-      "Family",
-      "Honeymoon",
-      "Friends",
-      "Nature"
-    ],
-    "hotelCategory": "Deluxe 4★",
-    "ratings": 4.9,
-    "reviewCount": 342,
-    "startingCity": "Srinagar (Airport Pickup)",
-    "bestFor": "Couples, Families, Honeymooners, Groups & Nature Lovers",
-    "heroImage": "/content/destinations/kashmir/1.jpg",
-    "galleryImages": [
-      {
-        "src": "/content/destinations/kashmir/1.jpg",
-        "caption": "Dal Lake & Traditional Houseboats"
-      },
-      {
-        "src": "/content/destinations/kashmir/4.jpg",
-        "caption": "Gulmarg Snow Slopes & Himalayan Winter Landscapes"
-      },
-      {
-        "src": "/content/destinations/kashmir/5.jpg",
-        "caption": "Lush Valleys & Rivers of Pahalgam"
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1598091383021-15ddea10925d?q=80&w=800&auto=format&fit=crop",
-        "caption": "Alpine Meadows of Sonamarg"
-      }
-    ],
-    "overview": "Discover the beauty of Kashmir with a holiday filled with stunning mountain views, peaceful lakes, lush green valleys, and memorable local experiences. Our Kashmir tour package options help you plan a trip that suits your budget, travel dates, and interests. Whether you are planning a family vacation, a romantic honeymoon, or an adventure with friends, Kashmir offers something special in every season. Explore famous destinations, choose comfortable hotels, and enjoy a well-planned itinerary with flexible travel options. Ready to plan your Kashmir holiday? Explore our packages and find the right trip for your next getaway.\n\nFirst time visiting the valley? Check our in-depth guide on the [Best Places to Visit in Kashmir for First-Time Travelers](/guides/best-places-to-visit-in-kashmir-first-trip) for seasonal recommendations and travel tips.",
-    "packageDurations": [
-      {
-        "duration": "3 Nights / 4 Days",
-        "description": "Perfect for a short holiday, this package focuses on Srinagar and its nearby attractions.",
-        "highlights": [
-          "Explore Srinagar's famous Mughal Gardens",
-          "Enjoy an optional Shikara ride on Dal Lake",
-          "Experience a traditional Kashmiri houseboat stay, if selected",
-          "Visit local markets and discover Kashmiri handicrafts"
-        ],
-        "bestFor": "Couples, short vacations, and first-time visitors"
-      },
-      {
-        "duration": "4 Nights / 5 Days",
-        "description": "Add another destination to your trip and enjoy a mix of city sightseeing and mountain scenery.",
-        "highlights": [
-          "Discover Srinagar and its beautiful lakes",
-          "Plan a day excursion to Gulmarg",
-          "Enjoy panoramic mountain views and optional Gondola rides",
-          "Spend time exploring local cuisine and markets"
-        ],
-        "bestFor": "Couples, families, and nature lovers"
-      },
-      {
-        "duration": "5 Nights / 6 Days",
-        "description": "A six-day holiday offers more time to explore Kashmir without rushing through every destination.",
-        "highlights": [
-          "Discover Srinagar's gardens, lakes, and cultural attractions",
-          "Visit Gulmarg for mountain views and seasonal activities",
-          "Explore Pahalgam's scenic surroundings",
-          "Include Sonamarg when road access, weather, and the itinerary permit"
-        ],
-        "bestFor": "Families, groups, and travelers who want a varied holiday"
-      },
-      {
-        "duration": "6 Nights / 7 Days",
-        "description": "If you prefer a relaxed trip, a seven-day itinerary gives you more flexibility for sightseeing and leisure.",
-        "highlights": [
-          "Spend additional time in Srinagar",
-          "Explore the landscapes around Gulmarg and Pahalgam",
-          "Plan a suitable excursion to Sonamarg",
-          "Enjoy optional activities and comfortable stays",
-          "Keep time for shopping, local food, and photography"
-        ],
-        "bestFor": "Extended holidays, photographers, and travelers who prefer a slower pace"
-      }
-    ],
-    "highlights": [
-      "Explore Srinagar's famous Mughal Gardens & Dal Lake Shikara ride",
-      "Traditional Kashmiri houseboat stay on peaceful waters",
-      "Gulmarg excursion with panoramic mountain views & optional Gondola ride",
-      "Pahalgam river valley exploration, Betaab Valley & Aru Valley",
-      "Sonamarg 'Meadow of Gold' and Thajiwas Glacier vistas",
-      "Taste authentic Kashmiri cuisine, Rogan Josh, Yakhni & warm Kahwa tea",
-      "Shop for traditional handicrafts, Pashmina shawls, carpets & papier-mâché",
-      "Flexible 5 Nights / 6 Days itinerary with private airport transfers and chauffeur"
-    ],
-    "inclusions": [
-      "Hotel or houseboat accommodation",
-      "Airport pickup and drop-off (Srinagar Airport)",
-      "Private or shared local transportation for all sightseeing",
-      "Sightseeing according to the agreed itinerary (Srinagar, Gulmarg, Pahalgam, Sonamarg)",
-      "Breakfast or other meals specified in the quotation",
-      "Assistance with travel arrangements and meet-and-greet on arrival",
-      "Optional activities that have been specifically included in your customized plan"
-    ],
-    "exclusions": [
-      "Flights or train tickets to and from Srinagar",
-      "Entry tickets and activity charges",
-      "Gondola tickets and equipment rental",
-      "Meals not listed in the package quotation",
-      "Personal expenses, shopping, and souvenirs",
-      "Optional pony rides, sledges, and local union vehicles where applicable"
-    ],
-    "itinerary": [
-      {
-        "dayNumber": 1,
-        "title": "Arrival in Srinagar & Dal Lake",
-        "location": "Srinagar & Dal Lake",
-        "description": "Arrival at Srinagar Airport. Meet and greet by a Safar Trails representative. Private transfer to your hotel or houseboat and check-in. Freshen up and relax after your journey.\n\nEnjoy an evening Shikara ride on Dal Lake. Explore the Dal Lake surroundings and enjoy leisure time along Boulevard Road. Dinner and overnight stay in Srinagar.",
-        "morningActivity": "Arrival at Srinagar Airport & meet and greet by Safar Trails representative",
-        "afternoonActivity": "Private transfer to hotel or houseboat, check-in & relax",
-        "eveningActivity": "Evening Shikara ride on Dal Lake & walk along Boulevard Road",
-        "stay": "Overnight Stay: Srinagar (Hotel or Traditional Houseboat)",
-        "mealsIncluded": "Dinner",
-        "transfers": "Private Chauffeur Airport Transfer",
-        "insiderTip": "Take in the peaceful reflections of the Zabarwan range during your sunset Shikara ride across Dal Lake."
-      },
-      {
-        "dayNumber": 2,
-        "title": "Srinagar Local Sightseeing",
-        "location": "Srinagar",
-        "description": "Breakfast at the hotel. Visit Srinagar's famous Mughal Gardens: Nishat Bagh, Shalimar Bagh and Chashme Shahi.\n\nVisit Shankaracharya Temple, subject to access and timings. Visit Hazratbal Shrine and Pari Mahal. Enjoy local shopping at Srinagar market for authentic Kashmiri handicrafts, dry fruits, and souvenirs. Return to the hotel for dinner and overnight stay in Srinagar.",
-        "morningActivity": "Breakfast and visit to Mughal Gardens (Nishat Bagh, Shalimar Bagh, Chashme Shahi)",
-        "afternoonActivity": "Visit Shankaracharya Temple, Hazratbal Shrine & historic Pari Mahal",
-        "eveningActivity": "Local shopping at Srinagar market; return for dinner & overnight stay",
-        "stay": "Overnight Stay: Srinagar",
-        "mealsIncluded": "Breakfast & Dinner",
-        "transfers": "Private Chauffeur Cab",
-        "insiderTip": "Pari Mahal offers exceptional elevated views over Dal Lake and the Royal Springs golf course in the late afternoon."
-      },
-      {
-        "dayNumber": 3,
-        "title": "Srinagar – Gulmarg – Srinagar",
-        "location": "Gulmarg & Srinagar",
-        "description": "Breakfast at the hotel. Drive to Gulmarg and enjoy scenic Himalayan landscapes along the way. Explore the beautiful Gulmarg meadow and spend leisure time amid the mountains.\n\nOptional: Gulmarg Gondola ride; tickets are subject to availability and weather conditions. Optional snow activities or pony ride, depending on season and local availability. Return to Srinagar for dinner and overnight stay.",
-        "morningActivity": "Breakfast and scenic mountain drive to Gulmarg",
-        "afternoonActivity": "Explore Gulmarg meadow; optional Gondola cable car ride (subject to tickets & weather)",
-        "eveningActivity": "Optional snow activities or nature walk; return to Srinagar for dinner",
-        "stay": "Overnight Stay: Srinagar",
-        "mealsIncluded": "Breakfast & Dinner",
-        "transfers": "Private Chauffeur Cab",
-        "insiderTip": "Gulmarg Gondola tickets sell out rapidly during peak seasons; book early online or confirm ticket assistance with our team."
-      },
-      {
-        "dayNumber": 4,
-        "title": "Srinagar – Pahalgam – Srinagar",
-        "location": "Pahalgam & Srinagar",
-        "description": "Breakfast at the hotel. Drive towards Pahalgam, enjoying views of the Kashmir Valley en route. Visit the saffron fields at Pampore, seasonal.\n\nExplore Betaab Valley and Aru Valley. Visit Chandanwari, subject to local vehicle rules, access restrictions and weather. Return towards Srinagar in the evening. Dinner and overnight stay in Srinagar.",
-        "morningActivity": "Breakfast and drive towards Pahalgam with stop at Pampore saffron fields",
-        "afternoonActivity": "Explore Betaab Valley, Aru Valley and scenic Lidder river banks",
-        "eveningActivity": "Visit Chandanwari (subject to access); drive back to Srinagar for dinner",
-        "stay": "Overnight Stay: Srinagar",
-        "mealsIncluded": "Breakfast & Dinner",
-        "transfers": "Private Chauffeur Cab (+ local union cab where required)",
-        "insiderTip": "Betaab Valley is surrounded by lush meadows and snow-covered peaks, named after the Bollywood hit film shot here."
-      },
-      {
-        "dayNumber": 5,
-        "title": "Srinagar – Sonamarg – Srinagar",
-        "location": "Sonamarg & Srinagar",
-        "description": "Breakfast at the hotel. Drive to Sonamarg, known as the “Meadow of Gold.” Enjoy scenic mountain views and leisure time in the valley.\n\nVisit the Thajiwas Glacier area, subject to weather and local access. Optional pony ride, subject to availability. Return to Srinagar for dinner and overnight stay.",
-        "morningActivity": "Breakfast and drive through scenic Sindh Valley to Sonamarg",
-        "afternoonActivity": "Leisure time in the meadow & excursion to Thajiwas Glacier area",
-        "eveningActivity": "Optional pony ride; return to Srinagar for dinner and overnight stay",
-        "stay": "Overnight Stay: Srinagar",
-        "mealsIncluded": "Breakfast & Dinner",
-        "transfers": "Private Chauffeur Cab",
-        "insiderTip": "The drive along the Sindh River to Sonamarg passes through dramatic rocky gorges and alpine forests."
-      },
-      {
-        "dayNumber": 6,
-        "title": "Departure from Srinagar",
-        "location": "Srinagar Departure",
-        "description": "Breakfast at the hotel. Check out from the hotel. Enjoy free time for shopping or leisure, depending on your flight schedule.\n\nPrivate transfer to Srinagar Airport. Depart with beautiful memories of Kashmir.",
-        "morningActivity": "Breakfast at hotel and check-out formalities",
-        "afternoonActivity": "Free time for shopping / leisure depending on flight schedule",
-        "eveningActivity": "Private transfer to Srinagar Airport; depart with beautiful memories",
-        "stay": "Tour concludes with memorable experiences",
-        "mealsIncluded": "Breakfast",
-        "transfers": "Private Airport Drop",
-        "insiderTip": "Arrive at Srinagar Airport at least 2.5 to 3 hours prior to departure due to multi-tier security procedures."
-      }
-    ],
-    "topPlacesToVisit": [
-      {
-        "name": "Srinagar – Lakes, Gardens, and Local Culture",
-        "description": "Srinagar is an excellent starting point for a Kashmir holiday. Its lakes, gardens, traditional architecture, and local markets make it appealing to first-time visitors. Enjoy a Shikara ride on Dal Lake, walk through the Mughal Gardens, or explore shops selling Kashmiri handicrafts. You can also try regional dishes and warm Kahwa tea during your stay."
-      },
-      {
-        "name": "Gulmarg – Mountain Views and Snow Adventures",
-        "description": "Gulmarg is known for its mountain scenery, meadows, and winter sports. During the warmer months, visitors can enjoy green landscapes and outdoor excursions. In winter, snow can transform the area into a popular destination for seasonal activities. The Gulmarg Gondola offers spectacular views when operating. Tickets, weather conditions, and access should be checked before travel."
-      },
-      {
-        "name": "Pahalgam – Valleys and Riverside Scenery",
-        "description": "Pahalgam is a wonderful choice for travelers who enjoy peaceful landscapes and time outdoors. The surrounding area features rivers, forests, and mountain views. Depending on local access and your itinerary, you may visit places such as Betaab Valley or Aru Valley. Allow enough time for travel between attractions rather than trying to cover everything in a single day."
-      },
-      {
-        "name": "Sonamarg – An Alpine Escape",
-        "description": "Sonamarg is admired for its mountain scenery, open landscapes, and seasonal excursions. It is a rewarding addition for travelers who want to experience another side of Kashmir. Road conditions and seasonal restrictions can affect access, so confirm local arrangements before including Sonamarg in your plans."
-      },
-      {
-        "name": "Doodhpathri and Yusmarg – Peaceful Natural Landscapes",
-        "description": "For travelers looking beyond the best-known destinations, Doodhpathri and Yusmarg offer scenic surroundings and a quieter atmosphere. These locations can be considered for customized itineraries, depending on the time available, transport arrangements, and current road conditions."
-      }
-    ],
-    "thingsToDo": [
-      "Shikara ride: Take a relaxing ride across Dal Lake and enjoy views of the surrounding mountains and lakeside life.",
-      "Houseboat stay: Experience a traditional style of accommodation on Dal Lake or another designated lake area.",
-      "Gondola ride: Admire the mountain scenery around Gulmarg when the cable car is operating.",
-      "Snow activities: Depending on the season and local conditions, consider skiing, snowboarding, or playing in the snow.",
-      "Nature walks: Spend time exploring meadows and scenic surroundings at a comfortable pace.",
-      "Local food: Try Kashmiri specialties such as Rogan Josh, Yakhni, and Kahwa at suitable local establishments.",
-      "Shopping: Look for traditional handicrafts, carpets, papier-mâché products, and locally made souvenirs."
-    ],
-    "hotelsAndStays": "Choosing the right accommodation can make a noticeable difference to your trip. The ideal stay depends on your budget, preferred comfort level, sightseeing plans, and the people traveling with you.\n\n• Luxury Hotels: Luxury properties are suitable for travelers who value premium amenities, attentive service, and comfortable rooms. Some properties offer scenic views, restaurants, wellness facilities, or upscale dining.\n\n• Budget Hotels: Budget accommodation can help keep your overall holiday cost manageable. Compare room facilities, cleanliness, location, heating arrangements during colder months, and recent guest reviews before confirming a reservation.\n\n• Traditional Houseboats: A houseboat stay is a distinctive way to experience Dal Lake. Before booking, confirm the exact location, room category, meals, heating, transfer arrangements, and whether a Shikara transfer is included.\n\n• Resorts and Cottages: Resorts and cottages may appeal to travelers looking for a peaceful atmosphere away from busy town centers. Check road access, nearby restaurants, transport availability, and the distance to planned attractions.\n\n• Family and Couple-Friendly Stays: Families may prefer spacious rooms and convenient access to restaurants and sightseeing. Couples may look for privacy, scenic surroundings, and a comfortable setting for a relaxing holiday.\n\nAccommodation tip: Ask for the hotel names or confirmed category, room type, meal plan, and cancellation terms in writing before paying your booking amount.",
-    "bestTimeToVisit": [
-      {
-        "season": "Spring: March to May",
-        "description": "Spring brings blooming gardens, fresh greenery, and pleasant opportunities for sightseeing. It is a good period for visitors interested in gardens, photography, and exploring Srinagar."
-      },
-      {
-        "season": "Summer: June to August",
-        "description": "Summer is popular for family holidays, mountain scenery, and outdoor sightseeing. This season can be busy, so compare accommodation options and confirm bookings early."
-      },
-      {
-        "season": "Autumn: September to November",
-        "description": "Autumn brings beautiful seasonal colors to many landscapes. It is an appealing time for photography, scenic drives, and a more relaxed holiday, although conditions vary by destination."
-      },
-      {
-        "season": "Winter: December to February",
-        "description": "Winter attracts travelers hoping to experience snow and seasonal activities, particularly around Gulmarg. Temperatures can be low, and snowfall may affect roads and travel plans. Choose accommodation with suitable heating and check weather updates before departure."
-      }
-    ],
-    "whyChooseSafarTrails": [
-      "Clear pricing: Ask for a written quotation with taxes, inclusions, and exclusions.",
-      "Suitable accommodation: Check actual hotel details and room categories.",
-      "Flexible itineraries: Choose destinations and activities that fit your schedule.",
-      "Practical travel planning: Allow enough time for road journeys and sightseeing.",
-      "Responsive support: Confirm whom to contact if travel arrangements change.",
-      "Transparent booking terms: Review payment schedules, cancellation policies, and refund conditions."
-    ],
-    "finalCta": {
-      "title": "Plan Your Kashmir Holiday Today",
-      "subtitle": "Get a Free Quote | Customize Your Itinerary | Plan Your Kashmir Holiday",
-      "description": "Kashmir is a destination where beautiful landscapes, memorable local experiences, and peaceful stays come together. With the right itinerary, you can explore its famous attractions without making every day feel rushed. Compare the available packages, choose your preferred hotels, and tell us which places you want to visit. Contact our team with your travel dates, number of travelers, preferred hotel category, and trip duration to receive a package proposal with clear inclusions and pricing."
-    },
-    "season": "All Seasons (Spring, Summer, Autumn & Winter)",
-    "seoTitle": "Kashmir Tour Package (6D/5N) – Houseboat, Gulmarg & Cab",
-    "seoDescription": "Discover Kashmir with Safar Trails. 5 Nights / 6 Days covering Srinagar, Gulmarg, Pahalgam & Sonamarg with houseboat stay, private cab & meals.",
-    "faqs": [
-      {
-        "question": "How many days are enough for a Kashmir trip?",
-        "answer": "Five to seven days is a useful starting point for visiting Srinagar, Gulmarg, and Pahalgam, with time for an additional excursion if conditions and travel times allow. Shorter trips can focus on Srinagar and nearby attractions."
-      },
-      {
-        "question": "What is the cost of a Kashmir tour package?",
-        "answer": "The total cost depends on travel dates, group size, hotel category, transportation, meals, and activities. Request a personalized quotation based on your actual travel requirements instead of relying on a general price estimate."
-      },
-      {
-        "question": "Which destinations should I include in my Kashmir itinerary?",
-        "answer": "Srinagar, Gulmarg, and Pahalgam are popular starting choices. Sonamarg, Doodhpathri, and Yusmarg may also be suitable, depending on your available days and current access conditions."
-      },
-      {
-        "question": "Is a Kashmir tour package suitable for families?",
-        "answer": "Yes. Families can choose comfortable hotels, suitable transport, and a flexible sightseeing schedule. Consider travel time, weather, walking requirements, and children's needs when selecting destinations."
-      },
-      {
-        "question": "Can couples book a honeymoon package?",
-        "answer": "Yes. Couples can request romantic accommodation, a houseboat stay, scenic sightseeing, and optional experiences. Confirm privacy, room arrangements, meals, and any additional charges before booking."
-      },
-      {
-        "question": "Are flights included in the package price?",
-        "answer": "Flights are not automatically included. Check your quotation to see whether airfare, airport transfers, baggage-related costs, and other transport arrangements are covered."
-      },
-      {
-        "question": "Is the Gulmarg Gondola ride included?",
-        "answer": "Only if it is specifically listed in your package. Ticket availability and operating schedules may change, so verify the latest arrangements before traveling."
-      },
-      {
-        "question": "What should I pack for Kashmir?",
-        "answer": "Pack comfortable walking shoes, clothing suited to the season, a warm jacket, and rain protection where appropriate. Winter travelers should bring suitable thermal layers and check the expected conditions for each destination."
-      },
-      {
-        "question": "Can I customize my travel itinerary?",
-        "answer": "Yes, a customized itinerary can be designed around your travel dates, group size, preferred destinations, accommodation budget, and activity interests, subject to availability and local restrictions."
-      },
-      {
-        "question": "How can I confirm a hotel or houseboat booking?",
-        "answer": "Ask for written confirmation with the property name, location, room category, check-in dates, meal plan, payment terms, and cancellation conditions. Keep a copy of the confirmation for your journey."
-      },
-      {
-        "question": "Is Kashmir safe to visit?",
-        "answer": "Travel conditions can change. Review current official travel advisories, weather forecasts, local guidance, and road conditions before departure. Follow instructions from local authorities and your travel provider."
-      },
-      {
-        "question": "When should I book my Kashmir holiday?",
-        "answer": "Booking early can give you more accommodation and transport choices during busy travel periods. However, the right booking time depends on your dates, budget, and cancellation flexibility."
-      },
-      {
-        "question": "Which are the best places to visit on a first Kashmir trip?",
-        "answer": "Essential destinations include Srinagar with its Dal Lake houseboats and Mughal Gardens, Gulmarg for snow peaks and cable car rides, and Pahalgam for scenic river valleys. Check our dedicated Kashmir travel guide for complete first-time traveler tips."
-      }
-    ]
   },
   {
     "id": "pkg-royal-rajasthan",
@@ -1930,6 +1869,129 @@ export const packagesData: Package[] = [
     ]
   },
   {
+    "id": "pkg-dev-deepawali-kashi-3d2n",
+    "slug": "dev-deepawali-kashi-package-varanasi-3d2n",
+    "displayOrder": 6,
+    "title": "Dev Deepawali Kashi Package",
+    "destination": "Varanasi, Uttar Pradesh",
+    "destinationSlug": "varanasi",
+    "state": "Uttar Pradesh",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 11999,
+    "tripType": [
+      "Spiritual",
+      "Family",
+      "Couple",
+      "Group"
+    ],
+    "hotelCategory": "Standard 3★",
+    "ratings": 0,
+    "reviewCount": 0,
+    "startingCity": "Varanasi",
+    "bestFor": "Families, Couples, Groups & First-Time Visitors to Kashi",
+    "heroImage": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/hero.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/ganga-aarti.jpg",
+        "caption": "Ganga Aarti, Varanasi"
+      }
+    ],
+    "overview": "Once a year Varanasi does something no other city can: every ghat along the river is lit with lakhs of diyas, and for one night the whole riverfront glows. That is Dev Deepawali on Kartik Purnima, and pictures genuinely do not do it justice. Safar Trails has put together a 3 days / 2 nights package from ₹11,999 per person so you are not booking hotels, cabs and boats separately in the busiest week of the year. Two nights in a hotel close to the ghats, a private cab for your pickup, drop and sightseeing, Ganga Aarti at Dashashwamedh Ghat, and a boat on the river on Dev Deepawali night itself — which is the part everyone books the trip for.",
+    "highlights": [
+      "Dev Deepawali night — the ghats lit end to end with lakhs of diyas",
+      "Boat on the Ganga on Dev Deepawali night, booked in advance rather than haggled for on the day",
+      "Ganga Aarti at Dashashwamedh Ghat",
+      "Kashi Vishwanath darshan",
+      "Sarnath — where the Buddha gave his first sermon, half an hour out of the city",
+      "A morning boat ride while the ghats are still quiet, which is when the photographs happen"
+    ],
+    "inclusions": [
+      "2 nights' hotel stay close to the ghats, with daily breakfast",
+      "Private cab for pickup, drop and local sightseeing",
+      "Boat ride on the Ganga on Dev Deepawali night",
+      "Ganga Aarti at Dashashwamedh Ghat",
+      "Safar Trails support team available throughout your trip"
+    ],
+    "exclusions": [
+      "Airfare or train fare to and from Varanasi",
+      "Lunch and dinner",
+      "Monument and temple entry fees, where applicable",
+      "Personal expenses, shopping and tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "You Land, We Take Over",
+        "location": "Varanasi",
+        "description": "Straight from the airport or station to your hotel — no confusion, no haggling with local drivers. Check in, rest a while, and in the evening walk down to Dashashwamedh Ghat for the regular Ganga Aarti. It is a good warm-up for what is coming the next night.",
+        "morningActivity": "Airport or railway station pickup and hotel check-in",
+        "afternoonActivity": "Rest and settle in",
+        "eveningActivity": "Ganga Aarti at Dashashwamedh Ghat",
+        "stay": "Hotel near the ghats, Varanasi",
+        "mealsIncluded": "—",
+        "transfers": "Private Cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "The Big Night — Dev Deepawali",
+        "location": "Varanasi & Sarnath",
+        "description": "The morning starts slow with a boat ride while the ghats are still quiet, which is honestly the best time for photographs. Then Kashi Vishwanath darshan, and a short trip out to Sarnath. Come evening it is showtime: the ghats lit end to end, your boat waiting, and the Ganga Aarti happening right in front of you. This is the part everyone books the trip for.",
+        "morningActivity": "Early boat ride on a quiet river",
+        "afternoonActivity": "Kashi Vishwanath darshan, then Sarnath",
+        "eveningActivity": "Dev Deepawali — the lit ghats from your boat, and the Ganga Aarti",
+        "stay": "Hotel near the ghats, Varanasi",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private Cab & Boat"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Heading Back",
+        "location": "Varanasi",
+        "description": "Breakfast, then some last-minute shopping if you want it — Banarasi sarees and brass idols both travel well as gifts. Drop at the airport or railway station after that. You leave with a phone full of photos and the kind of memories that stick.",
+        "morningActivity": "Breakfast and check-out",
+        "afternoonActivity": "Optional shopping, then the airport or station drop",
+        "eveningActivity": "—",
+        "stay": "—",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private Cab"
+      }
+    ],
+    "season": "Dev Deepawali — Kartik Purnima, 24 November 2026",
+    "seoTitle": "Dev Deepawali Kashi Package 2027 (3D/2N) – Ganga Boat",
+    "seoDescription": "Witness Dev Deepawali in Varanasi with Safar Trails — 3 Days 2 Nights from ₹11,999, including hotel, private cab and a Ganga boat ride on the big night.",
+    "faqs": [
+      {
+        "question": "When is Dev Deepawali 2026?",
+        "answer": "24 November 2026. It falls on Kartik Purnima, fifteen days after Diwali, and it is one night only — the trip is built around being in Varanasi on that evening."
+      },
+      {
+        "question": "What does ₹11,999 per person cover?",
+        "answer": "Two nights' hotel stay near the ghats with daily breakfast, a private cab for your pickup, drop and local sightseeing, the Ganga Aarti at Dashashwamedh Ghat, and a boat on the river on Dev Deepawali night. Flights and trains to Varanasi, lunch and dinner, temple entry fees and personal spending are not included."
+      },
+      {
+        "question": "Is the boat on Dev Deepawali night really included?",
+        "answer": "Yes, and it is the reason to book early. On that one night boats are the scarcest thing in the city and the rates asked at the ghat go through the roof. Yours is arranged in advance as part of the package."
+      },
+      {
+        "question": "How early should I book?",
+        "answer": "As early as you can. Hotels near the ghats and boats for Dev Deepawali night both sell out well before the date, and what is left in the last week is expensive and far from the river. Booking early is what keeps this trip at ₹11,999."
+      },
+      {
+        "question": "Is travel to Varanasi included?",
+        "answer": "No — flights and train tickets to and from Varanasi are yours to book. Everything from the airport or station onwards is ours. If you would like us to quote the tickets as well, tell us where you are starting from."
+      },
+      {
+        "question": "Can the itinerary be changed?",
+        "answer": "Yes. The hotel category, the number of nights and the sightseeing can all be adjusted — the one fixed point is being on the river on Dev Deepawali night. Tell us what you would rather do and we will quote it before you pay anything."
+      },
+      {
+        "question": "Is this suitable for elderly parents?",
+        "answer": "Largely yes, with one caution: Dev Deepawali night brings very large crowds to the ghats, and the lanes around Kashi Vishwanath are narrow and busy. The boat means you watch the lit ghats from the water rather than from inside the crowd, which is the easier way to see it. Tell us if anyone in the group has trouble with steps and we will plan around it."
+      }
+    ]
+  },
+  {
     "id": "pkg-mathura-vrindavan-agra-3d2n",
     "displayOrder": 7,
     "slug": "mathura-vrindavan-agra-taj-mahal-tour-package-3d2n",
@@ -2012,6 +2074,156 @@ export const packagesData: Package[] = [
     ],
     "seoTitle": "Mathura, Vrindavan & Agra Tour Package 3D/2N from ₹7,999 | Safar Trails",
     "seoDescription": "Book 3D/2N Mathura, Vrindavan & Agra Taj Mahal family tour from Delhi starting ₹7,999/person with hotels, veg meals & private AC cab."
+  },
+  {
+    "id": "pkg-shimla-manali-kasol-7d6n",
+    "slug": "shimla-manali-kasol-tour-package-7d6n",
+    "displayOrder": 7,
+    "title": "Shimla Manali Kasol Tour Package",
+    "destination": "Shimla, Manali & Kasol, Himachal Pradesh",
+    "destinationSlug": "himachal-pradesh",
+    "state": "Himachal Pradesh",
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 15999,
+    "tripType": [
+      "Family",
+      "Couple",
+      "Friends",
+      "Group",
+      "Adventure"
+    ],
+    "hotelCategory": "Standard 3★",
+    "ratings": 4.9,
+    "reviewCount": 194,
+    "startingCity": "Delhi",
+    "bestFor": "Families, Couples, Friends & Groups",
+    "heroImage": "/content/destinations/himachal-pradesh/3.jpg",
+    "galleryImages": [
+      "/content/destinations/himachal-pradesh/3.jpg",
+      "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=800&auto=format&fit=crop"
+    ],
+    "overview": "Planning a holiday in Himachal Pradesh but finding it difficult to choose the right places? A Shimla Manali Kasol tour package can give you a mix of beautiful hill stations, peaceful valleys, adventure activities, and memorable mountain experiences in one trip. With Safar Trails, a trusted Tour and Travel Agency, you can explore the charm of Shimla, the adventurous side of Manali, and the peaceful atmosphere of Kasol with a thoughtfully planned itinerary. Whether you are travelling with family, friends, your partner, or a group, we can help you plan a comfortable and enjoyable Himachal trip.",
+    "highlights": [
+      "6 Nights Accommodation (2N Shimla, 2N Manali, 2N Kasol)",
+      "Dedicated Private Cab from Delhi and back for all transfers & sightseeing",
+      "Shimla & Kufri Sightseeing (The Ridge, Mall Road, Christ Church, Jakhu Temple)",
+      "Manali Local Sightseeing (Hadimba Temple, Manu Temple, Vashisht, Van Vihar, Old Manali)",
+      "Solang Valley, engineering marvel Atal Tunnel & excursion to Sissu in Lahaul Valley",
+      "Kasol & Manikaran Sahib Gurudwara (hot springs) & Chalal riverside village walk",
+      "Daily breakfast and on-trip travel assistance",
+      "All toll, parking, and driver allowances included"
+    ],
+    "inclusions": [
+      "Hotel accommodation (6 Nights)",
+      "Transportation by private vehicle from Delhi and back",
+      "Pickup and drop-off at Delhi / Chandigarh",
+      "Local sightseeing across Shimla, Kufri, Manali, Solang, Sissu, Kasol, and Manikaran",
+      "Driver charges, fuel, toll and parking charges",
+      "Meal plans (Daily breakfast, with dinner options)",
+      "Travel assistance from Safar Trails"
+    ],
+    "exclusions": [
+      "Personal expenses and shopping",
+      "Additional activities and adventure activities (paragliding, rafting, zorbing)",
+      "Entry tickets and monument/park attraction charges",
+      "Meals not mentioned in the package",
+      "Expenses due to unexpected weather or road conditions",
+      "Special sightseeing requirements or additional services",
+      "Any other expenses not specifically mentioned in the package inclusions"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi → Shimla | Scenic Drive & Mall Road",
+        "location": "Shimla",
+        "description": "Depart from Delhi by private cab and drive into the scenic foothills of the Himalayas. Arrival in Shimla, hotel check-in and evening visit to The Ridge, Mall Road & Christ Church. Overnight stay in Shimla.",
+        "stay": "Hotel in Shimla",
+        "mealsIncluded": "None on arrival day",
+        "transfers": "Private Cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Shimla & Kufri Sightseeing",
+        "location": "Shimla & Kufri",
+        "description": "After breakfast, explore Kufri, Green Valley, Jakhu Temple on the hill crest, and enjoy free time in the evening at Mall Road. Overnight stay in Shimla.",
+        "stay": "Hotel in Shimla",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Shimla → Manali | Scenic Valley Transfer",
+        "location": "Manali",
+        "description": "Scenic drive through the Himalayan valleys along the Beas and Satluj rivers. Check-in at your hotel in Manali and enjoy the evening at leisure along Mall Road. Overnight stay in Manali.",
+        "stay": "Hotel in Manali",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private Cab"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Manali Local Sightseeing | Hadimba & Old Manali",
+        "location": "Manali",
+        "description": "Visit Hadimba Temple surrounded by cedar forests, Manu Temple in Old Manali, Vashisht Village with its sulphur baths, Van Vihar nature park & Old Manali. Overnight stay in Manali.",
+        "stay": "Hotel in Manali",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private Cab"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Manali → Solang Valley → Atal Tunnel → Sissu → Kasol",
+        "location": "Solang, Sissu & Kasol",
+        "description": "Enjoy scenic Himalayan views at Solang Valley, drive through the Atal Tunnel into Lahaul to see Sissu waterfall, followed by a picturesque mountain journey to Kasol in Parvati Valley. Overnight stay in Kasol.",
+        "stay": "Hotel in Kasol",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private Cab"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Kasol & Manikaran Sightseeing | Chalal Village",
+        "location": "Kasol & Manikaran",
+        "description": "Visit Manikaran Sahib gurudwara and natural thermal hot springs, and explore the peaceful pine-trail to Chalal Village. Spend the evening at leisure at Kasol Market and riverside cafés. Overnight stay in Kasol.",
+        "stay": "Hotel in Kasol",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private Cab"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Kasol → Delhi | Departure",
+        "location": "Departure",
+        "description": "Check out and begin your return journey to Delhi by private cab, enjoying scenic valley views along the way. Trip Ends with unforgettable Himachal memories.",
+        "stay": "—",
+        "mealsIncluded": "Breakfast",
+        "transfers": "Private Cab"
+      }
+    ],
+    "season": "All Season",
+    "isFeatured": true,
+    "isPopular": true,
+    "seoTitle": "Shimla Manali Kasol Tour (7D/6N) – Atal Tunnel & Price",
+    "seoDescription": "Book 7D/6N Shimla, Manali & Kasol tour from Delhi at ₹15,999/person. Covers Kufri, Solang, Atal Tunnel Sissu, Kasol cafés, hotels, meals & private cab.",
+    "faqs": [
+      {
+        "question": "What is the best time to visit Shimla, Manali and Kasol?",
+        "answer": "Summer (March to June) is ideal for pleasant weather, green valley views, and sightseeing. Monsoon (July to September) offers lush landscapes though road conditions should be checked. Winter (October to February) is great for snow seekers, especially around Solang Valley and Sissu."
+      },
+      {
+        "question": "Who can book this Himachal tour?",
+        "answer": "This package is suitable for families, couples, friends, solo travellers, corporate groups, and private travel groups. Safar Trails customizes the itinerary and vehicle (sedan, SUV, or tempo traveller) based on your group size."
+      },
+      {
+        "question": "Can I customize the Shimla Manali Kasol tour package?",
+        "answer": "Yes. You can discuss your preferred travel dates, hotel categories (3★, 4★, boutique cottages), vehicle preference, and specific places you want to add or spend extra time in."
+      },
+      {
+        "question": "Are the Atal Tunnel and Rohtang Pass included?",
+        "answer": "The Atal Tunnel and Sissu waterfall are included on Day 5. Rohtang Pass can be added where accessible depending on the season, weather conditions, and local union permit rules."
+      },
+      {
+        "question": "How much does the 7D/6N Shimla Manali Kasol package cost?",
+        "answer": "This comprehensive 7-day/6-night package starts at approximately ₹15,999 per person (₹30,000–₹35,000 per couple) including 6 nights hotel stays, private cab for all 7 days from Delhi, daily breakfast, and sightseeing."
+      }
+    ]
   },
   {
     "id": "pkg-shimla-3d2n",
@@ -2330,6 +2542,106 @@ export const packagesData: Package[] = [
     ]
   },
   {
+    "id": "pkg-golden-triangle-5d4n",
+    "displayOrder": 8,
+    "slug": "golden-triangle-delhi-agra-jaipur-tour-package-5d4n",
+    "title": "Golden Triangle Tour: Delhi, Agra Taj Mahal & Jaipur (5D/4N)",
+    "destination": "Delhi, Agra & Jaipur",
+    "destinationSlug": "rajasthan",
+    "state": "Rajasthan",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 14999,
+    "originalPrice": 18500,
+    "tripType": [
+      "Family",
+      "Couple",
+      "Heritage"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.9,
+    "reviewCount": 94,
+    "startingCity": "Delhi NCR",
+    "bestFor": "Families, Couples & First-Time Heritage Travellers",
+    "heroImage": "/content/guides/delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost/0.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/guides/delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost/0.jpg",
+        "caption": "Sunrise at Taj Mahal, Agra"
+      },
+      {
+        "src": "/content/destinations/rajasthan/1.jpg",
+        "caption": "Amber Fort & Jaipur Heritage Palaces"
+      },
+      {
+        "src": "/content/destinations/rajasthan/3.jpg",
+        "caption": "Hawa Mahal, Pink City Jaipur"
+      }
+    ],
+    "overview": "Experience India's most iconic heritage circuit—Delhi, Agra (Taj Mahal & Agra Fort), and Jaipur (Amber Fort, Hawa Mahal & City Palace)—in one seamless 5-day private cab tour with verified 3★/4★ hotels, daily breakfast, Yamuna Expressway transfers, and 24x7 Safar Trails WhatsApp support.",
+    "highlights": [
+      "Sunrise Taj Mahal & UNESCO Agra Fort guided visit via Yamuna Expressway",
+      "Fatehpur Sikri Buland Darwaza en-route stop between Agra and Jaipur",
+      "Jaipur Amber Fort, Hawa Mahal, City Palace, Jantar Mantar & Jal Mahal",
+      "Dedicated private AC Sedan, Innova Crysta, or Tempo Traveller from Delhi NCR"
+    ],
+    "inclusions": [
+      "4 Nights verified hotel stay (1N Delhi / 1N Agra / 2N Jaipur) on twin-sharing basis.",
+      "Daily Breakfast at all hotels.",
+      "Private AC Sedan/SUV/Tempo Traveller for the full 720 km Golden Triangle circuit.",
+      "All expressway tolls, state border taxes, parking & driver allowance (including tax)."
+    ],
+    "exclusions": [
+      "Monument entry tickets & camera fees at Taj Mahal, Agra Fort, and Amber Fort.",
+      "Lunches, dinners (unless upgraded to MAP) & personal expenses."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi Sightseeing – India Gate, Qutub Minar & Humayun's Tomb",
+        "location": "New Delhi",
+        "description": "Pickup from Delhi Airport/Railway Station/Hotel. Cover India Gate, Rashtrapati Bhavan drive-past, Humayun's Tomb, Qutub Minar, and Lotus Temple. Overnight in Delhi."
+      },
+      {
+        "dayNumber": 2,
+        "title": "Delhi to Agra via Yamuna Expressway – Agra Fort & Mehtab Bagh",
+        "location": "Agra",
+        "description": "Morning 3.5-hour drive via 6-lane Yamuna Expressway to Agra. Check in, visit Agra Fort (UNESCO World Heritage), and enjoy sunset views of the Taj Mahal from Mehtab Bagh."
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sunrise Taj Mahal – Fatehpur Sikri – Drive to Jaipur",
+        "location": "Jaipur",
+        "description": "Early sunrise visit to the Taj Mahal (closed Fridays), breakfast at hotel, then drive to Jaipur with a stop at UNESCO Fatehpur Sikri. Evening check-in at Jaipur."
+      },
+      {
+        "dayNumber": 4,
+        "title": "Jaipur Full-Day Sightseeing – Amber Fort, Hawa Mahal & City Palace",
+        "location": "Jaipur",
+        "description": "Tour Amber Fort, Jal Mahal photo stop, City Palace Museum, Jantar Mantar, Hawa Mahal, and Johari Bazaar shopping. Optional evening Chokhi Dhani cultural dinner."
+      },
+      {
+        "dayNumber": 5,
+        "title": "Jaipur to Delhi Drop via Expressway",
+        "location": "New Delhi",
+        "description": "After breakfast, drive back to Delhi NCR (~4.5–5 hours) with drop at Delhi Airport, Railway Station, or home."
+      }
+    ],
+    "season": "October – March (Best weather) | Year-round",
+    "faqs": [
+      {
+        "question": "What is included in Safar Trails' 5D/4N Golden Triangle tour package?",
+        "answer": "Our ₹14,999/person starting package includes 4 nights in verified 3★/4★ hotels, daily breakfast, a dedicated private AC cab from Delhi NCR, Yamuna Expressway tolls, state border taxes, parking, and 24x7 WhatsApp support."
+      },
+      {
+        "question": "Can we upgrade the cab to an Innova Crysta or 12-Seater Tempo Traveller?",
+        "answer": "Yes! Families and groups of 5–12 guests can upgrade to a Toyota Innova Crysta or 12-seater AC Tempo Traveller on request."
+      }
+    ],
+    "seoTitle": "Golden Triangle Tour Package 5D/4N from ₹14,999 | Safar Trails",
+    "seoDescription": "Book 5D/4N Delhi, Agra Taj Mahal & Jaipur Golden Triangle tour from ₹14,999/person with verified hotels, private AC cab & tolls included."
+  },
+  {
     "id": "pkg-khatu-shyam-salasar-jaipur-3d2n",
     "displayOrder": 8,
     "slug": "khatu-shyam-ji-salasar-balaji-jaipur-tour-package-3d2n",
@@ -2409,137 +2721,99 @@ export const packagesData: Package[] = [
     "seoDescription": "Book 3D/2N Khatu Shyam Ji, Salasar Balaji & Jaipur package from Delhi starting ₹7,499/person with hotels, meals & private AC cab."
   },
   {
-    "id": "pkg-himachal-highs",
-    "slug": "himachal-manali-solang-sissu-retreat",
+    "id": "pkg-haridwar-rishikesh-mussoorie-4d3n",
     "displayOrder": 9,
-    "title": "Manali Tour Package",
-    "destination": "Manali, Himachal Pradesh",
-    "destinationSlug": "manali",
-    "state": "Himachal Pradesh",
+    "slug": "haridwar-rishikesh-mussoorie-weekend-tour-package-4d3n",
+    "title": "Haridwar, Rishikesh & Mussoorie Weekend Tour Package (4D/3N)",
+    "destination": "Haridwar, Rishikesh & Mussoorie",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
     "durationDays": 4,
     "durationNights": 3,
-    "startingPrice": 9499,
+    "startingPrice": 9999,
+    "originalPrice": 12999,
     "tripType": [
-      "Couple",
-      "Honeymoon",
       "Family",
-      "Friends",
+      "Weekend",
+      "Spiritual",
       "Adventure"
     ],
     "hotelCategory": "Standard 3★",
     "ratings": 4.9,
-    "reviewCount": 184,
-    "startingCity": "Delhi / Chandigarh",
-    "bestFor": "Couples, Families, Friends & Groups",
-    "heroImage": "/content/destinations/manali/2.avif",
+    "reviewCount": 76,
+    "startingCity": "Delhi NCR",
+    "bestFor": "Delhi Weekend Families, Friends & Spiritual Travellers",
+    "heroImage": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/0.jpg",
     "galleryImages": [
-      "/content/destinations/manali/2.avif",
-      "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=800&auto=format&fit=crop"
+      {
+        "src": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/0.jpg",
+        "caption": "Har Ki Pauri Evening Ganga Aarti, Haridwar"
+      },
+      {
+        "src": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/0.jpg",
+        "caption": "Rishikesh Ganga Ghats & Himalayan Foothills"
+      },
+      {
+        "src": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/lake-valley-view.jpg",
+        "caption": "Misty Mountain Valleys of Mussoorie"
+      }
     ],
-    "overview": "Discover the beauty of the Himalayas with SafarTrails’ best Manali tour packages, designed for unforgettable holidays filled with adventure, nature, and relaxation. Explore Manali’s stunning landscapes, snow-capped mountains, peaceful valleys, and charming local attractions. Our Manali tour packages are perfect for couples, families, friends, and solo travelers looking for a memorable getaway. From sightseeing at Solang Valley and Rohtang Pass to exploring Hadimba Temple and enjoying the vibrant atmosphere of Mall Road, experience the best of Manali with ease. Choose SafarTrails for comfortable stays, convenient travel arrangements, customizable itineraries, and memorable experiences at competitive prices.",
+    "overview": "Combine sacred Ganga Aarti in Haridwar, river rafting & Beatles Ashram in Rishikesh, and misty mountain views in Mussoorie in one refreshing 4-day getaway from Delhi NCR via the Delhi–Meerut Expressway—with verified hotels, meals, and a dedicated private cab.",
     "highlights": [
-      "Pickup from Delhi / Chandigarh by private cab for the entire trip",
-      "Visit Hadimba Devi Temple, Manu Temple & Vashisht Village",
-      "Explore Van Vihar & scenic riverside walks along the Beas River",
-      "Adventure and snow views at Solang Valley",
-      "Drive through the engineering marvel Atal Tunnel with an excursion to Sissu in Lahaul Valley",
-      "Evenings at leisure exploring vibrant Mall Road and bohemian Old Manali cafés",
-      "Return journey via picturesque Kullu Valley with optional river rafting & shawl shopping",
-      "3 Nights comfortable hotel stay with daily breakfast and dinner included"
+      "Evening Har Ki Pauri Ganga Aarti darshan in Haridwar",
+      "Rishikesh Ram Jhula, Parmarth Niketan Aarti & optional Shivpuri river rafting",
+      "Mussoorie Kempty Falls, Gun Hill ropeway, Camel's Back Road & Mall Road",
+      "Smooth 4.5-hour Delhi–Meerut Expressway pickup & drop in private AC cab"
     ],
     "inclusions": [
-      "Hotel accommodation (3 Nights in Manali)",
-      "Breakfast and dinner",
-      "Private transportation from Delhi / Chandigarh and back",
-      "Arrival and departure transfers",
-      "Local sightseeing in Manali, Solang Valley & Sissu",
-      "Driver charges, fuel, toll and parking charges",
-      "Applicable taxes",
-      "24x7 trip assistance and on-ground support"
+      "3 Nights verified hotel stay (1N Haridwar/Rishikesh + 2N Mussoorie) on twin sharing.",
+      "Daily Breakfast & Dinner (MAP plan).",
+      "Private AC Sedan/SUV/Tempo Traveller from Delhi NCR for all 4 days.",
+      "All tolls, Uttarakhand state entry tax, parking & driver allowance (including tax)."
     ],
     "exclusions": [
-      "Flights, trains, or Volvo bus tickets",
-      "Lunch and mid-day snacks",
-      "Personal expenses, room service, and laundry",
-      "Adventure activity charges (paragliding, zorbing, river rafting, skiing)",
-      "Entry fees to monuments and parks",
-      "Travel insurance",
-      "Additional sightseeing beyond the confirmed itinerary",
-      "Rohtang Pass permit and local union taxi charges (if applicable)"
+      "Rishikesh river rafting / bungee tickets & Gun Hill cable car tickets.",
+      "Lunches, temple VIP passes & personal expenses."
     ],
     "itinerary": [
       {
         "dayNumber": 1,
-        "title": "Delhi / Chandigarh to Manali | Scenic Drive & Mall Road",
-        "location": "Manali",
-        "description": "Pickup from Delhi / Chandigarh by private cab. Enjoy a scenic journey through the Himalayan foothills along the Beas River to Manali. On arrival, check in to your hotel and unwind. In the evening, visit Mall Road and the Tibetan Monastery. Overnight stay in Manali.",
-        "stay": "Hotel in Manali",
-        "mealsIncluded": "Dinner",
-        "transfers": "Private Cab"
+        "title": "Delhi to Haridwar – Mansa Devi & Evening Har Ki Pauri Ganga Aarti",
+        "location": "Haridwar",
+        "description": "Morning pickup from Delhi NCR via Meerut Expressway (~4.5 hrs). Check in at Haridwar, visit Mansa Devi Temple, and attend the sacred sunset Ganga Aarti at Har Ki Pauri."
       },
       {
         "dayNumber": 2,
-        "title": "Manali Local Sightseeing | Hadimba, Manu Temple & Old Manali",
-        "location": "Manali",
-        "description": "After breakfast at the hotel, visit the famous wooden Hadimba Devi Temple surrounded by cedar forests, Manu Temple in Old Manali, and Vashisht Village with its natural hot sulphur springs. Spend the afternoon exploring Van Vihar nature park along the Beas River and enjoy the evening in Old Manali cafés and Mall Road.",
-        "stay": "Hotel in Manali",
-        "mealsIncluded": "Breakfast & Dinner",
-        "transfers": "Private Cab"
+        "title": "Rishikesh Sightseeing & Drive to Mussoorie",
+        "location": "Mussoorie",
+        "description": "Morning drive to Rishikesh (45 mins). Explore Ram Jhula, Janaki Setu, Parmarth Niketan & optional Ganga rafting, then ascend scenic mountain roads to Mussoorie by evening."
       },
       {
         "dayNumber": 3,
-        "title": "Solang Valley & Sissu via Atal Tunnel",
-        "location": "Solang Valley & Sissu",
-        "description": "Breakfast at the hotel. Drive to Solang Valley for panoramic Himalayan mountain views and outdoor activities. Proceed through the Atal Tunnel under the Rohtang Pass into the dramatic landscapes of Lahaul Valley to visit Sissu and its alpine waterfall. Return to Manali by evening. Overnight stay in Manali.",
-        "stay": "Hotel in Manali",
-        "mealsIncluded": "Breakfast & Dinner",
-        "transfers": "Private Cab"
+        "title": "Mussoorie Full-Day Sightseeing – Kempty Falls, Company Garden & Mall Road",
+        "location": "Mussoorie",
+        "description": "Visit Kempty Falls, Company Garden, Gun Hill sunset viewpoint, and stroll along Mussoorie Mall Road."
       },
       {
         "dayNumber": 4,
-        "title": "Manali to Delhi / Chandigarh via Kullu Valley | Departure",
-        "location": "Kullu & Departure",
-        "description": "Enjoy breakfast and complete hotel check-out. Drive towards Delhi / Chandigarh via Kullu Valley, with optional stops for river rafting, paragliding at Dobhi, and local shopping at Kullu shawl factories. Continue the return drive. Tour Ends with wonderful Himalayan memories.",
-        "stay": "—",
-        "mealsIncluded": "Breakfast",
-        "transfers": "Private Cab"
+        "title": "Mussoorie to Delhi Departure via Dehradun",
+        "location": "New Delhi",
+        "description": "After breakfast, check out and drive back to Delhi NCR (~6.5 hrs) with drop at your home, airport, or railway station."
       }
     ],
-    "season": "All Season",
-    "isFeatured": true,
-    "isPopular": true,
-    "seoTitle": "Best Manali Tour Packages | Explore Manali with SafarTrails",
-    "seoDescription": "Discover the best Manali tour packages with SafarTrails. Enjoy comfortable stays, transportation, sightseeing, and unforgettable Himalayan experiences.",
+    "season": "Year-round (Peak: March – June & Sept – Dec)",
     "faqs": [
       {
-        "question": "Why choose a Manali tour package with Safar Trails?",
-        "answer": "Traveling independently requires coordinating mountain cabs, hotel bookings, and sightseeing permits separately. Safar Trails combines verified 3★/4★ accommodation, dedicated private transport from Delhi/Chandigarh, curated sightseeing (Solang, Atal Tunnel, Sissu, Hadimba), and 24x7 concierge support into one transparent, hassle-free plan."
+        "question": "Is Rishikesh river rafting included in the 4D/3N package?",
+        "answer": "Hotel, breakfast, dinner, private cab, tolls, and taxes are included; river rafting (~₹600–₹1,000/person) can be added on spot or pre-booked from late September to June."
       },
       {
-        "question": "What is the best time to plan a Manali trip?",
-        "answer": "Summer (March to June) is ideal for pleasant weather, green valleys, and comfortable sightseeing. Winter (October to February) attracts travelers seeking snowfall, snow sports in Solang, and winter wonderland landscapes. Monsoon (July to September) brings lush greenery, though travelers should check weather conditions."
-      },
-      {
-        "question": "Manali tour package from Delhi — what does it include?",
-        "answer": "It includes pickup and drop from Delhi or Chandigarh by private AC cab with an experienced mountain driver, all fuel, toll and parking charges, 3 nights hotel accommodation in Manali with daily breakfast and dinner, and full local sightseeing including Solang Valley and Atal Tunnel to Sissu."
-      },
-      {
-        "question": "Is this Manali tour package suitable for families with children or elderly parents?",
-        "answer": "Yes. Staying in one hotel for all three nights eliminates the stress of packing and moving mid-trip. Sightseeing is spaced comfortably across two days, and vehicles remain at your disposal throughout."
-      },
-      {
-        "question": "Can honeymoon couples customize this package?",
-        "answer": "Yes. Couples can request special honeymoon inclusions like floral bed decorations, candlelight dinners, cake, and room upgrades to mountain-facing or balcony view rooms."
-      },
-      {
-        "question": "How much does a Manali tour package cost?",
-        "answer": "This package starts at ₹9,499 per person (approx. ₹20,000 per couple) including 3 nights hotel stay, private cab from Delhi/Chandigarh, breakfast, dinner, and all taxes. Rates can vary depending on hotel category (3★, 4★, or luxury resort) and season."
-      },
-      {
-        "question": "Can I add flights or Volvo bus tickets?",
-        "answer": "Yes. While the standard package includes private cab travel from Delhi or Chandigarh, we can quote customized packages with flights to Bhuntar/Kullu or Chandigarh, or semi-sleeper Volvo bus tickets from Delhi/Chandigarh."
+        "question": "Can senior citizens comfortably do this Haridwar–Mussoorie itinerary?",
+        "answer": "Yes! We select ground-accessible or lift-equipped hotels near Har Ki Pauri and Mussoorie Mall Road with door-to-door private cab support."
       }
-    ]
+    ],
+    "seoTitle": "Haridwar, Rishikesh & Mussoorie Tour 4D/3N from ₹9,999 | Safar Trails",
+    "seoDescription": "Book 4D/3N Haridwar, Rishikesh & Mussoorie package from Delhi starting ₹9,999/person with hotels, meals, private cab & Ganga Aarti."
   },
   {
     "id": "pkg-udaipur-3d2n",
@@ -6443,279 +6717,6 @@ export const packagesData: Package[] = [
     "season": "All Season (September to March Peak Season)",
     "seoTitle": "Kerala Grand Tour (10D/9N) – Houseboat, Munnar & Beach",
     "seoDescription": "Book 10D/9N Kerala family & honeymoon package from ₹22,499. Includes Munnar tea hills, Thekkady, private Alleppey houseboat, Kovalam beach & AC cab.",
-    "isFeatured": true,
-    "isPopular": true
-  },
-  {
-    "id": "pkg-kerala-grand-nature",
-    "slug": "kerala-nature-munnar-alleppey-houseboat",
-    "title": "Kerala Tour Package",
-    "badge": "Best Deals & Holiday Offers",
-    "destination": "Kerala",
-    "destinationSlug": "kerala",
-    "state": "Kerala",
-    "durationDays": 6,
-    "durationNights": 5,
-    "startingPrice": 15999,
-    "originalPrice": 19500,
-    "tripType": [
-      "Couple",
-      "Family",
-      "Friends",
-      "Honeymoon",
-      "Nature",
-      "Relaxation"
-    ],
-    "hotelCategory": "Deluxe 4★",
-    "ratings": 4.8,
-    "reviewCount": 289,
-    "startingCity": "Cochin",
-    "bestFor": "Couples, Families, Friends & Leisure Travellers",
-    "heroImage": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=1200&auto=format&fit=crop",
-    "galleryImages": [
-      {
-        "src": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=800&auto=format&fit=crop",
-        "caption": "Munnar Tea Estates & Western Ghats Views"
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=800&auto=format&fit=crop",
-        "caption": "Traditional Alleppey Backwater Houseboat Cruise"
-      },
-      {
-        "src": "/content/destinations/kerala/3.jpg",
-        "caption": "Lush Tea Plantations & Rolling Hills of Munnar"
-      }
-    ],
-    "overview": "The Kerala Tour Package is a 6-day journey covering four popular destinations: Cochin, Munnar, Thekkady, and Alleppey. Designed to combine nature, sightseeing, local culture, and relaxation, this itinerary offers a varied experience of Kerala in one convenient holiday.\n\nBegin your journey in Cochin and drive through scenic landscapes to Munnar, known for its tea plantations, waterfalls, and mountain views. Continue to Thekkady for a spice plantation experience and optional cultural performances. In Alleppey, enjoy a traditional Kerala houseboat stay surrounded by coconut palms, paddy fields, and tranquil backwaters. Finish your trip in Cochin with heritage sightseeing before departure.",
-    "packageDetails": [
-      {
-        "label": "Duration",
-        "value": "5 Nights / 6 Days"
-      },
-      {
-        "label": "Tour Route",
-        "value": "Cochin → Munnar → Thekkady → Alleppey → Cochin"
-      },
-      {
-        "label": "Arrival and Departure",
-        "value": "Cochin"
-      },
-      {
-        "label": "Accommodation",
-        "value": "Hotels and a traditional Kerala houseboat, as per the confirmed package"
-      },
-      {
-        "label": "Transfers",
-        "value": "Private transfers and sightseeing as confirmed"
-      },
-      {
-        "label": "Signature Experience",
-        "value": "Overnight houseboat stay in Alleppey"
-      },
-      {
-        "label": "Meals",
-        "value": "As selected in the package, with freshly prepared meals onboard the houseboat"
-      },
-      {
-        "label": "Ideal For",
-        "value": "Couples, families, friends, and leisure travellers"
-      }
-    ],
-    "highlights": [
-      "Munnar Drive: Enjoy tea gardens, waterfalls, and lush greenery.",
-      "Munnar Sightseeing: Visit Mattupetty Dam, Echo Point, and Kundala Lake.",
-      "Thekkady Experience: Explore spice plantations and Kerala’s culture.",
-      "Cultural Shows: Enjoy optional Kathakali or Kalaripayattu performances.",
-      "Alleppey Houseboat: Cruise through scenic backwaters and villages.",
-      "Cochin Tour: Discover Fort Kochi and the Chinese Fishing Nets.",
-      "Private Transfers: Enjoy convenient travel and sightseeing.",
-      "Relaxing Holiday: Experience Kerala’s nature, culture, and beauty in 6 days."
-    ],
-    "inclusions": [
-      "Accommodation: Hotel stays and a traditional Kerala houseboat as per confirmed package.",
-      "Private Transfers: Airport, intercity, and sightseeing transfers.",
-      "Sightseeing: Itinerary-based visits, subject to availability.",
-      "Houseboat Experience: Scenic backwater cruise with onboard meals.",
-      "Meals: As per your selected package (with freshly prepared meals onboard the houseboat)."
-    ],
-    "exclusions": [
-      "Flights & Train Tickets: Travel to and from Cochin.",
-      "Entry Fees: Attraction and museum tickets, unless included.",
-      "Optional Activities: Cultural shows (Kathakali, Kalaripayattu) and extra activities.",
-      "Personal Expenses: Shopping, tips, and laundry.",
-      "Additional Services: Extra meals, upgrades, and unlisted sightseeing.",
-      "Unforeseen Expenses: Weather-related or travel change costs, where applicable."
-    ],
-    "importantTravelInfo": [
-      "Hotel category, houseboat type, meal plan, entry fees, taxes, and cancellation terms should be confirmed in your final quotation. Services should be treated as included only when explicitly listed in the booking confirmation.",
-      "Visits to Cheeyappara and Valara Waterfalls, Tea Museum, and Mattancherry Palace are subject to available time, weather conditions, opening days, and timings.",
-      "Kathakali and Kalaripayattu cultural performances are optional experiences subject to availability and additional charges."
-    ],
-    "itinerary": [
-      {
-        "dayNumber": 1,
-        "title": "Cochin Arrival – Scenic Drive to Munnar",
-        "location": "Cochin to Munnar",
-        "description": "Arrive at Cochin International Airport or Railway Station, where a Safar Trails representative will welcome you and assist with your onward transfer to Munnar.\n\nEnjoy a scenic drive through Kerala's lush countryside, with views of green hills, waterfalls, and tea plantations along the route. En route, visit Cheeyappara and Valara Waterfalls, subject to available time and weather conditions.\n\nUpon arrival in Munnar, check in to your hotel and relax after the journey. Spend the evening at leisure.",
-        "morningActivity": "Arrival at Cochin International Airport or Railway Station & meet Safar Trails representative",
-        "afternoonActivity": "Scenic drive through Western Ghats, Cheeyappara & Valara Waterfalls (time/weather permitting)",
-        "eveningActivity": "Check in to your hotel in Munnar & evening at leisure",
-        "stay": "Munnar",
-        "mealsIncluded": "As selected in the package",
-        "transfers": "Private onward transfer to Munnar"
-      },
-      {
-        "dayNumber": 2,
-        "title": "Munnar Local Sightseeing – Tea Gardens and Mountain Views",
-        "location": "Munnar",
-        "description": "After breakfast, proceed for a full day of sightseeing in Munnar.\n\nVisit Mattupetty Dam, Echo Point, and Kundala Lake, where you can enjoy scenic surroundings and panoramic views of the Western Ghats. Explore Munnar's beautiful tea gardens and discover the region's tea-growing heritage.\n\nYou may also visit a tea museum, subject to its opening days and timings.\n\nReturn to the hotel and enjoy a relaxed evening.",
-        "morningActivity": "Breakfast & visit to Mattupetty Dam, Echo Point, and Kundala Lake",
-        "afternoonActivity": "Explore Munnar's tea gardens & optional Tea Museum visit (subject to timings)",
-        "eveningActivity": "Return to hotel and enjoy a relaxed evening in Munnar",
-        "stay": "Munnar",
-        "mealsIncluded": "Breakfast",
-        "transfers": "Private sightseeing transfers"
-      },
-      {
-        "dayNumber": 3,
-        "title": "Munnar to Thekkady – Spice Plantation Experience",
-        "location": "Thekkady",
-        "description": "After breakfast, check out from your hotel and proceed towards Thekkady, enjoying a scenic drive through the Western Ghats.\n\nUpon arrival, check in to your hotel. Later, visit a spice plantation to learn about Kerala's famous spices and their cultivation.\n\nIn the evening, you may opt to attend a traditional Kathakali performance or Kalaripayattu show, subject to availability and additional charges.\n\nReturn to the hotel for dinner and an overnight stay.",
-        "morningActivity": "Breakfast, check out from Munnar hotel & scenic drive through Western Ghats to Thekkady",
-        "afternoonActivity": "Check-in at hotel and guided visit to a spice plantation",
-        "eveningActivity": "Optional traditional Kathakali or Kalaripayattu show; dinner at hotel",
-        "stay": "Thekkady",
-        "mealsIncluded": "Breakfast & Dinner",
-        "transfers": "Private intercity transfer & sightseeing"
-      },
-      {
-        "dayNumber": 4,
-        "title": "Thekkady to Alleppey – Kerala Houseboat Experience",
-        "location": "Alleppey Backwaters",
-        "description": "After breakfast, check out from your hotel and proceed towards Alleppey, famous for its scenic backwaters and traditional houseboats.\n\nUpon arrival, board your houseboat and begin a relaxing cruise through Kerala's beautiful waterways. Enjoy views of coconut palms, paddy fields, village life, and peaceful canals as you experience the charm of the backwaters.\n\nEnjoy freshly prepared meals onboard and spend the evening relaxing on the houseboat.",
-        "morningActivity": "Breakfast, check-out, and scenic transfer to Alleppey backwaters",
-        "afternoonActivity": "Board traditional Kerala houseboat & cruise through waterways, canals, and paddy fields",
-        "eveningActivity": "Freshly prepared dinner onboard and overnight stay on the houseboat",
-        "stay": "Alleppey Houseboat",
-        "mealsIncluded": "Freshly prepared meals onboard the houseboat",
-        "transfers": "Private transfer to Alleppey jetty & houseboat cruise"
-      },
-      {
-        "dayNumber": 5,
-        "title": "Alleppey to Cochin – Heritage and City Sightseeing",
-        "location": "Cochin",
-        "description": "After breakfast, check out from the houseboat and proceed towards Cochin.\n\nExplore the historic charm of Fort Kochi, including the iconic Chinese Fishing Nets, St. Francis Church, and the heritage streets of the area.\n\nLater, visit Mattancherry Palace, subject to opening days and timings. Spend the evening at leisure, exploring local markets or shopping for souvenirs.\n\nCheck in to your hotel for dinner and an overnight stay.",
-        "morningActivity": "Breakfast on houseboat, check-out, and transfer to Cochin",
-        "afternoonActivity": "Explore Fort Kochi, Chinese Fishing Nets, St. Francis Church & Mattancherry Palace",
-        "eveningActivity": "Leisure time at local markets for souvenirs; check in to hotel for dinner",
-        "stay": "Cochin",
-        "mealsIncluded": "Breakfast & Dinner",
-        "transfers": "Private transfer & city sightseeing"
-      },
-      {
-        "dayNumber": 6,
-        "title": "Cochin Departure",
-        "location": "Cochin Departure",
-        "description": "After breakfast, check out from your hotel. Depending on your departure schedule, enjoy some free time in Cochin.\n\nA private transfer will take you to Cochin International Airport or Railway Station for your onward journey.\n\nDepart with wonderful memories of Kerala's tea-covered hills, spice plantations, peaceful backwaters, and cultural heritage.\n\nYour Kerala holiday concludes with Safar Trails.",
-        "morningActivity": "Breakfast at hotel, check-out & optional free time depending on schedule",
-        "afternoonActivity": "Private transfer to Cochin International Airport or Railway Station for onward journey",
-        "eveningActivity": "Holiday concludes with memorable experiences of God's Own Country",
-        "stay": "Tour Concludes",
-        "mealsIncluded": "Breakfast",
-        "transfers": "Private departure transfer"
-      }
-    ],
-    "topPlacesToVisit": [
-      {
-        "name": "Cochin – Heritage, Culture and Coastal Charm",
-        "description": "Cochin (Kochi) combines historic architecture, local markets, and coastal scenery. Places to explore include Fort Kochi, Chinese Fishing Nets, St. Francis Church, Mattancherry Palace, and historic streets and local markets. Recommended experience: Explore Fort Kochi's heritage area and discover local crafts and souvenirs."
-      },
-      {
-        "name": "Munnar – Tea Plantations and Scenic Hills",
-        "description": "Munnar is known for its rolling tea gardens, misty mountain landscapes, and beautiful viewpoints. Places to explore include Mattupetty Dam, Echo Point, Kundala Lake, Munnar Tea Gardens, Tea Museum (subject to timings), and Cheeyappara and Valara Waterfalls en route. Recommended experience: Enjoy scenic drives and panoramic views across the tea-covered hills."
-      },
-      {
-        "name": "Thekkady – Spice Plantations and Cultural Experiences",
-        "description": "Thekkady introduces visitors to Kerala's spice-growing heritage and cultural traditions. Visit a spice plantation to learn about Kerala's famous spices, or opt for a traditional Kathakali performance or Kalaripayattu martial arts show (subject to availability)."
-      },
-      {
-        "name": "Alleppey – Backwaters and Traditional Houseboats",
-        "description": "Alleppey (Alappuzha) is famous for its tranquil backwaters, coconut-lined canals, and traditional houseboats. Experience highlights include an overnight houseboat stay, scenic backwater cruise, views of villages and paddy fields, and freshly prepared meals onboard as per the confirmed package."
-      }
-    ],
-    "thingsToDo": [
-      "Cruise through tranquil canals and paddy fields on an Alleppey houseboat",
-      "Enjoy freshly prepared traditional Kerala meals onboard the houseboat",
-      "Drive through misty hills and rolling tea plantations in Munnar",
-      "Visit Mattupetty Dam, Echo Point, and Kundala Lake in Munnar",
-      "Discover tea-growing heritage at a Munnar tea museum",
-      "See Cheeyappara and Valara Waterfalls along the hill route",
-      "Take a guided tour of a spice plantation in Thekkady",
-      "Attend optional Kathakali dance or Kalaripayattu martial arts performances",
-      "Watch the iconic Chinese Fishing Nets in Fort Kochi",
-      "Explore St. Francis Church and Mattancherry Palace heritage architecture",
-      "Shop for authentic Kerala spices, tea, and local handicrafts"
-    ],
-    "hotelsAndStays": "Accommodation: Hotels and a traditional Kerala houseboat, as per the confirmed package.\n\n• Curated Route Stays: 2 Nights in Munnar (Nights 1 & 2), 1 Night in Thekkady (Night 3), 1 Night in a traditional Alleppey Houseboat (Night 4), and 1 Night in Cochin (Night 5).\n• Authentic Houseboat Experience: An overnight houseboat stay surrounded by coconut palms, paddy fields, and tranquil backwaters with freshly prepared meals onboard.\n• Tailored Selection: Hotel category, houseboat type (deluxe or premium), meal plan, and room configurations are confirmed in your detailed quotation before booking.",
-    "faqs": [
-      {
-        "question": "How many days are enough for a Kerala tour?",
-        "answer": "A 5 Nights / 6 Days Kerala tour package gives you time to explore Cochin, Munnar, Thekkady, and Alleppey, including tea gardens, spice plantations, heritage sightseeing, and a houseboat stay."
-      },
-      {
-        "question": "Which destinations are covered in this Kerala holiday package?",
-        "answer": "The itinerary covers Cochin, Munnar, Thekkady, and Alleppey, starting and ending in Cochin."
-      },
-      {
-        "question": "Is a houseboat stay included in the Kerala tour package?",
-        "answer": "The itinerary includes a traditional houseboat stay in Alleppey. The houseboat category and exact meal arrangements should be confirmed in the final quotation."
-      },
-      {
-        "question": "Are meals included in the package?",
-        "answer": "Meals are provided according to the selected package plan. Freshly prepared meals are served onboard the houseboat as described in the itinerary. Confirm the exact hotel meal plan before booking."
-      },
-      {
-        "question": "Is this Kerala tour package suitable for families?",
-        "answer": "Yes, the itinerary may suit families looking for a mix of nature, sightseeing, cultural experiences, and a houseboat stay. Confirm room arrangements and any specific requirements when requesting a quote."
-      },
-      {
-        "question": "Can couples book this Kerala holiday package?",
-        "answer": "Yes. The scenic tea gardens of Munnar and the relaxing houseboat experience in Alleppey may appeal to couples planning a getaway."
-      },
-      {
-        "question": "Are Kathakali and Kalaripayattu shows included?",
-        "answer": "These performances are listed as optional experiences and are subject to availability. Ask Safar Trails whether tickets can be added to your package quotation."
-      },
-      {
-        "question": "Are flights included in the Kerala package?",
-        "answer": "Flights and train tickets are not listed as confirmed inclusions. Transfers to and from Cochin Airport or Railway Station are arranged as stated in your confirmed package."
-      },
-      {
-        "question": "Can I customise my Kerala tour itinerary?",
-        "answer": "You can enquire about travel dates, accommodation preferences, and additional requirements. Changes depend on availability and confirmation by Safar Trails."
-      },
-      {
-        "question": "How can I book a Kerala tour package with Safar Trails?",
-        "answer": "Share your travel dates, number of travellers, preferred accommodation, and room requirements. Safar Trails can provide a quotation for review before you confirm your booking."
-      }
-    ],
-    "whyChooseSafarTrails": [
-      "Well-Planned Itinerary: Explore Cochin, Munnar, Thekkady, and Alleppey in 6 days.",
-      "Convenient Travel: Enjoy organised stays, transfers, and sightseeing.",
-      "Houseboat Experience: Relax amid Alleppey's scenic backwaters.",
-      "Transparent Pricing: Know the inclusions, exclusions, and extra costs.",
-      "Personalised Planning: Customise your trip based on your dates and preferences.",
-      "Seamless Service: Safar Trails helps you enjoy a seamless Kerala holiday filled with nature, culture, and unforgettable experiences."
-    ],
-    "finalCta": {
-      "title": "Book Your Kerala Tour Package with Safar Trails",
-      "subtitle": "5 Nights / 6 Days • Cochin, Munnar, Thekkady & Alleppey",
-      "description": "Your Kerala Holiday Starts Here!\n\nExplore Munnar’s tea gardens, Thekkady’s spice plantations, Alleppey’s backwaters, and Cochin’s heritage with our 5 Nights / 6 Days Kerala Tour Package.\n\nEnjoy a memorable getaway with comfortable stays, sightseeing, and convenient travel arrangements planned by Safar Trails.\n\nReady to Explore Kerala? Share your travel dates, group size, and accommodation preferences to get your personalised tour quote.\n\nContact Safar Trails Today and Discover Kerala!",
-      "actionLabel": "Get Your Personalised Tour Quote"
-    },
-    "season": "September to March (Pleasant) & All Season",
-    "seoTitle": "Kerala Tour Package (6D/5N) – Munnar & Alleppey Houseboat",
-    "seoDescription": "Book 5N/6D Kerala tour package featuring Munnar tea hills, Thekkady spice plantations & luxury private Alleppey houseboat booking starting ₹15,999/person.",
     "isFeatured": true,
     "isPopular": true
   },

@@ -212,6 +212,7 @@ export interface DestinationHighlight {
 
 export interface Destination {
   slug: string;
+  displayOrder?: number;
   name: string;
   displayName?: string;
   category?: string;

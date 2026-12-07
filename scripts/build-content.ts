@@ -67,7 +67,8 @@ const COLLECTIONS: Collection[] = [
       seoTitle: 'string',
       seoDescription: 'string',
     },
-    sortBy: (d) => String(d.slug),
+    sortBy: (d) =>
+      `${String(d.displayOrder ?? 999).padStart(3, '0')}|${String(d.slug)}`,
   },
   {
     dir: 'packages',
