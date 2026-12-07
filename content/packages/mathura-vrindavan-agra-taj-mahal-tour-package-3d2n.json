@@ -1,0 +1,84 @@
+{
+  "id": "pkg-mathura-vrindavan-agra-3d2n",
+  "displayOrder": 7,
+  "slug": "mathura-vrindavan-agra-taj-mahal-tour-package-3d2n",
+  "title": "Mathura, Vrindavan & Agra Taj Mahal Tour Package (3D/2N)",
+  "destination": "Mathura, Vrindavan & Agra",
+  "destinationSlug": "varanasi",
+  "state": "Uttar Pradesh",
+  "durationDays": 3,
+  "durationNights": 2,
+  "startingPrice": 7999,
+  "originalPrice": 10500,
+  "tripType": [
+    "Family",
+    "Spiritual",
+    "Weekend"
+  ],
+  "hotelCategory": "Standard 3★",
+  "ratings": 4.9,
+  "reviewCount": 82,
+  "startingCity": "Delhi NCR",
+  "bestFor": "Families, Senior Citizens & Weekend Braj + Taj Mahal Pilgrims",
+  "heroImage": "/content/guides/delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost/0.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/guides/delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost/0.jpg",
+      "caption": "Illuminated Prem Mandir, Vrindavan"
+    },
+    {
+      "src": "/content/guides/delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost/0.jpg",
+      "caption": "Taj Mahal Sunrise, Agra"
+    }
+  ],
+  "overview": "Enjoy peaceful darshan at Banke Bihari Ji, Prem Mandir, ISKCON Vrindavan, and Shri Krishna Janmabhoomi in Mathura combined with sunrise at the Taj Mahal and Agra Fort—all via the 6-lane Yamuna Expressway in a private AC cab with senior-citizen-friendly verified hotels.",
+  "highlights": [
+    "Shri Banke Bihari Ji, ISKCON, Nidhivan & evening Prem Mandir musical light show",
+    "Shri Krishna Janmabhoomi & Dwarkadhish Temple in Mathura + Gokul / Govardhan option",
+    "Sunrise Taj Mahal & Agra Fort via Yamuna Expressway",
+    "Private AC Sedan, Innova Crysta, or 12-Seater Tempo Traveller from Delhi NCR"
+  ],
+  "inclusions": [
+    "2 Nights verified 3★ hotel stay (1N Vrindavan/Mathura + 1N Agra) on twin sharing.",
+    "Daily Breakfast & Dinner (pure vegetarian meals available).",
+    "Private AC cab/SUV from Delhi NCR for all 3 days.",
+    "Yamuna Expressway tolls, UP state tax, parking & driver allowance (including tax)."
+  ],
+  "exclusions": [
+    "Taj Mahal & Agra Fort entry tickets, local Vrindavan e-rickshaw inside restricted lanes.",
+    "Lunches & personal donations/offerings."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Delhi to Vrindavan – Banke Bihari Ji, ISKCON & Prem Mandir Light Show",
+      "location": "Vrindavan",
+      "description": "Early morning pickup from Delhi NCR (~3 hrs via Yamuna Expressway). Morning darshan at Banke Bihari Ji & ISKCON, afternoon hotel rest, and evening Prem Mandir illuminated fountain show."
+    },
+    {
+      "dayNumber": 2,
+      "title": "Mathura Krishna Janmabhoomi, Gokul & Drive to Agra",
+      "location": "Agra",
+      "description": "Morning visit to Shri Krishna Janmabhoomi & Dwarkadhish Temple in Mathura, optional Gokul stop, then drive 1 hour to Agra for Agra Fort & Mehtab Bagh sunset."
+    },
+    {
+      "dayNumber": 3,
+      "title": "Sunrise Taj Mahal & Yamuna Expressway Return to Delhi",
+      "location": "Agra / Delhi",
+      "description": "Sunrise visit to the Taj Mahal (closed Fridays), return for breakfast, optional local marble/petha market stop, and drop back to Delhi NCR by evening."
+    }
+  ],
+  "season": "October – March | Year-round",
+  "faqs": [
+    {
+      "question": "Is pure vegetarian Satvik food available at the Vrindavan hotel?",
+      "answer": "Yes, all our partner hotels in Mathura and Vrindavan serve fresh 100% pure vegetarian meals."
+    },
+    {
+      "question": "Can we book this 3D/2N tour in a 12-seater Tempo Traveller for a joint family?",
+      "answer": "Yes! We regularly arrange 12-seater and 17-seater AC Tempo Travellers for joint families from Delhi, Noida, Gurugram, and Faridabad."
+    }
+  ],
+  "seoTitle": "Mathura, Vrindavan & Agra Tour Package 3D/2N from ₹7,999 | Safar Trails",
+  "seoDescription": "Book 3D/2N Mathura, Vrindavan & Agra Taj Mahal family tour from Delhi starting ₹7,999/person with hotels, veg meals & private AC cab."
+}

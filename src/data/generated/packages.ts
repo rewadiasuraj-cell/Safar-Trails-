@@ -514,6 +514,106 @@ export const packagesData: Package[] = [
     ]
   },
   {
+    "id": "pkg-golden-triangle-5d4n",
+    "displayOrder": 4,
+    "slug": "golden-triangle-delhi-agra-jaipur-tour-package-5d4n",
+    "title": "Golden Triangle Tour: Delhi, Agra Taj Mahal & Jaipur (5D/4N)",
+    "destination": "Delhi, Agra & Jaipur",
+    "destinationSlug": "rajasthan",
+    "state": "Rajasthan",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 14999,
+    "originalPrice": 18500,
+    "tripType": [
+      "Family",
+      "Couple",
+      "Heritage"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.9,
+    "reviewCount": 94,
+    "startingCity": "Delhi NCR",
+    "bestFor": "Families, Couples & First-Time Heritage Travellers",
+    "heroImage": "/content/guides/delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost/0.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/guides/delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost/0.jpg",
+        "caption": "Sunrise at Taj Mahal, Agra"
+      },
+      {
+        "src": "/content/destinations/rajasthan/1.jpg",
+        "caption": "Amber Fort & Jaipur Heritage Palaces"
+      },
+      {
+        "src": "/content/destinations/rajasthan/3.jpg",
+        "caption": "Hawa Mahal, Pink City Jaipur"
+      }
+    ],
+    "overview": "Experience India's most iconic heritage circuit—Delhi, Agra (Taj Mahal & Agra Fort), and Jaipur (Amber Fort, Hawa Mahal & City Palace)—in one seamless 5-day private cab tour with verified 3★/4★ hotels, daily breakfast, Yamuna Expressway transfers, and 24x7 Safar Trails WhatsApp support.",
+    "highlights": [
+      "Sunrise Taj Mahal & UNESCO Agra Fort guided visit via Yamuna Expressway",
+      "Fatehpur Sikri Buland Darwaza en-route stop between Agra and Jaipur",
+      "Jaipur Amber Fort, Hawa Mahal, City Palace, Jantar Mantar & Jal Mahal",
+      "Dedicated private AC Sedan, Innova Crysta, or Tempo Traveller from Delhi NCR"
+    ],
+    "inclusions": [
+      "4 Nights verified hotel stay (1N Delhi / 1N Agra / 2N Jaipur) on twin-sharing basis.",
+      "Daily Breakfast at all hotels.",
+      "Private AC Sedan/SUV/Tempo Traveller for the full 720 km Golden Triangle circuit.",
+      "All expressway tolls, state border taxes, parking & driver allowance (including tax)."
+    ],
+    "exclusions": [
+      "Monument entry tickets & camera fees at Taj Mahal, Agra Fort, and Amber Fort.",
+      "Lunches, dinners (unless upgraded to MAP) & personal expenses."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi Sightseeing – India Gate, Qutub Minar & Humayun's Tomb",
+        "location": "New Delhi",
+        "description": "Pickup from Delhi Airport/Railway Station/Hotel. Cover India Gate, Rashtrapati Bhavan drive-past, Humayun's Tomb, Qutub Minar, and Lotus Temple. Overnight in Delhi."
+      },
+      {
+        "dayNumber": 2,
+        "title": "Delhi to Agra via Yamuna Expressway – Agra Fort & Mehtab Bagh",
+        "location": "Agra",
+        "description": "Morning 3.5-hour drive via 6-lane Yamuna Expressway to Agra. Check in, visit Agra Fort (UNESCO World Heritage), and enjoy sunset views of the Taj Mahal from Mehtab Bagh."
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sunrise Taj Mahal – Fatehpur Sikri – Drive to Jaipur",
+        "location": "Jaipur",
+        "description": "Early sunrise visit to the Taj Mahal (closed Fridays), breakfast at hotel, then drive to Jaipur with a stop at UNESCO Fatehpur Sikri. Evening check-in at Jaipur."
+      },
+      {
+        "dayNumber": 4,
+        "title": "Jaipur Full-Day Sightseeing – Amber Fort, Hawa Mahal & City Palace",
+        "location": "Jaipur",
+        "description": "Tour Amber Fort, Jal Mahal photo stop, City Palace Museum, Jantar Mantar, Hawa Mahal, and Johari Bazaar shopping. Optional evening Chokhi Dhani cultural dinner."
+      },
+      {
+        "dayNumber": 5,
+        "title": "Jaipur to Delhi Drop via Expressway",
+        "location": "New Delhi",
+        "description": "After breakfast, drive back to Delhi NCR (~4.5–5 hours) with drop at Delhi Airport, Railway Station, or home."
+      }
+    ],
+    "season": "October – March (Best weather) | Year-round",
+    "faqs": [
+      {
+        "question": "What is included in Safar Trails' 5D/4N Golden Triangle tour package?",
+        "answer": "Our ₹14,999/person starting package includes 4 nights in verified 3★/4★ hotels, daily breakfast, a dedicated private AC cab from Delhi NCR, Yamuna Expressway tolls, state border taxes, parking, and 24x7 WhatsApp support."
+      },
+      {
+        "question": "Can we upgrade the cab to an Innova Crysta or 12-Seater Tempo Traveller?",
+        "answer": "Yes! Families and groups of 5–12 guests can upgrade to a Toyota Innova Crysta or 12-seater AC Tempo Traveller on request."
+      }
+    ],
+    "seoTitle": "Golden Triangle Tour Package 5D/4N from ₹14,999 | Safar Trails",
+    "seoDescription": "Book 5D/4N Delhi, Agra Taj Mahal & Jaipur Golden Triangle tour from ₹14,999/person with verified hotels, private AC cab & tolls included."
+  },
+  {
     "id": "pkg-romantic-goa-boutique",
     "slug": "romantic-goa-boutique-beach-backwater",
     "title": "Goa Tour Package: Explore Beaches & Enjoy Your Vacation",
@@ -846,6 +946,101 @@ export const packagesData: Package[] = [
     "isFeatured": true,
     "isPopular": true,
     "displayOrder": 4
+  },
+  {
+    "id": "pkg-haridwar-rishikesh-mussoorie-4d3n",
+    "displayOrder": 5,
+    "slug": "haridwar-rishikesh-mussoorie-weekend-tour-package-4d3n",
+    "title": "Haridwar, Rishikesh & Mussoorie Weekend Tour Package (4D/3N)",
+    "destination": "Haridwar, Rishikesh & Mussoorie",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 9999,
+    "originalPrice": 12999,
+    "tripType": [
+      "Family",
+      "Weekend",
+      "Spiritual",
+      "Adventure"
+    ],
+    "hotelCategory": "Standard 3★",
+    "ratings": 4.9,
+    "reviewCount": 76,
+    "startingCity": "Delhi NCR",
+    "bestFor": "Delhi Weekend Families, Friends & Spiritual Travellers",
+    "heroImage": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/0.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/0.jpg",
+        "caption": "Har Ki Pauri Evening Ganga Aarti, Haridwar"
+      },
+      {
+        "src": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/0.jpg",
+        "caption": "Rishikesh Ganga Ghats & Himalayan Foothills"
+      },
+      {
+        "src": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/lake-valley-view.jpg",
+        "caption": "Misty Mountain Valleys of Mussoorie"
+      }
+    ],
+    "overview": "Combine sacred Ganga Aarti in Haridwar, river rafting & Beatles Ashram in Rishikesh, and misty mountain views in Mussoorie in one refreshing 4-day getaway from Delhi NCR via the Delhi–Meerut Expressway—with verified hotels, meals, and a dedicated private cab.",
+    "highlights": [
+      "Evening Har Ki Pauri Ganga Aarti darshan in Haridwar",
+      "Rishikesh Ram Jhula, Parmarth Niketan Aarti & optional Shivpuri river rafting",
+      "Mussoorie Kempty Falls, Gun Hill ropeway, Camel's Back Road & Mall Road",
+      "Smooth 4.5-hour Delhi–Meerut Expressway pickup & drop in private AC cab"
+    ],
+    "inclusions": [
+      "3 Nights verified hotel stay (1N Haridwar/Rishikesh + 2N Mussoorie) on twin sharing.",
+      "Daily Breakfast & Dinner (MAP plan).",
+      "Private AC Sedan/SUV/Tempo Traveller from Delhi NCR for all 4 days.",
+      "All tolls, Uttarakhand state entry tax, parking & driver allowance (including tax)."
+    ],
+    "exclusions": [
+      "Rishikesh river rafting / bungee tickets & Gun Hill cable car tickets.",
+      "Lunches, temple VIP passes & personal expenses."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi to Haridwar – Mansa Devi & Evening Har Ki Pauri Ganga Aarti",
+        "location": "Haridwar",
+        "description": "Morning pickup from Delhi NCR via Meerut Expressway (~4.5 hrs). Check in at Haridwar, visit Mansa Devi Temple, and attend the sacred sunset Ganga Aarti at Har Ki Pauri."
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh Sightseeing & Drive to Mussoorie",
+        "location": "Mussoorie",
+        "description": "Morning drive to Rishikesh (45 mins). Explore Ram Jhula, Janaki Setu, Parmarth Niketan & optional Ganga rafting, then ascend scenic mountain roads to Mussoorie by evening."
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Full-Day Sightseeing – Kempty Falls, Company Garden & Mall Road",
+        "location": "Mussoorie",
+        "description": "Visit Kempty Falls, Company Garden, Gun Hill sunset viewpoint, and stroll along Mussoorie Mall Road."
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie to Delhi Departure via Dehradun",
+        "location": "New Delhi",
+        "description": "After breakfast, check out and drive back to Delhi NCR (~6.5 hrs) with drop at your home, airport, or railway station."
+      }
+    ],
+    "season": "Year-round (Peak: March – June & Sept – Dec)",
+    "faqs": [
+      {
+        "question": "Is Rishikesh river rafting included in the 4D/3N package?",
+        "answer": "Hotel, breakfast, dinner, private cab, tolls, and taxes are included; river rafting (~₹600–₹1,000/person) can be added on spot or pre-booked from late September to June."
+      },
+      {
+        "question": "Can senior citizens comfortably do this Haridwar–Mussoorie itinerary?",
+        "answer": "Yes! We select ground-accessible or lift-equipped hotels near Har Ki Pauri and Mussoorie Mall Road with door-to-door private cab support."
+      }
+    ],
+    "seoTitle": "Haridwar, Rishikesh & Mussoorie Tour 4D/3N from ₹9,999 | Safar Trails",
+    "seoDescription": "Book 4D/3N Haridwar, Rishikesh & Mussoorie package from Delhi starting ₹9,999/person with hotels, meals, private cab & Ganga Aarti."
   },
   {
     "id": "pkg-kashmir-escape",
@@ -1503,6 +1698,108 @@ export const packagesData: Package[] = [
     "isPopular": true
   },
   {
+    "id": "pkg-amritsar-dharamshala-dalhousie-6d5n",
+    "displayOrder": 6,
+    "slug": "amritsar-dharamshala-dalhousie-family-tour-package-6d5n",
+    "title": "Amritsar, Dharamshala & Dalhousie Khajjiar Family Tour (6D/5N)",
+    "destination": "Amritsar, Dharamshala & Dalhousie",
+    "destinationSlug": "himachal-pradesh",
+    "state": "Himachal Pradesh",
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 15999,
+    "originalPrice": 19999,
+    "tripType": [
+      "Family",
+      "Couple",
+      "Nature"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.9,
+    "reviewCount": 68,
+    "startingCity": "Delhi NCR / Amritsar",
+    "bestFor": "Families, Couples & Senior Citizens seeking peaceful hills + Golden Temple",
+    "heroImage": "/content/guides/delhi-to-amritsar-golden-temple-wagah-border-tour-cost/0.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/guides/delhi-to-amritsar-golden-temple-wagah-border-tour-cost/0.jpg",
+        "caption": "Sri Harmandir Sahib (Golden Temple), Amritsar"
+      },
+      {
+        "src": "/content/destinations/himachal-pradesh/3.jpg",
+        "caption": "Dhauladhar Peaks & Pine Forests, Dharamshala"
+      },
+      {
+        "src": "/content/destinations/himachal-pradesh/2.jpg",
+        "caption": "Meadows of Khajjiar (Mini Switzerland)"
+      }
+    ],
+    "overview": "Pair spiritual peace at Amritsar's Golden Temple and the Wagah Border ceremony with pine-covered McLeodGanj, Dharamshala, Dalhousie, and Khajjiar's Mini Switzerland meadows in one relaxed 6-day private cab tour with verified hotels and meals.",
+    "highlights": [
+      "Sri Harmandir Sahib (Golden Temple), Jallianwala Bagh & Wagah Border Retreat Ceremony",
+      "McLeodGanj Dalai Lama Temple, Bhagsu Waterfall, Dal Lake & HPCA Cricket Stadium",
+      "Dalhousie Subhash Baoli, Panchpula & Khajjiar Mini Switzerland meadows",
+      "Private AC Sedan, Innova Crysta, or Tempo Traveller for the full circuit"
+    ],
+    "inclusions": [
+      "5 Nights verified hotel stay (1N Amritsar + 2N Dharamshala/McLeodGanj + 2N Dalhousie).",
+      "Daily Breakfast & Dinner at all hotels.",
+      "Private AC cab/SUV for all intercity transfers and sightseeing.",
+      "All tolls, Punjab & Himachal state taxes, parking & driver allowance (including tax)."
+    ],
+    "exclusions": [
+      "Train/flight tickets to Amritsar or Delhi.",
+      "Zorbing/horse riding in Khajjiar, lunches & personal expenses."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrive Amritsar – Wagah Border Ceremony & Golden Temple Night Darshan",
+        "location": "Amritsar",
+        "description": "Pickup from Amritsar Airport/Station (or drive from Delhi). Afternoon visit to Attari–Wagah Border Beating Retreat ceremony, followed by illuminated evening darshan at Golden Temple."
+      },
+      {
+        "dayNumber": 2,
+        "title": "Amritsar to Dharamshala / McLeodGanj (200 km)",
+        "location": "Dharamshala",
+        "description": "Morning visit to Jallianwala Bagh & Durgiana Temple, then scenic 4.5-hour drive to Dharamshala foothills."
+      },
+      {
+        "dayNumber": 3,
+        "title": "Dharamshala & McLeodGanj Local Sightseeing",
+        "location": "McLeodGanj",
+        "description": "Visit Tsuglagkhang Dalai Lama Temple, Bhagsu Nag Temple & Waterfall, St. John in the Wilderness Church, Naddi Sunset Point, and HPCA Cricket Stadium."
+      },
+      {
+        "dayNumber": 4,
+        "title": "Dharamshala to Dalhousie (120 km)",
+        "location": "Dalhousie",
+        "description": "Drive 3.5–4 hours through Chamba valleys to Dalhousie. Evening walk at Gandhi Chowk & Mall Road."
+      },
+      {
+        "dayNumber": 5,
+        "title": "Khajjiar (Mini Switzerland) & Kalatop Excursion",
+        "location": "Khajjiar",
+        "description": "Full-day trip to Khajjiar's lush emerald meadow, Khajji Nag Temple, Kalatop Wildlife Sanctuary views, and Panchpula."
+      },
+      {
+        "dayNumber": 6,
+        "title": "Dalhousie to Pathankot / Amritsar / Delhi Drop",
+        "location": "Pathankot / Amritsar",
+        "description": "After breakfast, drop at Pathankot Railway Station (2.5 hrs), Amritsar Airport (4.5 hrs), or return drive to Delhi NCR."
+      }
+    ],
+    "season": "March – June & September – December",
+    "faqs": [
+      {
+        "question": "Can we start this package from Delhi by cab instead of Amritsar?",
+        "answer": "Yes! We offer both Amritsar/Pathankot pickup (for Vande Bharat/flight guests) and complete door-to-door private cab pickup from Delhi NCR."
+      }
+    ],
+    "seoTitle": "Amritsar, Dharamshala & Dalhousie Tour 6D/5N from ₹15,999 | Safar Trails",
+    "seoDescription": "Book 6D/5N Amritsar Golden Temple, Wagah Border, Dharamshala & Dalhousie Khajjiar tour from ₹15,999/person with hotels & private cab."
+  },
+  {
     "id": "pkg-darjeeling-5d4n",
     "slug": "darjeeling-tour-package-tiger-hill-toy-train-5d4n",
     "displayOrder": 6,
@@ -1631,6 +1928,90 @@ export const packagesData: Package[] = [
         "answer": "Pack comfortable walking shoes for hilly strolls, warm woolens for early mornings (especially the 4:00 AM Tiger Hill trip where temperatures can dip close to freezing), and a light jacket for evenings."
       }
     ]
+  },
+  {
+    "id": "pkg-mathura-vrindavan-agra-3d2n",
+    "displayOrder": 7,
+    "slug": "mathura-vrindavan-agra-taj-mahal-tour-package-3d2n",
+    "title": "Mathura, Vrindavan & Agra Taj Mahal Tour Package (3D/2N)",
+    "destination": "Mathura, Vrindavan & Agra",
+    "destinationSlug": "varanasi",
+    "state": "Uttar Pradesh",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 7999,
+    "originalPrice": 10500,
+    "tripType": [
+      "Family",
+      "Spiritual",
+      "Weekend"
+    ],
+    "hotelCategory": "Standard 3★",
+    "ratings": 4.9,
+    "reviewCount": 82,
+    "startingCity": "Delhi NCR",
+    "bestFor": "Families, Senior Citizens & Weekend Braj + Taj Mahal Pilgrims",
+    "heroImage": "/content/guides/delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost/0.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/guides/delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost/0.jpg",
+        "caption": "Illuminated Prem Mandir, Vrindavan"
+      },
+      {
+        "src": "/content/guides/delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost/0.jpg",
+        "caption": "Taj Mahal Sunrise, Agra"
+      }
+    ],
+    "overview": "Enjoy peaceful darshan at Banke Bihari Ji, Prem Mandir, ISKCON Vrindavan, and Shri Krishna Janmabhoomi in Mathura combined with sunrise at the Taj Mahal and Agra Fort—all via the 6-lane Yamuna Expressway in a private AC cab with senior-citizen-friendly verified hotels.",
+    "highlights": [
+      "Shri Banke Bihari Ji, ISKCON, Nidhivan & evening Prem Mandir musical light show",
+      "Shri Krishna Janmabhoomi & Dwarkadhish Temple in Mathura + Gokul / Govardhan option",
+      "Sunrise Taj Mahal & Agra Fort via Yamuna Expressway",
+      "Private AC Sedan, Innova Crysta, or 12-Seater Tempo Traveller from Delhi NCR"
+    ],
+    "inclusions": [
+      "2 Nights verified 3★ hotel stay (1N Vrindavan/Mathura + 1N Agra) on twin sharing.",
+      "Daily Breakfast & Dinner (pure vegetarian meals available).",
+      "Private AC cab/SUV from Delhi NCR for all 3 days.",
+      "Yamuna Expressway tolls, UP state tax, parking & driver allowance (including tax)."
+    ],
+    "exclusions": [
+      "Taj Mahal & Agra Fort entry tickets, local Vrindavan e-rickshaw inside restricted lanes.",
+      "Lunches & personal donations/offerings."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi to Vrindavan – Banke Bihari Ji, ISKCON & Prem Mandir Light Show",
+        "location": "Vrindavan",
+        "description": "Early morning pickup from Delhi NCR (~3 hrs via Yamuna Expressway). Morning darshan at Banke Bihari Ji & ISKCON, afternoon hotel rest, and evening Prem Mandir illuminated fountain show."
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mathura Krishna Janmabhoomi, Gokul & Drive to Agra",
+        "location": "Agra",
+        "description": "Morning visit to Shri Krishna Janmabhoomi & Dwarkadhish Temple in Mathura, optional Gokul stop, then drive 1 hour to Agra for Agra Fort & Mehtab Bagh sunset."
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sunrise Taj Mahal & Yamuna Expressway Return to Delhi",
+        "location": "Agra / Delhi",
+        "description": "Sunrise visit to the Taj Mahal (closed Fridays), return for breakfast, optional local marble/petha market stop, and drop back to Delhi NCR by evening."
+      }
+    ],
+    "season": "October – March | Year-round",
+    "faqs": [
+      {
+        "question": "Is pure vegetarian Satvik food available at the Vrindavan hotel?",
+        "answer": "Yes, all our partner hotels in Mathura and Vrindavan serve fresh 100% pure vegetarian meals."
+      },
+      {
+        "question": "Can we book this 3D/2N tour in a 12-seater Tempo Traveller for a joint family?",
+        "answer": "Yes! We regularly arrange 12-seater and 17-seater AC Tempo Travellers for joint families from Delhi, Noida, Gurugram, and Faridabad."
+      }
+    ],
+    "seoTitle": "Mathura, Vrindavan & Agra Tour Package 3D/2N from ₹7,999 | Safar Trails",
+    "seoDescription": "Book 3D/2N Mathura, Vrindavan & Agra Taj Mahal family tour from Delhi starting ₹7,999/person with hotels, veg meals & private AC cab."
   },
   {
     "id": "pkg-shimla-3d2n",
@@ -1947,6 +2328,85 @@ export const packagesData: Package[] = [
         "answer": "The standard 10 Days / 9 Nights Chardham Yatra package starts at ₹24,999 per person for groups in Tempo Travelers, and ₹32,000 to ₹42,000 per person for private sedan or Innova Crysta family bookings, including 9 nights accommodation, private vehicle, driver allowances, daily breakfast and dinner."
       }
     ]
+  },
+  {
+    "id": "pkg-khatu-shyam-salasar-jaipur-3d2n",
+    "displayOrder": 8,
+    "slug": "khatu-shyam-ji-salasar-balaji-jaipur-tour-package-3d2n",
+    "title": "Khatu Shyam Ji, Salasar Balaji & Jaipur Tour Package (3D/2N)",
+    "destination": "Khatu Shyam Ji, Salasar & Jaipur",
+    "destinationSlug": "rajasthan",
+    "state": "Rajasthan",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 7499,
+    "originalPrice": 9999,
+    "tripType": [
+      "Family",
+      "Spiritual",
+      "Weekend"
+    ],
+    "hotelCategory": "Standard 3★",
+    "ratings": 4.9,
+    "reviewCount": 71,
+    "startingCity": "Delhi NCR",
+    "bestFor": "Families, Devotees & Delhi Weekend Group Pilgrims",
+    "heroImage": "/content/guides/delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost/0.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/guides/delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost/0.jpg",
+        "caption": "Shri Khatu Shyam Ji Temple, Sikar Rajasthan"
+      },
+      {
+        "src": "/content/destinations/rajasthan/1.jpg",
+        "caption": "Amber Fort & Jaipur Heritage Palaces"
+      }
+    ],
+    "overview": "Complete the sacred Shekhawati pilgrimage of Shri Khatu Shyam Ji, Jeen Mata, and Salasar Balaji Dham alongside Jaipur's Amber Fort and Hawa Mahal in a comfortable 3-day private cab or Tempo Traveller tour from Delhi NCR.",
+    "highlights": [
+      "Shri Khatu Shyam Ji Temple & Shyam Kund darshan in Sikar",
+      "Jeen Mata Temple & Shri Salasar Balaji Dham darshan in Churu",
+      "Jaipur Amer Fort, Birla Mandir, Hawa Mahal & local Bapu Bazaar sightseeing",
+      "Clean verified AC hotels + private Sedan, Innova Crysta, or Tempo Traveller"
+    ],
+    "inclusions": [
+      "2 Nights verified hotel stay (1N Khatu/Sikar + 1N Jaipur) on twin sharing.",
+      "Daily Breakfast & Dinner.",
+      "Private AC Sedan/SUV/Tempo Traveller for the complete Delhi–Khatu–Salasar–Jaipur–Delhi circuit.",
+      "Highway tolls, Rajasthan state entry tax, parking & driver allowance (including tax)."
+    ],
+    "exclusions": [
+      "Monument entry tickets in Jaipur, personal temple offerings & lunches."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi to Khatu Shyam Ji & Jeen Mata Temple (275 km)",
+        "location": "Khatu / Sikar",
+        "description": "Early 5:30 AM pickup from Delhi/Gurugram via NH48. Reach Khatu Shyam Ji by 11:00 AM for darshan & Shyam Kund, visit Jeen Mata Temple in the afternoon, and overnight stay near Khatu/Sikar."
+      },
+      {
+        "dayNumber": 2,
+        "title": "Salasar Balaji Darshan & Drive to Jaipur",
+        "location": "Jaipur",
+        "description": "Morning drive to Salasar Balaji Dham (2 hrs) for peaceful darshan, then drive to Jaipur (3 hrs). Evening Birla Mandir, Albert Hall & Pink City markets."
+      },
+      {
+        "dayNumber": 3,
+        "title": "Jaipur Amber Fort, Hawa Mahal & Return to Delhi",
+        "location": "Jaipur / Delhi",
+        "description": "Morning visit to Amber Fort, Jal Mahal photo stop & Hawa Mahal, then drive back to Delhi NCR (~4.5 hrs) by evening."
+      }
+    ],
+    "season": "October – March | Year-round",
+    "faqs": [
+      {
+        "question": "Can we book this as a 2D/1N Khatu Shyam + Salasar cab package without Jaipur?",
+        "answer": "Yes! We offer both a crisp 2D/1N Khatu Shyam + Salasar Balaji package and this 3D/2N Jaipur extension—customizable for Sedans, Innova Crystas, and 12/17-seater Tempo Travellers."
+      }
+    ],
+    "seoTitle": "Khatu Shyam Ji, Salasar Balaji & Jaipur Tour 3D/2N from ₹7,499",
+    "seoDescription": "Book 3D/2N Khatu Shyam Ji, Salasar Balaji & Jaipur package from Delhi starting ₹7,499/person with hotels, meals & private AC cab."
   },
   {
     "id": "pkg-himachal-highs",

@@ -1,0 +1,95 @@
+{
+  "id": "pkg-haridwar-rishikesh-mussoorie-4d3n",
+  "displayOrder": 5,
+  "slug": "haridwar-rishikesh-mussoorie-weekend-tour-package-4d3n",
+  "title": "Haridwar, Rishikesh & Mussoorie Weekend Tour Package (4D/3N)",
+  "destination": "Haridwar, Rishikesh & Mussoorie",
+  "destinationSlug": "uttarakhand",
+  "state": "Uttarakhand",
+  "durationDays": 4,
+  "durationNights": 3,
+  "startingPrice": 9999,
+  "originalPrice": 12999,
+  "tripType": [
+    "Family",
+    "Weekend",
+    "Spiritual",
+    "Adventure"
+  ],
+  "hotelCategory": "Standard 3★",
+  "ratings": 4.9,
+  "reviewCount": 76,
+  "startingCity": "Delhi NCR",
+  "bestFor": "Delhi Weekend Families, Friends & Spiritual Travellers",
+  "heroImage": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/0.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/0.jpg",
+      "caption": "Har Ki Pauri Evening Ganga Aarti, Haridwar"
+    },
+    {
+      "src": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/0.jpg",
+      "caption": "Rishikesh Ganga Ghats & Himalayan Foothills"
+    },
+    {
+      "src": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/lake-valley-view.jpg",
+      "caption": "Misty Mountain Valleys of Mussoorie"
+    }
+  ],
+  "overview": "Combine sacred Ganga Aarti in Haridwar, river rafting & Beatles Ashram in Rishikesh, and misty mountain views in Mussoorie in one refreshing 4-day getaway from Delhi NCR via the Delhi–Meerut Expressway—with verified hotels, meals, and a dedicated private cab.",
+  "highlights": [
+    "Evening Har Ki Pauri Ganga Aarti darshan in Haridwar",
+    "Rishikesh Ram Jhula, Parmarth Niketan Aarti & optional Shivpuri river rafting",
+    "Mussoorie Kempty Falls, Gun Hill ropeway, Camel's Back Road & Mall Road",
+    "Smooth 4.5-hour Delhi–Meerut Expressway pickup & drop in private AC cab"
+  ],
+  "inclusions": [
+    "3 Nights verified hotel stay (1N Haridwar/Rishikesh + 2N Mussoorie) on twin sharing.",
+    "Daily Breakfast & Dinner (MAP plan).",
+    "Private AC Sedan/SUV/Tempo Traveller from Delhi NCR for all 4 days.",
+    "All tolls, Uttarakhand state entry tax, parking & driver allowance (including tax)."
+  ],
+  "exclusions": [
+    "Rishikesh river rafting / bungee tickets & Gun Hill cable car tickets.",
+    "Lunches, temple VIP passes & personal expenses."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Delhi to Haridwar – Mansa Devi & Evening Har Ki Pauri Ganga Aarti",
+      "location": "Haridwar",
+      "description": "Morning pickup from Delhi NCR via Meerut Expressway (~4.5 hrs). Check in at Haridwar, visit Mansa Devi Temple, and attend the sacred sunset Ganga Aarti at Har Ki Pauri."
+    },
+    {
+      "dayNumber": 2,
+      "title": "Rishikesh Sightseeing & Drive to Mussoorie",
+      "location": "Mussoorie",
+      "description": "Morning drive to Rishikesh (45 mins). Explore Ram Jhula, Janaki Setu, Parmarth Niketan & optional Ganga rafting, then ascend scenic mountain roads to Mussoorie by evening."
+    },
+    {
+      "dayNumber": 3,
+      "title": "Mussoorie Full-Day Sightseeing – Kempty Falls, Company Garden & Mall Road",
+      "location": "Mussoorie",
+      "description": "Visit Kempty Falls, Company Garden, Gun Hill sunset viewpoint, and stroll along Mussoorie Mall Road."
+    },
+    {
+      "dayNumber": 4,
+      "title": "Mussoorie to Delhi Departure via Dehradun",
+      "location": "New Delhi",
+      "description": "After breakfast, check out and drive back to Delhi NCR (~6.5 hrs) with drop at your home, airport, or railway station."
+    }
+  ],
+  "season": "Year-round (Peak: March – June & Sept – Dec)",
+  "faqs": [
+    {
+      "question": "Is Rishikesh river rafting included in the 4D/3N package?",
+      "answer": "Hotel, breakfast, dinner, private cab, tolls, and taxes are included; river rafting (~₹600–₹1,000/person) can be added on spot or pre-booked from late September to June."
+    },
+    {
+      "question": "Can senior citizens comfortably do this Haridwar–Mussoorie itinerary?",
+      "answer": "Yes! We select ground-accessible or lift-equipped hotels near Har Ki Pauri and Mussoorie Mall Road with door-to-door private cab support."
+    }
+  ],
+  "seoTitle": "Haridwar, Rishikesh & Mussoorie Tour 4D/3N from ₹9,999 | Safar Trails",
+  "seoDescription": "Book 4D/3N Haridwar, Rishikesh & Mussoorie package from Delhi starting ₹9,999/person with hotels, meals, private cab & Ganga Aarti."
+}

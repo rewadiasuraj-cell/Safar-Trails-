@@ -296,6 +296,7 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
+      "haridwar-rishikesh-mussoorie-weekend-tour-package-4d3n",
       "uttarakhand-rishikesh-mussoorie-corbett",
       "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
       "auli-himalayan-retreat"
@@ -501,6 +502,8 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
+      "golden-triangle-delhi-agra-jaipur-tour-package-5d4n",
+      "mathura-vrindavan-agra-taj-mahal-tour-package-3d2n",
       "jaipur-ranthambore-royal-tiger-safari-4d3n",
       "royal-rajasthan-heritage-desert-dunes",
       "rajasthan-heritage-tour"
@@ -580,6 +583,7 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
+      "mathura-vrindavan-agra-taj-mahal-tour-package-3d2n",
       "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
       "dev-deepawali-kashi-package-varanasi-3d2n"
     ],
@@ -656,6 +660,7 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
+      "khatu-shyam-ji-salasar-balaji-jaipur-tour-package-3d2n",
       "rajasthan-heritage-tour",
       "royal-rajasthan-heritage-desert-dunes",
       "jaipur-ranthambore-royal-tiger-safari-4d3n"
@@ -1059,6 +1064,7 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
+      "amritsar-dharamshala-dalhousie-family-tour-package-6d5n",
       "himachal-adventure-tour",
       "shimla-manali-kasol-tour-package-7d6n"
     ],

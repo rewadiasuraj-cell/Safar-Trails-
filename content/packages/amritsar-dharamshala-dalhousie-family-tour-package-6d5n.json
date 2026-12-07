@@ -1,0 +1,102 @@
+{
+  "id": "pkg-amritsar-dharamshala-dalhousie-6d5n",
+  "displayOrder": 6,
+  "slug": "amritsar-dharamshala-dalhousie-family-tour-package-6d5n",
+  "title": "Amritsar, Dharamshala & Dalhousie Khajjiar Family Tour (6D/5N)",
+  "destination": "Amritsar, Dharamshala & Dalhousie",
+  "destinationSlug": "himachal-pradesh",
+  "state": "Himachal Pradesh",
+  "durationDays": 6,
+  "durationNights": 5,
+  "startingPrice": 15999,
+  "originalPrice": 19999,
+  "tripType": [
+    "Family",
+    "Couple",
+    "Nature"
+  ],
+  "hotelCategory": "Deluxe 4★",
+  "ratings": 4.9,
+  "reviewCount": 68,
+  "startingCity": "Delhi NCR / Amritsar",
+  "bestFor": "Families, Couples & Senior Citizens seeking peaceful hills + Golden Temple",
+  "heroImage": "/content/guides/delhi-to-amritsar-golden-temple-wagah-border-tour-cost/0.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/guides/delhi-to-amritsar-golden-temple-wagah-border-tour-cost/0.jpg",
+      "caption": "Sri Harmandir Sahib (Golden Temple), Amritsar"
+    },
+    {
+      "src": "/content/destinations/himachal-pradesh/3.jpg",
+      "caption": "Dhauladhar Peaks & Pine Forests, Dharamshala"
+    },
+    {
+      "src": "/content/destinations/himachal-pradesh/2.jpg",
+      "caption": "Meadows of Khajjiar (Mini Switzerland)"
+    }
+  ],
+  "overview": "Pair spiritual peace at Amritsar's Golden Temple and the Wagah Border ceremony with pine-covered McLeodGanj, Dharamshala, Dalhousie, and Khajjiar's Mini Switzerland meadows in one relaxed 6-day private cab tour with verified hotels and meals.",
+  "highlights": [
+    "Sri Harmandir Sahib (Golden Temple), Jallianwala Bagh & Wagah Border Retreat Ceremony",
+    "McLeodGanj Dalai Lama Temple, Bhagsu Waterfall, Dal Lake & HPCA Cricket Stadium",
+    "Dalhousie Subhash Baoli, Panchpula & Khajjiar Mini Switzerland meadows",
+    "Private AC Sedan, Innova Crysta, or Tempo Traveller for the full circuit"
+  ],
+  "inclusions": [
+    "5 Nights verified hotel stay (1N Amritsar + 2N Dharamshala/McLeodGanj + 2N Dalhousie).",
+    "Daily Breakfast & Dinner at all hotels.",
+    "Private AC cab/SUV for all intercity transfers and sightseeing.",
+    "All tolls, Punjab & Himachal state taxes, parking & driver allowance (including tax)."
+  ],
+  "exclusions": [
+    "Train/flight tickets to Amritsar or Delhi.",
+    "Zorbing/horse riding in Khajjiar, lunches & personal expenses."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Arrive Amritsar – Wagah Border Ceremony & Golden Temple Night Darshan",
+      "location": "Amritsar",
+      "description": "Pickup from Amritsar Airport/Station (or drive from Delhi). Afternoon visit to Attari–Wagah Border Beating Retreat ceremony, followed by illuminated evening darshan at Golden Temple."
+    },
+    {
+      "dayNumber": 2,
+      "title": "Amritsar to Dharamshala / McLeodGanj (200 km)",
+      "location": "Dharamshala",
+      "description": "Morning visit to Jallianwala Bagh & Durgiana Temple, then scenic 4.5-hour drive to Dharamshala foothills."
+    },
+    {
+      "dayNumber": 3,
+      "title": "Dharamshala & McLeodGanj Local Sightseeing",
+      "location": "McLeodGanj",
+      "description": "Visit Tsuglagkhang Dalai Lama Temple, Bhagsu Nag Temple & Waterfall, St. John in the Wilderness Church, Naddi Sunset Point, and HPCA Cricket Stadium."
+    },
+    {
+      "dayNumber": 4,
+      "title": "Dharamshala to Dalhousie (120 km)",
+      "location": "Dalhousie",
+      "description": "Drive 3.5–4 hours through Chamba valleys to Dalhousie. Evening walk at Gandhi Chowk & Mall Road."
+    },
+    {
+      "dayNumber": 5,
+      "title": "Khajjiar (Mini Switzerland) & Kalatop Excursion",
+      "location": "Khajjiar",
+      "description": "Full-day trip to Khajjiar's lush emerald meadow, Khajji Nag Temple, Kalatop Wildlife Sanctuary views, and Panchpula."
+    },
+    {
+      "dayNumber": 6,
+      "title": "Dalhousie to Pathankot / Amritsar / Delhi Drop",
+      "location": "Pathankot / Amritsar",
+      "description": "After breakfast, drop at Pathankot Railway Station (2.5 hrs), Amritsar Airport (4.5 hrs), or return drive to Delhi NCR."
+    }
+  ],
+  "season": "March – June & September – December",
+  "faqs": [
+    {
+      "question": "Can we start this package from Delhi by cab instead of Amritsar?",
+      "answer": "Yes! We offer both Amritsar/Pathankot pickup (for Vande Bharat/flight guests) and complete door-to-door private cab pickup from Delhi NCR."
+    }
+  ],
+  "seoTitle": "Amritsar, Dharamshala & Dalhousie Tour 6D/5N from ₹15,999 | Safar Trails",
+  "seoDescription": "Book 6D/5N Amritsar Golden Temple, Wagah Border, Dharamshala & Dalhousie Khajjiar tour from ₹15,999/person with hotels & private cab."
+}
