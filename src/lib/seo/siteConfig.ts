@@ -79,7 +79,7 @@ export const LEAD_NOTIFICATION_EMAIL = 'info.safartrails@gmail.com';
  */
 export const POSTAL_ADDRESS = {
   streetAddress:
-    'First Floor, Plot No. 02, Pillar No. 786, Jai Bharat Enclave, Bhagwati Garden, Nawada',
+    'First Floor, Plot No. 02, Pillar No. 786, Jai Bharat Enclave, Bhagwati Garden, Dwarka Mod',
   addressLocality: 'New Delhi',
   addressRegion: 'Delhi',
   postalCode: '110059',
