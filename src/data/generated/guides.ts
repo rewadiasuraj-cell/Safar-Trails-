@@ -753,6 +753,327 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "jaipur-local-sightseeing-cab-fare-full-day-tour-cost",
+    "displayOrder": 11,
+    "destinationSlug": "jaipur",
+    "destinationName": "Jaipur",
+    "title": "Jaipur Local Sightseeing Cab Fare: Full-Day Car & Tempo Traveller Cost (2027)",
+    "subtitle": "Complete 8-hour & 12-hour Jaipur city tour cab rate card for Amber Fort, Hawa Mahal, City Palace, Nahargarh & Chokhi Dhani.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/rajasthan/4.avif",
+    "category": "Cost Breakdown",
+    "excerpt": "Looking for Jaipur local sightseeing cab rates? Compare 8-hour/80 km & full-day Sedan, Innova Crysta & Tempo Traveller fares covering Amber Fort, Hawa Mahal, Jal Mahal & Nahargarh.",
+    "seoTitle": "Jaipur Sightseeing Cab Fare – Full-Day Car & Traveller Cost",
+    "seoDescription": "Book Jaipur local sightseeing cab from ₹1,800 (8 hrs/80 km). Compare Sedan, Innova Crysta & Tempo Traveller rates for Amber Fort, Hawa Mahal & Nahargarh.",
+    "focusKeyword": "jaipur local sightseeing cab fare",
+    "secondaryKeywords": [
+      "jaipur full day taxi fare",
+      "jaipur sightseeing car rental price",
+      "delhi to jaipur cab tour package",
+      "jaipur tempo traveller rent"
+    ],
+    "contentSections": [
+      {
+        "heading": "Jaipur Local Sightseeing Cab Rates (8 Hrs / 80 KM & 12 Hrs / 120 KM)",
+        "content": "Hiring a dedicated AC cab in Jaipur lets you cover Amber Fort, Jal Mahal, Hawa Mahal, City Palace, Jantar Mantar, and Nahargarh sunset without haggling for autos at every stop.",
+        "bulletPoints": [
+          "AC Sedan (Dzire / Etios — up to 4 Guests): ₹1,800 – ₹2,200 (8 hrs/80 km) | ₹2,400 – ₹2,800 (12 hrs/120 km incl. Chokhi Dhani)",
+          "AC SUV (Maruti Ertiga — up to 6 Guests): ₹2,500 – ₹3,000 (8 hrs/80 km)",
+          "Toyota Innova Crysta (6+1 Guests): ₹3,200 – ₹3,800 (8 hrs/80 km)",
+          "12-Seater AC Tempo Traveller: ₹4,800 – ₹5,800 (Full-Day Jaipur Local)"
+        ]
+      },
+      {
+        "heading": "Ideal 1-Day Jaipur Sightseeing Route Order",
+        "content": "Following a north-to-central loop avoids old-city Pink City traffic bottlenecks.",
+        "bulletPoints": [
+          "8:30 AM – 11:30 AM: Amber Fort & Panna Meena Ka Kund (reach early to beat queues)",
+          "11:45 AM – 12:15 PM: Jal Mahal photo stop + Kanak Vrindavan",
+          "1:00 PM – 4:00 PM: City Palace, Jantar Mantar & Hawa Mahal (street-side photo + Johari Bazaar)",
+          "5:00 PM – 6:30 PM: Nahargarh Fort sunset view over Jaipur city",
+          "7:30 PM onwards (Optional): Dinner & folk cultural evening at Chokhi Dhani"
+        ],
+        "highlightQuote": "Call or WhatsApp Safar Trails on +91 80766 65782 for Jaipur local cabs, airport transfers, or complete Delhi–Jaipur–Ranthambore packages."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "jaipur-ranthambore-royal-tiger-safari-4d3n",
+      "royal-rajasthan-heritage-desert-dunes",
+      "rajasthan-heritage-tour"
+    ],
+    "faqs": [
+      {
+        "question": "How much does a full-day cab cost in Jaipur?",
+        "answer": "An 8-hour / 80 km AC Sedan in Jaipur costs ₹1,800 to ₹2,200, while an Innova Crysta costs ₹3,200 to ₹3,800. Adding Chokhi Dhani or Nahargarh sunset under a 12-hour plan adds ~₹500–₹700."
+      },
+      {
+        "question": "Are monument parking and driver charges included in Jaipur local cab packages?",
+        "answer": "Driver allowance is included in local day packages; monument parking fees (typically ₹50–₹150 per stop) are paid at actuals unless bundled into an all-inclusive Safar Trails tour."
+      }
+    ]
+  },
+  {
+    "slug": "udaipur-local-sightseeing-cab-fare-city-palace-lake-pichola",
+    "displayOrder": 12,
+    "destinationSlug": "udaipur",
+    "destinationName": "Udaipur",
+    "title": "Udaipur Sightseeing Cab Fare: City Palace, Lake Pichola & Kumbhalgarh Cost",
+    "subtitle": "2027 Udaipur local taxi rate card for 8-hour city tours, Sajjangarh Monsoon Palace, Eklingji–Nathdwara & Kumbhalgarh Fort day trips.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/guides/udaipur-local-sightseeing-cab-fare-city-palace-lake-pichola/0.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Compare Udaipur local sightseeing cab fares for Sedan, Innova Crysta & Tempo Traveller, plus Kumbhalgarh Fort, Ranakpur, Mount Abu & Jodhpur one-way drop rates.",
+    "seoTitle": "Udaipur Sightseeing Cab Fare – Local & Kumbhalgarh Rate",
+    "seoDescription": "Book Udaipur local sightseeing cab from ₹1,900 (8 hrs/80 km). Check Sedan, Innova Crysta & Tempo Traveller fares for City Palace, Sajjangarh & Kumbhalgarh.",
+    "focusKeyword": "udaipur local sightseeing cab fare",
+    "secondaryKeywords": [
+      "udaipur full day taxi rate",
+      "udaipur to kumbhalgarh cab fare",
+      "udaipur airport to city taxi",
+      "udaipur jodhpur tour package"
+    ],
+    "contentSections": [
+      {
+        "heading": "Udaipur Local Taxi & Outstation Day-Trip Rates",
+        "content": "Udaipur's old-city lanes around Lake Pichola are narrow, while hill attractions like Sajjangarh and Kumbhalgarh Fort sit outside the center—making a reliable local cab essential.",
+        "bulletPoints": [
+          "Udaipur Local 8 Hrs / 80 KM (AC Sedan): ₹1,900 – ₹2,400",
+          "Udaipur Local 8 Hrs / 80 KM (Toyota Innova Crysta): ₹3,200 – ₹3,900",
+          "Udaipur – Kumbhalgarh Fort & Ranakpur Jain Temple (Full-Day Sedan, ~220 km): ₹3,500 – ₹4,200",
+          "Udaipur – Chittorgarh Fort Day Trip (Sedan): ₹3,200 – ₹3,800",
+          "Udaipur Airport (Maharana Pratap) to City Hotel Pickup/Drop: ₹900 – ₹1,200 (Sedan)"
+        ]
+      },
+      {
+        "heading": "Top Udaipur Sightseeing Spots in 2 Days",
+        "content": "Pair central heritage monuments with sunset viewpoints and Mewar hill forts.",
+        "bulletPoints": [
+          "Day 1: City Palace Museum, Jagdish Temple, Saheliyon Ki Bari, Fateh Sagar Lake & Lake Pichola Boat Ride",
+          "Day 2: Bahubali Hills (Badi Lake), Sajjangarh Monsoon Palace sunset, or full-day Kumbhalgarh Fort excursion"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom Udaipur, Kumbhalgarh & Jodhpur-Jaisalmer packages."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "udaipur-tour-package-city-palace-lake-pichola-3d2n",
+      "udaipur-jodhpur-romantic-heritage-5d4n",
+      "royal-rajasthan-heritage-desert-dunes"
+    ],
+    "faqs": [
+      {
+        "question": "Are private cabs allowed inside Udaipur's old city near Gangaur Ghat?",
+        "answer": "Large vehicles and Tempo Travellers stop at designated outer parking zones during peak hours, while Sedans can reach most hotel drop points outside narrow pedestrian lanes."
+      },
+      {
+        "question": "How far is Kumbhalgarh Fort from Udaipur by cab?",
+        "answer": "Kumbhalgarh Fort is ~85 km (2 to 2.5 hours) from Udaipur via scenic Aravalli hills, easily covered in a single day trip with Ranakpur Jain Temple."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-kainchi-dham-neem-karoli-baba-nainital-cab-cost",
+    "displayOrder": 13,
+    "destinationSlug": "uttarakhand",
+    "destinationName": "Uttarakhand",
+    "title": "Delhi to Kainchi Dham (Neem Karoli Baba) & Nainital Cab Cost & Route Guide",
+    "subtitle": "320 km via Hapur–Moradabad–Haldwani — complete 2D/1N & 3D/2N Neem Karoli Baba Ashram darshan + Nainital Lake tour cab fare.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/kainchi-dham.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Kainchi Dham (Neem Karoli Baba Ashram) from Delhi? Check 320 km road distance, ashram darshan timings, Sedan/Innova/Tempo Traveller fare & 3D/2N Nainital packages.",
+    "seoTitle": "Delhi to Kainchi Dham (Neem Karoli Baba) Cab Cost & Guide",
+    "seoDescription": "Book Delhi to Kainchi Dham (Neem Karoli Baba) & Nainital cab tour from ₹8,500. Check 320 km route, darshan rules, Sedan/Innova rates & 3D/2N packages.",
+    "focusKeyword": "delhi to kainchi dham cab fare",
+    "secondaryKeywords": [
+      "delhi to neem karoli baba distance by car",
+      "kainchi dham nainital tour package",
+      "kainchi dham darshan timings",
+      "kathgodam to kainchi dham taxi"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Kainchi Dham Distance, Route & Darshan Timings",
+        "content": "Shri Kainchi Dham (Neem Karoli Baba Ashram) sits 17 km from Nainital on the Bhowali–Almora highway. Starting early from Delhi lets you complete darshan comfortably and enjoy Nainital or Bhimtal.",
+        "bulletPoints": [
+          "Distance: ~320 km from Delhi via Hapur – Gajraula – Moradabad – Rampur – Haldwani – Bhowali (6.5–7.5 hours)",
+          "Nearest Railway Station: Kathgodam (38 km / 1.5 hrs from Kainchi Dham)",
+          "Ashram Darshan Timings: Typically 6:30 AM – 7:00 PM (Winter) / 6:00 AM – 8:00 PM (Summer)",
+          "Important Rule: Photography & mobile use inside the main temple sanctum are prohibited"
+        ]
+      },
+      {
+        "heading": "Private Cab & 3D/2N Package Cost from Delhi",
+        "content": "Because Kainchi Dham weekend traffic gets busy after 10 AM, an overnight stay in Nainital, Bhimtal, or Bhowali allows peaceful early-morning darshan.",
+        "bulletPoints": [
+          "2D/1N Private AC Sedan (Delhi – Kainchi Dham – Nainital – Delhi): ₹8,500 – ₹10,200 total cab",
+          "3D/2N Toyota Innova Crysta (Family Trip): ₹14,500 – ₹17,500 total cab",
+          "3D/2N Nainital + Kainchi Dham Complete Package (3★ Hotel, Breakfast & Dinner + Private Cab): Starting ₹7,999 per person",
+          "12-Seater AC Tempo Traveller (2D/1N Group Yatra): ₹17,500 – ₹21,000 total vehicle"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for peaceful Kainchi Dham, Nainital, Bhimtal & Jageshwar Dham packages."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "nainital-tour-package-naini-lake-mall-road-3d2n",
+      "uttarakhand-rishikesh-mussoorie-corbett"
+    ],
+    "faqs": [
+      {
+        "question": "Can we visit Kainchi Dham and Nainital together in 2 days from Delhi?",
+        "answer": "Yes. Drive from Delhi on Day 1 to Nainital/Bhimtal for lake sightseeing, visit Kainchi Dham early at 7:00 AM on Day 2 before weekend crowds build up, and return to Delhi by evening."
+      },
+      {
+        "question": "Is advance pass required for Neem Karoli Baba Kainchi Dham?",
+        "answer": "No paid VIP pass is required for normal daily darshan, though during the annual June 15 Bhandara festival heavy police traffic diversions apply—book shuttle/local cab drops accordingly."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-pushkar-ajmer-sharif-weekend-tour-package-cab-cost",
+    "displayOrder": 14,
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Delhi to Ajmer Sharif & Pushkar Weekend Tour by Car: Distance & Cab Cost",
+    "subtitle": "405 km via NH48 & Jaipur Expressway — complete 2D/1N & 3D/2N Ajmer Dargah, Pushkar Lake & Brahma Temple cab tour guide.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/guides/delhi-to-pushkar-ajmer-sharif-weekend-tour-package-cab-cost/0.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Ajmer Sharif & Pushkar from Delhi? Check 405 km highway drive time, Sedan/Innova/Tempo Traveller fares, Savitri Mata ropeway & 3D/2N Jaipur–Ajmer–Pushkar packages.",
+    "seoTitle": "Delhi to Ajmer & Pushkar Tour by Car – Cab Fare & Plan",
+    "seoDescription": "Book Delhi to Ajmer Sharif & Pushkar cab tour from ₹9,800. Check 405 km NH48 drive time, Brahma Temple, Savitri ropeway & Jaipur-Pushkar packages.",
+    "focusKeyword": "delhi to pushkar ajmer cab fare",
+    "secondaryKeywords": [
+      "delhi to ajmer sharif tour package",
+      "jaipur ajmer pushkar 3 days itinerary",
+      "pushkar lake brahma temple timing",
+      "delhi to pushkar distance by car"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Ajmer & Pushkar Distance and Cab Cost",
+        "content": "Ajmer Sharif Dargah and sacred Pushkar Lake lie just 15 km apart across the Nag Pahar hill, connected to Delhi by smooth 6-lane highways via Gurugram and Jaipur.",
+        "bulletPoints": [
+          "Distance: ~405 km from Delhi to Ajmer (~7 hrs via NH48 – Behror – Jaipur Bypass)",
+          "Ajmer to Pushkar: ~15 km (30 minutes via Ghat road)",
+          "2D/1N Private AC Sedan (Round-Trip from Delhi): ₹9,800 – ₹11,500 total cab",
+          "3D/2N Toyota Innova Crysta (Delhi – Jaipur – Ajmer – Pushkar): ₹16,500 – ₹19,500 total cab",
+          "12-Seater AC Tempo Traveller (2D/1N Family Group): ₹21,500 – ₹24,500 total vehicle"
+        ]
+      },
+      {
+        "heading": "Top Places to Cover in Ajmer & Pushkar",
+        "content": "Combine spiritual darshan with Pushkar's lakeside cafes and sunset ropeway.",
+        "bulletPoints": [
+          "Ajmer Sharif Dargah & Ana Sagar Lake promenade",
+          "Brahma Temple (world's rare dedicated Brahma shrine) & 52 Ghats around Pushkar Lake",
+          "Savitri Mata Temple Ropeway for panoramic Aravalli & desert views",
+          "Optional Add-On: 1 night in Jaipur (145 km / 2.5 hrs away) for Amber Fort & shopping"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom Delhi–Jaipur–Ajmer–Pushkar family & group cab tours."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "rajasthan-heritage-tour",
+      "royal-rajasthan-heritage-desert-dunes"
+    ],
+    "faqs": [
+      {
+        "question": "How long does it take to drive from Delhi to Pushkar?",
+        "answer": "Driving from Delhi to Pushkar takes 7 to 7.5 hours (~420 km) via NH48 and the Jaipur–Ajmer Expressway."
+      },
+      {
+        "question": "Can we cover Jaipur, Ajmer, and Pushkar in 3 days from Delhi?",
+        "answer": "Yes! A 3D/2N weekend road trip (1 night Jaipur, 1 night Pushkar/Ajmer) is one of the easiest and most affordable Rajasthan circuits from Delhi NCR."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-amritsar-golden-temple-wagah-border-tour-cost",
+    "displayOrder": 15,
+    "destinationSlug": "himachal-pradesh",
+    "destinationName": "Himachal Pradesh",
+    "title": "Delhi to Amritsar Golden Temple & Wagah Border Tour Cost (2027 Guide)",
+    "subtitle": "455 km via GT Road / NH44 — complete Vande Bharat, Shatabdi & private cab guide for Golden Temple, Jallianwala Bagh & Wagah Retreat ceremony.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/guides/delhi-to-amritsar-golden-temple-wagah-border-tour-cost/0.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Amritsar Golden Temple & Wagah Border from Delhi? Compare Vande Bharat Express, private Sedan/Innova cab fare (455 km), ceremony timings & Dalhousie combo packages.",
+    "seoTitle": "Delhi to Amritsar Golden Temple & Wagah Border Cost Guide",
+    "seoDescription": "Delhi to Amritsar Golden Temple & Wagah Border tour cost guide. Compare Vande Bharat vs Sedan/Innova cab fare (455 km), ceremony timings & 3D/2N itinerary.",
+    "focusKeyword": "delhi to amritsar golden temple tour cost",
+    "secondaryKeywords": [
+      "delhi to amritsar cab fare",
+      "wagah border ceremony timings 2027",
+      "amritsar dharamshala dalhousie package",
+      "golden temple tour from delhi"
+    ],
+    "contentSections": [
+      {
+        "heading": "How to Reach Amritsar from Delhi (Train vs Flight vs Cab)",
+        "content": "Amritsar is connected to Delhi via fast trains, direct flights, and the smooth GT Road (NH44) passing through Murthal, Karnal, Ludhiana, and Jalandhar.",
+        "bulletPoints": [
+          "By Train: New Delhi – Amritsar Vande Bharat / Swarna Shatabdi (~5.5–6 hours; Chair Car ~₹1,100–₹1,400)",
+          "By Private AC Cab (455 km, 7.5–8.5 hrs): Sedan ₹11,500 – ₹13,500 round-trip (2D/1N) | Innova Crysta ₹18,500 – ₹22,000",
+          "By Flight: Delhi (DEL) to Amritsar (ATQ) in 1 hr 15 min",
+          "Extension Option: Combine Amritsar with Dalhousie & Dharamshala (200 km / 4 hrs) for a 6D/5N Punjab–Himachal tour"
+        ]
+      },
+      {
+        "heading": "2D/1N Golden Temple & Wagah Border Plan",
+        "content": "Plan your arrival so you catch both the evening Wagah Border Beating Retreat ceremony and early-morning Palki Sahib at Sri Harmandir Sahib.",
+        "bulletPoints": [
+          "Day 1 Afternoon: Visit Jallianwala Bagh & Partition Museum -> Reach Attari–Wagah Border by 3:30 PM (ceremony runs ~4:15 PM Winter / ~5:15 PM Summer) -> Night Palki Sahib & Langar at Golden Temple",
+          "Day 2 Morning: Early sunrise darshan at Golden Temple, Durgiana Temple, Gobindgarh Fort & Amritsari kulcha breakfast -> Return to Delhi"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for Delhi–Amritsar weekend packages or Amritsar–Dalhousie–Dharamshala family cab tours."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "himachal-adventure-tour",
+      "shimla-manali-kasol-tour-package-7d6n"
+    ],
+    "faqs": [
+      {
+        "question": "What time should we reach Wagah Border for the Beating Retreat ceremony?",
+        "answer": "Arrive at least 60–90 minutes before sunset (around 3:15 PM in winter and 4:00 PM in summer) to clear security smoothly and get good gallery seats. Carry a valid photo ID."
+      },
+      {
+        "question": "Can we combine Amritsar with Vaishno Devi or Dalhousie?",
+        "answer": "Yes! Both Katra (Vaishno Devi, ~260 km) and Dalhousie (~200 km) are easy 4–5 hour drives from Amritsar."
+      }
+    ]
+  },
+  {
     "slug": "andaman-scuba-diving-ferry-booking-budget-guide",
     "destinationSlug": "andaman",
     "destinationName": "Andaman & Nicobar",

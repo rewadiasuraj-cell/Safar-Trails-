@@ -48,7 +48,16 @@ export function travelAgencySchema(): JsonLd {
     priceRange: '₹₹ - ₹₹₹₹',
     address: { '@type': 'PostalAddress', ...POSTAL_ADDRESS },
     geo: { '@type': 'GeoCoordinates', latitude: GEO.latitude, longitude: GEO.longitude },
-    areaServed: { '@type': 'Country', name: 'India' },
+    areaServed: [
+      { '@type': 'City', name: 'New Delhi' },
+      { '@type': 'AdministrativeArea', name: 'Delhi NCR' },
+      { '@type': 'State', name: 'Rajasthan' },
+      { '@type': 'State', name: 'Himachal Pradesh' },
+      { '@type': 'State', name: 'Uttarakhand' },
+      { '@type': 'AdministrativeArea', name: 'Jammu and Kashmir' },
+      { '@type': 'State', name: 'Kerala' },
+      { '@type': 'Country', name: 'India' },
+    ],
     contactPoint: [
       {
         '@type': 'ContactPoint',
