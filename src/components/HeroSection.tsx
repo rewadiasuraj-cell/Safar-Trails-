@@ -120,7 +120,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
   };
 
   return (
-    <section id="hero-section" className="w-full bg-white pt-[76px] sm:pt-[84px] lg:pt-[92px] pb-2 sm:pb-4">
+    <section id="hero-section" className="w-full bg-white pt-2 sm:pt-3 pb-2 sm:pb-4">
       <div className="w-full max-w-7xl xl:max-w-[1440px] 2xl:max-w-[1600px] mx-auto px-3 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
         <div
           className="relative overflow-hidden rounded-[20px] sm:rounded-[28px] lg:rounded-[32px] bg-midnight-blue min-h-[540px] sm:min-h-[580px] lg:min-h-[640px] flex flex-col justify-center"

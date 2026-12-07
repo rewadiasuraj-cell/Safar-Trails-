@@ -3,6 +3,7 @@ import { Routes, Route, useNavigate, useLocation, Navigate } from 'react-router-
 import { ArrowLeft } from 'lucide-react';
 import { Header } from './components/Header';
 import { MobileBottomNav } from './components/MobileBottomNav';
+import { FestiveOfferBanner } from './components/FestiveOfferBanner';
 import { HeroSection } from './components/HeroSection';
 import { TrustStrip } from './components/TrustStrip';
 import { StickyContactWidget } from './components/StickyContactWidget';
@@ -162,6 +163,9 @@ export default function App() {
             path="/"
             element={
               <>
+                <FestiveOfferBanner
+                  onClaimOffer={(dest, offerTitle) => handleOpenQuoteModal(offerTitle, dest)}
+                />
                 <HeroSection
                   onStartAIPlan={(prompt) => handleStartAIPlan(prompt)}
                   onExplorePackages={() => {
