@@ -23,7 +23,11 @@
   "heroImage": "/content/destinations/andaman/1.jpg",
   "galleryImages": [
     "/content/destinations/andaman/1.jpg",
-    "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=800&auto=format&fit=crop"
+    "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=800&auto=format&fit=crop",
+    {
+      "src": "/content/destinations/andaman/2.jpg",
+      "caption": "Andaman Scenic Highlight"
+    }
   ],
   "overview": "Planning an island holiday is easy with an Andaman Tour Package that combines hotels, sightseeing, transfers, and activities in one plan. Whether travelling with family, friends, or your partner, you can choose a package that fits your budget. Enjoy beautiful beaches, clear waters, peaceful islands, exciting activities, and a memorable vacation without the stress of detailed planning. An Andaman Tour Package is designed to make your island vacation comfortable and well-organized — covering Port Blair's historic sites, Havelock Island's world-renowned Radhanagar and Elephant beaches, and Neil Island's tranquil lagoons and natural coral formations.",
   "highlights": [

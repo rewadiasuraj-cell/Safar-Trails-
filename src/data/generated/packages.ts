@@ -39,7 +39,11 @@ export const packagesData: Package[] = [
     "heroImage": "/content/destinations/manali/2.avif",
     "galleryImages": [
       "/content/destinations/manali/2.avif",
-      "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=800&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=800&auto=format&fit=crop",
+      {
+        "src": "/content/destinations/manali/1.jpg",
+        "caption": "Manali, Himachal Pradesh Scenic Highlight"
+      }
     ],
     "overview": "Discover the beauty of the Himalayas with SafarTrails’ best Manali tour packages, designed for unforgettable holidays filled with adventure, nature, and relaxation. Explore Manali’s stunning landscapes, snow-capped mountains, peaceful valleys, and charming local attractions. Our Manali tour packages are perfect for couples, families, friends, and solo travelers looking for a memorable getaway. From sightseeing at Solang Valley and Rohtang Pass to exploring Hadimba Temple and enjoying the vibrant atmosphere of Mall Road, experience the best of Manali with ease. Choose SafarTrails for comfortable stays, convenient travel arrangements, customizable itineraries, and memorable experiences at competitive prices.",
     "highlights": [
@@ -180,6 +184,10 @@ export const packagesData: Package[] = [
       {
         "src": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/lake-valley-view.jpg",
         "caption": "Panoramic Views of Kumaon Himalayas"
+      },
+      {
+        "src": "/content/destinations/uttarakhand/1.jpg",
+        "caption": "Nainital, Uttarakhand Scenic Highlight"
       }
     ],
     "overview": "Planning a refreshing mountain holiday? A Nainital Tour Package is a wonderful way to explore the peaceful lakes, scenic hills, charming markets, and beautiful viewpoints of Nainital. Surrounded by the Kumaon Himalayas, Nainital offers a relaxing combination of nature, sightseeing, local culture, and memorable experiences. With a thoughtfully planned Nainital Tour Package, you can enjoy comfortable accommodation, convenient transfers, sightseeing, and a customized itinerary without the stress of arranging every part of your trip yourself. Whether you are planning a family vacation, romantic getaway, friends' trip, or group holiday, Nainital has something for every traveler. Safar Trails can customize your holiday plan according to your travel dates, budget, preferred hotel category, and sightseeing requirements.",
@@ -1762,7 +1770,11 @@ export const packagesData: Package[] = [
     "bestFor": "Couples, Families, First-Time Visitors & Slow Travellers",
     "heroImage": "/content/destinations/darjeeling/1.jpg",
     "galleryImages": [
-      "/content/destinations/darjeeling/1.jpg"
+      "/content/destinations/darjeeling/1.jpg",
+      {
+        "src": "/content/guides/meghalaya-assam-first-timer-guide-northeast/0.jpg",
+        "caption": "Darjeeling, West Bengal Scenic Highlight"
+      }
     ],
     "overview": "Darjeeling is one of India’s most charming hill stations, famous for its misty mountains, lush tea gardens, colonial-era charm, and spectacular views of the Himalayas. Whether you are planning a family vacation, a romantic getaway, or a peaceful escape with friends, a well-planned Darjeeling tour package can make your journey comfortable and memorable. From watching the sunrise over Kanchenjunga to enjoying a ride on the famous Toy Train, Darjeeling offers experiences for every kind of traveler. With Safar Trails, you get 4 nights in one comfortable hotel, a dedicated private cab for all transfers and sightseeing, Tiger Hill sunrise permits, tea garden visits, and a scenic day trip to Mirik's Sumendu Lake.",
     "highlights": [
@@ -1895,6 +1907,14 @@ export const packagesData: Package[] = [
       {
         "src": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/ganga-aarti.jpg",
         "caption": "Ganga Aarti, Varanasi"
+      },
+      {
+        "src": "/content/guides/delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost/0.jpg",
+        "caption": "Varanasi, Uttar Pradesh Scenic Highlight"
+      },
+      {
+        "src": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/hero.jpg",
+        "caption": "Varanasi, Uttar Pradesh Scenic Highlight"
       }
     ],
     "overview": "Once a year Varanasi does something no other city can: every ghat along the river is lit with lakhs of diyas, and for one night the whole riverfront glows. That is Dev Deepawali on Kartik Purnima, and pictures genuinely do not do it justice. Safar Trails has put together a 3 days / 2 nights package from ₹11,999 per person so you are not booking hotels, cabs and boats separately in the busiest week of the year. Two nights in a hotel close to the ghats, a private cab for your pickup, drop and sightseeing, Ganga Aarti at Dashashwamedh Ghat, and a boat on the river on Dev Deepawali night itself — which is the part everyone books the trip for.",
@@ -2283,6 +2303,10 @@ export const packagesData: Package[] = [
       {
         "src": "/content/guides/delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost/0.jpg",
         "caption": "Taj Mahal Sunrise, Agra"
+      },
+      {
+        "src": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/ganga-aarti.jpg",
+        "caption": "Mathura, Vrindavan & Agra Scenic Highlight"
       }
     ],
     "overview": "Enjoy peaceful darshan at Banke Bihari Ji, Prem Mandir, ISKCON Vrindavan, and Shri Krishna Janmabhoomi in Mathura combined with sunrise at the Taj Mahal and Agra Fort—all via the 6-lane Yamuna Expressway in a private AC cab with senior-citizen-friendly verified hotels.",
@@ -2362,7 +2386,11 @@ export const packagesData: Package[] = [
     "heroImage": "/content/destinations/himachal-pradesh/3.jpg",
     "galleryImages": [
       "/content/destinations/himachal-pradesh/3.jpg",
-      "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=800&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1597074866923-dc0589150358?q=80&w=800&auto=format&fit=crop",
+      {
+        "src": "/content/destinations/himachal-pradesh/1.jpg",
+        "caption": "Shimla, Manali & Kasol, Himachal Pradesh Scenic Highlight"
+      }
     ],
     "overview": "Planning a holiday in Himachal Pradesh but finding it difficult to choose the right places? A Shimla Manali Kasol tour package can give you a mix of beautiful hill stations, peaceful valleys, adventure activities, and memorable mountain experiences in one trip. With Safar Trails, a trusted Tour and Travel Agency, you can explore the charm of Shimla, the adventurous side of Manali, and the peaceful atmosphere of Kasol with a thoughtfully planned itinerary. Whether you are travelling with family, friends, your partner, or a group, we can help you plan a comfortable and enjoyable Himachal trip.",
     "highlights": [
@@ -2510,7 +2538,15 @@ export const packagesData: Package[] = [
     "bestFor": "Couples, Honeymooners, Families & Weekend Travellers",
     "heroImage": "/content/destinations/shimla/1.jpg",
     "galleryImages": [
-      "/content/destinations/shimla/1.jpg"
+      "/content/destinations/shimla/1.jpg",
+      {
+        "src": "/content/destinations/himachal-pradesh/1.jpg",
+        "caption": "Shimla, Himachal Pradesh Scenic Highlight"
+      },
+      {
+        "src": "/content/destinations/himachal-pradesh/2.jpg",
+        "caption": "Shimla, Himachal Pradesh Scenic Highlight"
+      }
     ],
     "overview": "A Shimla tour package is a convenient way to explore the breathtaking landscapes, colonial architecture, scenic viewpoints, and vibrant culture of Shimla. Known as the “Queen of Hills,” Shimla is one of the most popular hill stations in India and an ideal destination for families, couples, honeymooners, friends, and solo travelers. A well-planned Shimla tour package can combine hotel accommodation, transportation, sightseeing, meals, and travel assistance into one convenient itinerary. Whether you are looking for a short weekend getaway or a longer Himachal Pradesh vacation, Shimla offers experiences for every type of traveler.",
     "highlights": [
@@ -2933,6 +2969,10 @@ export const packagesData: Package[] = [
       {
         "src": "/content/destinations/rajasthan/1.jpg",
         "caption": "Amber Fort & Jaipur Heritage Palaces"
+      },
+      {
+        "src": "/content/destinations/rajasthan/2.jpg",
+        "caption": "Khatu Shyam Ji, Salasar & Jaipur Scenic Highlight"
       }
     ],
     "overview": "Complete the sacred Shekhawati pilgrimage of Shri Khatu Shyam Ji, Jeen Mata, and Salasar Balaji Dham alongside Jaipur's Amber Fort and Hawa Mahal in a comfortable 3-day private cab or Tempo Traveller tour from Delhi NCR.",
@@ -3101,7 +3141,15 @@ export const packagesData: Package[] = [
     "bestFor": "Couples, Small Families, Solo Travellers & First-Time Visitors",
     "heroImage": "/content/destinations/udaipur/1.jpg",
     "galleryImages": [
-      "/content/destinations/udaipur/1.jpg"
+      "/content/destinations/udaipur/1.jpg",
+      {
+        "src": "/content/destinations/rajasthan/1.jpg",
+        "caption": "Udaipur, Rajasthan Scenic Highlight"
+      },
+      {
+        "src": "/content/destinations/rajasthan/2.jpg",
+        "caption": "Udaipur, Rajasthan Scenic Highlight"
+      }
     ],
     "overview": "Looking for a budget-friendly escape to Rajasthan? Safar Trails brings you an exclusive Udaipur tour package at just ₹7,999 for 2 nights and 3 days, customised for travelers who want the full City of Lakes experience without stretching their wallet. This Udaipur tour package covers comfortable hotel stays, guided sightseeing, and hassle-free transfers — everything bundled into one simple price by a team that knows Udaipur inside out. Udaipur, often called the \"Venice of the East,\" is one of India's most romantic and photogenic cities. With Safar Trails, you don't have to worry about planning routes, booking hotels separately, or negotiating with local cabs — everything is arranged so you can simply land, relax, and enjoy.",
     "highlights": [
@@ -3873,7 +3921,15 @@ export const packagesData: Package[] = [
     "bestFor": "Couples, Families & Luxury Island Travellers",
     "heroImage": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1200&auto=format&fit=crop",
     "galleryImages": [
-      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=800&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=800&auto=format&fit=crop",
+      {
+        "src": "/content/destinations/andaman/1.jpg",
+        "caption": "Andaman Scenic Highlight"
+      },
+      {
+        "src": "/content/destinations/andaman/2.jpg",
+        "caption": "Andaman Scenic Highlight"
+      }
     ],
     "overview": "The Andaman Premium Island Retreat is a 6-day island holiday package that takes you through Port Blair, Havelock Island, and Neil Island. The itinerary balances historical sightseeing, relaxing beach visits, optional water activities, and leisure time.\n\nBegin your journey in Port Blair with a visit to the historic Cellular Jail and its evening Light and Sound Show. Continue to Havelock Island, where Radhanagar Beach and the Elephant Beach excursion introduce you to the islands' beautiful coastal scenery. Your journey then continues to Neil Island for the Natural Bridge and time at Bharatpur Beach and/or Laxmanpur Beach, before returning to Port Blair for departure.\n\nThis Andaman luxury tour package is planned to make island travel easier by bringing accommodation, inter-island ferry transfers, and sightseeing arrangements together in one itinerary.",
     "packageDetails": [
@@ -4130,7 +4186,11 @@ export const packagesData: Package[] = [
     "heroImage": "/content/destinations/andaman/1.jpg",
     "galleryImages": [
       "/content/destinations/andaman/1.jpg",
-      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=800&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=800&auto=format&fit=crop",
+      {
+        "src": "/content/destinations/andaman/2.jpg",
+        "caption": "Andaman Scenic Highlight"
+      }
     ],
     "overview": "Planning an island holiday is easy with an Andaman Tour Package that combines hotels, sightseeing, transfers, and activities in one plan. Whether travelling with family, friends, or your partner, you can choose a package that fits your budget. Enjoy beautiful beaches, clear waters, peaceful islands, exciting activities, and a memorable vacation without the stress of detailed planning. An Andaman Tour Package is designed to make your island vacation comfortable and well-organized — covering Port Blair's historic sites, Havelock Island's world-renowned Radhanagar and Elephant beaches, and Neil Island's tranquil lagoons and natural coral formations.",
     "highlights": [
@@ -4273,6 +4333,14 @@ export const packagesData: Package[] = [
       {
         "src": "https://images.unsplash.com/photo-1601821139366-eb14f3628e26?q=80&w=800&auto=format&fit=crop",
         "caption": "Auli Snow-Covered Himalayan Slopes & Panoramic Peaks"
+      },
+      {
+        "src": "/content/destinations/uttarakhand/1.jpg",
+        "caption": "Uttarakhand Scenic Highlight"
+      },
+      {
+        "src": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/0.jpg",
+        "caption": "Uttarakhand Scenic Highlight"
       }
     ],
     "overview": "Experience the Himalayas with Safar Trails’ Auli Skiing & Himalayan Retreat – 4 Nights / 5 Days. Enjoy scenic mountain drives, seasonal skiing, breathtaking Himalayan views, and visits to Rishikesh, Devprayag, Badrinath Temple, and Mana Village, subject to weather and accessibility.\n\nWith comfortable stays, transfers, and meals as selected, this package offers the perfect blend of adventure, relaxation, and Himalayan exploration.",
@@ -4701,6 +4769,10 @@ export const packagesData: Package[] = [
       {
         "src": "https://images.unsplash.com/photo-1601821139366-eb14f3628e26?q=80&w=800&auto=format&fit=crop",
         "caption": "Badrinath Temple and Neelkanth peak backdrop"
+      },
+      {
+        "src": "/content/destinations/uttarakhand/1.jpg",
+        "caption": "Chardham Yatra, Uttarakhand Scenic Highlight"
       }
     ],
     "overview": "Experience the sacred Uttarakhand Chardham Yatra with unmatched comfort, luxury, and spiritual serenity. Crafted specifically for senior citizens and discerning families, this 10-day luxury pilgrimage features handpicked 4-star and 5-star heritage hotels, heated luxury cottages, private Toyota Innova Crysta transfers, priority VIP Darshan passes at Kedarnath and Badrinath, and seamless Kedarnath helicopter shuttle coordination from Phata or Sersi.",
@@ -8795,6 +8867,10 @@ export const packagesData: Package[] = [
       {
         "src": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/ganga-aarti.jpg",
         "caption": "Evening Ganga Aarti at Dashashwamedh Ghat, Varanasi"
+      },
+      {
+        "src": "/content/guides/delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost/0.jpg",
+        "caption": "Varanasi, Prayagraj & Ayodhya, UP Scenic Highlight"
       }
     ],
     "overview": "Complete North India’s sacred golden triangle in comfort with Safar Trails' 5 Days / 4 Nights Varanasi, Prayagraj & Ayodhya Spiritual Tour. Thoughtfully paced for senior citizens and multi-generational families, this private cab pilgrimage connects Kashi Vishwanath Corridor, evening Ganga Aarti, Sarnath, Prayagraj’s holy Triveni Sangam, and Shri Ram Janmabhoomi Mandir in Ayodhya.\n\nWe handle clean elevator-equipped hotels, morning and evening boat arrangements on the Ganga and Sangam, and flexible drop-off at either Ayodhya Airport/Station or back in Varanasi.",

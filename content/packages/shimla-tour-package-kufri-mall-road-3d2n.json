@@ -22,7 +22,15 @@
   "bestFor": "Couples, Honeymooners, Families & Weekend Travellers",
   "heroImage": "/content/destinations/shimla/1.jpg",
   "galleryImages": [
-    "/content/destinations/shimla/1.jpg"
+    "/content/destinations/shimla/1.jpg",
+    {
+      "src": "/content/destinations/himachal-pradesh/1.jpg",
+      "caption": "Shimla, Himachal Pradesh Scenic Highlight"
+    },
+    {
+      "src": "/content/destinations/himachal-pradesh/2.jpg",
+      "caption": "Shimla, Himachal Pradesh Scenic Highlight"
+    }
   ],
   "overview": "A Shimla tour package is a convenient way to explore the breathtaking landscapes, colonial architecture, scenic viewpoints, and vibrant culture of Shimla. Known as the “Queen of Hills,” Shimla is one of the most popular hill stations in India and an ideal destination for families, couples, honeymooners, friends, and solo travelers. A well-planned Shimla tour package can combine hotel accommodation, transportation, sightseeing, meals, and travel assistance into one convenient itinerary. Whether you are looking for a short weekend getaway or a longer Himachal Pradesh vacation, Shimla offers experiences for every type of traveler.",
   "highlights": [

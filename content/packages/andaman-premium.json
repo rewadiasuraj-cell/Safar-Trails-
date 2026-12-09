@@ -24,7 +24,15 @@
   "bestFor": "Couples, Families & Luxury Island Travellers",
   "heroImage": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=800&auto=format&fit=crop"
+    "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=800&auto=format&fit=crop",
+    {
+      "src": "/content/destinations/andaman/1.jpg",
+      "caption": "Andaman Scenic Highlight"
+    },
+    {
+      "src": "/content/destinations/andaman/2.jpg",
+      "caption": "Andaman Scenic Highlight"
+    }
   ],
   "overview": "The Andaman Premium Island Retreat is a 6-day island holiday package that takes you through Port Blair, Havelock Island, and Neil Island. The itinerary balances historical sightseeing, relaxing beach visits, optional water activities, and leisure time.\n\nBegin your journey in Port Blair with a visit to the historic Cellular Jail and its evening Light and Sound Show. Continue to Havelock Island, where Radhanagar Beach and the Elephant Beach excursion introduce you to the islands' beautiful coastal scenery. Your journey then continues to Neil Island for the Natural Bridge and time at Bharatpur Beach and/or Laxmanpur Beach, before returning to Port Blair for departure.\n\nThis Andaman luxury tour package is planned to make island travel easier by bringing accommodation, inter-island ferry transfers, and sightseeing arrangements together in one itinerary.",
   "packageDetails": [

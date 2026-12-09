@@ -22,7 +22,11 @@
   "bestFor": "Couples, Families, First-Time Visitors & Slow Travellers",
   "heroImage": "/content/destinations/darjeeling/1.jpg",
   "galleryImages": [
-    "/content/destinations/darjeeling/1.jpg"
+    "/content/destinations/darjeeling/1.jpg",
+    {
+      "src": "/content/guides/meghalaya-assam-first-timer-guide-northeast/0.jpg",
+      "caption": "Darjeeling, West Bengal Scenic Highlight"
+    }
   ],
   "overview": "Darjeeling is one of India’s most charming hill stations, famous for its misty mountains, lush tea gardens, colonial-era charm, and spectacular views of the Himalayas. Whether you are planning a family vacation, a romantic getaway, or a peaceful escape with friends, a well-planned Darjeeling tour package can make your journey comfortable and memorable. From watching the sunrise over Kanchenjunga to enjoying a ride on the famous Toy Train, Darjeeling offers experiences for every kind of traveler. With Safar Trails, you get 4 nights in one comfortable hotel, a dedicated private cab for all transfers and sightseeing, Tiger Hill sunrise permits, tea garden visits, and a scenic day trip to Mirik's Sumendu Lake.",
   "highlights": [

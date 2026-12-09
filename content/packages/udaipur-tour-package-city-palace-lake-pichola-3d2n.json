@@ -23,7 +23,15 @@
   "bestFor": "Couples, Small Families, Solo Travellers & First-Time Visitors",
   "heroImage": "/content/destinations/udaipur/1.jpg",
   "galleryImages": [
-    "/content/destinations/udaipur/1.jpg"
+    "/content/destinations/udaipur/1.jpg",
+    {
+      "src": "/content/destinations/rajasthan/1.jpg",
+      "caption": "Udaipur, Rajasthan Scenic Highlight"
+    },
+    {
+      "src": "/content/destinations/rajasthan/2.jpg",
+      "caption": "Udaipur, Rajasthan Scenic Highlight"
+    }
   ],
   "overview": "Looking for a budget-friendly escape to Rajasthan? Safar Trails brings you an exclusive Udaipur tour package at just ₹7,999 for 2 nights and 3 days, customised for travelers who want the full City of Lakes experience without stretching their wallet. This Udaipur tour package covers comfortable hotel stays, guided sightseeing, and hassle-free transfers — everything bundled into one simple price by a team that knows Udaipur inside out. Udaipur, often called the \"Venice of the East,\" is one of India's most romantic and photogenic cities. With Safar Trails, you don't have to worry about planning routes, booking hotels separately, or negotiating with local cabs — everything is arranged so you can simply land, relax, and enjoy.",
   "highlights": [
