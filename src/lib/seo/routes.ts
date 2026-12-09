@@ -164,7 +164,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
     description:
       'Safar Trails (safartrails.co.in) — India\'s trusted travel agency for custom Kashmir, Manali, Rajasthan & Kerala tour packages from ₹7,500. Get a free quote!',
     keywords:
-      'Safar Trails, SafarTrails, Safar Trails India, Safar Trails New Delhi, safartrails.co.in, India tour packages, private cab tour India, Delhi to Manali tour package, Kashmir tour packages, Rajasthan tour packages from Delhi',
+      'Safar Trails, SafarTrails, India tour packages, holiday packages India, tour and travel agency Delhi NCR, honeymoon packages India, family tour packages, weekend getaways from Delhi, tempo traveller on rent in Delhi, Force Urbania rental Delhi, outstation cab service Delhi, Innova Crysta on rent, flight and train ticket booking Delhi, Volvo bus ticket booking, Christmas New Year tour packages, Kashmir Manali Rajasthan Kerala Goa packages',
     h1: 'Safar Trails — Custom India Tour Packages & AI Trip Planner',
     intro:
       'Safar Trails builds hand-planned holiday packages across India — Kashmir houseboats, Kerala backwaters, Himachal road trips, Rajasthan forts, Andaman beaches and the Chardham Yatra. Every itinerary starts from your dates, budget and travel style, is checked by a destination specialist, and comes with verified stays, trained drivers and 24x7 on-trip support. Travel with Trust.',
@@ -192,6 +192,15 @@ const STATIC_PAGES: StaticPageSpec[] = [
           (destination) =>
             `${destination.name} (${destination.state}) — ${destination.tagline}. From ₹${destination.startingPrice.toLocaleString('en-IN')} per person, ideal for ${destination.idealDays}.`,
         ),
+      },
+      {
+        heading: 'Complete tour, cab, tempo traveller & ticket booking services',
+        bullets: [
+          'Custom India & International Holiday Packages — Honeymoon, Family, Weekend Getaways & Spiritual Yatras from ₹7,499.',
+          'Outstation Cab & Taxi Service from Delhi NCR — AC Sedan (₹11/km), Maruti Ertiga (₹14/km), Toyota Innova Crysta (₹18/km) & IGI Airport pickups.',
+          'Tempo Traveller & Force Urbania Rental — 9, 12, 17, 20 & 26-seater AC Tempo Travellers (₹22–₹34/km) for group tours, Chardham & weddings.',
+          'Flight, Train & Volvo Ticket Assistance — Domestic/international air tickets, Vande Bharat / IRCTC train planning & Delhi–Manali/Shimla Volvo bus tickets bundled with hotel + cab.',
+        ],
       },
       {
         heading: 'How booking with Safar Trails works',
