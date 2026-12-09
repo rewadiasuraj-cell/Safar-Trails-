@@ -118,6 +118,9 @@ export const SOCIAL_PROFILES = [
   'https://www.facebook.com/profile.php?id=61594559510760',
   'https://www.instagram.com/thesafartrails/',
   'https://www.youtube.com/@safartrails_india',
+  'https://www.justdial.com/Delhi/Safar-Trails-Pillar-No-876-Dwarka-More/011PXX11-XX11-260905140822-I4P6_BZDET',
+  'https://www.tripadvisor.in/Attraction_Review-g304551-d34865759-Reviews-Safar_Trails-New_Delhi_National_Capital_Territory_of_Delhi.html',
+  'https://in.pinterest.com/infosafartrails/',
 ];
 
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`;

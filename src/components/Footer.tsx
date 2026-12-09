@@ -336,6 +336,39 @@ export const Footer: React.FC<FooterProps> = ({
           </div>
         </div>
 
+        {/* Verified Platforms & Business Listings Trust Bar */}
+        <div className="py-6 border-t border-white/10">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <span className="text-[11px] font-bold uppercase tracking-widest text-stone-400 shrink-0">
+              Verified &amp; Listed On
+            </span>
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              {[
+                { label: 'Google Business (4.9★)', href: 'https://g.page/r/CTW1s_2ahEdtEBM/review' },
+                { label: 'Justdial Verified (4.9★)', href: 'https://www.justdial.com/Delhi/Safar-Trails-Pillar-No-876-Dwarka-More/011PXX11-XX11-260905140822-I4P6_BZDET' },
+                { label: 'TripAdvisor', href: 'https://www.tripadvisor.in/Attraction_Review-g304551-d34865759-Reviews-Safar_Trails-New_Delhi_National_Capital_Territory_of_Delhi.html' },
+                { label: 'IndiaMART Verified', href: 'https://www.indiamart.com/' },
+                { label: 'Sulekha Live', href: 'https://www.sulekha.com/' },
+                { label: 'Pinterest', href: 'https://in.pinterest.com/infosafartrails/' },
+                { label: 'YouTube', href: 'https://www.youtube.com/@safartrails_india' },
+                { label: 'Instagram', href: 'https://www.instagram.com/thesafartrails/' },
+                { label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61594559510760' },
+              ].map((item) => (
+                <a
+                  key={item.label}
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-stone-200 hover:text-luxury-gold transition-colors text-[11px] font-semibold"
+                >
+                  <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" aria-hidden="true" />
+                  <span>{item.label}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
+
         {/* Bottom Legal Row */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-400 border-t border-white/5">
           <div>
