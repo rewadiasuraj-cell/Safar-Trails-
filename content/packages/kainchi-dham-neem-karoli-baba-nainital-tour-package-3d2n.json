@@ -1,0 +1,79 @@
+{
+  "id": "pkg-kainchi-dham-nainital-3d2n",
+  "displayOrder": 7,
+  "slug": "kainchi-dham-neem-karoli-baba-nainital-tour-package-3d2n",
+  "title": "Kainchi Dham (Neem Karoli Baba) & Nainital Tour Package (3D/2N)",
+  "destination": "Kainchi Dham & Nainital",
+  "destinationSlug": "uttarakhand",
+  "state": "Uttarakhand",
+  "durationDays": 3,
+  "durationNights": 2,
+  "startingPrice": 7999,
+  "originalPrice": 10499,
+  "tripType": [
+    "Spiritual",
+    "Family",
+    "Weekend"
+  ],
+  "hotelCategory": "Standard 3★",
+  "ratings": 4.9,
+  "reviewCount": 84,
+  "startingCity": "Delhi NCR",
+  "bestFor": "Devotees, Families & Delhi NCR Weekend Travellers",
+  "heroImage": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/kainchi-dham.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/kainchi-dham.jpg",
+      "caption": "Shri Kainchi Dham Ashram, Neem Karoli Baba Temple"
+    },
+    {
+      "src": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/lake-valley-view.jpg",
+      "caption": "Naini Lake & Kumaon Hills View, Nainital"
+    }
+  ],
+  "overview": "Experience a peaceful spiritual retreat to Shri Kainchi Dham Ashram (Neem Karoli Baba Mandir) paired with Nainital's Naini Lake, Snow View Point, Bhimtal, and Mall Road in a comfortable 3D/2N private cab tour from Delhi NCR.",
+  "highlights": [
+    "Early morning darshan at Shri Kainchi Dham Ashram (Neem Karoli Baba Temple)",
+    "Naini Lake boating, Naina Devi Temple & Mall Road evening stroll",
+    "Snow View Point, Lover's Point, Bhimtal & Sattal sightseeing",
+    "Clean verified 3★ hotel stay + private AC Sedan, Innova Crysta, or Tempo Traveller"
+  ],
+  "inclusions": [
+    "2 Nights verified hotel stay in Nainital/Bhimtal on twin sharing.",
+    "Daily Breakfast & Dinner.",
+    "Private AC Sedan/SUV/Tempo Traveller for complete Delhi–Kainchi Dham–Nainital–Delhi circuit.",
+    "All highway tolls, state entry taxes, parking & driver allowance (including tax)."
+  ],
+  "exclusions": [
+    "Naini Lake boating tickets, Snow View ropeway tickets, personal temple offerings & lunches."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Delhi NCR to Nainital via Kathgodam (310 km)",
+      "location": "Nainital",
+      "description": "Early 6:00 AM pickup from Delhi/Noida/Gurugram via NH9. Reach Nainital by afternoon, check into your hotel, and enjoy an evening walk at Mall Road, Tibetan Market, and Naina Devi Temple."
+    },
+    {
+      "dayNumber": 2,
+      "title": "Kainchi Dham Darshan & Nainital–Bhimtal Sightseeing",
+      "location": "Kainchi Dham / Nainital",
+      "description": "Early morning drive (45 mins) to Shri Kainchi Dham Ashram for peaceful Neem Karoli Baba darshan. Return via Bhimtal Lake, Naukuchiatal, and Snow View Point, followed by Naini Lake boating."
+    },
+    {
+      "dayNumber": 3,
+      "title": "Hanuman Garhi Morning View & Return to Delhi NCR",
+      "location": "Nainital / Delhi",
+      "description": "Visit Hanuman Garhi and Cave Garden after breakfast, then drive back to Delhi NCR (~6.5 hrs) with evening drop at your doorstep."
+    }
+  ],
+  "season": "Year-round | Best Oct – Jun",
+  "faqs": [
+    {
+      "question": "What is the best time to reach Kainchi Dham for darshan without heavy rush?",
+      "answer": "Reaching Kainchi Dham between 6:30 AM and 8:30 AM on weekdays gives the smoothest darshan experience. Our driver plans Day 2 pickup early so you beat the highway and ashram queue."
+    }
+  ],
+  "seoTitle": "Kainchi Dham & Nainital Tour Package 3D/2N from ₹7,999",
+  "seoDescription": "Book 3D/2N Kainchi Dham (Neem Karoli Baba) & Nainital tour package from Delhi starting ₹7,999/person with hotel, meals & private AC cab."
+}

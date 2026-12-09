@@ -1,0 +1,80 @@
+{
+  "id": "pkg-jim-corbett-nainital-3d2n",
+  "displayOrder": 7,
+  "slug": "jim-corbett-jungle-safari-nainital-weekend-tour-package-3d2n",
+  "title": "Jim Corbett Jungle Safari & Nainital Weekend Package (3D/2N)",
+  "destination": "Jim Corbett & Nainital",
+  "destinationSlug": "uttarakhand",
+  "state": "Uttarakhand",
+  "durationDays": 3,
+  "durationNights": 2,
+  "startingPrice": 8499,
+  "originalPrice": 11299,
+  "tripType": [
+    "Nature",
+    "Adventure",
+    "Family",
+    "Weekend"
+  ],
+  "hotelCategory": "Standard 3★",
+  "ratings": 4.8,
+  "reviewCount": 67,
+  "startingCity": "Delhi NCR",
+  "bestFor": "Families, Wildlife Lovers & Corporate Weekend Groups",
+  "heroImage": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/1.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/1.jpg",
+      "caption": "Jim Corbett National Park Jeep Safari & Forest Trail"
+    },
+    {
+      "src": "/content/destinations/uttarakhand/1.jpg",
+      "caption": "Naini Lake & Kumaon Hills, Nainital"
+    }
+  ],
+  "overview": "Combine thrilling Bengal Tiger & wildlife spotting in Jim Corbett National Park with a scenic lake getaway in Nainital. Ideal 3D/2N weekend escape from Delhi NCR with resort stay, meals, and private AC cab.",
+  "highlights": [
+    "Morning Open Gypsy Jungle Safari in Jhirna, Bijrani, or Dhela zone",
+    "Garjiya Devi Temple & Corbett Falls sightseeing",
+    "Naini Lake boating, Mall Road & Naina Devi Temple in Nainital",
+    "Verified jungle resort + private AC Sedan, Innova Crysta, or Tempo Traveller"
+  ],
+  "inclusions": [
+    "2 Nights verified resort/hotel stay (1N Jim Corbett Resort + 1N Nainital) on twin sharing.",
+    "Daily Breakfast & Dinner.",
+    "Private AC Sedan/SUV/Tempo Traveller for the complete Delhi–Corbett–Nainital–Delhi route.",
+    "Highway tolls, Uttarakhand state tax, parking & driver allowance (including tax)."
+  ],
+  "exclusions": [
+    "Official Corbett Gypsy Safari permit fee (assisted at actuals based on zone availability), boating & lunches."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Delhi NCR to Jim Corbett (245 km) & Garjiya Temple",
+      "location": "Jim Corbett / Ramnagar",
+      "description": "Morning 6:30 AM pickup from Delhi NCR. Check into your Corbett resort by afternoon, visit Garjiya Devi Temple and Corbett Museum, and enjoy bonfire/evening leisure at the resort."
+    },
+    {
+      "dayNumber": 2,
+      "title": "Morning Corbett Jungle Safari & Drive to Nainital",
+      "location": "Nainital",
+      "description": "Early 5:45 AM open Gypsy Safari inside Corbett buffer/core zone. Return for breakfast, then drive up to Nainital (2 hrs) via Corbett Falls. Evening Naini Lake & Mall Road."
+    },
+    {
+      "dayNumber": 3,
+      "title": "Nainital Viewpoints & Return to Delhi NCR",
+      "location": "Nainital / Delhi",
+      "description": "Morning visit to Snow View Point & Naina Devi Temple, followed by a relaxed drive back to Delhi NCR (~6.5 hrs) by evening."
+    }
+  ],
+  "season": "November – June | Peak Winter & Safari Season",
+  "faqs": [
+    {
+      "question": "Is the Jim Corbett Gypsy Safari included or booked separately?",
+      "answer": "We assist with official online Corbett Gypsy Safari permit booking in Jhirna, Bijrani, Dhela, or Garjiya zones at government rates—just share guest ID details at booking time."
+    }
+  ],
+  "seoTitle": "Jim Corbett Safari & Nainital Tour 3D/2N from ₹8,499",
+  "seoDescription": "Book 3D/2N Jim Corbett Jungle Safari & Nainital weekend tour from Delhi starting ₹8,499/person with resort stay, meals & private AC cab."
+}

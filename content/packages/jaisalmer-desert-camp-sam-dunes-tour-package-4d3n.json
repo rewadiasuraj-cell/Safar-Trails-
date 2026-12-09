@@ -1,0 +1,86 @@
+{
+  "id": "pkg-jaisalmer-desert-camp-4d3n",
+  "displayOrder": 7,
+  "slug": "jaisalmer-desert-camp-sam-dunes-tour-package-4d3n",
+  "title": "Jaisalmer Desert Camp & Sam Sand Dunes Tour Package (4D/3N)",
+  "destination": "Jaisalmer & Sam Sand Dunes",
+  "destinationSlug": "rajasthan",
+  "state": "Rajasthan",
+  "durationDays": 4,
+  "durationNights": 3,
+  "startingPrice": 11999,
+  "originalPrice": 15499,
+  "tripType": [
+    "Adventure",
+    "Family",
+    "Honeymoon",
+    "Heritage"
+  ],
+  "hotelCategory": "Heritage Boutique",
+  "ratings": 4.9,
+  "reviewCount": 76,
+  "startingCity": "Jaisalmer / Jodhpur / Delhi NCR",
+  "bestFor": "Winter Travellers, Couples, Friends & Family Desert Trips",
+  "heroImage": "/content/destinations/rajasthan/2.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/rajasthan/2.jpg",
+      "caption": "Sam Sand Dunes Desert Camp & Camel Safari, Jaisalmer"
+    },
+    {
+      "src": "/content/destinations/rajasthan/1.jpg",
+      "caption": "Golden Fort & Royal Rajasthan Heritage"
+    }
+  ],
+  "overview": "Experience the Golden City of Rajasthan with a 4D/3N Jaisalmer package featuring Sonar Quila (Jaisalmer Fort), Patwon Ki Haveli, Gadisar Lake, Kuldhara Haunted Village, and an overnight luxury Swiss tent stay at Sam Sand Dunes with camel safari and folk cultural night.",
+  "highlights": [
+    "Overnight luxury Swiss Desert Camp at Sam Sand Dunes with cultural Kalbeliya dance & bonfire",
+    "Sunset Camel Safari & optional 4x4 Thar Dune Bashing on Sam Dunes",
+    "Jaisalmer Fort (Sonar Quila), Patwon Ki Haveli, Salim Singh Haveli & Gadisar Lake",
+    "Kuldhara Abandoned Village & Tanot Mata / Longewala border option"
+  ],
+  "inclusions": [
+    "3 Nights stay (2N Heritage Hotel in Jaisalmer City + 1N Swiss Tent Camp at Sam Sand Dunes).",
+    "Daily Breakfast & Dinner (including Rajasthani Gala Dinner at Desert Camp).",
+    "Evening Camel Ride, Cultural Folk Dance, DJ & Bonfire at Sam Sand Dunes.",
+    "Private AC Sedan/Innova Crysta/Tempo Traveller for sightseeing & transfers with tolls and driver allowance."
+  ],
+  "exclusions": [
+    "4x4 Jeep Dune Bashing, Parasailing/Quad Biking, fort entry tickets & lunches."
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Arrival in Jaisalmer & Gadisar Lake Sunset",
+      "location": "Jaisalmer",
+      "description": "Pickup from Jaisalmer Railway Station/Airport (or overnight drive from Delhi/Jodhpur). Check into your Golden City hotel, relax, and visit Gadisar Lake and Vyas Chhatri for a golden-hour sunset."
+    },
+    {
+      "dayNumber": 2,
+      "title": "Jaisalmer Fort, Patwon Ki Haveli & City Sightseeing",
+      "location": "Jaisalmer",
+      "description": "Explore UNESCO-listed Jaisalmer Fort (Sonar Quila), Jain Temples, Patwon Ki Haveli, Nathmal Ki Haveli, and Bada Bagh cenotaphs with free time for local handicraft shopping."
+    },
+    {
+      "dayNumber": 3,
+      "title": "Kuldhara Village & Sam Sand Dunes Desert Camp",
+      "location": "Sam Sand Dunes",
+      "description": "Afternoon drive to Kuldhara Haunted Village and proceed to Sam Sand Dunes. Enjoy sunset Camel Safari (or optional Jeep Dune Bashing), followed by welcome tikka, Rajasthani folk music, Kalbeliya dance, bonfire, and dinner under the stars."
+    },
+    {
+      "dayNumber": 4,
+      "title": "Desert Sunrise & Departure",
+      "location": "Jaisalmer",
+      "description": "Wake up to a serene Thar Desert sunrise, enjoy camp breakfast, and transfer to Jaisalmer Railway Station/Airport (or return towards Jodhpur/Delhi)."
+    }
+  ],
+  "season": "October – March | Peak Winter Desert Season",
+  "faqs": [
+    {
+      "question": "Can we start this Jaisalmer Desert Camp package from Delhi by cab or train?",
+      "answer": "Yes! You can book our Jaisalmer station/airport pickup package if coming by train/flight, or upgrade to a direct Delhi–Jaisalmer–Jodhpur private Innova Crysta or Tempo Traveller road trip."
+    }
+  ],
+  "seoTitle": "Jaisalmer Desert Camp & Sam Sand Dunes Tour 4D/3N from ₹11,999",
+  "seoDescription": "Book 4D/3N Jaisalmer Desert Camp & Sam Sand Dunes package starting ₹11,999/person with Swiss tent stay, camel safari, folk night & sightseeing."
+}

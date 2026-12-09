@@ -1992,6 +1992,251 @@ export const packagesData: Package[] = [
     ]
   },
   {
+    "id": "pkg-jaisalmer-desert-camp-4d3n",
+    "displayOrder": 7,
+    "slug": "jaisalmer-desert-camp-sam-dunes-tour-package-4d3n",
+    "title": "Jaisalmer Desert Camp & Sam Sand Dunes Tour Package (4D/3N)",
+    "destination": "Jaisalmer & Sam Sand Dunes",
+    "destinationSlug": "rajasthan",
+    "state": "Rajasthan",
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 11999,
+    "originalPrice": 15499,
+    "tripType": [
+      "Adventure",
+      "Family",
+      "Honeymoon",
+      "Heritage"
+    ],
+    "hotelCategory": "Heritage Boutique",
+    "ratings": 4.9,
+    "reviewCount": 76,
+    "startingCity": "Jaisalmer / Jodhpur / Delhi NCR",
+    "bestFor": "Winter Travellers, Couples, Friends & Family Desert Trips",
+    "heroImage": "/content/destinations/rajasthan/2.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/rajasthan/2.jpg",
+        "caption": "Sam Sand Dunes Desert Camp & Camel Safari, Jaisalmer"
+      },
+      {
+        "src": "/content/destinations/rajasthan/1.jpg",
+        "caption": "Golden Fort & Royal Rajasthan Heritage"
+      }
+    ],
+    "overview": "Experience the Golden City of Rajasthan with a 4D/3N Jaisalmer package featuring Sonar Quila (Jaisalmer Fort), Patwon Ki Haveli, Gadisar Lake, Kuldhara Haunted Village, and an overnight luxury Swiss tent stay at Sam Sand Dunes with camel safari and folk cultural night.",
+    "highlights": [
+      "Overnight luxury Swiss Desert Camp at Sam Sand Dunes with cultural Kalbeliya dance & bonfire",
+      "Sunset Camel Safari & optional 4x4 Thar Dune Bashing on Sam Dunes",
+      "Jaisalmer Fort (Sonar Quila), Patwon Ki Haveli, Salim Singh Haveli & Gadisar Lake",
+      "Kuldhara Abandoned Village & Tanot Mata / Longewala border option"
+    ],
+    "inclusions": [
+      "3 Nights stay (2N Heritage Hotel in Jaisalmer City + 1N Swiss Tent Camp at Sam Sand Dunes).",
+      "Daily Breakfast & Dinner (including Rajasthani Gala Dinner at Desert Camp).",
+      "Evening Camel Ride, Cultural Folk Dance, DJ & Bonfire at Sam Sand Dunes.",
+      "Private AC Sedan/Innova Crysta/Tempo Traveller for sightseeing & transfers with tolls and driver allowance."
+    ],
+    "exclusions": [
+      "4x4 Jeep Dune Bashing, Parasailing/Quad Biking, fort entry tickets & lunches."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Jaisalmer & Gadisar Lake Sunset",
+        "location": "Jaisalmer",
+        "description": "Pickup from Jaisalmer Railway Station/Airport (or overnight drive from Delhi/Jodhpur). Check into your Golden City hotel, relax, and visit Gadisar Lake and Vyas Chhatri for a golden-hour sunset."
+      },
+      {
+        "dayNumber": 2,
+        "title": "Jaisalmer Fort, Patwon Ki Haveli & City Sightseeing",
+        "location": "Jaisalmer",
+        "description": "Explore UNESCO-listed Jaisalmer Fort (Sonar Quila), Jain Temples, Patwon Ki Haveli, Nathmal Ki Haveli, and Bada Bagh cenotaphs with free time for local handicraft shopping."
+      },
+      {
+        "dayNumber": 3,
+        "title": "Kuldhara Village & Sam Sand Dunes Desert Camp",
+        "location": "Sam Sand Dunes",
+        "description": "Afternoon drive to Kuldhara Haunted Village and proceed to Sam Sand Dunes. Enjoy sunset Camel Safari (or optional Jeep Dune Bashing), followed by welcome tikka, Rajasthani folk music, Kalbeliya dance, bonfire, and dinner under the stars."
+      },
+      {
+        "dayNumber": 4,
+        "title": "Desert Sunrise & Departure",
+        "location": "Jaisalmer",
+        "description": "Wake up to a serene Thar Desert sunrise, enjoy camp breakfast, and transfer to Jaisalmer Railway Station/Airport (or return towards Jodhpur/Delhi)."
+      }
+    ],
+    "season": "October – March | Peak Winter Desert Season",
+    "faqs": [
+      {
+        "question": "Can we start this Jaisalmer Desert Camp package from Delhi by cab or train?",
+        "answer": "Yes! You can book our Jaisalmer station/airport pickup package if coming by train/flight, or upgrade to a direct Delhi–Jaisalmer–Jodhpur private Innova Crysta or Tempo Traveller road trip."
+      }
+    ],
+    "seoTitle": "Jaisalmer Desert Camp & Sam Sand Dunes Tour 4D/3N from ₹11,999",
+    "seoDescription": "Book 4D/3N Jaisalmer Desert Camp & Sam Sand Dunes package starting ₹11,999/person with Swiss tent stay, camel safari, folk night & sightseeing."
+  },
+  {
+    "id": "pkg-jim-corbett-nainital-3d2n",
+    "displayOrder": 7,
+    "slug": "jim-corbett-jungle-safari-nainital-weekend-tour-package-3d2n",
+    "title": "Jim Corbett Jungle Safari & Nainital Weekend Package (3D/2N)",
+    "destination": "Jim Corbett & Nainital",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 8499,
+    "originalPrice": 11299,
+    "tripType": [
+      "Nature",
+      "Adventure",
+      "Family",
+      "Weekend"
+    ],
+    "hotelCategory": "Standard 3★",
+    "ratings": 4.8,
+    "reviewCount": 67,
+    "startingCity": "Delhi NCR",
+    "bestFor": "Families, Wildlife Lovers & Corporate Weekend Groups",
+    "heroImage": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/1.jpg",
+        "caption": "Jim Corbett National Park Jeep Safari & Forest Trail"
+      },
+      {
+        "src": "/content/destinations/uttarakhand/1.jpg",
+        "caption": "Naini Lake & Kumaon Hills, Nainital"
+      }
+    ],
+    "overview": "Combine thrilling Bengal Tiger & wildlife spotting in Jim Corbett National Park with a scenic lake getaway in Nainital. Ideal 3D/2N weekend escape from Delhi NCR with resort stay, meals, and private AC cab.",
+    "highlights": [
+      "Morning Open Gypsy Jungle Safari in Jhirna, Bijrani, or Dhela zone",
+      "Garjiya Devi Temple & Corbett Falls sightseeing",
+      "Naini Lake boating, Mall Road & Naina Devi Temple in Nainital",
+      "Verified jungle resort + private AC Sedan, Innova Crysta, or Tempo Traveller"
+    ],
+    "inclusions": [
+      "2 Nights verified resort/hotel stay (1N Jim Corbett Resort + 1N Nainital) on twin sharing.",
+      "Daily Breakfast & Dinner.",
+      "Private AC Sedan/SUV/Tempo Traveller for the complete Delhi–Corbett–Nainital–Delhi route.",
+      "Highway tolls, Uttarakhand state tax, parking & driver allowance (including tax)."
+    ],
+    "exclusions": [
+      "Official Corbett Gypsy Safari permit fee (assisted at actuals based on zone availability), boating & lunches."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi NCR to Jim Corbett (245 km) & Garjiya Temple",
+        "location": "Jim Corbett / Ramnagar",
+        "description": "Morning 6:30 AM pickup from Delhi NCR. Check into your Corbett resort by afternoon, visit Garjiya Devi Temple and Corbett Museum, and enjoy bonfire/evening leisure at the resort."
+      },
+      {
+        "dayNumber": 2,
+        "title": "Morning Corbett Jungle Safari & Drive to Nainital",
+        "location": "Nainital",
+        "description": "Early 5:45 AM open Gypsy Safari inside Corbett buffer/core zone. Return for breakfast, then drive up to Nainital (2 hrs) via Corbett Falls. Evening Naini Lake & Mall Road."
+      },
+      {
+        "dayNumber": 3,
+        "title": "Nainital Viewpoints & Return to Delhi NCR",
+        "location": "Nainital / Delhi",
+        "description": "Morning visit to Snow View Point & Naina Devi Temple, followed by a relaxed drive back to Delhi NCR (~6.5 hrs) by evening."
+      }
+    ],
+    "season": "November – June | Peak Winter & Safari Season",
+    "faqs": [
+      {
+        "question": "Is the Jim Corbett Gypsy Safari included or booked separately?",
+        "answer": "We assist with official online Corbett Gypsy Safari permit booking in Jhirna, Bijrani, Dhela, or Garjiya zones at government rates—just share guest ID details at booking time."
+      }
+    ],
+    "seoTitle": "Jim Corbett Safari & Nainital Tour 3D/2N from ₹8,499",
+    "seoDescription": "Book 3D/2N Jim Corbett Jungle Safari & Nainital weekend tour from Delhi starting ₹8,499/person with resort stay, meals & private AC cab."
+  },
+  {
+    "id": "pkg-kainchi-dham-nainital-3d2n",
+    "displayOrder": 7,
+    "slug": "kainchi-dham-neem-karoli-baba-nainital-tour-package-3d2n",
+    "title": "Kainchi Dham (Neem Karoli Baba) & Nainital Tour Package (3D/2N)",
+    "destination": "Kainchi Dham & Nainital",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 7999,
+    "originalPrice": 10499,
+    "tripType": [
+      "Spiritual",
+      "Family",
+      "Weekend"
+    ],
+    "hotelCategory": "Standard 3★",
+    "ratings": 4.9,
+    "reviewCount": 84,
+    "startingCity": "Delhi NCR",
+    "bestFor": "Devotees, Families & Delhi NCR Weekend Travellers",
+    "heroImage": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/kainchi-dham.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/kainchi-dham.jpg",
+        "caption": "Shri Kainchi Dham Ashram, Neem Karoli Baba Temple"
+      },
+      {
+        "src": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/lake-valley-view.jpg",
+        "caption": "Naini Lake & Kumaon Hills View, Nainital"
+      }
+    ],
+    "overview": "Experience a peaceful spiritual retreat to Shri Kainchi Dham Ashram (Neem Karoli Baba Mandir) paired with Nainital's Naini Lake, Snow View Point, Bhimtal, and Mall Road in a comfortable 3D/2N private cab tour from Delhi NCR.",
+    "highlights": [
+      "Early morning darshan at Shri Kainchi Dham Ashram (Neem Karoli Baba Temple)",
+      "Naini Lake boating, Naina Devi Temple & Mall Road evening stroll",
+      "Snow View Point, Lover's Point, Bhimtal & Sattal sightseeing",
+      "Clean verified 3★ hotel stay + private AC Sedan, Innova Crysta, or Tempo Traveller"
+    ],
+    "inclusions": [
+      "2 Nights verified hotel stay in Nainital/Bhimtal on twin sharing.",
+      "Daily Breakfast & Dinner.",
+      "Private AC Sedan/SUV/Tempo Traveller for complete Delhi–Kainchi Dham–Nainital–Delhi circuit.",
+      "All highway tolls, state entry taxes, parking & driver allowance (including tax)."
+    ],
+    "exclusions": [
+      "Naini Lake boating tickets, Snow View ropeway tickets, personal temple offerings & lunches."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi NCR to Nainital via Kathgodam (310 km)",
+        "location": "Nainital",
+        "description": "Early 6:00 AM pickup from Delhi/Noida/Gurugram via NH9. Reach Nainital by afternoon, check into your hotel, and enjoy an evening walk at Mall Road, Tibetan Market, and Naina Devi Temple."
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kainchi Dham Darshan & Nainital–Bhimtal Sightseeing",
+        "location": "Kainchi Dham / Nainital",
+        "description": "Early morning drive (45 mins) to Shri Kainchi Dham Ashram for peaceful Neem Karoli Baba darshan. Return via Bhimtal Lake, Naukuchiatal, and Snow View Point, followed by Naini Lake boating."
+      },
+      {
+        "dayNumber": 3,
+        "title": "Hanuman Garhi Morning View & Return to Delhi NCR",
+        "location": "Nainital / Delhi",
+        "description": "Visit Hanuman Garhi and Cave Garden after breakfast, then drive back to Delhi NCR (~6.5 hrs) with evening drop at your doorstep."
+      }
+    ],
+    "season": "Year-round | Best Oct – Jun",
+    "faqs": [
+      {
+        "question": "What is the best time to reach Kainchi Dham for darshan without heavy rush?",
+        "answer": "Reaching Kainchi Dham between 6:30 AM and 8:30 AM on weekdays gives the smoothest darshan experience. Our driver plans Day 2 pickup early so you beat the highway and ashram queue."
+      }
+    ],
+    "seoTitle": "Kainchi Dham & Nainital Tour Package 3D/2N from ₹7,999",
+    "seoDescription": "Book 3D/2N Kainchi Dham (Neem Karoli Baba) & Nainital tour package from Delhi starting ₹7,999/person with hotel, meals & private AC cab."
+  },
+  {
     "id": "pkg-mathura-vrindavan-agra-3d2n",
     "displayOrder": 7,
     "slug": "mathura-vrindavan-agra-taj-mahal-tour-package-3d2n",
