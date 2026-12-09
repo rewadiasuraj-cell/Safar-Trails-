@@ -7,6 +7,12 @@
     <priority>1.00</priority>
   </url>
   <url>
+    <loc>https://safartrails.co.in/packages</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://safartrails.co.in/ai-planner</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -25,13 +31,31 @@
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://safartrails.co.in/packages</loc>
+    <loc>https://safartrails.co.in/family-tour-packages</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://safartrails.co.in/honeymoon-packages</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://safartrails.co.in/spiritual-yatra-packages</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://safartrails.co.in/tempo-traveller</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://safartrails.co.in/weekend-getaways</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
@@ -170,6 +194,12 @@
   </url>
   <url>
     <loc>https://safartrails.co.in/destinations/vietnam</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://safartrails.co.in/international-tour-packages</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>

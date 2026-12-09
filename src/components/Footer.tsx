@@ -194,6 +194,51 @@ export const Footer: React.FC<FooterProps> = ({
               </li>
               <li>
                 <a
+                  href="/honeymoon-packages"
+                  onClick={(e) => handleLinkClick(e, 'honeymoon-packages')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Honeymoon Packages
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/family-tour-packages"
+                  onClick={(e) => handleLinkClick(e, 'family-tour-packages')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Family Tour Packages
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/weekend-getaways"
+                  onClick={(e) => handleLinkClick(e, 'weekend-getaways')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Weekend Getaways
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/spiritual-yatra-packages"
+                  onClick={(e) => handleLinkClick(e, 'spiritual-yatra-packages')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Spiritual &amp; Yatra Packages
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/international-tour-packages"
+                  onClick={(e) => handleLinkClick(e, 'international-tour-packages')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  International Packages
+                </a>
+              </li>
+              <li>
+                <a
                   href="/cab-service"
                   onClick={(e) => handleLinkClick(e, 'cab-service')}
                   className="hover:text-luxury-gold transition-colors cursor-pointer"

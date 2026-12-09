@@ -130,6 +130,11 @@ const SITE_NAV_LINKS = [
   { label: 'Safar Trails home', href: '/' },
   { label: 'All India destinations', href: '/destinations' },
   { label: 'All holiday packages', href: '/packages' },
+  { label: 'Honeymoon tour packages', href: '/honeymoon-packages' },
+  { label: 'Family holiday packages', href: '/family-tour-packages' },
+  { label: 'Weekend getaways from Delhi', href: '/weekend-getaways' },
+  { label: 'Spiritual & yatra packages', href: '/spiritual-yatra-packages' },
+  { label: 'International tour packages', href: '/international-tour-packages' },
   { label: 'Outstation cab & taxi service Delhi', href: '/cab-service' },
   { label: 'Tempo traveller rental Delhi', href: '/tempo-traveller' },
   { label: 'Same-day & local sightseeing tours', href: '/sightseeing-tours' },
@@ -236,19 +241,53 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/packages',
-    title: 'India & Global Holiday Packages – Curated Tours | Safar Trails',
+    title: 'India & Global Holiday Packages – 46+ Curated Tours | Safar Trails',
     description:
-      'Compare 38+ curated India & global holiday packages from ₹7,500 with day-wise itineraries, verified stays & clear pricing. Customise to your dates!',
+      'Compare 46+ curated India & global holiday packages from ₹7,499 with day-wise itineraries, verified stays & clear pricing. Customise to your dates!',
     keywords:
-      'India holiday packages, outstation cab tour packages, Delhi to Shimla Manali Rajasthan Kashmir packages, custom family honeymoon tours',
+      'India holiday packages, India tour packages, honeymoon packages India, family tour packages, weekend getaways from Delhi, Chardham Yatra package, Safar Trails packages',
     h1: 'India & Global Holiday Packages',
     intro:
-      'Each package below is a starting point, not a fixed menu. Day counts, hotel categories, transport and add-ons can all be adjusted — tell us your dates and we will send a revised itinerary with pricing.',
-    // A hub page that lists none of the things it is a hub for is not a hub. This
-    // page previously linked to ten destinations and zero packages in the
-    // crawlable HTML, which left most packages with a single inbound internal
-    // link and three with none at all.
-    relatedLinks: allPackageLinks(),
+      'Browse 46+ hand-planned holiday packages across India and abroad — Kashmir, Manali, Rajasthan, Kerala, Uttarakhand, Goa, Andaman, Dubai, Bali, Thailand and Vietnam. Day counts, hotel categories, transport and add-ons can all be adjusted to your dates.',
+    sections: [
+      {
+        heading: 'Browse tour packages by travel theme',
+        bullets: [
+          'Honeymoon Packages: Kashmir houseboats, Bali villas, Kerala backwaters, Goa & Andaman beaches.',
+          'Family Tour Packages: Rajasthan heritage forts, Jim Corbett safari, Himachal & Amritsar.',
+          'Weekend Getaways from Delhi: Kainchi Dham, Nainital, Jim Corbett, Shimla, Mathura-Agra & Khatu Shyam.',
+          'Spiritual & Yatra Packages: Chardham Yatra, Varanasi-Ayodhya, Kainchi Dham & Khatu Shyam-Salasar.',
+          'International Holiday Packages: Dubai, Bali, Thailand & Vietnam with visa & airport transfer support.',
+        ],
+      },
+      {
+        heading: 'Top-selling tour package price comparison',
+        bullets: packagesData.slice(0, 12).map(
+          (pkg) =>
+            `${pkg.title} (${pkg.durationDays}D/${pkg.durationNights}N) — Starting ₹${pkg.startingPrice.toLocaleString('en-IN')}/person (${pkg.hotelCategory}, ${pkg.season}).`,
+        ),
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I customise hotel category, trip duration or pickup city in any Safar Trails package?',
+        answer:
+          'Yes! Every package on Safar Trails is 100% customisable — you can upgrade from 3★ to 4★/5★ hotels, add extra nights, or choose Sedan, Innova Crysta or Tempo Traveller.',
+      },
+      {
+        question: 'Are taxes, tolls and driver allowance included in package prices?',
+        answer:
+          'Yes, Safar Trails prices include GST and clearly list all highway tolls, parking, state entry taxes, and driver allowance in the written quote.',
+      },
+    ],
+    relatedLinks: [
+      { label: 'Honeymoon Tour Packages', href: '/honeymoon-packages' },
+      { label: 'Family Holiday Packages', href: '/family-tour-packages' },
+      { label: 'Weekend Getaways from Delhi', href: '/weekend-getaways' },
+      { label: 'Spiritual & Yatra Packages', href: '/spiritual-yatra-packages' },
+      { label: 'International Tour Packages', href: '/international-tour-packages' },
+      ...allPackageLinks(),
+    ],
     extraSchema: () => [
       itemListSchema(
         'All Safar Trails Holiday Packages',
@@ -258,7 +297,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
         })),
       ),
     ],
-    priority: 0.9,
+    priority: 0.95,
     changefreq: 'weekly',
   },
   {
@@ -490,6 +529,217 @@ const STATIC_PAGES: StaticPageSpec[] = [
         lowPrice: 2499,
         highPrice: 12000,
       }),
+    ],
+    priority: 0.85,
+    changefreq: 'weekly',
+  },
+  {
+    path: '/honeymoon-packages',
+    title: 'Honeymoon Tour Packages India & Abroad – Couples | Safar Trails',
+    description:
+      'Book romantic honeymoon packages for Kashmir, Manali, Bali, Kerala, Goa, Andaman & Udaipur with private cabs, verified stays & candlelight dinners.',
+    keywords:
+      'honeymoon packages India, Kashmir honeymoon package, Manali honeymoon package from Delhi, Bali honeymoon tour, Kerala honeymoon package',
+    h1: 'Honeymoon Tour Packages in India & Abroad',
+    intro:
+      'Hand-planned romantic honeymoon itineraries across Kashmir, Manali, Kerala, Goa, Andaman, Udaipur and Bali with private transfers, verified boutique stays and special couple inclusions.',
+    sections: [
+      {
+        heading: 'Top honeymoon packages & starting prices',
+        bullets: packagesData
+          .filter((pkg) => pkg.tripType.includes('Honeymoon') || pkg.tripType.includes('Couple'))
+          .map(
+            (pkg) =>
+              `${pkg.title} (${pkg.durationDays}D/${pkg.durationNights}N) — Starting ₹${pkg.startingPrice.toLocaleString('en-IN')}/person.`,
+          ),
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which are the best honeymoon destinations in India for winter?',
+        answer:
+          'Kashmir, Manali, Kerala, Goa, Andaman Islands, and Udaipur are top-rated winter honeymoon picks with verified stays and private AC cabs.',
+      },
+    ],
+    relatedLinks: packagesData
+      .filter((pkg) => pkg.tripType.includes('Honeymoon') || pkg.tripType.includes('Couple'))
+      .map((pkg) => ({ label: pkg.title, href: `/tour-packages/${pkg.slug}` })),
+    extraSchema: () => [
+      itemListSchema(
+        'Safar Trails Honeymoon Tour Packages',
+        packagesData
+          .filter((pkg) => pkg.tripType.includes('Honeymoon') || pkg.tripType.includes('Couple'))
+          .map((pkg) => ({ name: pkg.title, url: `/tour-packages/${pkg.slug}` })),
+      ),
+    ],
+    priority: 0.9,
+    changefreq: 'weekly',
+  },
+  {
+    path: '/family-tour-packages',
+    title: 'Family Holiday & Tour Packages in India | Safar Trails',
+    description:
+      'Explore kid-friendly & senior-friendly India family tour packages to Rajasthan, Himachal, Uttarakhand, Jim Corbett, Kerala & Kashmir from ₹7,499.',
+    keywords:
+      'family tour packages India, family holiday packages from Delhi, Rajasthan family tour, Himachal family package, Jim Corbett family tour',
+    h1: 'Family Holiday & Tour Packages India',
+    intro:
+      'Comfortable multi-day family itineraries with verified 3★/4★ hotels, relaxed pacing, private Innova Crysta or Tempo Traveller, and 24x7 WhatsApp support.',
+    sections: [
+      {
+        heading: 'Popular family tour packages',
+        bullets: packagesData
+          .filter((pkg) => pkg.tripType.includes('Family'))
+          .slice(0, 12)
+          .map(
+            (pkg) =>
+              `${pkg.title} (${pkg.durationDays}D/${pkg.durationNights}N) — Starting ₹${pkg.startingPrice.toLocaleString('en-IN')}/person.`,
+          ),
+      },
+    ],
+    faqs: [
+      {
+        question: 'What vehicle options do you offer for family tour packages?',
+        answer:
+          'Families can choose AC Sedans (up to 4 guests), Maruti Ertiga or Toyota Innova Crysta (6–7 guests), or 9/12/17-seater Tempo Travellers.',
+      },
+    ],
+    relatedLinks: packagesData
+      .filter((pkg) => pkg.tripType.includes('Family'))
+      .map((pkg) => ({ label: pkg.title, href: `/tour-packages/${pkg.slug}` })),
+    extraSchema: () => [
+      itemListSchema(
+        'Safar Trails Family Tour Packages',
+        packagesData
+          .filter((pkg) => pkg.tripType.includes('Family'))
+          .map((pkg) => ({ name: pkg.title, url: `/tour-packages/${pkg.slug}` })),
+      ),
+    ],
+    priority: 0.9,
+    changefreq: 'weekly',
+  },
+  {
+    path: '/weekend-getaways',
+    title: 'Weekend Getaways from Delhi NCR (2D–4D) from ₹7,499 | Safar Trails',
+    description:
+      'Book 2-to-4 day weekend trips from Delhi to Kainchi Dham, Jim Corbett, Nainital, Shimla, Mathura-Agra, Khatu Shyam Ji & Jaipur with private cab & hotel.',
+    keywords:
+      'weekend getaways from Delhi, 3 day trip from Delhi, Nainital weekend package, Jim Corbett weekend tour, Kainchi Dham weekend package',
+    h1: 'Weekend Getaways & Short Tours from Delhi NCR',
+    intro:
+      'Crisp 2-to-4 day road trips from Delhi NCR to Kainchi Dham, Jim Corbett, Nainital, Shimla, Mathura-Agra, Khatu Shyam Ji and Jaipur with verified hotels and private AC cabs.',
+    sections: [
+      {
+        heading: 'Top weekend getaways from Delhi NCR',
+        bullets: packagesData
+          .filter((pkg) => pkg.tripType.includes('Weekend') || pkg.durationDays <= 4)
+          .map(
+            (pkg) =>
+              `${pkg.title} (${pkg.durationDays}D/${pkg.durationNights}N) — Starting ₹${pkg.startingPrice.toLocaleString('en-IN')}/person.`,
+          ),
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which weekend trips from Delhi fit in 3 days / 2 nights?',
+        answer:
+          'Kainchi Dham & Nainital, Jim Corbett Safari & Nainital, Shimla Kufri, Mathura-Vrindavan-Agra, and Khatu Shyam Ji-Salasar-Jaipur fit comfortably in 3D/2N.',
+      },
+    ],
+    relatedLinks: packagesData
+      .filter((pkg) => pkg.tripType.includes('Weekend') || pkg.durationDays <= 4)
+      .map((pkg) => ({ label: pkg.title, href: `/tour-packages/${pkg.slug}` })),
+    extraSchema: () => [
+      itemListSchema(
+        'Safar Trails Weekend Getaways from Delhi',
+        packagesData
+          .filter((pkg) => pkg.tripType.includes('Weekend') || pkg.durationDays <= 4)
+          .map((pkg) => ({ name: pkg.title, url: `/tour-packages/${pkg.slug}` })),
+      ),
+    ],
+    priority: 0.9,
+    changefreq: 'weekly',
+  },
+  {
+    path: '/spiritual-yatra-packages',
+    title: 'Spiritual & Pilgrimage Yatra Packages India | Safar Trails',
+    description:
+      'Book trusted Chardham Yatra, Kainchi Dham, Khatu Shyam Ji, Varanasi-Ayodhya & Mathura-Vrindavan pilgrimage packages with verified stays & private cabs.',
+    keywords:
+      'spiritual tour packages India, Chardham Yatra package, Kainchi Dham package, Khatu Shyam Salasar package, Varanasi Ayodhya tour',
+    h1: 'Spiritual & Pilgrimage Yatra Packages India',
+    intro:
+      'Trusted pilgrimage tours with early-morning darshan planning, clean family hotels and experienced drivers for Chardham Yatra, Kainchi Dham, Khatu Shyam Ji, Varanasi-Ayodhya and Mathura-Vrindavan.',
+    sections: [
+      {
+        heading: 'Popular pilgrimage & yatra packages',
+        bullets: packagesData
+          .filter((pkg) => pkg.tripType.includes('Spiritual'))
+          .map(
+            (pkg) =>
+              `${pkg.title} (${pkg.durationDays}D/${pkg.durationNights}N) — Starting ₹${pkg.startingPrice.toLocaleString('en-IN')}/person.`,
+          ),
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do pilgrimage packages include pure-veg meals and darshan timing support?',
+        answer:
+          'Yes, our drivers plan early-morning temple arrivals to avoid peak queues and arrange clean pure-veg stays and meals.',
+      },
+    ],
+    relatedLinks: packagesData
+      .filter((pkg) => pkg.tripType.includes('Spiritual'))
+      .map((pkg) => ({ label: pkg.title, href: `/tour-packages/${pkg.slug}` })),
+    extraSchema: () => [
+      itemListSchema(
+        'Safar Trails Spiritual & Yatra Packages',
+        packagesData
+          .filter((pkg) => pkg.tripType.includes('Spiritual'))
+          .map((pkg) => ({ name: pkg.title, url: `/tour-packages/${pkg.slug}` })),
+      ),
+    ],
+    priority: 0.9,
+    changefreq: 'weekly',
+  },
+  {
+    path: '/international-tour-packages',
+    title: 'International Holiday Packages from India – Dubai, Bali, Thailand | Safar Trails',
+    description:
+      'Book affordable international tour packages from India to Dubai, Bali, Thailand & Vietnam with airport transfers, hotels, sightseeing & visa assistance.',
+    keywords:
+      'international tour packages from India, Dubai tour package, Bali honeymoon package, Thailand tour package, Vietnam tour package',
+    h1: 'International Holiday Packages from India',
+    intro:
+      'Hassle-free international tours to Dubai, Bali, Thailand and Vietnam with airport transfers, island tours, visa guidance and Indian-friendly hotels.',
+    sections: [
+      {
+        heading: 'Top international holiday packages',
+        bullets: packagesData
+          .filter((pkg) => ['dubai', 'bali', 'thailand', 'vietnam'].includes(pkg.destinationSlug || ''))
+          .map(
+            (pkg) =>
+              `${pkg.title} (${pkg.durationDays}D/${pkg.durationNights}N) — Starting ₹${pkg.startingPrice.toLocaleString('en-IN')}/person.`,
+          ),
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do international packages include visa assistance and airport transfers?',
+        answer:
+          'Yes, all international packages include airport transfers, guided sightseeing, and visa documentation support.',
+      },
+    ],
+    relatedLinks: packagesData
+      .filter((pkg) => ['dubai', 'bali', 'thailand', 'vietnam'].includes(pkg.destinationSlug || ''))
+      .map((pkg) => ({ label: pkg.title, href: `/tour-packages/${pkg.slug}` })),
+    extraSchema: () => [
+      itemListSchema(
+        'Safar Trails International Tour Packages',
+        packagesData
+          .filter((pkg) => ['dubai', 'bali', 'thailand', 'vietnam'].includes(pkg.destinationSlug || ''))
+          .map((pkg) => ({ name: pkg.title, url: `/tour-packages/${pkg.slug}` })),
+      ),
     ],
     priority: 0.85,
     changefreq: 'weekly',

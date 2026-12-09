@@ -41,6 +41,7 @@ const LocalPackageDetailPage = lazy(() => import('./components/Packages/PackageD
 const DestinationDetailRoute = lazy(() => import('./components/routes/DestinationDetailRoute').then(m => ({ default: m.DestinationDetailRoute })));
 const GuideArticleRoute = lazy(() => import('./components/routes/GuideArticleRoute').then(m => ({ default: m.GuideArticleRoute })));
 const CabServicesPage = lazy(() => import('./components/CabServicesPage').then(m => ({ default: m.CabServicesPage })));
+const PackageCategoryPage = lazy(() => import('./components/Packages/PackageCategoryPage').then(m => ({ default: m.PackageCategoryPage })));
 
 // Lightweight section skeleton for smooth progressive hydration
 function SectionSkeleton() {
@@ -60,6 +61,11 @@ const VIEW_TO_PATH: Record<string, string> = {
   'cab-service': '/cab-service',
   'tempo-traveller': '/tempo-traveller',
   'sightseeing-tours': '/sightseeing-tours',
+  'honeymoon-packages': '/honeymoon-packages',
+  'family-tour-packages': '/family-tour-packages',
+  'weekend-getaways': '/weekend-getaways',
+  'spiritual-yatra-packages': '/spiritual-yatra-packages',
+  'international-tour-packages': '/international-tour-packages',
 };
 
 // Maps the current URL back to the legacy view id used for nav active-state highlighting
@@ -76,6 +82,11 @@ function pathToView(pathname: string): string {
   if (pathname === '/cab-service') return 'cab-service';
   if (pathname === '/tempo-traveller') return 'tempo-traveller';
   if (pathname === '/sightseeing-tours') return 'sightseeing-tours';
+  if (pathname === '/honeymoon-packages') return 'honeymoon-packages';
+  if (pathname === '/family-tour-packages') return 'family-tour-packages';
+  if (pathname === '/weekend-getaways') return 'weekend-getaways';
+  if (pathname === '/spiritual-yatra-packages') return 'spiritual-yatra-packages';
+  if (pathname === '/international-tour-packages') return 'international-tour-packages';
   return 'home';
 }
 
@@ -505,6 +516,13 @@ export default function App() {
               </div>
             }
           />
+
+          {/* ROUTE: PACKAGE THEME HUBS (Yatra-style category SEO pages) */}
+          <Route path="/honeymoon-packages" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><PackageCategoryPage category="honeymoon" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/family-tour-packages" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><PackageCategoryPage category="family" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/weekend-getaways" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><PackageCategoryPage category="weekend" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/spiritual-yatra-packages" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><PackageCategoryPage category="spiritual" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/international-tour-packages" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><PackageCategoryPage category="international" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
 
           {/* Unknown paths render a real, noindex 404 page rather than silently
               redirecting to Home, which Google reads as a soft 404. */}
