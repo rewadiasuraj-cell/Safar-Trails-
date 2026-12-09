@@ -40,6 +40,7 @@ const PolicyModals = lazy(() => import('./components/PolicyModals').then(m => ({
 const LocalPackageDetailPage = lazy(() => import('./components/Packages/PackageDetailPage').then(m => ({ default: m.PackageDetailPage })));
 const DestinationDetailRoute = lazy(() => import('./components/routes/DestinationDetailRoute').then(m => ({ default: m.DestinationDetailRoute })));
 const GuideArticleRoute = lazy(() => import('./components/routes/GuideArticleRoute').then(m => ({ default: m.GuideArticleRoute })));
+const CabServicesPage = lazy(() => import('./components/CabServicesPage').then(m => ({ default: m.CabServicesPage })));
 
 // Lightweight section skeleton for smooth progressive hydration
 function SectionSkeleton() {
@@ -56,6 +57,9 @@ const VIEW_TO_PATH: Record<string, string> = {
   blog: '/guides',
   'why-us': '/about-us',
   'contact-us': '/contact-us',
+  'cab-service': '/cab-service',
+  'tempo-traveller': '/tempo-traveller',
+  'sightseeing-tours': '/sightseeing-tours',
 };
 
 // Maps the current URL back to the legacy view id used for nav active-state highlighting
@@ -69,6 +73,9 @@ function pathToView(pathname: string): string {
   if (pathname.startsWith('/guides/') || pathname.startsWith('/blog/')) return 'guide-detail';
   if (pathname === '/about-us') return 'why-us';
   if (pathname === '/contact-us') return 'contact-us';
+  if (pathname === '/cab-service') return 'cab-service';
+  if (pathname === '/tempo-traveller') return 'tempo-traveller';
+  if (pathname === '/sightseeing-tours') return 'sightseeing-tours';
   return 'home';
 }
 
@@ -447,6 +454,54 @@ export default function App() {
             element={
               <div className="pt-20">
                 <ContactUs onOpenQuoteModal={handleOpenQuoteModal} />
+              </div>
+            }
+          />
+
+          {/* ROUTE: OUTSTATION CAB SERVICE */}
+          <Route
+            path="/cab-service"
+            element={
+              <div className="pt-20">
+                <Suspense fallback={<SectionSkeleton />}>
+                  <CabServicesPage
+                    mode="cab"
+                    onNavigate={handleNavigate}
+                    onRequestQuote={(summary, dest) => handleOpenQuoteModal(summary, dest)}
+                  />
+                </Suspense>
+              </div>
+            }
+          />
+
+          {/* ROUTE: TEMPO TRAVELLER RENTAL */}
+          <Route
+            path="/tempo-traveller"
+            element={
+              <div className="pt-20">
+                <Suspense fallback={<SectionSkeleton />}>
+                  <CabServicesPage
+                    mode="tempo"
+                    onNavigate={handleNavigate}
+                    onRequestQuote={(summary, dest) => handleOpenQuoteModal(summary, dest)}
+                  />
+                </Suspense>
+              </div>
+            }
+          />
+
+          {/* ROUTE: SIGHTSEEING TOURS */}
+          <Route
+            path="/sightseeing-tours"
+            element={
+              <div className="pt-20">
+                <Suspense fallback={<SectionSkeleton />}>
+                  <CabServicesPage
+                    mode="sightseeing"
+                    onNavigate={handleNavigate}
+                    onRequestQuote={(summary, dest) => handleOpenQuoteModal(summary, dest)}
+                  />
+                </Suspense>
               </div>
             }
           />

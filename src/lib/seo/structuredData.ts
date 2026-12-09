@@ -330,6 +330,40 @@ export function itemListSchema(
   };
 }
 
+export function taxiServiceSchema(params: {
+  name: string;
+  description: string;
+  path: string;
+  serviceType: string;
+  lowPrice: number;
+  highPrice: number;
+}): JsonLd {
+  return {
+    '@type': 'Service',
+    name: params.name,
+    serviceType: params.serviceType,
+    description: params.description,
+    url: absoluteUrl(params.path),
+    provider: { '@id': ORGANIZATION_ID },
+    areaServed: [
+      { '@type': 'City', name: 'New Delhi' },
+      { '@type': 'AdministrativeArea', name: 'Delhi NCR' },
+      { '@type': 'State', name: 'Rajasthan' },
+      { '@type': 'State', name: 'Uttarakhand' },
+      { '@type': 'State', name: 'Himachal Pradesh' },
+      { '@type': 'State', name: 'Uttar Pradesh' },
+      { '@type': 'Country', name: 'India' },
+    ],
+    offers: {
+      '@type': 'AggregateOffer',
+      priceCurrency: 'INR',
+      lowPrice: params.lowPrice,
+      highPrice: params.highPrice,
+      availability: 'https://schema.org/InStock',
+    },
+  };
+}
+
 /** Wraps the page's blocks into one @graph document, the form Google prefers. */
 export function buildGraph(blocks: (JsonLd | null | undefined)[]): string {
   return JSON.stringify({

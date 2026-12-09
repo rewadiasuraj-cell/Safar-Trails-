@@ -28,6 +28,7 @@ import {
   JsonLd,
   touristDestinationSchema,
   touristTripSchema,
+  taxiServiceSchema,
   travelAgencySchema,
   webSiteSchema,
 } from './structuredData';
@@ -129,6 +130,9 @@ const SITE_NAV_LINKS = [
   { label: 'Safar Trails home', href: '/' },
   { label: 'All India destinations', href: '/destinations' },
   { label: 'All holiday packages', href: '/packages' },
+  { label: 'Outstation cab & taxi service Delhi', href: '/cab-service' },
+  { label: 'Tempo traveller rental Delhi', href: '/tempo-traveller' },
+  { label: 'Same-day & local sightseeing tours', href: '/sightseeing-tours' },
   { label: 'India travel guides', href: '/guides' },
   { label: 'Plan a trip with the AI planner', href: '/ai-planner' },
   { label: 'About Safar Trails', href: '/about-us' },
@@ -347,6 +351,148 @@ const STATIC_PAGES: StaticPageSpec[] = [
     priority: 0.0,
     changefreq: 'monthly',
     robots: NOINDEX,
+  },
+  {
+    path: '/cab-service',
+    title: 'Outstation Cab & Taxi Service in Delhi NCR – ₹11/km | Safar Trails',
+    description:
+      'Book reliable outstation cabs, airport transfers & Innova Crysta taxi service from Delhi NCR starting ₹11/km. Verified drivers, zero hidden charges. Call 8076665782.',
+    keywords:
+      'outstation cab service Delhi, taxi service in Delhi NCR, Innova Crysta on rent Delhi, Delhi to Agra cab fare, Delhi to Jaipur taxi, Safar Trails cabs',
+    h1: 'Outstation Cab & Taxi Service in Delhi NCR',
+    intro:
+      'Book clean AC Sedans (₹11/km), Maruti Ertiga (₹14/km), Toyota Innova Crysta (₹18/km) and Luxury SUVs from New Delhi for outstation highway trips, IGI Airport transfers and multi-city India tours with transparent per-km billing.',
+    sections: [
+      {
+        heading: 'Per-km outstation cab rates from Delhi NCR',
+        bullets: [
+          'AC Sedan (Swift Dzire / Aura, 4+1): ₹11/km (min 250 km/day), driver allowance ₹300/day.',
+          'AC SUV (Maruti Ertiga, 6+1): ₹14/km (min 250 km/day), driver allowance ₹400/day.',
+          'AC Toyota Innova Crysta (6/7+1): ₹18/km (min 250 km/day), driver allowance ₹500/day.',
+          'Luxury SUV (Toyota Fortuner, 6+1): ₹35/km (min 250 km/day), driver allowance ₹600/day.',
+        ],
+      },
+      {
+        heading: 'Popular outstation taxi routes',
+        bullets: [
+          'Delhi to Agra Taj Mahal cab (230 km) — Sedan from ₹4,999, Innova Crysta from ₹7,999.',
+          'Delhi to Jaipur Pink City cab (280 km) — Sedan from ₹5,499, Innova Crysta from ₹8,999.',
+          'Delhi to Kainchi Dham & Nainital cab (310 km) — Sedan from ₹7,499, Innova Crysta from ₹11,999.',
+          'Delhi to Jim Corbett Safari cab (245 km) — Sedan from ₹6,499, Innova Crysta from ₹10,499.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How is outstation cab fare calculated from Delhi?',
+        answer:
+          'Outstation taxi fare is billed per kilometer (minimum 250 km per calendar day) plus daily driver allowance, highway tolls, state entry tax, and parking at actuals — or as a fixed all-inclusive quote.',
+      },
+      {
+        question: 'Do you provide 24x7 IGI Airport and New Delhi Railway Station cab pickup?',
+        answer:
+          'Yes, Safar Trails provides 24x7 pickup and drop at IGI Airport T1, T2, T3 and New Delhi / Old Delhi / Anand Vihar railway stations.',
+      },
+    ],
+    extraSchema: () => [
+      taxiServiceSchema({
+        name: 'Safar Trails Outstation Cab & Taxi Service Delhi NCR',
+        description:
+          '24x7 outstation taxi, Innova Crysta rental and IGI airport transfer service from New Delhi starting ₹11/km.',
+        path: '/cab-service',
+        serviceType: 'Outstation Taxi & Car Rental Service',
+        lowPrice: 2499,
+        highPrice: 35000,
+      }),
+    ],
+    priority: 0.9,
+    changefreq: 'weekly',
+  },
+  {
+    path: '/tempo-traveller',
+    title: 'Tempo Traveller & Force Urbania on Rent in Delhi – ₹22/km | Safar Trails',
+    description:
+      'Hire 9, 12, 17, 20 & 26-seater AC Tempo Traveller & Force Urbania in Delhi NCR starting ₹22/km for Manali, Chardham, Rajasthan & corporate group tours.',
+    keywords:
+      'tempo traveller on rent in Delhi, 12 seater tempo traveller Delhi, 17 seater tempo traveller fare, Force Urbania rental Delhi, group tour bus Delhi',
+    h1: 'Tempo Traveller & Force Urbania Rental in Delhi NCR',
+    intro:
+      'Travel together in comfort with Safar Trails’ 9, 12, 17, 20 and 26-seater pushback AC Tempo Travellers and Luxury Force Urbania vans — ideal for family holidays, Chardham Yatra, hill stations and corporate offsites from Delhi NCR.',
+    sections: [
+      {
+        heading: 'Tempo Traveller & Force Urbania per-km fare chart',
+        bullets: [
+          '9-Seater Maharaja Tempo Traveller: ₹22/km (min 250 km/day), driver allowance ₹500/day.',
+          '12-Seater Pushback Tempo Traveller: ₹24/km (min 250 km/day), driver allowance ₹500/day.',
+          '17-Seater AC Tempo Traveller: ₹26/km (min 250 km/day), driver allowance ₹600/day.',
+          '20 & 26-Seater Tempo Traveller: ₹30–34/km (min 250 km/day), driver allowance ₹700/day.',
+          'Luxury Force Urbania (12/17-Seater): ₹34/km (min 250 km/day), driver allowance ₹700/day.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which Tempo Traveller size is best for Himachal, Uttarakhand or Rajasthan group trips?',
+        answer:
+          'For 8–12 travellers we recommend a 12-Seater Maharaja/Pushback Tempo Traveller for generous luggage space; for 13–17 travellers choose our 17-Seater AC Tempo Traveller or Luxury Force Urbania.',
+      },
+    ],
+    extraSchema: () => [
+      taxiServiceSchema({
+        name: 'Safar Trails Tempo Traveller & Force Urbania Rental Delhi',
+        description:
+          '9 to 26-seater AC Tempo Traveller and Force Urbania group vehicle rental from Delhi NCR starting ₹22/km.',
+        path: '/tempo-traveller',
+        serviceType: 'Tempo Traveller & Group Bus Rental',
+        lowPrice: 5500,
+        highPrice: 65000,
+      }),
+    ],
+    priority: 0.9,
+    changefreq: 'weekly',
+  },
+  {
+    path: '/sightseeing-tours',
+    title: 'Same-Day & Local Sightseeing Cab Tours – Delhi, Agra, Jaipur | Safar Trails',
+    description:
+      'Book fixed-price full-day local sightseeing cab tours in Delhi, Agra Taj Mahal, Jaipur, Udaipur, Mathura-Vrindavan & Haridwar starting ₹2,499.',
+    keywords:
+      'Delhi sightseeing cab, same day Agra Taj Mahal tour, Jaipur local sightseeing taxi, Udaipur city tour cab, Mathura Vrindavan darshan cab',
+    h1: 'Same-Day & Local Sightseeing Cab Tours',
+    intro:
+      'Explore North India’s iconic heritage cities and pilgrimage towns in a single day with fixed-price AC Sedan and Innova Crysta sightseeing packages — covering Delhi Darshan, Taj Mahal Agra, Jaipur Pink City, Udaipur Lakes, Mathura-Vrindavan and Haridwar-Rishikesh.',
+    sections: [
+      {
+        heading: 'Fixed-price city sightseeing cab packages',
+        bullets: [
+          'Delhi Full-Day Darshan (8 hrs / 80 km): Sedan ₹2,499 | Innova Crysta ₹3,999.',
+          'Same-Day Agra Taj Mahal Sunrise Tour via Yamuna Expressway: Sedan ₹4,999 | Innova Crysta ₹7,999.',
+          'Jaipur Full-Day Heritage Sightseeing: Sedan ₹2,499 | Innova Crysta ₹3,999.',
+          'Udaipur Lakes & Palaces City Tour: Sedan ₹2,499 | Innova Crysta ₹3,999.',
+          'Mathura, Vrindavan & Gokul Darshan: Sedan ₹3,499 | Innova Crysta ₹5,499.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are monument entry tickets and guide charges included in sightseeing cab fares?',
+        answer:
+          'The fixed fare covers the private AC cab, fuel, and driver for the full sightseeing circuit. Monument tickets and optional licensed local guides can be added on request.',
+      },
+    ],
+    extraSchema: () => [
+      taxiServiceSchema({
+        name: 'Safar Trails Same-Day & Local Sightseeing Cab Tours',
+        description:
+          'Full-day local city sightseeing taxi tours in Delhi, Agra, Jaipur, Udaipur and Mathura-Vrindavan starting ₹2,499.',
+        path: '/sightseeing-tours',
+        serviceType: 'City Sightseeing Cab Tours',
+        lowPrice: 2499,
+        highPrice: 12000,
+      }),
+    ],
+    priority: 0.85,
+    changefreq: 'weekly',
   },
 ];
 
