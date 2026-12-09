@@ -21,11 +21,15 @@
   "reviewCount": 67,
   "startingCity": "Delhi NCR",
   "bestFor": "Families, Wildlife Lovers & Corporate Weekend Groups",
-  "heroImage": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/1.jpg",
+  "heroImage": "/content/packages/jim-corbett-jungle-safari-nainital-weekend-tour-package-3d2n/jungle-safari.jpg",
   "galleryImages": [
     {
+      "src": "/content/packages/jim-corbett-jungle-safari-nainital-weekend-tour-package-3d2n/jungle-safari.jpg",
+      "caption": "Open Gypsy Jungle Safari inside Jim Corbett National Park"
+    },
+    {
       "src": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/1.jpg",
-      "caption": "Jim Corbett National Park Jeep Safari & Forest Trail"
+      "caption": "Jim Corbett Wildlife & Sal Forest Trail"
     },
     {
       "src": "/content/destinations/uttarakhand/1.jpg",

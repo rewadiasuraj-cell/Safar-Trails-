@@ -2014,32 +2014,40 @@ export const packagesData: Package[] = [
     "reviewCount": 76,
     "startingCity": "Jaisalmer / Jodhpur / Delhi NCR",
     "bestFor": "Winter Travellers, Couples, Friends & Family Desert Trips",
-    "heroImage": "/content/destinations/rajasthan/2.jpg",
+    "heroImage": "/content/packages/jaisalmer-desert-camp-sam-dunes-tour-package-4d3n/desert-safari.jpg",
     "galleryImages": [
       {
+        "src": "/content/packages/jaisalmer-desert-camp-sam-dunes-tour-package-4d3n/desert-safari.jpg",
+        "caption": "4x4 Jeep Desert Safari & Camel Ride on Sam Sand Dunes, Jaisalmer"
+      },
+      {
         "src": "/content/destinations/rajasthan/2.jpg",
-        "caption": "Sam Sand Dunes Desert Camp & Camel Safari, Jaisalmer"
+        "caption": "Sam Sand Dunes Desert Camp & Sunset Trails, Jaisalmer"
       },
       {
         "src": "/content/destinations/rajasthan/1.jpg",
         "caption": "Golden Fort & Royal Rajasthan Heritage"
+      },
+      {
+        "src": "/content/destinations/rajasthan/3.jpg",
+        "caption": "Jaisalmer & Rajasthan Royal Palaces"
       }
     ],
-    "overview": "Experience the Golden City of Rajasthan with a 4D/3N Jaisalmer package featuring Sonar Quila (Jaisalmer Fort), Patwon Ki Haveli, Gadisar Lake, Kuldhara Haunted Village, and an overnight luxury Swiss tent stay at Sam Sand Dunes with camel safari and folk cultural night.",
+    "overview": "Experience the Golden City of Rajasthan with a 4D/3N Jaisalmer package featuring Sonar Quila (Jaisalmer Fort), Patwon Ki Haveli, Gadisar Lake, Kuldhara Haunted Village, and an overnight luxury Swiss tent stay at Sam Sand Dunes with thrilling 4x4 Jeep Desert Safari, Camel Safari, and folk cultural night.",
     "highlights": [
-      "Overnight luxury Swiss Desert Camp at Sam Sand Dunes with cultural Kalbeliya dance & bonfire",
-      "Sunset Camel Safari & optional 4x4 Thar Dune Bashing on Sam Dunes",
+      "Thrilling 4x4 Jeep Dune Bashing & Sunset Camel Desert Safari on Sam Sand Dunes",
+      "Overnight luxury Swiss Desert Camp at Sam Sand Dunes with Kalbeliya dance, DJ & bonfire",
       "Jaisalmer Fort (Sonar Quila), Patwon Ki Haveli, Salim Singh Haveli & Gadisar Lake",
-      "Kuldhara Abandoned Village & Tanot Mata / Longewala border option"
+      "Kuldhara Abandoned Village & Tanot Mata / Longewala border excursion option"
     ],
     "inclusions": [
       "3 Nights stay (2N Heritage Hotel in Jaisalmer City + 1N Swiss Tent Camp at Sam Sand Dunes).",
       "Daily Breakfast & Dinner (including Rajasthani Gala Dinner at Desert Camp).",
-      "Evening Camel Ride, Cultural Folk Dance, DJ & Bonfire at Sam Sand Dunes.",
+      "Sam Sand Dunes Desert Safari (4x4 Jeep Dune Bashing + Evening Camel Ride), Cultural Folk Dance, DJ & Bonfire.",
       "Private AC Sedan/Innova Crysta/Tempo Traveller for sightseeing & transfers with tolls and driver allowance."
     ],
     "exclusions": [
-      "4x4 Jeep Dune Bashing, Parasailing/Quad Biking, fort entry tickets & lunches."
+      "Parasailing/Quad Biking, fort entry tickets & lunches."
     ],
     "itinerary": [
       {
@@ -2100,11 +2108,15 @@ export const packagesData: Package[] = [
     "reviewCount": 67,
     "startingCity": "Delhi NCR",
     "bestFor": "Families, Wildlife Lovers & Corporate Weekend Groups",
-    "heroImage": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/1.jpg",
+    "heroImage": "/content/packages/jim-corbett-jungle-safari-nainital-weekend-tour-package-3d2n/jungle-safari.jpg",
     "galleryImages": [
       {
+        "src": "/content/packages/jim-corbett-jungle-safari-nainital-weekend-tour-package-3d2n/jungle-safari.jpg",
+        "caption": "Open Gypsy Jungle Safari inside Jim Corbett National Park"
+      },
+      {
         "src": "/content/guides/rishikesh-mussoorie-corbett-weekend-guide/1.jpg",
-        "caption": "Jim Corbett National Park Jeep Safari & Forest Trail"
+        "caption": "Jim Corbett Wildlife & Sal Forest Trail"
       },
       {
         "src": "/content/destinations/uttarakhand/1.jpg",
@@ -2188,6 +2200,10 @@ export const packagesData: Package[] = [
       {
         "src": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/lake-valley-view.jpg",
         "caption": "Naini Lake & Kumaon Hills View, Nainital"
+      },
+      {
+        "src": "/content/destinations/uttarakhand/1.jpg",
+        "caption": "Kumaon Mountain Valley & Lakefront Escape, Uttarakhand"
       }
     ],
     "overview": "Experience a peaceful spiritual retreat to Shri Kainchi Dham Ashram (Neem Karoli Baba Mandir) paired with Nainital's Naini Lake, Snow View Point, Bhimtal, and Mall Road in a comfortable 3D/2N private cab tour from Delhi NCR.",
