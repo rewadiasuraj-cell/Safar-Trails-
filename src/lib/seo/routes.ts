@@ -14,6 +14,7 @@
  */
 
 import { destinationsData } from '../../data/destinationsData';
+import { EX_DELHI_PAGES, ExDelhiPageConfig } from '../../data/exDelhiPagesData';
 import { guidesData } from '../../data/guidesData';
 import { packagesData } from '../../data/packagesData';
 import { generalFaqs } from '../../data/reviewsAndTrustData';
@@ -131,6 +132,9 @@ const SITE_NAV_LINKS = [
   { label: 'All India destinations', href: '/destinations' },
   { label: 'All holiday packages', href: '/packages' },
   { label: 'Winter & snow tour packages', href: '/winter-tour-packages' },
+  { label: 'Kashmir tour packages from Delhi', href: '/kashmir-tour-packages-from-delhi' },
+  { label: 'Manali tour packages from Delhi', href: '/manali-tour-packages-from-delhi' },
+  { label: 'Auli tour packages from Delhi', href: '/auli-tour-packages-from-delhi' },
   { label: 'Honeymoon tour packages', href: '/honeymoon-packages' },
   { label: 'Family holiday packages', href: '/family-tour-packages' },
   { label: 'Weekend getaways from Delhi', href: '/weekend-getaways' },
@@ -1087,10 +1091,61 @@ function guideRoute(guide: TravelGuide): RouteSeo {
  * Public API
  * ------------------------------------------------------------------ */
 
+function exDelhiRoute(page: ExDelhiPageConfig): RouteSeo {
+  const matched = packagesData.filter(page.packageFilter);
+  return {
+    path: page.path,
+    title: page.seoTitle,
+    description: fitDescription(page.seoDescription),
+    canonical: absoluteUrl(page.path),
+    ogImage: DEFAULT_OG_IMAGE,
+    ogType: 'website',
+    robots: INDEX_FOLLOW,
+    jsonLd: organizationGraph([
+      breadcrumbSchema([
+        HOME_CRUMB,
+        { name: 'Packages', path: '/packages' },
+        { name: page.title, path: page.path },
+      ]),
+      faqSchema(page.faqs),
+    ]),
+    h1: page.h1,
+    intro: page.intro,
+    sections: [
+      {
+        heading: 'Delhi NCR Departure & Transport Options',
+        paragraphs: [page.distanceAndTime],
+        bullets: page.transportOptions,
+      },
+      {
+        heading: `Available ${page.title}`,
+        bullets: matched.map(
+          (pkg) =>
+            `${pkg.title} (${pkg.durationNights}N/${pkg.durationDays}D) — From ₹${pkg.startingPrice.toLocaleString('en-IN')}/person`,
+        ),
+      },
+    ],
+    faqs: page.faqs,
+    relatedLinks: withSiteNav(page.path, [
+      ...matched.map((pkg) => ({
+        label: pkg.title,
+        href: `/tour-packages/${pkg.slug}`,
+      })),
+      ...EX_DELHI_PAGES.filter((other) => other.slug !== page.slug).map((other) => ({
+        label: other.title,
+        href: other.path,
+      })),
+    ]),
+    priority: 0.85,
+    changefreq: 'weekly',
+  };
+}
+
 /** Every route that can be rendered to static HTML from local data. */
 export function allStaticRoutes(): RouteSeo[] {
   return [
     ...STATIC_PAGES.map(staticRoute),
+    ...EX_DELHI_PAGES.map(exDelhiRoute),
     ...destinationsData.map(destinationRoute),
     ...packagesData.map(packageRoute),
     ...guidesData.map(guideRoute),

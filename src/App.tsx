@@ -42,6 +42,7 @@ const DestinationDetailRoute = lazy(() => import('./components/routes/Destinatio
 const GuideArticleRoute = lazy(() => import('./components/routes/GuideArticleRoute').then(m => ({ default: m.GuideArticleRoute })));
 const CabServicesPage = lazy(() => import('./components/CabServicesPage').then(m => ({ default: m.CabServicesPage })));
 const PackageCategoryPage = lazy(() => import('./components/Packages/PackageCategoryPage').then(m => ({ default: m.PackageCategoryPage })));
+const ExDelhiLandingPage = lazy(() => import('./components/Packages/ExDelhiLandingPage').then(m => ({ default: m.ExDelhiLandingPage })));
 
 // Lightweight section skeleton for smooth progressive hydration
 function SectionSkeleton() {
@@ -67,6 +68,12 @@ const VIEW_TO_PATH: Record<string, string> = {
   'weekend-getaways': '/weekend-getaways',
   'spiritual-yatra-packages': '/spiritual-yatra-packages',
   'international-tour-packages': '/international-tour-packages',
+  'kashmir-tour-packages-from-delhi': '/kashmir-tour-packages-from-delhi',
+  'manali-tour-packages-from-delhi': '/manali-tour-packages-from-delhi',
+  'auli-tour-packages-from-delhi': '/auli-tour-packages-from-delhi',
+  'jaisalmer-tour-packages-from-delhi': '/jaisalmer-tour-packages-from-delhi',
+  'goa-tour-packages-from-delhi': '/goa-tour-packages-from-delhi',
+  'tempo-traveller-tour-packages-from-delhi': '/tempo-traveller-tour-packages-from-delhi',
 };
 
 // Maps the current URL back to the legacy view id used for nav active-state highlighting
@@ -89,6 +96,12 @@ function pathToView(pathname: string): string {
   if (pathname === '/weekend-getaways') return 'weekend-getaways';
   if (pathname === '/spiritual-yatra-packages') return 'spiritual-yatra-packages';
   if (pathname === '/international-tour-packages') return 'international-tour-packages';
+  if (pathname === '/kashmir-tour-packages-from-delhi') return 'kashmir-tour-packages-from-delhi';
+  if (pathname === '/manali-tour-packages-from-delhi') return 'manali-tour-packages-from-delhi';
+  if (pathname === '/auli-tour-packages-from-delhi') return 'auli-tour-packages-from-delhi';
+  if (pathname === '/jaisalmer-tour-packages-from-delhi') return 'jaisalmer-tour-packages-from-delhi';
+  if (pathname === '/goa-tour-packages-from-delhi') return 'goa-tour-packages-from-delhi';
+  if (pathname === '/tempo-traveller-tour-packages-from-delhi') return 'tempo-traveller-tour-packages-from-delhi';
   return 'home';
 }
 
@@ -526,6 +539,14 @@ export default function App() {
           <Route path="/weekend-getaways" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><PackageCategoryPage category="weekend" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
           <Route path="/spiritual-yatra-packages" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><PackageCategoryPage category="spiritual" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
           <Route path="/international-tour-packages" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><PackageCategoryPage category="international" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+
+          {/* ROUTE: EX-DELHI & GROUP LANDING HUBS */}
+          <Route path="/kashmir-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="kashmir-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/manali-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="manali-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/auli-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="auli-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/jaisalmer-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="jaisalmer-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/goa-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="goa-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/tempo-traveller-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="tempo-traveller-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
 
           {/* Unknown paths render a real, noindex 404 page rather than silently
               redirecting to Home, which Google reads as a soft 404. */}

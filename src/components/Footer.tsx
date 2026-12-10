@@ -262,6 +262,51 @@ export const Footer: React.FC<FooterProps> = ({
               </li>
               <li>
                 <a
+                  href="/kashmir-tour-packages-from-delhi"
+                  onClick={(e) => handleLinkClick(e, 'kashmir-tour-packages-from-delhi')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Kashmir Packages from Delhi
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/manali-tour-packages-from-delhi"
+                  onClick={(e) => handleLinkClick(e, 'manali-tour-packages-from-delhi')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Manali Packages from Delhi
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/auli-tour-packages-from-delhi"
+                  onClick={(e) => handleLinkClick(e, 'auli-tour-packages-from-delhi')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Auli Packages from Delhi
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/jaisalmer-tour-packages-from-delhi"
+                  onClick={(e) => handleLinkClick(e, 'jaisalmer-tour-packages-from-delhi')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Jaisalmer Packages from Delhi
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/tempo-traveller-tour-packages-from-delhi"
+                  onClick={(e) => handleLinkClick(e, 'tempo-traveller-tour-packages-from-delhi')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Group &amp; Tempo Tours from Delhi
+                </a>
+              </li>
+              <li>
+                <a
                   href="/honeymoon-packages"
                   onClick={(e) => handleLinkClick(e, 'honeymoon-packages')}
                   className="hover:text-luxury-gold transition-colors cursor-pointer"
