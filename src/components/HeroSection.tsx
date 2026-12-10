@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ArrowRight, MapPin, Calendar, Clock, Users } from 'lucide-react';
 import { trackAIPlanRequested } from '../lib/analytics';
+import { HeroQuickQueryForm } from './HeroQuickQueryForm';
 
 interface HeroSectionProps {
   onStartAIPlan: (promptText?: string) => void;
@@ -145,33 +146,40 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
           <div className="absolute inset-0 hidden xl:block bg-gradient-to-r from-[#041D33]/92 from-10% via-[#041D33]/72 via-62% to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#041D33]/45 via-transparent to-[#041D33]/20" />
 
-          <div className="relative z-10 w-full px-5 sm:px-8 lg:px-12 xl:px-14 pt-12 pb-8 sm:pt-16 sm:pb-10 lg:pt-20 lg:pb-12">
-            <div className="max-w-2xl">
-              {/* The eyebrow is inside the h1 so the page's only heading-level-1
-                  carries the head keyword. It is white rather than the sky blue:
-                  sky needs a darker scrim than white does to clear 4.5:1, and it
-                  was the single thing capping how much photograph could show. */}
-              <h1 className="font-serif text-white tracking-tight">
-                <span className="hero-in hero-in-1 block text-white text-[11px] sm:text-xs font-sans-ui font-extrabold uppercase tracking-[0.22em] mb-4">
-                  Custom India Tour Packages · AI Plans, Experts Perfect
-                </span>
-                {/* The reference's own headline is not borrowed. The layout is
-                    what was asked for; the words are this business's tagline,
-                    and the head keyword stays in the eyebrow above, where it
-                    was put deliberately. */}
-                <span className="hero-in hero-in-2 block text-[40px] sm:text-6xl lg:text-7xl xl:text-[76px] font-bold leading-[1.03] drop-shadow-[0_2px_18px_rgba(4,29,51,0.55)]">
-                  Your Journey.
-                  <br />
-                  Our Passion.
-                </span>
-              </h1>
+          <div className="relative z-10 w-full px-5 sm:px-8 lg:px-12 xl:px-14 pt-12 pb-8 sm:pt-16 sm:pb-10 lg:pt-16 lg:pb-12">
+            <div className="grid grid-cols-1 lg:grid-cols-[1.25fr_0.75fr] xl:grid-cols-[1.35fr_0.65fr] gap-6 lg:gap-8 xl:gap-10 items-end">
+              <div className="min-w-0">
+                <div className="max-w-2xl">
+                  {/* The eyebrow is inside the h1 so the page's only heading-level-1
+                      carries the head keyword. It is white rather than the sky blue:
+                      sky needs a darker scrim than white does to clear 4.5:1, and it
+                      was the single thing capping how much photograph could show. */}
+                  <h1 className="font-serif text-white tracking-tight">
+                    <span className="hero-in hero-in-1 block text-white text-[11px] sm:text-xs font-sans-ui font-extrabold uppercase tracking-[0.22em] mb-4">
+                      Custom India Tour Packages · AI Plans, Experts Perfect
+                    </span>
+                    {/* The reference's own headline is not borrowed. The layout is
+                        what was asked for; the words are this business's tagline,
+                        and the head keyword stays in the eyebrow above, where it
+                        was put deliberately. */}
+                    <span className="hero-in hero-in-2 block text-[40px] sm:text-6xl lg:text-6xl xl:text-[72px] font-bold leading-[1.03] drop-shadow-[0_2px_18px_rgba(4,29,51,0.55)]">
+                      Your Journey.
+                      <br />
+                      Our Passion.
+                    </span>
+                  </h1>
 
-              <p className="hero-in hero-in-3 mt-5 sm:mt-6 text-base sm:text-lg text-white leading-relaxed max-w-lg drop-shadow-[0_1px_10px_rgba(4,29,51,0.6)]">
-                Personalized travel powered by AI, refined by experts.
-              </p>
-            </div>
+                  <p className="hero-in hero-in-3 mt-5 sm:mt-6 text-base sm:text-lg text-white leading-relaxed max-w-lg drop-shadow-[0_1px_10px_rgba(4,29,51,0.6)]">
+                    Personalized travel powered by AI, refined by experts.
+                  </p>
+                </div>
 
-            <form onSubmit={handleExplore} className="hero-in hero-in-4 mt-9 sm:mt-12 lg:mt-16">
+                {/* Mobile & tablet: show quick booking/query form right above the search bar */}
+                <div className="lg:hidden mt-6">
+                  <HeroQuickQueryForm />
+                </div>
+
+                <form onSubmit={handleExplore} className="hero-in hero-in-4 mt-6 sm:mt-8 lg:mt-12">
               {/* inline-block, not a full-width block. As a block its box ran the
                   whole width of the card and out into the side the gradient
                   clears, so the label was sitting over bare photograph at
@@ -275,6 +283,13 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
                 </div>
               </div>
             </form>
+              </div>
+
+              {/* Desktop: right-hand above-the-fold booking & query card */}
+              <div className="hidden lg:block hero-in hero-in-4">
+                <HeroQuickQueryForm />
+              </div>
+            </div>
           </div>
 
           {/* Slide position, and the only way back to a photo you liked. */}
