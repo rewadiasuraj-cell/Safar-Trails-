@@ -1,0 +1,81 @@
+{
+  "slug": "auli",
+  "name": "Auli",
+  "tagline": "India’s Winter Ski Capital — Snow Slopes, Ropeway & Nanda Devi Views",
+  "state": "Uttarakhand",
+  "heroImage": "/content/destinations/uttarakhand/1.jpg",
+  "cardImage": "/content/destinations/uttarakhand/1.jpg",
+  "shortDescription": "Powder-white Himalayan ski slopes at 9,200 ft, Asia’s longest scenic cable car from Joshimath, Gorson Bugyal snow treks, and panoramic Nanda Devi views.",
+  "fullOverview": "Perched at 2,800 metres in Uttarakhand’s Chamoli district, Auli is India’s premier winter snow and skiing destination. Surrounded by oak and coniferous forests facing Nanda Devi, Mana Parvat, and Kamet peaks, Auli transforms from December to March into a crisp alpine wonderland—offering beginner-friendly ski courses, Asia’s longest ropeway ride from Joshimath, snow-shoeing to Gorson Bugyal, and cosy mountain resorts. Safar Trails arranges heated mountain stays, experienced Garhwal drivers from Delhi/Dehradun, and seamless transfers.",
+  "bestTime": "December to March (Peak winter snowfall, skiing & frozen Auli Lake) | April to June (Pleasant summer alpine meadows & Gorson Bugyal treks)",
+  "temperatureRange": "Winter: -4°C - 8°C | Summer: 10°C - 20°C",
+  "startingPrice": 14999,
+  "idealDays": "4 to 5 Days",
+  "highlights": [
+    "Beginner & intermediate skiing on groomed Garhwal Himalayan snow slopes",
+    "Scenic Joshimath–Auli Ropeway & chairlift rides overlooking Nanda Devi (7,816 m)",
+    "Guided snow trek to Gorson Bugyal alpine meadow and Chenab Lake",
+    "Scenic Confluence route via Rishikesh, Devprayag & Rudraprayag from Delhi",
+    "Heated mountain cottages, wooden chalets & 4★ resorts in Auli and Joshimath"
+  ],
+  "howToReach": {
+    "air": "Jolly Grant Airport, Dehradun (DED) is the nearest airport (~270 km / 7–8 hours scenic cab drive via Rishikesh and Devprayag).",
+    "rail": "Haridwar (HW) and Rishikesh (YNRK) railway stations connect overnight from Delhi and major Indian cities, followed by a private SUV transfer.",
+    "road": "Well-maintained NH-7 connects Delhi → Haridwar → Rishikesh → Devprayag → Joshimath (~11–12 hours, typically broken with a Rishikesh/Srinagar stop)."
+  },
+  "topAttractions": [
+    {
+      "name": "Auli Ski Slopes & Artificial Lake",
+      "description": "Snow-blanketed slopes ideal for beginner skiing, snowboarding, and sledge rides beside the world’s highest man-made alpine lake.",
+      "image": "/content/destinations/uttarakhand/1.jpg"
+    },
+    {
+      "name": "Gorson Bugyal Snow Meadow",
+      "description": "A gentle 3 km ridge trail above Auli offering uninterrupted 360-degree views of Nanda Devi, Trishul, and Dronagiri peaks.",
+      "image": "/content/destinations/uttarakhand/1.jpg"
+    },
+    {
+      "name": "Joshimath & Devprayag Sangam",
+      "description": "Sacred winter seat of Badrinath at Narsingh Temple and the dramatic turquoise confluence of Alaknanda and Bhagirathi rivers.",
+      "image": "/content/destinations/uttarakhand/1.jpg"
+    }
+  ],
+  "stayCategories": [
+    {
+      "category": "Cozy Joshimath & Auli Mountain Hotels",
+      "priceRange": "₹2,800 – ₹4,800 / night",
+      "recommendation": "Comfortable heated rooms in Joshimath or lower Auli with hot water, breakfast, and dinner included."
+    },
+    {
+      "category": "Ski-In Wooden Chalets & Luxury Resorts",
+      "priceRange": "₹6,500 – ₹14,000 / night",
+      "recommendation": "Slope-facing wooden cottages and Clifftop-style stays with bonfires, Himalayan balconies, and direct ski access."
+    }
+  ],
+  "travelTips": [
+    "Book Auli winter stays and Joshimath transfers at least 4–6 weeks ahead for Christmas, New Year, and January long weekends.",
+    "Carry waterproof snow boots, thermal innerwear, windproof jackets, UV sunglasses, and woollen gloves—heavy snowfall often closes upper road stretches to non-4x4 cars.",
+    "When the Joshimath–Auli road is snowbound, local 4x4 Gypsy shuttles or the ropeway operate between Joshimath and Auli.",
+    "Break the Delhi–Auli drive in Rishikesh or Devprayag if travelling with kids or senior citizens."
+  ],
+  "faqs": [
+    {
+      "question": "When is the best time to see snowfall and ski in Auli?",
+      "answer": "Late December through February offers the heaviest, most reliable snowfall in Auli for skiing and snow activities, while March brings pleasant sunny snow days."
+    },
+    {
+      "question": "How much does an Auli winter tour package from Delhi cost?",
+      "answer": "A 4N/5D Auli winter package from Delhi starts around ₹14,999 to ₹19,999 per person depending on hotel category, group size, and private SUV/Tempo Traveller transfers."
+    },
+    {
+      "question": "Is the Auli Ropeway from Joshimath open in winter 2026–2027?",
+      "answer": "Ropeway and chairlift operations depend on annual maintenance and weather clearance; when the cable car is under maintenance, Safar Trails arranges local 4x4 Gypsy transfers directly from Joshimath to Auli slopes."
+    },
+    {
+      "question": "Is Auli safe for families and first-time skiers?",
+      "answer": "Yes. Auli’s gentle lower slopes are designed for first-time learners with certified local instructors, and families enjoy snow play, viewpoints, and cosy resort stays."
+    }
+  ],
+  "seoTitle": "Auli Tour Packages 2027 – Skiing, Snow & Ropeway | Safar Trails",
+  "seoDescription": "Book custom Auli winter tour packages from Delhi & Haridwar. Enjoy snow slopes, beginner skiing, Gorson Bugyal, heated mountain stays & private cab from ₹14,999."
+}

@@ -1,0 +1,101 @@
+{
+  "id": "pkg-manali-snow-atal-tunnel-sissu-4d3n",
+  "slug": "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
+  "title": "Manali Snow, Atal Tunnel & Sissu Winter Package",
+  "badge": "Winter Bestseller",
+  "destination": "Manali",
+  "destinationSlug": "manali",
+  "state": "Himachal Pradesh",
+  "durationDays": 4,
+  "durationNights": 3,
+  "startingPrice": 8999,
+  "originalPrice": 12499,
+  "tripType": [
+    "Adventure",
+    "Weekend",
+    "Couple",
+    "Friends"
+  ],
+  "hotelCategory": "Standard 3★",
+  "ratings": 4.8,
+  "reviewCount": 94,
+  "startingCity": "Delhi",
+  "bestFor": "Couples, Friends & Weekend Snow Seekers",
+  "heroImage": "/content/destinations/manali/1.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/manali/1.jpg",
+      "caption": "Snow-Covered Solang Valley & Atal Tunnel Route"
+    },
+    {
+      "src": "/content/destinations/manali/2.avif",
+      "caption": "Winter Pine Slopes in Manali & Sissu"
+    }
+  ],
+  "overview": "Escape to Himachal’s snowy wonderland with Safar Trails’ 3 Nights / 4 Days Manali Snow, Atal Tunnel & Sissu Winter Package from Delhi or Chandigarh. Ride through the world’s longest high-altitude Atal Tunnel into frozen Sissu Valley, play in Solang Valley snow, and relax in a heated Manali hotel with Mall Road and Old Manali café walks.",
+  "highlights": [
+    "Solang Valley winter snow play, tube slide, ATV & ropeway",
+    "Drive through Atal Tunnel to Lahaul’s frozen Sissu Waterfall (weather permitting)",
+    "Hadimba Devi Temple cedar forest, Vashisht hot springs & Old Manali cafés",
+    "Heated 3★ hotel stay with breakfast, dinner & bonfire evening",
+    "Overnight Volvo / private Innova Crysta / Tempo Traveller options from Delhi"
+  ],
+  "inclusions": [
+    "3 nights in a heated Manali hotel with breakfast & dinner",
+    "Delhi–Manali–Delhi AC Semi-Sleeper Volvo (or private cab upgrade)",
+    "Private cab for Manali local, Solang Valley, Atal Tunnel & Naggar sightseeing",
+    "All tolls, parking, driver allowance & GST"
+  ],
+  "exclusions": [
+    "Snow suit/boots rental, skiing, ATV & Solang Ropeway tickets",
+    "4x4 Gypsy union charge if heavy snow blocks standard vehicles beyond Solang",
+    "Lunches, monument entry fees & personal expenses"
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Arrive in Manali & Local Heritage Walk",
+      "location": "Manali",
+      "description": "Arrive in Manali by morning Volvo or private cab from Delhi. Check into your heated hotel, rest, and explore snow-dusted Hadimba Devi Temple, Van Vihar, Vashisht hot water springs, and Mall Road.",
+      "stay": "Heated Manali Hotel",
+      "mealsIncluded": "Dinner"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Solang Valley, Atal Tunnel & Sissu Snow Day",
+      "location": "Solang & Sissu",
+      "description": "Head out after breakfast to Solang Valley for snow activities, tube rides, and skiing. Continue through the 9 km Atal Tunnel into Lahaul Valley to witness Sissu Lake and the frozen Sissu Waterfall (subject to BRO road clearance). Return to Manali.",
+      "stay": "Heated Manali Hotel",
+      "mealsIncluded": "Breakfast & Dinner"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Naggar Castle, Kullu River & Old Manali Cafés",
+      "location": "Naggar & Kullu",
+      "description": "Visit historic stone-and-wood Naggar Castle and Nicholas Roerich Art Gallery overlooking the Beas valley, stop at Kullu shawl weavers, and spend a cosy evening at Old Manali cafés.",
+      "stay": "Heated Manali Hotel",
+      "mealsIncluded": "Breakfast & Dinner"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Departure to Delhi / Chandigarh",
+      "location": "Manali",
+      "description": "Check out after breakfast, pick up local Himalayan souvenirs, and board your afternoon/evening return Volvo or private cab to Delhi.",
+      "stay": "Overnight Return",
+      "mealsIncluded": "Breakfast"
+    }
+  ],
+  "season": "Winter (December to March)",
+  "seoTitle": "Manali Winter Snow Package 4D/3N – Atal Tunnel | Safar Trails",
+  "seoDescription": "Book 4D/3N Manali winter snow package from Delhi at ₹8,999. Includes heated stay, Solang Valley snow, Atal Tunnel & Sissu trip, Volvo/cab & meals.",
+  "faqs": [
+    {
+      "question": "Does it snow in Manali town in December and January?",
+      "answer": "Manali town typically sees snowfall between late December and February, while Solang Valley and Sissu (via Atal Tunnel) hold snow from December right through March."
+    },
+    {
+      "question": "Is Atal Tunnel open in winter for Sissu trips?",
+      "answer": "Atal Tunnel stays open year-round except during brief heavy snowfall clearance hours, making Sissu accessible even when Rohtang Pass is closed."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "pkg-goa-christmas-new-year-winter-4d3n",
+  "slug": "goa-christmas-new-year-winter-escape-4d3n",
+  "title": "Goa Winter Sun & Beach Holiday",
+  "badge": "Winter Sun",
+  "destination": "Goa",
+  "destinationSlug": "goa",
+  "state": "Goa",
+  "durationDays": 4,
+  "durationNights": 3,
+  "startingPrice": 11999,
+  "originalPrice": 15999,
+  "tripType": [
+    "Relaxation",
+    "Couple",
+    "Friends",
+    "Family"
+  ],
+  "hotelCategory": "Deluxe 4★",
+  "ratings": 4.8,
+  "reviewCount": 112,
+  "startingCity": "Goa (GOI / GOX)",
+  "bestFor": "Couples, Friends & Winter Holidaymakers",
+  "heroImage": "/content/destinations/goa/1.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/goa/1.jpg",
+      "caption": "Sunny Winter Beaches of North & South Goa"
+    },
+    {
+      "src": "/content/destinations/goa/2.jpg",
+      "caption": "Historic Aguada Fort & Sunset Coastal Views"
+    }
+  ],
+  "overview": "Soak in 29°C tropical winter sunshine with Safar Trails’ 3 Nights / 4 Days Goa Winter Sun & Beach Holiday. Ideal for December–February escapes, this flexible plan balances North Goa’s lively beaches, Aguada Fort, and sunset cafés with South Goa’s serene white sands, Old Goa’s UNESCO churches, and Latin Quarter walks in Fontainhas.",
+  "highlights": [
+    "North Goa coastal trail: Fort Aguada, Sinquerim, Candolim, Baga & Chapora Fort",
+    "South Goa & heritage day: Old Goa Basilica of Bom Jesus, Fontainhas & Palolem/Colva",
+    "Optional Dudhsagar Falls jeep safari & spice plantation lunch",
+    "3★–4★ pool resort stay near Calangute/Candolim or Colva",
+    "Private AC airport transfers (Mopa GOX & Dabolim GOI) + sightseeing cab"
+  ],
+  "inclusions": [
+    "3 nights in a 3★/4★ Goa beach resort with swimming pool & daily breakfast",
+    "Private AC airport pickup & drop-off (GOI or GOX)",
+    "1 full-day North Goa & 1 full-day South Goa sightseeing by private cab",
+    "All parking, tolls & driver charges"
+  ],
+  "exclusions": [
+    "Flights or train tickets to Goa",
+    "Water sports, Dudhsagar jeep fees, club entries & cruise tickets",
+    "Christmas / New Year peak gala dinner supplements where applicable"
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Arrival in Goa & Sunset Beach Walk",
+      "location": "North Goa",
+      "description": "Arrive at Mopa (GOX) or Dabolim (GOI) Airport. Private transfer to your resort, check in, and unwind by the pool or catch a golden winter sunset at Candolim or Vagator beach shacks.",
+      "stay": "Goa Beach Resort",
+      "mealsIncluded": "Welcome Drink"
+    },
+    {
+      "dayNumber": 2,
+      "title": "North Goa Forts, Beaches & Sunset Cafés",
+      "location": "North Goa",
+      "description": "After breakfast, visit Fort Aguada, Sinquerim Beach, Calangute, Baga, Anjuna, and Chapora Fort. Evening free for Thalassa/Vagator sunset dining or night markets.",
+      "stay": "Goa Beach Resort",
+      "mealsIncluded": "Breakfast"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Old Goa Churches, Fontainhas & South Goa Beaches",
+      "location": "Old Goa & South Goa",
+      "description": "Explore UNESCO Basilica of Bom Jesus, Se Cathedral, and Panjim’s colourful Portuguese Fontainhas quarter before relaxing at Miramar, Dona Paula, or peaceful South Goa beaches.",
+      "stay": "Goa Beach Resort",
+      "mealsIncluded": "Breakfast"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Leisure Morning & Airport Departure",
+      "location": "Goa",
+      "description": "Enjoy a relaxed breakfast, pick up Goan cashews and bebinca, and transfer privately to the airport for your flight home.",
+      "stay": "Departure",
+      "mealsIncluded": "Breakfast"
+    }
+  ],
+  "season": "Winter & Peak Season (November to February)",
+  "seoTitle": "Goa Winter Holiday Package 4D/3N – Beaches | Safar Trails",
+  "seoDescription": "Book 4D/3N Goa winter beach holiday package from ₹11,999. Pool resort stay, North & South Goa private cab tours, Old Goa & GOI/GOX airport transfers.",
+  "faqs": [
+    {
+      "question": "Which Goa airport does Safar Trails cover?",
+      "answer": "We provide private pickup and drop-off from both Manohar International Airport (Mopa - GOX) in North Goa and Dabolim Airport (GOI) in Central/South Goa."
+    },
+    {
+      "question": "How early should we book Goa packages for December and New Year?",
+      "answer": "For Christmas week (22 Dec – 2 Jan), book 4–6 weeks in advance to lock in good resort rates before peak surcharges kick in."
+    }
+  ]
+}

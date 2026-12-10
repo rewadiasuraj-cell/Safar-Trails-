@@ -567,6 +567,87 @@ export const destinationsData: Destination[] = [
     "seoDescription": "Plan an Andaman trip — Port Blair, Havelock and Neil Island, scuba diving and snorkeling, what a package includes, the best time to go and how to book the right deal."
   },
   {
+    "slug": "auli",
+    "name": "Auli",
+    "tagline": "India’s Winter Ski Capital — Snow Slopes, Ropeway & Nanda Devi Views",
+    "state": "Uttarakhand",
+    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "cardImage": "/content/destinations/uttarakhand/1.jpg",
+    "shortDescription": "Powder-white Himalayan ski slopes at 9,200 ft, Asia’s longest scenic cable car from Joshimath, Gorson Bugyal snow treks, and panoramic Nanda Devi views.",
+    "fullOverview": "Perched at 2,800 metres in Uttarakhand’s Chamoli district, Auli is India’s premier winter snow and skiing destination. Surrounded by oak and coniferous forests facing Nanda Devi, Mana Parvat, and Kamet peaks, Auli transforms from December to March into a crisp alpine wonderland—offering beginner-friendly ski courses, Asia’s longest ropeway ride from Joshimath, snow-shoeing to Gorson Bugyal, and cosy mountain resorts. Safar Trails arranges heated mountain stays, experienced Garhwal drivers from Delhi/Dehradun, and seamless transfers.",
+    "bestTime": "December to March (Peak winter snowfall, skiing & frozen Auli Lake) | April to June (Pleasant summer alpine meadows & Gorson Bugyal treks)",
+    "temperatureRange": "Winter: -4°C - 8°C | Summer: 10°C - 20°C",
+    "startingPrice": 14999,
+    "idealDays": "4 to 5 Days",
+    "highlights": [
+      "Beginner & intermediate skiing on groomed Garhwal Himalayan snow slopes",
+      "Scenic Joshimath–Auli Ropeway & chairlift rides overlooking Nanda Devi (7,816 m)",
+      "Guided snow trek to Gorson Bugyal alpine meadow and Chenab Lake",
+      "Scenic Confluence route via Rishikesh, Devprayag & Rudraprayag from Delhi",
+      "Heated mountain cottages, wooden chalets & 4★ resorts in Auli and Joshimath"
+    ],
+    "howToReach": {
+      "air": "Jolly Grant Airport, Dehradun (DED) is the nearest airport (~270 km / 7–8 hours scenic cab drive via Rishikesh and Devprayag).",
+      "rail": "Haridwar (HW) and Rishikesh (YNRK) railway stations connect overnight from Delhi and major Indian cities, followed by a private SUV transfer.",
+      "road": "Well-maintained NH-7 connects Delhi → Haridwar → Rishikesh → Devprayag → Joshimath (~11–12 hours, typically broken with a Rishikesh/Srinagar stop)."
+    },
+    "topAttractions": [
+      {
+        "name": "Auli Ski Slopes & Artificial Lake",
+        "description": "Snow-blanketed slopes ideal for beginner skiing, snowboarding, and sledge rides beside the world’s highest man-made alpine lake.",
+        "image": "/content/destinations/uttarakhand/1.jpg"
+      },
+      {
+        "name": "Gorson Bugyal Snow Meadow",
+        "description": "A gentle 3 km ridge trail above Auli offering uninterrupted 360-degree views of Nanda Devi, Trishul, and Dronagiri peaks.",
+        "image": "/content/destinations/uttarakhand/1.jpg"
+      },
+      {
+        "name": "Joshimath & Devprayag Sangam",
+        "description": "Sacred winter seat of Badrinath at Narsingh Temple and the dramatic turquoise confluence of Alaknanda and Bhagirathi rivers.",
+        "image": "/content/destinations/uttarakhand/1.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Cozy Joshimath & Auli Mountain Hotels",
+        "priceRange": "₹2,800 – ₹4,800 / night",
+        "recommendation": "Comfortable heated rooms in Joshimath or lower Auli with hot water, breakfast, and dinner included."
+      },
+      {
+        "category": "Ski-In Wooden Chalets & Luxury Resorts",
+        "priceRange": "₹6,500 – ₹14,000 / night",
+        "recommendation": "Slope-facing wooden cottages and Clifftop-style stays with bonfires, Himalayan balconies, and direct ski access."
+      }
+    ],
+    "travelTips": [
+      "Book Auli winter stays and Joshimath transfers at least 4–6 weeks ahead for Christmas, New Year, and January long weekends.",
+      "Carry waterproof snow boots, thermal innerwear, windproof jackets, UV sunglasses, and woollen gloves—heavy snowfall often closes upper road stretches to non-4x4 cars.",
+      "When the Joshimath–Auli road is snowbound, local 4x4 Gypsy shuttles or the ropeway operate between Joshimath and Auli.",
+      "Break the Delhi–Auli drive in Rishikesh or Devprayag if travelling with kids or senior citizens."
+    ],
+    "faqs": [
+      {
+        "question": "When is the best time to see snowfall and ski in Auli?",
+        "answer": "Late December through February offers the heaviest, most reliable snowfall in Auli for skiing and snow activities, while March brings pleasant sunny snow days."
+      },
+      {
+        "question": "How much does an Auli winter tour package from Delhi cost?",
+        "answer": "A 4N/5D Auli winter package from Delhi starts around ₹14,999 to ₹19,999 per person depending on hotel category, group size, and private SUV/Tempo Traveller transfers."
+      },
+      {
+        "question": "Is the Auli Ropeway from Joshimath open in winter 2026–2027?",
+        "answer": "Ropeway and chairlift operations depend on annual maintenance and weather clearance; when the cable car is under maintenance, Safar Trails arranges local 4x4 Gypsy transfers directly from Joshimath to Auli slopes."
+      },
+      {
+        "question": "Is Auli safe for families and first-time skiers?",
+        "answer": "Yes. Auli’s gentle lower slopes are designed for first-time learners with certified local instructors, and families enjoy snow play, viewpoints, and cosy resort stays."
+      }
+    ],
+    "seoTitle": "Auli Tour Packages 2027 – Skiing, Snow & Ropeway | Safar Trails",
+    "seoDescription": "Book custom Auli winter tour packages from Delhi & Haridwar. Enjoy snow slopes, beginner skiing, Gorson Bugyal, heated mountain stays & private cab from ₹14,999."
+  },
+  {
     "slug": "bali",
     "name": "Bali",
     "category": "International",
@@ -829,6 +910,82 @@ export const destinationsData: Destination[] = [
     ],
     "seoTitle": "Coorg & Chikmagalur Tour Packages 2027 – Coffee Hills | Safar Trails",
     "seoDescription": "Book 5D/4N Coorg & Chikmagalur packages from ₹13,999 ex-Bengaluru. Coffee plantation stays, Mullayanagiri peak, Abbey Falls & private AC cab."
+  },
+  {
+    "slug": "darjeeling",
+    "name": "Darjeeling",
+    "tagline": "Queen of the Hills — Tiger Hill Sunrise, Toy Train & Emerald Tea Gardens",
+    "state": "West Bengal",
+    "heroImage": "/content/destinations/darjeeling/1.jpg",
+    "cardImage": "/content/destinations/darjeeling/1.jpg",
+    "shortDescription": "Golden Kanchenjunga sunrises from Tiger Hill, UNESCO Darjeeling Himalayan Toy Train rides, mist-wrapped tea estates, and cosy Mall Road cafés.",
+    "fullOverview": "Cradled at 6,700 feet in the Eastern Himalayas, Darjeeling charms travellers year-round with crisp mountain air, heritage tea gardens, and views of snow-capped Mount Kanchenjunga. Winter (November to February) brings crystal-clear skies for the famous Tiger Hill sunrise, while spring and autumn offer lush emerald tea slopes. From riding the UNESCO World Heritage Darjeeling Himalayan Railway (Toy Train) through Batasia Loop to visiting Padmaja Naidu Himalayan Zoological Park and pairing Darjeeling with Gangtok or Kalimpong, Safar Trails designs smooth Bagdogra/NJP-to-Darjeeling holidays.",
+    "bestTime": "October to February (Crisp, crystal-clear Kanchenjunga sunrise views) | March to May (Pleasant spring weather & first-flush tea season)",
+    "temperatureRange": "Winter: 2°C - 12°C | Summer: 12°C - 22°C",
+    "startingPrice": 12999,
+    "idealDays": "4 to 5 Days",
+    "highlights": [
+      "Iconic Tiger Hill sunrise over snow-covered Mount Kanchenjunga",
+      "UNESCO Darjeeling Himalayan Railway (Toy Train) joyride via Batasia Loop",
+      "Guided Happy Valley Tea Estate tasting & colonial heritage walks",
+      "Himalayan Mountaineering Institute (HMI), Peace Pagoda & Ghoom Monastery",
+      "Easy combo circuits with Kalimpong, Mirik Lake, or Gangtok (Sikkim)"
+    ],
+    "howToReach": {
+      "air": "Bagdogra Airport (IXB) receives direct flights from Delhi, Kolkata, Mumbai, Bengaluru & Guwahati (~2.5 to 3 hours scenic drive to Darjeeling).",
+      "rail": "New Jalpaiguri (NJP) Junction is ~70 km (~3 hours) away and connects overnight from Kolkata and across India.",
+      "road": "Scenic mountain roads ascend from Siliguri/Bagdogra via Kurseong or Mirik Lake."
+    },
+    "topAttractions": [
+      {
+        "name": "Tiger Hill & Batasia Loop",
+        "description": "Darjeeling’s most celebrated dawn viewpoint facing Kanchenjunga, paired with the spiral Toy Train railway garden and Gorkha War Memorial.",
+        "image": "/content/destinations/darjeeling/1.jpg"
+      },
+      {
+        "name": "Darjeeling Himalayan Toy Train",
+        "description": "Historic narrow-gauge steam and diesel joyride running between Darjeeling and Ghoom past misty pine ridges.",
+        "image": "/content/destinations/darjeeling/1.jpg"
+      },
+      {
+        "name": "Happy Valley Tea Estate & Mall Road",
+        "description": "Walk through manicured Himalayan tea slopes, sample aromatic first-flush brews, and unwind at Glenary’s and Keventer’s.",
+        "image": "/content/destinations/darjeeling/1.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Boutique Mall Road & Hill-View Hotels",
+        "priceRange": "₹2,500 – ₹4,500 / night",
+        "recommendation": "Walkable stays near Chowrasta / Mall Road with room heaters and mountain-facing balconies."
+      },
+      {
+        "category": "Heritage Tea Bungalows & 4★ Resorts",
+        "priceRange": "₹6,000 – ₹14,000 / night",
+        "recommendation": "Colonial-era tea-estate retreats and luxury resorts like Elgin or Mayfair for honeymoons and family holidays."
+      }
+    ],
+    "travelTips": [
+      "Pre-book Darjeeling Toy Train joyride tickets on IRCTC 2–3 weeks early, especially for winter and summer holiday weeks.",
+      "Leave for Tiger Hill around 4:00 AM with warm layers and a thermos—morning temperatures drop close to 0°C–2°C in December–January.",
+      "Combine Darjeeling (3N) with Gangtok (3N) on a 6D/5N circuit from Bagdogra/NJP to cover both West Bengal and Sikkim in one trip."
+    ],
+    "faqs": [
+      {
+        "question": "Is winter a good time to visit Darjeeling?",
+        "answer": "Yes! November to February offers the clearest skies of the year for Kanchenjunga views from Tiger Hill, crisp chilly weather, and fewer crowds than May."
+      },
+      {
+        "question": "How much does a Darjeeling tour package cost?",
+        "answer": "A 4N/5D Darjeeling package from Bagdogra/NJP starts at ₹12,999–₹14,999 per person including private cab, heated hotel stays, breakfast, and sightseeing."
+      },
+      {
+        "question": "Can we combine Darjeeling and Gangtok in one holiday?",
+        "answer": "Yes, our 6D/5N Gangtok & Darjeeling Himalayan Duo package covers Tsomgo Lake, Gangtok, Tiger Hill, and Darjeeling starting from ₹15,999 per person."
+      }
+    ],
+    "seoTitle": "Darjeeling Tour Packages – Tiger Hill & Tea | Safar Trails",
+    "seoDescription": "Book custom Darjeeling holiday packages from Bagdogra & NJP. Witness Tiger Hill Kanchenjunga sunrise, ride the Toy Train, and explore tea estates from ₹12,999."
   },
   {
     "slug": "dubai",
@@ -1198,6 +1355,87 @@ export const destinationsData: Destination[] = [
     ],
     "seoTitle": "Jaipur & Ranthambore Tour Packages 2027 – Forts & Tiger Safari",
     "seoDescription": "Book 4D/3N Jaipur & Ranthambore packages from ₹13,999 ex-Delhi/Jaipur. Includes Amer Fort, Hawa Mahal, tiger safari assistance & private AC cab."
+  },
+  {
+    "slug": "jaisalmer",
+    "name": "Jaisalmer",
+    "tagline": "The Golden City — Sonar Qila, Sam Sand Dunes & Luxury Winter Desert Camps",
+    "state": "Rajasthan",
+    "heroImage": "/content/destinations/rajasthan/2.jpg",
+    "cardImage": "/content/destinations/rajasthan/2.jpg",
+    "shortDescription": "Honey-gold Jaisalmer Fort, ornate Patwon Ki Haveli, sunset camel & 4x4 jeep safaris at Sam Sand Dunes, and starlit winter desert camps with Rajasthani folk music.",
+    "fullOverview": "Rising out of the Thar Desert like a golden mirage, Jaisalmer is India’s ultimate winter sun-and-desert getaway. Between October and March, crisp desert days and cool starry nights create ideal conditions for exploring the living UNESCO Jaisalmer Fort (Sonar Qila), strolling intricately carved Patwon Ki Haveli, visiting Indo-Pak border landmarks at Tanot Mata and Longewala, and spending an unforgettable night in luxury Swiss tents amidst the Sam Sand Dunes with camel safaris, dune bashing, and Kalbeliya folk performances.",
+    "bestTime": "October to March (Cool desert days, winter festival & comfortable tent stays) | February (Annual Jaisalmer Desert Festival)",
+    "temperatureRange": "Winter: 7°C - 24°C | Summer: 26°C - 44°C",
+    "startingPrice": 11999,
+    "idealDays": "3 to 5 Days",
+    "highlights": [
+      "Living UNESCO Jaisalmer Fort (Sonar Qila) sunset ramparts & Jain Temples",
+      "Luxury Swiss desert camps at Sam Sand Dunes with bonfire & Kalbeliya folk dance",
+      "4x4 Thar desert dune bashing, quad biking & sunset camel safari",
+      "Intricately carved Patwon Ki Haveli, Nathmal Ki Haveli & Gadisar Lake boating",
+      "Day excursion to Longewala War Memorial & Tanot Mata Temple, or Jodhpur combo"
+    ],
+    "howToReach": {
+      "air": "Jaisalmer Airport (JSA) operates seasonal winter flights from Delhi, Mumbai, Jaipur & Bengaluru; Jodhpur Airport (JDH, ~285 km / 4.5 hours) runs year-round daily flights.",
+      "rail": "Jaisalmer Railway Station (JSM) connects directly with Delhi, Jaipur, and Jodhpur via overnight superfast trains.",
+      "road": "Smooth desert highways link Jodhpur to Jaisalmer in ~4.5 hours and Jaipur to Jaisalmer in ~9 hours."
+    },
+    "topAttractions": [
+      {
+        "name": "Sam Sand Dunes & Desert Camps",
+        "description": "Sweeping golden dunes 40 km from Jaisalmer offering sunset camel rides, 4x4 jeep dune bashing, and starlit Swiss tent hospitality.",
+        "image": "/content/destinations/rajasthan/2.jpg"
+      },
+      {
+        "name": "Jaisalmer Fort (Sonar Qila)",
+        "description": "One of the world’s few living forts, home to bustling sandstone alleys, ancient Jain temples, rooftop cafés, and sweeping city views.",
+        "image": "/content/destinations/rajasthan/1.jpg"
+      },
+      {
+        "name": "Patwon Ki Haveli & Gadisar Lake",
+        "description": "Five-storey sandstone merchant mansions famous for lattice jharokha balconies, paired with serene sunrise views at Gadisar Lake.",
+        "image": "/content/destinations/rajasthan/3.jpg"
+      }
+    ],
+    "stayCategories": [
+      {
+        "category": "Heritage Sandstone Havelis (City)",
+        "priceRange": "₹2,500 – ₹5,500 / night",
+        "recommendation": "Boutique fort-view havelis near Sonar Qila and Gadisar Lake with rooftop dining."
+      },
+      {
+        "category": "Luxury Swiss Desert Camps (Sam / Khuri)",
+        "priceRange": "₹4,500 – ₹12,000 / night",
+        "recommendation": "Attached modern-bath AC/heated tents with evening cultural show, camel safari, and Rajasthani buffet dinner."
+      }
+    ],
+    "travelTips": [
+      "Split your Jaisalmer stay: 1–2 nights in a city heritage haveli and 1 night in a Sam or Khuri desert camp for the complete experience.",
+      "Winter nights in the Thar Desert drop to 6°C–9°C in December and January—pack a warm jacket and shawl for evening campfires.",
+      "Pair Jaisalmer with Jodhpur (Mehrangarh Fort & Blue City) on a 4D/3N or 5D/4N winter circuit for the best flight connectivity.",
+      "Book winter Christmas/New Year desert camps early as top Sam Sand Dunes properties sell out weeks in advance."
+    ],
+    "faqs": [
+      {
+        "question": "Which month is best for a Jaisalmer winter desert trip?",
+        "answer": "November to February is peak season with 22°C–25°C sunny days for sightseeing and cool 8°C–12°C nights ideal for desert camp bonfires."
+      },
+      {
+        "question": "How much does a Jaisalmer tour package cost?",
+        "answer": "A 3N/4D Jaisalmer & Jodhpur winter package starts around ₹11,999 to ₹14,999 per person including city haveli stay, luxury desert camp night, camel/jeep safari, cultural dinner, and private cab."
+      },
+      {
+        "question": "Sam Sand Dunes vs Khuri Sand Dunes — which is better?",
+        "answer": "Sam Sand Dunes offers vibrant luxury camps, 4x4 dune bashing, and lively cultural shows, while Khuri is quieter and ideal for travellers seeking a peaceful village-style desert evening."
+      },
+      {
+        "question": "Can we visit Longewala and Tanot Mata Temple from Jaisalmer?",
+        "answer": "Yes, a full-day private cab excursion from Jaisalmer covers Tanot Mata Temple and the Longewala War Memorial (~120 km one way) before returning to Sam Sand Dunes by sunset."
+      }
+    ],
+    "seoTitle": "Jaisalmer Tour Packages – Desert Camp & Fort | Safar Trails",
+    "seoDescription": "Book custom Jaisalmer winter tour packages. Stay in luxury Sam Sand Dunes desert camps, explore Sonar Qila, Patwon Ki Haveli & Longewala with private cab from ₹11,999."
   },
   {
     "slug": "ladakh",

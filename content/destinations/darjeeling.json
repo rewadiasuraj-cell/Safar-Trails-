@@ -1,0 +1,76 @@
+{
+  "slug": "darjeeling",
+  "name": "Darjeeling",
+  "tagline": "Queen of the Hills — Tiger Hill Sunrise, Toy Train & Emerald Tea Gardens",
+  "state": "West Bengal",
+  "heroImage": "/content/destinations/darjeeling/1.jpg",
+  "cardImage": "/content/destinations/darjeeling/1.jpg",
+  "shortDescription": "Golden Kanchenjunga sunrises from Tiger Hill, UNESCO Darjeeling Himalayan Toy Train rides, mist-wrapped tea estates, and cosy Mall Road cafés.",
+  "fullOverview": "Cradled at 6,700 feet in the Eastern Himalayas, Darjeeling charms travellers year-round with crisp mountain air, heritage tea gardens, and views of snow-capped Mount Kanchenjunga. Winter (November to February) brings crystal-clear skies for the famous Tiger Hill sunrise, while spring and autumn offer lush emerald tea slopes. From riding the UNESCO World Heritage Darjeeling Himalayan Railway (Toy Train) through Batasia Loop to visiting Padmaja Naidu Himalayan Zoological Park and pairing Darjeeling with Gangtok or Kalimpong, Safar Trails designs smooth Bagdogra/NJP-to-Darjeeling holidays.",
+  "bestTime": "October to February (Crisp, crystal-clear Kanchenjunga sunrise views) | March to May (Pleasant spring weather & first-flush tea season)",
+  "temperatureRange": "Winter: 2°C - 12°C | Summer: 12°C - 22°C",
+  "startingPrice": 12999,
+  "idealDays": "4 to 5 Days",
+  "highlights": [
+    "Iconic Tiger Hill sunrise over snow-covered Mount Kanchenjunga",
+    "UNESCO Darjeeling Himalayan Railway (Toy Train) joyride via Batasia Loop",
+    "Guided Happy Valley Tea Estate tasting & colonial heritage walks",
+    "Himalayan Mountaineering Institute (HMI), Peace Pagoda & Ghoom Monastery",
+    "Easy combo circuits with Kalimpong, Mirik Lake, or Gangtok (Sikkim)"
+  ],
+  "howToReach": {
+    "air": "Bagdogra Airport (IXB) receives direct flights from Delhi, Kolkata, Mumbai, Bengaluru & Guwahati (~2.5 to 3 hours scenic drive to Darjeeling).",
+    "rail": "New Jalpaiguri (NJP) Junction is ~70 km (~3 hours) away and connects overnight from Kolkata and across India.",
+    "road": "Scenic mountain roads ascend from Siliguri/Bagdogra via Kurseong or Mirik Lake."
+  },
+  "topAttractions": [
+    {
+      "name": "Tiger Hill & Batasia Loop",
+      "description": "Darjeeling’s most celebrated dawn viewpoint facing Kanchenjunga, paired with the spiral Toy Train railway garden and Gorkha War Memorial.",
+      "image": "/content/destinations/darjeeling/1.jpg"
+    },
+    {
+      "name": "Darjeeling Himalayan Toy Train",
+      "description": "Historic narrow-gauge steam and diesel joyride running between Darjeeling and Ghoom past misty pine ridges.",
+      "image": "/content/destinations/darjeeling/1.jpg"
+    },
+    {
+      "name": "Happy Valley Tea Estate & Mall Road",
+      "description": "Walk through manicured Himalayan tea slopes, sample aromatic first-flush brews, and unwind at Glenary’s and Keventer’s.",
+      "image": "/content/destinations/darjeeling/1.jpg"
+    }
+  ],
+  "stayCategories": [
+    {
+      "category": "Boutique Mall Road & Hill-View Hotels",
+      "priceRange": "₹2,500 – ₹4,500 / night",
+      "recommendation": "Walkable stays near Chowrasta / Mall Road with room heaters and mountain-facing balconies."
+    },
+    {
+      "category": "Heritage Tea Bungalows & 4★ Resorts",
+      "priceRange": "₹6,000 – ₹14,000 / night",
+      "recommendation": "Colonial-era tea-estate retreats and luxury resorts like Elgin or Mayfair for honeymoons and family holidays."
+    }
+  ],
+  "travelTips": [
+    "Pre-book Darjeeling Toy Train joyride tickets on IRCTC 2–3 weeks early, especially for winter and summer holiday weeks.",
+    "Leave for Tiger Hill around 4:00 AM with warm layers and a thermos—morning temperatures drop close to 0°C–2°C in December–January.",
+    "Combine Darjeeling (3N) with Gangtok (3N) on a 6D/5N circuit from Bagdogra/NJP to cover both West Bengal and Sikkim in one trip."
+  ],
+  "faqs": [
+    {
+      "question": "Is winter a good time to visit Darjeeling?",
+      "answer": "Yes! November to February offers the clearest skies of the year for Kanchenjunga views from Tiger Hill, crisp chilly weather, and fewer crowds than May."
+    },
+    {
+      "question": "How much does a Darjeeling tour package cost?",
+      "answer": "A 4N/5D Darjeeling package from Bagdogra/NJP starts at ₹12,999–₹14,999 per person including private cab, heated hotel stays, breakfast, and sightseeing."
+    },
+    {
+      "question": "Can we combine Darjeeling and Gangtok in one holiday?",
+      "answer": "Yes, our 6D/5N Gangtok & Darjeeling Himalayan Duo package covers Tsomgo Lake, Gangtok, Tiger Hill, and Darjeeling starting from ₹15,999 per person."
+    }
+  ],
+  "seoTitle": "Darjeeling Tour Packages – Tiger Hill & Tea | Safar Trails",
+  "seoDescription": "Book custom Darjeeling holiday packages from Bagdogra & NJP. Witness Tiger Hill Kanchenjunga sunrise, ride the Toy Train, and explore tea estates from ₹12,999."
+}

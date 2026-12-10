@@ -5419,6 +5419,107 @@ export const packagesData: Package[] = [
     "isPopular": true
   },
   {
+    "id": "pkg-goa-christmas-new-year-winter-4d3n",
+    "slug": "goa-christmas-new-year-winter-escape-4d3n",
+    "title": "Goa Winter Sun & Beach Holiday",
+    "badge": "Winter Sun",
+    "destination": "Goa",
+    "destinationSlug": "goa",
+    "state": "Goa",
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 11999,
+    "originalPrice": 15999,
+    "tripType": [
+      "Relaxation",
+      "Couple",
+      "Friends",
+      "Family"
+    ],
+    "hotelCategory": "Deluxe 4★",
+    "ratings": 4.8,
+    "reviewCount": 112,
+    "startingCity": "Goa (GOI / GOX)",
+    "bestFor": "Couples, Friends & Winter Holidaymakers",
+    "heroImage": "/content/destinations/goa/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/goa/1.jpg",
+        "caption": "Sunny Winter Beaches of North & South Goa"
+      },
+      {
+        "src": "/content/destinations/goa/2.jpg",
+        "caption": "Historic Aguada Fort & Sunset Coastal Views"
+      }
+    ],
+    "overview": "Soak in 29°C tropical winter sunshine with Safar Trails’ 3 Nights / 4 Days Goa Winter Sun & Beach Holiday. Ideal for December–February escapes, this flexible plan balances North Goa’s lively beaches, Aguada Fort, and sunset cafés with South Goa’s serene white sands, Old Goa’s UNESCO churches, and Latin Quarter walks in Fontainhas.",
+    "highlights": [
+      "North Goa coastal trail: Fort Aguada, Sinquerim, Candolim, Baga & Chapora Fort",
+      "South Goa & heritage day: Old Goa Basilica of Bom Jesus, Fontainhas & Palolem/Colva",
+      "Optional Dudhsagar Falls jeep safari & spice plantation lunch",
+      "3★–4★ pool resort stay near Calangute/Candolim or Colva",
+      "Private AC airport transfers (Mopa GOX & Dabolim GOI) + sightseeing cab"
+    ],
+    "inclusions": [
+      "3 nights in a 3★/4★ Goa beach resort with swimming pool & daily breakfast",
+      "Private AC airport pickup & drop-off (GOI or GOX)",
+      "1 full-day North Goa & 1 full-day South Goa sightseeing by private cab",
+      "All parking, tolls & driver charges"
+    ],
+    "exclusions": [
+      "Flights or train tickets to Goa",
+      "Water sports, Dudhsagar jeep fees, club entries & cruise tickets",
+      "Christmas / New Year peak gala dinner supplements where applicable"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Goa & Sunset Beach Walk",
+        "location": "North Goa",
+        "description": "Arrive at Mopa (GOX) or Dabolim (GOI) Airport. Private transfer to your resort, check in, and unwind by the pool or catch a golden winter sunset at Candolim or Vagator beach shacks.",
+        "stay": "Goa Beach Resort",
+        "mealsIncluded": "Welcome Drink"
+      },
+      {
+        "dayNumber": 2,
+        "title": "North Goa Forts, Beaches & Sunset Cafés",
+        "location": "North Goa",
+        "description": "After breakfast, visit Fort Aguada, Sinquerim Beach, Calangute, Baga, Anjuna, and Chapora Fort. Evening free for Thalassa/Vagator sunset dining or night markets.",
+        "stay": "Goa Beach Resort",
+        "mealsIncluded": "Breakfast"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Old Goa Churches, Fontainhas & South Goa Beaches",
+        "location": "Old Goa & South Goa",
+        "description": "Explore UNESCO Basilica of Bom Jesus, Se Cathedral, and Panjim’s colourful Portuguese Fontainhas quarter before relaxing at Miramar, Dona Paula, or peaceful South Goa beaches.",
+        "stay": "Goa Beach Resort",
+        "mealsIncluded": "Breakfast"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Leisure Morning & Airport Departure",
+        "location": "Goa",
+        "description": "Enjoy a relaxed breakfast, pick up Goan cashews and bebinca, and transfer privately to the airport for your flight home.",
+        "stay": "Departure",
+        "mealsIncluded": "Breakfast"
+      }
+    ],
+    "season": "Winter & Peak Season (November to February)",
+    "seoTitle": "Goa Winter Holiday Package 4D/3N – Beaches | Safar Trails",
+    "seoDescription": "Book 4D/3N Goa winter beach holiday package from ₹11,999. Pool resort stay, North & South Goa private cab tours, Old Goa & GOI/GOX airport transfers.",
+    "faqs": [
+      {
+        "question": "Which Goa airport does Safar Trails cover?",
+        "answer": "We provide private pickup and drop-off from both Manohar International Airport (Mopa - GOX) in North Goa and Dabolim Airport (GOI) in Central/South Goa."
+      },
+      {
+        "question": "How early should we book Goa packages for December and New Year?",
+        "answer": "For Christmas week (22 Dec – 2 Jan), book 4–6 weeks in advance to lock in good resort rates before peak surcharges kick in."
+      }
+    ]
+  },
+  {
     "id": "pkg-goa-premium-holiday",
     "slug": "goa-premium-holiday",
     "title": "Goa Premium Beach Resort Retreat Tour Package",
@@ -6182,6 +6283,107 @@ export const packagesData: Package[] = [
     "isPopular": true
   },
   {
+    "id": "pkg-jaisalmer-jodhpur-winter-desert-4d3n",
+    "slug": "jaisalmer-jodhpur-winter-desert-camp-tour-4d3n",
+    "title": "Jaisalmer & Jodhpur Winter Desert Camp Tour",
+    "badge": "Winter Sun Pick",
+    "destination": "Jaisalmer",
+    "destinationSlug": "jaisalmer",
+    "state": "Rajasthan",
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 12499,
+    "originalPrice": 16500,
+    "tripType": [
+      "Heritage",
+      "Family",
+      "Couple",
+      "Friends"
+    ],
+    "hotelCategory": "Heritage Boutique",
+    "ratings": 4.9,
+    "reviewCount": 78,
+    "startingCity": "Jodhpur",
+    "bestFor": "Families, Couples & Winter Sun Seekers",
+    "heroImage": "/content/destinations/rajasthan/2.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/rajasthan/2.jpg",
+        "caption": "Sam Sand Dunes Camel Safari & Winter Desert Camp"
+      },
+      {
+        "src": "/content/destinations/rajasthan/1.jpg",
+        "caption": "Golden Sandstone Heritage Forts of Rajasthan"
+      }
+    ],
+    "overview": "Trade winter chill for golden Thar sunshine with Safar Trails’ 3 Nights / 4 Days Jaisalmer & Jodhpur Winter Desert Camp Tour. Explore Jodhpur’s towering Mehrangarh Fort, walk inside the living Jaisalmer Fort (Sonar Qila), and spend a starlit night in a luxury Sam Sand Dunes Swiss camp with camel safari, 4x4 dune bashing, bonfire, and Rajasthani folk music.",
+    "highlights": [
+      "1 night in a luxury Sam Sand Dunes Swiss tent with bonfire & Kalbeliya folk dance",
+      "Sunset camel ride + optional 4x4 Thar jeep dune bashing",
+      "Living UNESCO Jaisalmer Fort (Sonar Qila), Patwon Ki Haveli & Gadisar Lake",
+      "Jodhpur’s Mehrangarh Fort, Jaswant Thada & Blue City heritage walk",
+      "Private AC Sedan/Innova chauffeur cab throughout from Jodhpur/Jaisalmer"
+    ],
+    "inclusions": [
+      "1 night Jodhpur heritage hotel + 1 night Jaisalmer haveli + 1 night Sam Sand Dunes luxury camp",
+      "Daily breakfast & 3 dinners (including Rajasthani buffet gala dinner at desert camp)",
+      "Sunset camel safari & evening cultural program at Sam Sand Dunes",
+      "Private AC cab for all Jodhpur–Jaisalmer transfers and sightseeing"
+    ],
+    "exclusions": [
+      "Flights or train tickets to Jodhpur/Jaisalmer",
+      "4x4 jeep dune bashing, quad biking & monument entry tickets",
+      "Lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrive in Jodhpur – Mehrangarh Fort & Drive to Jaisalmer",
+        "location": "Jodhpur & Jaisalmer",
+        "description": "Arrive at Jodhpur Airport or Railway Station. Tour majestic Mehrangarh Fort and marble Jaswant Thada before driving across the Thar highway to Jaisalmer (approx. 4.5 hrs). Check into your sandstone haveli.",
+        "stay": "Jaisalmer Heritage Haveli",
+        "mealsIncluded": "Dinner"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Jaisalmer Fort, Havelis & Sam Sand Dunes Luxury Camp",
+        "location": "Jaisalmer & Sam",
+        "description": "Morning sunrise at Gadisar Lake followed by Jaisalmer Fort (Sonar Qila) and Patwon Ki Haveli. By 3:30 PM, head to Sam Sand Dunes for camel safari, desert sunset, bonfire, folk dance, and luxury Swiss tent stay.",
+        "stay": "Sam Sand Dunes Luxury Camp",
+        "mealsIncluded": "Breakfast & Rajasthani Gala Dinner"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Kuldhara Ghost Village & Return to Jodhpur",
+        "location": "Jaisalmer & Jodhpur",
+        "description": "Wake up to desert sunrise breakfast, visit historic Kuldhara village and Bada Bagh cenotaphs, and drive back to Jodhpur for evening Clock Tower (Ghanta Ghar) bazaar shopping.",
+        "stay": "Jodhpur Heritage Hotel",
+        "mealsIncluded": "Breakfast & Dinner"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Jodhpur Umaid Bhawan & Departure",
+        "location": "Jodhpur",
+        "description": "Visit Umaid Bhawan Palace Museum after breakfast and transfer to Jodhpur Airport or Railway Station for your onward journey.",
+        "stay": "Departure",
+        "mealsIncluded": "Breakfast"
+      }
+    ],
+    "season": "Winter (October to March)",
+    "seoTitle": "Jaisalmer Winter Desert Camp Tour 4D/3N | Safar Trails",
+    "seoDescription": "Book 4D/3N Jaisalmer & Jodhpur winter desert package from ₹12,499. Luxury Sam Sand Dunes Swiss camp, camel safari, Sonar Qila, Mehrangarh Fort & private cab.",
+    "faqs": [
+      {
+        "question": "What is included in the Sam Sand Dunes desert camp night?",
+        "answer": "Your camp night includes welcome tikka & tea, sunset camel safari, evening bonfire with Kalbeliya folk dance and Manganiyar music, Rajasthani buffet dinner, and morning breakfast in an attached-bath Swiss tent."
+      },
+      {
+        "question": "Can we start and end this tour directly in Jaisalmer or Delhi?",
+        "answer": "Yes! We customise this itinerary for direct Jaisalmer arrivals or overnight train/cab departures from Delhi NCR and Jaipur."
+      }
+    ]
+  },
+  {
     "id": "pkg-kashmir-honeymoon-luxury-houseboat",
     "slug": "kashmir-honeymoon-package-luxury-houseboat",
     "title": "Kashmir Honeymoon Package – Luxury Houseboat & Gulmarg",
@@ -6735,6 +6937,126 @@ export const packagesData: Package[] = [
     "seoDescription": "Book 7D/6N luxury Kashmir tour for couples & families from ₹24,999. Includes 5-star Dal Lake houseboat, Gulmarg Gondola transfers, Pahalgam & private cab.",
     "isFeatured": true,
     "isPopular": true
+  },
+  {
+    "id": "pkg-kashmir-winter-snow-gulmarg-5d4n",
+    "slug": "kashmir-winter-snow-gulmarg-holiday-5d4n",
+    "title": "Kashmir Winter Snow & Gulmarg Holiday",
+    "badge": "Winter Special",
+    "destination": "Kashmir",
+    "destinationSlug": "kashmir",
+    "state": "Jammu & Kashmir",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 16499,
+    "originalPrice": 21500,
+    "tripType": [
+      "Adventure",
+      "Couple",
+      "Family",
+      "Nature"
+    ],
+    "hotelCategory": "Houseboat & Resort",
+    "ratings": 4.9,
+    "reviewCount": 86,
+    "startingCity": "Srinagar",
+    "bestFor": "Snow Lovers, Families & Honeymoon Couples",
+    "heroImage": "/content/destinations/kashmir/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/kashmir/1.jpg",
+        "caption": "Snow-Covered Gulmarg Slopes & Gondola Ridge"
+      },
+      {
+        "src": "/content/destinations/kashmir/2.jpg",
+        "caption": "Frozen-Edge Dal Lake Shikara Ride in Winter"
+      },
+      {
+        "src": "/content/destinations/kashmir/3.jpg",
+        "caption": "Winter Pine Valleys of Pahalgam & Betaab"
+      }
+    ],
+    "overview": "Experience peak Himalayan snowfall with Safar Trails’ 4 Nights / 5 Days Kashmir Winter Snow & Gulmarg Holiday. Stay in centrally heated Srinagar hotels and a cosy Dal Lake houseboat, ride the Gulmarg Gondola up to snow-blanketed Apharwat Peak, and explore frozen waterfalls in Pahalgam’s Betaab and Aru valleys with a dedicated winter-ready private cab.",
+    "highlights": [
+      "Heated Dal Lake houseboat night + winter sunset Shikara ride",
+      "Full-day Gulmarg snow excursion with Gondola Phase 1 & 2 access",
+      "Snow-draped Pahalgam (Betaab Valley & Aru Valley) pine forest tour",
+      "Srinagar Mughal Gardens, Shankaracharya Temple & Pashmina markets",
+      "Winter-equipped private SUV/Sedan with experienced Kashmiri chauffeur"
+    ],
+    "inclusions": [
+      "3 nights in centrally heated Srinagar hotel + 1 night in heated Dal Lake houseboat",
+      "Daily breakfast and hot dinner (MAP meal plan)",
+      "Srinagar Airport pickup, drop-off & private cab for all transfers",
+      "1-hour Dal Lake Shikara ride",
+      "All driver allowances, tolls, parking & taxes"
+    ],
+    "exclusions": [
+      "Airfare to and from Srinagar (SXR)",
+      "Gulmarg Gondola tickets, ski equipment & snow boots rental",
+      "Chained 4x4 Tangmarg–Gulmarg shuttle (mandatory during heavy snowfall)",
+      "Pahalgam local union cab for Aru & Betaab Valley",
+      "Lunches, entry tickets & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Srinagar Arrival & Heated Dal Lake Houseboat",
+        "location": "Srinagar",
+        "description": "Arrive at Srinagar Airport, meet our representative, and transfer to your traditional cedarwood houseboat on Dal Lake. Enjoy an evening winter Shikara ride with Kahwa tea, followed by dinner.",
+        "stay": "Heated Dal Lake Houseboat",
+        "mealsIncluded": "Dinner"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Gulmarg Snow Excursion & Gondola Ride",
+        "location": "Gulmarg",
+        "description": "Drive to Gulmarg (approx. 2 hrs). In heavy snow, switch at Tangmarg to a chained 4x4 cab. Ride the Gulmarg Gondola to Kongdoori (Phase 1) and Apharwat (Phase 2) for skiing, snowboarding, or snow sledging. Return to Srinagar.",
+        "stay": "Heated Srinagar Hotel",
+        "mealsIncluded": "Breakfast & Dinner"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Pahalgam Winter Valley Tour (Aru & Betaab)",
+        "location": "Pahalgam",
+        "description": "Drive along the Lidder River to Pahalgam. Explore snow-dusted Aru Valley and Betaab Valley via local union cab, enjoy riverside snow walks, and return to Srinagar by evening.",
+        "stay": "Heated Srinagar Hotel",
+        "mealsIncluded": "Breakfast & Dinner"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Srinagar Mughal Gardens & Doodhpathri / Local Markets",
+        "location": "Srinagar",
+        "description": "Visit Nishat Bagh, Shalimar Bagh, and Shankaracharya Hill overlooking the snow-rimmed valley. Browse Lal Chowk and Residency Road for authentic Kashmiri saffron, dry fruits, and Pashmina.",
+        "stay": "Heated Srinagar Hotel",
+        "mealsIncluded": "Breakfast & Dinner"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Srinagar Airport Departure",
+        "location": "Srinagar",
+        "description": "Enjoy a warm breakfast and timely private transfer to Srinagar Airport for your onward flight.",
+        "stay": "Departure",
+        "mealsIncluded": "Breakfast"
+      }
+    ],
+    "season": "Winter (November to March)",
+    "seoTitle": "Kashmir Winter Snow Package 5D/4N – Gulmarg | Safar Trails",
+    "seoDescription": "Book 5D/4N Kashmir winter snow tour package from ₹16,499. Includes heated Dal Lake houseboat, Gulmarg Gondola snow day, Pahalgam valleys & private cab.",
+    "faqs": [
+      {
+        "question": "Which months have guaranteed snow in Gulmarg and Kashmir?",
+        "answer": "Mid-December to early March offers reliable snow across Gulmarg, Pahalgam, and Sonamarg, with peak powder snowfall in January and February."
+      },
+      {
+        "question": "Are Srinagar hotels and houseboats heated in winter?",
+        "answer": "Yes, all winter packages booked with Safar Trails include central heating or room heaters/electric blankets in Srinagar hotels and Dal Lake houseboats."
+      },
+      {
+        "question": "Do we need snow chains to reach Gulmarg in winter?",
+        "answer": "During active snowfall, local authorities mandate chained 4x4 cabs from Tangmarg to Gulmarg (last 13 km). Our driver coordinates this smoothly on the ground."
+      }
+    ]
   },
   {
     "id": "pkg-kerala-complete-holiday",
@@ -7354,6 +7676,107 @@ export const packagesData: Package[] = [
     "seoDescription": "Book 6N/7D Leh Ladakh package from ₹22,999/person. Explore Khardung La, Nubra Valley camel safari, Turtuk & Pangong Tso with stays & private SUV.",
     "isFeatured": true,
     "isPopular": true
+  },
+  {
+    "id": "pkg-manali-snow-atal-tunnel-sissu-4d3n",
+    "slug": "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
+    "title": "Manali Snow, Atal Tunnel & Sissu Winter Package",
+    "badge": "Winter Bestseller",
+    "destination": "Manali",
+    "destinationSlug": "manali",
+    "state": "Himachal Pradesh",
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 8999,
+    "originalPrice": 12499,
+    "tripType": [
+      "Adventure",
+      "Weekend",
+      "Couple",
+      "Friends"
+    ],
+    "hotelCategory": "Standard 3★",
+    "ratings": 4.8,
+    "reviewCount": 94,
+    "startingCity": "Delhi",
+    "bestFor": "Couples, Friends & Weekend Snow Seekers",
+    "heroImage": "/content/destinations/manali/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/manali/1.jpg",
+        "caption": "Snow-Covered Solang Valley & Atal Tunnel Route"
+      },
+      {
+        "src": "/content/destinations/manali/2.avif",
+        "caption": "Winter Pine Slopes in Manali & Sissu"
+      }
+    ],
+    "overview": "Escape to Himachal’s snowy wonderland with Safar Trails’ 3 Nights / 4 Days Manali Snow, Atal Tunnel & Sissu Winter Package from Delhi or Chandigarh. Ride through the world’s longest high-altitude Atal Tunnel into frozen Sissu Valley, play in Solang Valley snow, and relax in a heated Manali hotel with Mall Road and Old Manali café walks.",
+    "highlights": [
+      "Solang Valley winter snow play, tube slide, ATV & ropeway",
+      "Drive through Atal Tunnel to Lahaul’s frozen Sissu Waterfall (weather permitting)",
+      "Hadimba Devi Temple cedar forest, Vashisht hot springs & Old Manali cafés",
+      "Heated 3★ hotel stay with breakfast, dinner & bonfire evening",
+      "Overnight Volvo / private Innova Crysta / Tempo Traveller options from Delhi"
+    ],
+    "inclusions": [
+      "3 nights in a heated Manali hotel with breakfast & dinner",
+      "Delhi–Manali–Delhi AC Semi-Sleeper Volvo (or private cab upgrade)",
+      "Private cab for Manali local, Solang Valley, Atal Tunnel & Naggar sightseeing",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Snow suit/boots rental, skiing, ATV & Solang Ropeway tickets",
+      "4x4 Gypsy union charge if heavy snow blocks standard vehicles beyond Solang",
+      "Lunches, monument entry fees & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrive in Manali & Local Heritage Walk",
+        "location": "Manali",
+        "description": "Arrive in Manali by morning Volvo or private cab from Delhi. Check into your heated hotel, rest, and explore snow-dusted Hadimba Devi Temple, Van Vihar, Vashisht hot water springs, and Mall Road.",
+        "stay": "Heated Manali Hotel",
+        "mealsIncluded": "Dinner"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Solang Valley, Atal Tunnel & Sissu Snow Day",
+        "location": "Solang & Sissu",
+        "description": "Head out after breakfast to Solang Valley for snow activities, tube rides, and skiing. Continue through the 9 km Atal Tunnel into Lahaul Valley to witness Sissu Lake and the frozen Sissu Waterfall (subject to BRO road clearance). Return to Manali.",
+        "stay": "Heated Manali Hotel",
+        "mealsIncluded": "Breakfast & Dinner"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Naggar Castle, Kullu River & Old Manali Cafés",
+        "location": "Naggar & Kullu",
+        "description": "Visit historic stone-and-wood Naggar Castle and Nicholas Roerich Art Gallery overlooking the Beas valley, stop at Kullu shawl weavers, and spend a cosy evening at Old Manali cafés.",
+        "stay": "Heated Manali Hotel",
+        "mealsIncluded": "Breakfast & Dinner"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Departure to Delhi / Chandigarh",
+        "location": "Manali",
+        "description": "Check out after breakfast, pick up local Himalayan souvenirs, and board your afternoon/evening return Volvo or private cab to Delhi.",
+        "stay": "Overnight Return",
+        "mealsIncluded": "Breakfast"
+      }
+    ],
+    "season": "Winter (December to March)",
+    "seoTitle": "Manali Winter Snow Package 4D/3N – Atal Tunnel | Safar Trails",
+    "seoDescription": "Book 4D/3N Manali winter snow package from Delhi at ₹8,999. Includes heated stay, Solang Valley snow, Atal Tunnel & Sissu trip, Volvo/cab & meals.",
+    "faqs": [
+      {
+        "question": "Does it snow in Manali town in December and January?",
+        "answer": "Manali town typically sees snowfall between late December and February, while Solang Valley and Sissu (via Atal Tunnel) hold snow from December right through March."
+      },
+      {
+        "question": "Is Atal Tunnel open in winter for Sissu trips?",
+        "answer": "Atal Tunnel stays open year-round except during brief heavy snowfall clearance hours, making Sissu accessible even when Rohtang Pass is closed."
+      }
+    ]
   },
   {
     "id": "pkg-ooty-kodaikanal-5d4n",

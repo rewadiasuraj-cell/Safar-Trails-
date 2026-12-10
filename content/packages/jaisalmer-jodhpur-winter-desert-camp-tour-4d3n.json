@@ -1,0 +1,101 @@
+{
+  "id": "pkg-jaisalmer-jodhpur-winter-desert-4d3n",
+  "slug": "jaisalmer-jodhpur-winter-desert-camp-tour-4d3n",
+  "title": "Jaisalmer & Jodhpur Winter Desert Camp Tour",
+  "badge": "Winter Sun Pick",
+  "destination": "Jaisalmer",
+  "destinationSlug": "jaisalmer",
+  "state": "Rajasthan",
+  "durationDays": 4,
+  "durationNights": 3,
+  "startingPrice": 12499,
+  "originalPrice": 16500,
+  "tripType": [
+    "Heritage",
+    "Family",
+    "Couple",
+    "Friends"
+  ],
+  "hotelCategory": "Heritage Boutique",
+  "ratings": 4.9,
+  "reviewCount": 78,
+  "startingCity": "Jodhpur",
+  "bestFor": "Families, Couples & Winter Sun Seekers",
+  "heroImage": "/content/destinations/rajasthan/2.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/rajasthan/2.jpg",
+      "caption": "Sam Sand Dunes Camel Safari & Winter Desert Camp"
+    },
+    {
+      "src": "/content/destinations/rajasthan/1.jpg",
+      "caption": "Golden Sandstone Heritage Forts of Rajasthan"
+    }
+  ],
+  "overview": "Trade winter chill for golden Thar sunshine with Safar Trails’ 3 Nights / 4 Days Jaisalmer & Jodhpur Winter Desert Camp Tour. Explore Jodhpur’s towering Mehrangarh Fort, walk inside the living Jaisalmer Fort (Sonar Qila), and spend a starlit night in a luxury Sam Sand Dunes Swiss camp with camel safari, 4x4 dune bashing, bonfire, and Rajasthani folk music.",
+  "highlights": [
+    "1 night in a luxury Sam Sand Dunes Swiss tent with bonfire & Kalbeliya folk dance",
+    "Sunset camel ride + optional 4x4 Thar jeep dune bashing",
+    "Living UNESCO Jaisalmer Fort (Sonar Qila), Patwon Ki Haveli & Gadisar Lake",
+    "Jodhpur’s Mehrangarh Fort, Jaswant Thada & Blue City heritage walk",
+    "Private AC Sedan/Innova chauffeur cab throughout from Jodhpur/Jaisalmer"
+  ],
+  "inclusions": [
+    "1 night Jodhpur heritage hotel + 1 night Jaisalmer haveli + 1 night Sam Sand Dunes luxury camp",
+    "Daily breakfast & 3 dinners (including Rajasthani buffet gala dinner at desert camp)",
+    "Sunset camel safari & evening cultural program at Sam Sand Dunes",
+    "Private AC cab for all Jodhpur–Jaisalmer transfers and sightseeing"
+  ],
+  "exclusions": [
+    "Flights or train tickets to Jodhpur/Jaisalmer",
+    "4x4 jeep dune bashing, quad biking & monument entry tickets",
+    "Lunches & personal expenses"
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Arrive in Jodhpur – Mehrangarh Fort & Drive to Jaisalmer",
+      "location": "Jodhpur & Jaisalmer",
+      "description": "Arrive at Jodhpur Airport or Railway Station. Tour majestic Mehrangarh Fort and marble Jaswant Thada before driving across the Thar highway to Jaisalmer (approx. 4.5 hrs). Check into your sandstone haveli.",
+      "stay": "Jaisalmer Heritage Haveli",
+      "mealsIncluded": "Dinner"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Jaisalmer Fort, Havelis & Sam Sand Dunes Luxury Camp",
+      "location": "Jaisalmer & Sam",
+      "description": "Morning sunrise at Gadisar Lake followed by Jaisalmer Fort (Sonar Qila) and Patwon Ki Haveli. By 3:30 PM, head to Sam Sand Dunes for camel safari, desert sunset, bonfire, folk dance, and luxury Swiss tent stay.",
+      "stay": "Sam Sand Dunes Luxury Camp",
+      "mealsIncluded": "Breakfast & Rajasthani Gala Dinner"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Kuldhara Ghost Village & Return to Jodhpur",
+      "location": "Jaisalmer & Jodhpur",
+      "description": "Wake up to desert sunrise breakfast, visit historic Kuldhara village and Bada Bagh cenotaphs, and drive back to Jodhpur for evening Clock Tower (Ghanta Ghar) bazaar shopping.",
+      "stay": "Jodhpur Heritage Hotel",
+      "mealsIncluded": "Breakfast & Dinner"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Jodhpur Umaid Bhawan & Departure",
+      "location": "Jodhpur",
+      "description": "Visit Umaid Bhawan Palace Museum after breakfast and transfer to Jodhpur Airport or Railway Station for your onward journey.",
+      "stay": "Departure",
+      "mealsIncluded": "Breakfast"
+    }
+  ],
+  "season": "Winter (October to March)",
+  "seoTitle": "Jaisalmer Winter Desert Camp Tour 4D/3N | Safar Trails",
+  "seoDescription": "Book 4D/3N Jaisalmer & Jodhpur winter desert package from ₹12,499. Luxury Sam Sand Dunes Swiss camp, camel safari, Sonar Qila, Mehrangarh Fort & private cab.",
+  "faqs": [
+    {
+      "question": "What is included in the Sam Sand Dunes desert camp night?",
+      "answer": "Your camp night includes welcome tikka & tea, sunset camel safari, evening bonfire with Kalbeliya folk dance and Manganiyar music, Rajasthani buffet dinner, and morning breakfast in an attached-bath Swiss tent."
+    },
+    {
+      "question": "Can we start and end this tour directly in Jaisalmer or Delhi?",
+      "answer": "Yes! We customise this itinerary for direct Jaisalmer arrivals or overnight train/cab departures from Delhi NCR and Jaipur."
+    }
+  ]
+}

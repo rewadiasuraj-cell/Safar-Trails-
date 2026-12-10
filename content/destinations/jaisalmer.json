@@ -1,0 +1,81 @@
+{
+  "slug": "jaisalmer",
+  "name": "Jaisalmer",
+  "tagline": "The Golden City — Sonar Qila, Sam Sand Dunes & Luxury Winter Desert Camps",
+  "state": "Rajasthan",
+  "heroImage": "/content/destinations/rajasthan/2.jpg",
+  "cardImage": "/content/destinations/rajasthan/2.jpg",
+  "shortDescription": "Honey-gold Jaisalmer Fort, ornate Patwon Ki Haveli, sunset camel & 4x4 jeep safaris at Sam Sand Dunes, and starlit winter desert camps with Rajasthani folk music.",
+  "fullOverview": "Rising out of the Thar Desert like a golden mirage, Jaisalmer is India’s ultimate winter sun-and-desert getaway. Between October and March, crisp desert days and cool starry nights create ideal conditions for exploring the living UNESCO Jaisalmer Fort (Sonar Qila), strolling intricately carved Patwon Ki Haveli, visiting Indo-Pak border landmarks at Tanot Mata and Longewala, and spending an unforgettable night in luxury Swiss tents amidst the Sam Sand Dunes with camel safaris, dune bashing, and Kalbeliya folk performances.",
+  "bestTime": "October to March (Cool desert days, winter festival & comfortable tent stays) | February (Annual Jaisalmer Desert Festival)",
+  "temperatureRange": "Winter: 7°C - 24°C | Summer: 26°C - 44°C",
+  "startingPrice": 11999,
+  "idealDays": "3 to 5 Days",
+  "highlights": [
+    "Living UNESCO Jaisalmer Fort (Sonar Qila) sunset ramparts & Jain Temples",
+    "Luxury Swiss desert camps at Sam Sand Dunes with bonfire & Kalbeliya folk dance",
+    "4x4 Thar desert dune bashing, quad biking & sunset camel safari",
+    "Intricately carved Patwon Ki Haveli, Nathmal Ki Haveli & Gadisar Lake boating",
+    "Day excursion to Longewala War Memorial & Tanot Mata Temple, or Jodhpur combo"
+  ],
+  "howToReach": {
+    "air": "Jaisalmer Airport (JSA) operates seasonal winter flights from Delhi, Mumbai, Jaipur & Bengaluru; Jodhpur Airport (JDH, ~285 km / 4.5 hours) runs year-round daily flights.",
+    "rail": "Jaisalmer Railway Station (JSM) connects directly with Delhi, Jaipur, and Jodhpur via overnight superfast trains.",
+    "road": "Smooth desert highways link Jodhpur to Jaisalmer in ~4.5 hours and Jaipur to Jaisalmer in ~9 hours."
+  },
+  "topAttractions": [
+    {
+      "name": "Sam Sand Dunes & Desert Camps",
+      "description": "Sweeping golden dunes 40 km from Jaisalmer offering sunset camel rides, 4x4 jeep dune bashing, and starlit Swiss tent hospitality.",
+      "image": "/content/destinations/rajasthan/2.jpg"
+    },
+    {
+      "name": "Jaisalmer Fort (Sonar Qila)",
+      "description": "One of the world’s few living forts, home to bustling sandstone alleys, ancient Jain temples, rooftop cafés, and sweeping city views.",
+      "image": "/content/destinations/rajasthan/1.jpg"
+    },
+    {
+      "name": "Patwon Ki Haveli & Gadisar Lake",
+      "description": "Five-storey sandstone merchant mansions famous for lattice jharokha balconies, paired with serene sunrise views at Gadisar Lake.",
+      "image": "/content/destinations/rajasthan/3.jpg"
+    }
+  ],
+  "stayCategories": [
+    {
+      "category": "Heritage Sandstone Havelis (City)",
+      "priceRange": "₹2,500 – ₹5,500 / night",
+      "recommendation": "Boutique fort-view havelis near Sonar Qila and Gadisar Lake with rooftop dining."
+    },
+    {
+      "category": "Luxury Swiss Desert Camps (Sam / Khuri)",
+      "priceRange": "₹4,500 – ₹12,000 / night",
+      "recommendation": "Attached modern-bath AC/heated tents with evening cultural show, camel safari, and Rajasthani buffet dinner."
+    }
+  ],
+  "travelTips": [
+    "Split your Jaisalmer stay: 1–2 nights in a city heritage haveli and 1 night in a Sam or Khuri desert camp for the complete experience.",
+    "Winter nights in the Thar Desert drop to 6°C–9°C in December and January—pack a warm jacket and shawl for evening campfires.",
+    "Pair Jaisalmer with Jodhpur (Mehrangarh Fort & Blue City) on a 4D/3N or 5D/4N winter circuit for the best flight connectivity.",
+    "Book winter Christmas/New Year desert camps early as top Sam Sand Dunes properties sell out weeks in advance."
+  ],
+  "faqs": [
+    {
+      "question": "Which month is best for a Jaisalmer winter desert trip?",
+      "answer": "November to February is peak season with 22°C–25°C sunny days for sightseeing and cool 8°C–12°C nights ideal for desert camp bonfires."
+    },
+    {
+      "question": "How much does a Jaisalmer tour package cost?",
+      "answer": "A 3N/4D Jaisalmer & Jodhpur winter package starts around ₹11,999 to ₹14,999 per person including city haveli stay, luxury desert camp night, camel/jeep safari, cultural dinner, and private cab."
+    },
+    {
+      "question": "Sam Sand Dunes vs Khuri Sand Dunes — which is better?",
+      "answer": "Sam Sand Dunes offers vibrant luxury camps, 4x4 dune bashing, and lively cultural shows, while Khuri is quieter and ideal for travellers seeking a peaceful village-style desert evening."
+    },
+    {
+      "question": "Can we visit Longewala and Tanot Mata Temple from Jaisalmer?",
+      "answer": "Yes, a full-day private cab excursion from Jaisalmer covers Tanot Mata Temple and the Longewala War Memorial (~120 km one way) before returning to Sam Sand Dunes by sunset."
+    }
+  ],
+  "seoTitle": "Jaisalmer Tour Packages – Desert Camp & Fort | Safar Trails",
+  "seoDescription": "Book custom Jaisalmer winter tour packages. Stay in luxury Sam Sand Dunes desert camps, explore Sonar Qila, Patwon Ki Haveli & Longewala with private cab from ₹11,999."
+}

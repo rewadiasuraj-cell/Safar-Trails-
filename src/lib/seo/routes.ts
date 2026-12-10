@@ -802,6 +802,9 @@ const DESTINATION_TITLE_OVERRIDES: Record<string, string> = {
   bali: 'Bali Honeymoon & Tour Packages – Villas | Safar Trails',
   thailand: 'Thailand Tour Packages – Phuket, Krabi | Safar Trails',
   vietnam: 'Vietnam Tour Packages – Ha Long & Da Nang | Safar Trails',
+  auli: 'Auli Tour Packages – Skiing, Snow & Ropeway | Safar Trails',
+  jaisalmer: 'Jaisalmer Tour Packages – Desert Camp & Fort | Safar Trails',
+  darjeeling: 'Darjeeling Tour Packages – Tiger Hill & Tea | Safar Trails',
 };
 
 /* ------------------------------------------------------------------ *

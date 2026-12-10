@@ -1122,6 +1122,64 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "auli-skiing-snow-travel-guide-cost-ropeway-2027",
+    "destinationSlug": "auli",
+    "destinationName": "Auli",
+    "title": "Auli Winter & Skiing Travel Guide 2027: Snowfall Time, Cost & Delhi Route",
+    "subtitle": "Everything you need to plan an Auli snow trip — best months, skiing charges, Joshimath transfers, packing & 5-day budget.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "category": "Cost Breakdown",
+    "focusKeyword": "auli skiing snow travel guide 2027",
+    "secondaryKeywords": [
+      "auli snowfall time",
+      "delhi to auli winter trip cost",
+      "auli ropeway and skiing charges"
+    ],
+    "excerpt": "Planning an Auli winter snow trip from Delhi or Dehradun? Here is the practical 2027 guide covering snowfall months, skiing & equipment costs, Joshimath 4x4 transfers, and hotel budgets.",
+    "seoTitle": "Auli Skiing & Snow Guide 2027 – Cost & Route | Safar Trails",
+    "seoDescription": "Complete 2027 Auli winter travel guide: best snowfall months, skiing & gear costs, Joshimath ropeway/4x4 transfers, Delhi route & 5D/4N budget from ₹14,999.",
+    "contentSections": [
+      {
+        "heading": "Best Time for Snowfall & Skiing in Auli",
+        "content": "Auli receives its first light snow in mid-to-late December and holds thick, skiable snow cover from January through early March.",
+        "bulletPoints": [
+          "Late Dec – Feb: Peak snowfall, sub-zero nights (-4°C to 4°C), active ski courses & frozen Auli Lake",
+          "March: Bright sunny skies with lingering snow patches and easier road access",
+          "April – June: Snow melts into lush green meadows ideal for Gorson Bugyal ridge walks"
+        ]
+      },
+      {
+        "heading": "Delhi to Auli Route & Joshimath Last-Mile Transfers",
+        "content": "Auli sits ~500 km from Delhi (~12–13 hours total). Most travellers take an overnight train/flight to Haridwar or Dehradun, or break the road trip at Rishikesh/Devprayag.",
+        "bulletPoints": [
+          "Day 1: Delhi → Rishikesh / Devprayag → Joshimath (or overnight halt in Srinagar Garhwal)",
+          "Last-mile snow rule: During heavy snow, only local 4x4 Gypsys or the Joshimath–Auli Ropeway operate for the final steep climb to Auli slopes"
+        ]
+      },
+      {
+        "heading": "Realistic Auli Winter Budget & Skiing Costs (Per Person)",
+        "content": "A comfortable 4N/5D Auli trip from Delhi or Haridwar costs ₹14,999–₹19,999 per person for stays, meals, and private cab, plus optional snow activities on the slopes.",
+        "bulletPoints": [
+          "Snow boots & waterproof suit rental: ₹400 – ₹700 per day",
+          "Beginner 1-day ski session (equipment + local instructor): ₹1,500 – ₹2,500",
+          "Gorson Bugyal guided snow walk: ₹800 – ₹1,200"
+        ],
+        "highlightQuote": "Book heated Joshimath or Auli chalets early for January weekends and carry thermal layers, sunglasses, and waterproof gloves."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "auli-himalayan-retreat",
+      "uttarakhand-rishikesh-mussoorie-corbett"
+    ]
+  },
+  {
     "slug": "bali-honeymoon-travel-guide-indian-couples-visa-cost",
     "destinationSlug": "bali",
     "destinationName": "Bali",
@@ -1267,6 +1325,149 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "kerala-nature-munnar-alleppey-houseboat",
       "kerala-complete-holiday"
+    ]
+  },
+  {
+    "slug": "best-snowfall-destinations-india-winter-2026-2027",
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "Best Snowfall Destinations in India for Winter 2026–2027 (Costs & Best Months)",
+    "subtitle": "Where to find guaranteed snow in December, January & February: Gulmarg, Auli, Manali-Sissu, Shimla-Kufri & Sikkim compared.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/kashmir/1.jpg",
+    "category": "Best Time",
+    "focusKeyword": "best snowfall destinations in india winter 2027",
+    "secondaryKeywords": [
+      "snowfall places in india in december january",
+      "gulmarg vs auli vs manali snow",
+      "winter snow tour packages india"
+    ],
+    "excerpt": "Planning a snow holiday in December, January, or February? Compare India’s top 5 winter snowfall destinations—snow reliability, realistic package costs, road conditions, and who each suits best.",
+    "seoTitle": "Best Snowfall Places in India Winter 2027 | Safar Trails",
+    "seoDescription": "Compare India’s top winter snowfall destinations for 2026–2027: Gulmarg, Auli, Manali-Sissu, Shimla-Kufri & Sikkim with snow months, cab tips & package costs.",
+    "contentSections": [
+      {
+        "heading": "1. Gulmarg & Pahalgam, Kashmir — Best Overall Powder Snow & Luxury Stays",
+        "content": "If you want deep, reliable powder snow paired with heated Dal Lake houseboats and Gondola cable-car views up to 13,050 ft, Gulmarg is unmatched from mid-December through March.",
+        "bulletPoints": [
+          "Peak snow window: Mid-December to early March (deepest powder in Jan–Feb)",
+          "Typical 5D/4N package cost: ₹16,499 – ₹24,999 per person ex-Srinagar (excluding flights)",
+          "Pro tip: Book Gulmarg Gondola Phase 1 & 2 tickets weeks in advance; chained 4x4 cabs operate from Tangmarg during active snowfall"
+        ]
+      },
+      {
+        "heading": "2. Auli, Uttarakhand — Best for Beginner Skiing & Nanda Devi Views",
+        "content": "Perched at 9,200 ft above Joshimath, Auli offers groomed ski slopes, beginner-friendly instructors, and dramatic sunrise views of Nanda Devi without needing a flight from Delhi NCR.",
+        "bulletPoints": [
+          "Peak snow window: Late December to early March",
+          "Typical 5D/4N package cost: ₹14,999 – ₹19,999 per person ex-Delhi / Haridwar",
+          "Pro tip: Break the Delhi–Joshimath drive at Rishikesh or Devprayag and pack waterproof snow boots"
+        ]
+      },
+      {
+        "heading": "3. Solang Valley & Sissu (via Atal Tunnel), Manali — Best Budget & Weekend Snow Trip",
+        "content": "Thanks to the 9 km Atal Tunnel, travellers can cross straight into snow-blanketed Lahaul Valley (Sissu) even when Rohtang Pass is closed—making Manali India’s easiest overnight Volvo snow trip from Delhi.",
+        "bulletPoints": [
+          "Peak snow window: December to March in Solang & Sissu; late Dec–Feb in Manali town",
+          "Typical 4D/3N package cost: ₹8,999 – ₹14,999 per person ex-Delhi (Volvo or private cab)",
+          "Pro tip: Start for Solang & Atal Tunnel by 7:30 AM to beat peak-winter traffic queues"
+        ]
+      },
+      {
+        "heading": "4. Shimla, Kufri & Narkanda — Best for Families with Kids & Seniors",
+        "content": "With smooth 7–8 hour highway access from Delhi and gentle slopes around Kufri and Narkanda, Shimla is ideal for families seeking comfortable hotels without extreme high-altitude cold.",
+        "bulletPoints": [
+          "Peak snow window: Late December to February (especially Kufri & Narkanda)",
+          "Typical 3D/2N–4D/3N cost: ₹8,499 – ₹13,999 per person",
+          "Pro tip: Pair Kalka–Shimla Toy Train with a private cab for Mall Road and Mashobra"
+        ]
+      },
+      {
+        "heading": "5. Tsomgo Lake & North Sikkim (Lachung) — Best Eastern Himalayan Snow",
+        "content": "Frozen glacial Tsomgo Lake (12,310 ft) and snow-carpeted Yumthang Valley in North Sikkim offer dramatic winter landscapes just 4.5 hours from Bagdogra Airport.",
+        "bulletPoints": [
+          "Peak snow window: December to March",
+          "Typical 6D/5N package cost: ₹15,999 – ₹18,999 per person ex-Bagdogra / NJP",
+          "Pro tip: Carry original photo IDs and passport-size photos for Protected Area Permits (PAP)"
+        ],
+        "highlightQuote": "For guaranteed snow in December–February: choose Gulmarg or Auli for deep powder and skiing, and Manali–Sissu for a budget-friendly overnight trip from Delhi."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-winter-snow-gulmarg-holiday-5d4n",
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
+      "auli-himalayan-retreat",
+      "sikkim-explorer"
+    ]
+  },
+  {
+    "slug": "best-winter-holiday-destinations-india-december-january",
+    "destinationSlug": "jaisalmer",
+    "destinationName": "Jaisalmer",
+    "title": "Best Winter Holiday Destinations in India (December–February 2027 Guide)",
+    "subtitle": "Warm desert & beach escapes vs snowy mountain getaways — with budgets, weather & ideal trip lengths.",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Rohan Malhotra",
+      "role": "Senior Destination Specialist, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/rajasthan/2.jpg",
+    "category": "Best Time",
+    "focusKeyword": "best winter holiday destinations in india",
+    "secondaryKeywords": [
+      "places to visit in india in december january",
+      "winter vacation packages india",
+      "warm winter destinations india"
+    ],
+    "excerpt": "Not sure whether to chase Himalayan snow or warm winter sunshine this December–February? Here is Safar Trails’ shortlist of India’s best winter holiday spots for families, couples, and groups.",
+    "seoTitle": "Best Winter Holiday Destinations in India 2027 | Safar Trails",
+    "seoDescription": "Explore India’s best winter holiday destinations for Dec–Feb 2027: Jaisalmer, Goa, Kerala, Andaman, Kashmir, Auli & Darjeeling with realistic costs.",
+    "contentSections": [
+      {
+        "heading": "Warm Winter Sun & Desert Escapes (22°C–30°C Days)",
+        "content": "Winter is peak season across Rajasthan, coastal Goa, Kerala, and the Andaman Islands—when summer humidity vanishes and daytime sightseeing is effortless.",
+        "bulletPoints": [
+          "Jaisalmer & Jodhpur (Rajasthan): Golden Sonar Qila, Sam Sand Dunes luxury Swiss camps, camel safaris & bonfires (₹12,499+ for 4D/3N)",
+          "Goa: Sunny beaches, Old Goa heritage, and vibrant Christmas–New Year energy (₹11,999+ for 4D/3N)",
+          "Kerala (Munnar, Thekkady & Alleppey): Mist-free tea hills and serene backwater houseboats (₹15,999+ for 6D/5N)",
+          "Andaman Islands: Calm turquoise waters for Havelock scuba diving & Radhanagar sunsets (₹21,999+ for 6D/5N)",
+          "Jaipur & Ranthambore: Royal forts paired with crisp morning tiger safaris (₹13,999+ for 4D/3N)"
+        ]
+      },
+      {
+        "heading": "Snowy Mountains & Clear Himalayan Views (-4°C to 12°C)",
+        "content": "For travellers dreaming of snowfall, fireplaces, and clear mountain sunrises, December to February delivers India’s most dramatic Himalayan scenery.",
+        "bulletPoints": [
+          "Kashmir (Srinagar, Gulmarg & Pahalgam): Heated houseboats, Gondola skiing & snow valleys (₹16,499+ for 5D/4N)",
+          "Auli (Uttarakhand): Groomed ski slopes, Gorson Bugyal snow trek & Nanda Devi peaks (₹14,999+ for 5D/4N)",
+          "Manali & Sissu (Himachal): Atal Tunnel snow drives, Solang Valley & Old Manali cafés (₹8,999+ for 4D/3N)",
+          "Darjeeling & Gangtok: Crystal-clear Tiger Hill Kanchenjunga sunrises & Tsomgo Lake snow (₹15,999+ for 6D/5N)"
+        ]
+      },
+      {
+        "heading": "Quick Winter Booking Checklist for 2026–2027",
+        "content": "Winter holidays overlap with Christmas, New Year, and Republic Day long weekends, so early planning saves 20–30% on flights and hotels.",
+        "bulletPoints": [
+          "Lock in flights and heated hill hotels or Sam desert camps 4–6 weeks ahead",
+          "Confirm hotel heating/geyser arrangements for Kashmir, Auli, Manali & Darjeeling",
+          "Check road/pass advisories—our ground team adjusts itineraries smoothly if weather shifts"
+        ],
+        "highlightQuote": "Tell Safar Trails your dates and whether you prefer snow or sunshine, and get a custom day-wise winter itinerary in under 30 minutes."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "jaisalmer-jodhpur-winter-desert-camp-tour-4d3n",
+      "goa-christmas-new-year-winter-escape-4d3n",
+      "kashmir-winter-snow-gulmarg-holiday-5d4n",
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n"
     ]
   },
   {

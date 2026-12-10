@@ -1,0 +1,120 @@
+{
+  "id": "pkg-kashmir-winter-snow-gulmarg-5d4n",
+  "slug": "kashmir-winter-snow-gulmarg-holiday-5d4n",
+  "title": "Kashmir Winter Snow & Gulmarg Holiday",
+  "badge": "Winter Special",
+  "destination": "Kashmir",
+  "destinationSlug": "kashmir",
+  "state": "Jammu & Kashmir",
+  "durationDays": 5,
+  "durationNights": 4,
+  "startingPrice": 16499,
+  "originalPrice": 21500,
+  "tripType": [
+    "Adventure",
+    "Couple",
+    "Family",
+    "Nature"
+  ],
+  "hotelCategory": "Houseboat & Resort",
+  "ratings": 4.9,
+  "reviewCount": 86,
+  "startingCity": "Srinagar",
+  "bestFor": "Snow Lovers, Families & Honeymoon Couples",
+  "heroImage": "/content/destinations/kashmir/1.jpg",
+  "galleryImages": [
+    {
+      "src": "/content/destinations/kashmir/1.jpg",
+      "caption": "Snow-Covered Gulmarg Slopes & Gondola Ridge"
+    },
+    {
+      "src": "/content/destinations/kashmir/2.jpg",
+      "caption": "Frozen-Edge Dal Lake Shikara Ride in Winter"
+    },
+    {
+      "src": "/content/destinations/kashmir/3.jpg",
+      "caption": "Winter Pine Valleys of Pahalgam & Betaab"
+    }
+  ],
+  "overview": "Experience peak Himalayan snowfall with Safar Trails’ 4 Nights / 5 Days Kashmir Winter Snow & Gulmarg Holiday. Stay in centrally heated Srinagar hotels and a cosy Dal Lake houseboat, ride the Gulmarg Gondola up to snow-blanketed Apharwat Peak, and explore frozen waterfalls in Pahalgam’s Betaab and Aru valleys with a dedicated winter-ready private cab.",
+  "highlights": [
+    "Heated Dal Lake houseboat night + winter sunset Shikara ride",
+    "Full-day Gulmarg snow excursion with Gondola Phase 1 & 2 access",
+    "Snow-draped Pahalgam (Betaab Valley & Aru Valley) pine forest tour",
+    "Srinagar Mughal Gardens, Shankaracharya Temple & Pashmina markets",
+    "Winter-equipped private SUV/Sedan with experienced Kashmiri chauffeur"
+  ],
+  "inclusions": [
+    "3 nights in centrally heated Srinagar hotel + 1 night in heated Dal Lake houseboat",
+    "Daily breakfast and hot dinner (MAP meal plan)",
+    "Srinagar Airport pickup, drop-off & private cab for all transfers",
+    "1-hour Dal Lake Shikara ride",
+    "All driver allowances, tolls, parking & taxes"
+  ],
+  "exclusions": [
+    "Airfare to and from Srinagar (SXR)",
+    "Gulmarg Gondola tickets, ski equipment & snow boots rental",
+    "Chained 4x4 Tangmarg–Gulmarg shuttle (mandatory during heavy snowfall)",
+    "Pahalgam local union cab for Aru & Betaab Valley",
+    "Lunches, entry tickets & personal expenses"
+  ],
+  "itinerary": [
+    {
+      "dayNumber": 1,
+      "title": "Srinagar Arrival & Heated Dal Lake Houseboat",
+      "location": "Srinagar",
+      "description": "Arrive at Srinagar Airport, meet our representative, and transfer to your traditional cedarwood houseboat on Dal Lake. Enjoy an evening winter Shikara ride with Kahwa tea, followed by dinner.",
+      "stay": "Heated Dal Lake Houseboat",
+      "mealsIncluded": "Dinner"
+    },
+    {
+      "dayNumber": 2,
+      "title": "Gulmarg Snow Excursion & Gondola Ride",
+      "location": "Gulmarg",
+      "description": "Drive to Gulmarg (approx. 2 hrs). In heavy snow, switch at Tangmarg to a chained 4x4 cab. Ride the Gulmarg Gondola to Kongdoori (Phase 1) and Apharwat (Phase 2) for skiing, snowboarding, or snow sledging. Return to Srinagar.",
+      "stay": "Heated Srinagar Hotel",
+      "mealsIncluded": "Breakfast & Dinner"
+    },
+    {
+      "dayNumber": 3,
+      "title": "Pahalgam Winter Valley Tour (Aru & Betaab)",
+      "location": "Pahalgam",
+      "description": "Drive along the Lidder River to Pahalgam. Explore snow-dusted Aru Valley and Betaab Valley via local union cab, enjoy riverside snow walks, and return to Srinagar by evening.",
+      "stay": "Heated Srinagar Hotel",
+      "mealsIncluded": "Breakfast & Dinner"
+    },
+    {
+      "dayNumber": 4,
+      "title": "Srinagar Mughal Gardens & Doodhpathri / Local Markets",
+      "location": "Srinagar",
+      "description": "Visit Nishat Bagh, Shalimar Bagh, and Shankaracharya Hill overlooking the snow-rimmed valley. Browse Lal Chowk and Residency Road for authentic Kashmiri saffron, dry fruits, and Pashmina.",
+      "stay": "Heated Srinagar Hotel",
+      "mealsIncluded": "Breakfast & Dinner"
+    },
+    {
+      "dayNumber": 5,
+      "title": "Srinagar Airport Departure",
+      "location": "Srinagar",
+      "description": "Enjoy a warm breakfast and timely private transfer to Srinagar Airport for your onward flight.",
+      "stay": "Departure",
+      "mealsIncluded": "Breakfast"
+    }
+  ],
+  "season": "Winter (November to March)",
+  "seoTitle": "Kashmir Winter Snow Package 5D/4N – Gulmarg | Safar Trails",
+  "seoDescription": "Book 5D/4N Kashmir winter snow tour package from ₹16,499. Includes heated Dal Lake houseboat, Gulmarg Gondola snow day, Pahalgam valleys & private cab.",
+  "faqs": [
+    {
+      "question": "Which months have guaranteed snow in Gulmarg and Kashmir?",
+      "answer": "Mid-December to early March offers reliable snow across Gulmarg, Pahalgam, and Sonamarg, with peak powder snowfall in January and February."
+    },
+    {
+      "question": "Are Srinagar hotels and houseboats heated in winter?",
+      "answer": "Yes, all winter packages booked with Safar Trails include central heating or room heaters/electric blankets in Srinagar hotels and Dal Lake houseboats."
+    },
+    {
+      "question": "Do we need snow chains to reach Gulmarg in winter?",
+      "answer": "During active snowfall, local authorities mandate chained 4x4 cabs from Tangmarg to Gulmarg (last 13 km). Our driver coordinates this smoothly on the ground."
+    }
+  ]
+}
