@@ -9,7 +9,8 @@ import {
   Globe,
   Lock,
   Facebook,
-  Instagram
+  Instagram,
+  Youtube
 } from 'lucide-react';
 import { AIIcon } from './AIIcon';
 import { NewsletterSignup } from './NewsletterSignup';
@@ -98,42 +99,97 @@ export const Footer: React.FC<FooterProps> = ({
               <span>GST Registered</span>
             </div>
 
-            {/* Two icons, because two accounts exist. SOCIAL_PROFILES holds
-                Facebook and Instagram; a row of four with an X and a YouTube
-                mark would be four links, two of which go nowhere. */}
-            <div className="pt-1 flex items-center gap-2.5">
-              {SOCIAL_PROFILES.map((href) => {
-                const isInstagram = href.includes('instagram');
-                const label = isInstagram ? 'Instagram' : 'Facebook';
-                const handleLinkClick = (
-    e: React.MouseEvent<HTMLAnchorElement>,
-    view: string,
-    param?: string
-  ) => {
-    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
-      e.preventDefault();
-      onNavigate(view, param);
-    }
-  };
+            {/* Verified social & directory platform profiles */}
+            <div className="pt-2">
+              <p className="text-[11px] font-bold uppercase tracking-widest text-stone-400 mb-2.5">
+                Find Us &amp; Verified Profiles
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                {SOCIAL_PROFILES.map((href) => {
+                  const getPlatform = (url: string) => {
+                    if (url.includes('instagram')) {
+                      return {
+                        label: 'Instagram',
+                        badgeClass: 'hover:border-pink-400/60 hover:bg-pink-500/15',
+                        icon: <Instagram className="w-5 h-5 text-pink-400 shrink-0" aria-hidden="true" />,
+                      };
+                    }
+                    if (url.includes('youtube')) {
+                      return {
+                        label: 'YouTube',
+                        badgeClass: 'hover:border-red-400/60 hover:bg-red-500/15',
+                        icon: <Youtube className="w-5 h-5 text-red-400 shrink-0" aria-hidden="true" />,
+                      };
+                    }
+                    if (url.includes('justdial')) {
+                      return {
+                        label: 'Justdial',
+                        badgeClass: 'hover:border-amber-400/60 hover:bg-amber-500/15',
+                        icon: (
+                          <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0" aria-hidden="true">
+                            <rect width="24" height="24" rx="5" fill="#F97316" />
+                            <text x="12" y="16.5" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="800" fontFamily="sans-serif">
+                              Jd
+                            </text>
+                          </svg>
+                        ),
+                      };
+                    }
+                    if (url.includes('tripadvisor')) {
+                      return {
+                        label: 'TripAdvisor',
+                        badgeClass: 'hover:border-emerald-400/60 hover:bg-emerald-500/15',
+                        icon: (
+                          <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0" aria-hidden="true">
+                            <circle cx="12" cy="12" r="11" fill="#34E0A1" />
+                            <circle cx="8.5" cy="12.5" r="3" fill="#FFFFFF" stroke="#041D33" strokeWidth="1.3" />
+                            <circle cx="15.5" cy="12.5" r="3" fill="#FFFFFF" stroke="#041D33" strokeWidth="1.3" />
+                            <circle cx="8.5" cy="12.5" r="1.1" fill="#041D33" />
+                            <circle cx="15.5" cy="12.5" r="1.1" fill="#041D33" />
+                            <path d="M12 13.8l-1.4 2h2.8z" fill="#041D33" />
+                          </svg>
+                        ),
+                      };
+                    }
+                    if (url.includes('pinterest')) {
+                      return {
+                        label: 'Pinterest',
+                        badgeClass: 'hover:border-rose-400/60 hover:bg-rose-500/15',
+                        icon: (
+                          <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0" aria-hidden="true">
+                            <circle cx="12" cy="12" r="11" fill="#E60023" />
+                            <path
+                              d="M12.2 6.5c-3.1 0-4.9 2.1-4.9 4.2 0 1 .5 2 1.4 2.4.2.1.3 0 .3-.2l.2-.8c0-.1 0-.2-.1-.3-.3-.4-.5-.9-.5-1.5 0-1.5 1.1-2.8 3-2.8 1.6 0 2.6 1 2.6 2.5 0 1.7-.9 2.9-2 2.9-.6 0-1.1-.5-.9-1.2.2-.8.5-1.6.5-2.1 0-.5-.3-.9-.8-.9-.7 0-1.2.7-1.2 1.6 0 .6.2 1 .2 1l-.8 3.4c-.2.9-.1 2.1 0 2.2 0 .1.1.1.2 0 .1-.1 1-1.3 1.3-2.3l.4-1.5c.3.5 1 .9 1.7.9 2.2 0 3.7-2 3.7-4.5 0-2.3-1.9-4-4.3-4z"
+                              fill="#FFFFFF"
+                            />
+                          </svg>
+                        ),
+                      };
+                    }
+                    return {
+                      label: 'Facebook',
+                      badgeClass: 'hover:border-sky-400/60 hover:bg-sky-500/15',
+                      icon: <Facebook className="w-5 h-5 text-sky-400 shrink-0" aria-hidden="true" />,
+                    };
+                  };
 
-  return (
-                  <a
-                    key={href}
-                    href={href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`Safar Trails on ${label}`}
-                    title={label}
-                    className="w-9 h-9 rounded-full bg-white/10 border border-white/20 hover:bg-white/20 hover:border-white/45 flex items-center justify-center transition-colors"
-                  >
-                    {isInstagram ? (
-                      <Instagram className="w-[18px] h-[18px] text-white" aria-hidden="true" />
-                    ) : (
-                      <Facebook className="w-[18px] h-[18px] text-white" aria-hidden="true" />
-                    )}
-                  </a>
-                );
-              })}
+                  const platform = getPlatform(href);
+                  return (
+                    <a
+                      key={href}
+                      href={href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Safar Trails on ${platform.label}`}
+                      title={`Safar Trails on ${platform.label}`}
+                      className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 border border-white/20 text-xs font-semibold text-white transition-all ${platform.badgeClass}`}
+                    >
+                      {platform.icon}
+                      <span>{platform.label}</span>
+                    </a>
+                  );
+                })}
+              </div>
             </div>
 
             <div className="pt-5">
