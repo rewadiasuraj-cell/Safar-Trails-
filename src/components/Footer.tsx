@@ -307,6 +307,60 @@ export const Footer: React.FC<FooterProps> = ({
               </li>
               <li>
                 <a
+                  href="/shimla-tour-packages-from-delhi"
+                  onClick={(e) => handleLinkClick(e, 'shimla-tour-packages-from-delhi')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Shimla Packages from Delhi
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/uttarakhand-tour-packages-from-delhi"
+                  onClick={(e) => handleLinkClick(e, 'uttarakhand-tour-packages-from-delhi')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Uttarakhand Packages from Delhi
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/rajasthan-tour-packages-from-delhi"
+                  onClick={(e) => handleLinkClick(e, 'rajasthan-tour-packages-from-delhi')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Rajasthan Packages from Delhi
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/kerala-tour-packages-from-delhi"
+                  onClick={(e) => handleLinkClick(e, 'kerala-tour-packages-from-delhi')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Kerala Packages from Delhi
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/dubai-tour-packages-from-delhi"
+                  onClick={(e) => handleLinkClick(e, 'dubai-tour-packages-from-delhi')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Dubai Packages from Delhi
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/chardham-yatra-packages-from-delhi"
+                  onClick={(e) => handleLinkClick(e, 'chardham-yatra-packages-from-delhi')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Chardham Yatra from Delhi
+                </a>
+              </li>
+              <li>
+                <a
                   href="/honeymoon-packages"
                   onClick={(e) => handleLinkClick(e, 'honeymoon-packages')}
                   className="hover:text-luxury-gold transition-colors cursor-pointer"

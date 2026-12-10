@@ -74,6 +74,12 @@ const VIEW_TO_PATH: Record<string, string> = {
   'jaisalmer-tour-packages-from-delhi': '/jaisalmer-tour-packages-from-delhi',
   'goa-tour-packages-from-delhi': '/goa-tour-packages-from-delhi',
   'tempo-traveller-tour-packages-from-delhi': '/tempo-traveller-tour-packages-from-delhi',
+  'shimla-tour-packages-from-delhi': '/shimla-tour-packages-from-delhi',
+  'uttarakhand-tour-packages-from-delhi': '/uttarakhand-tour-packages-from-delhi',
+  'rajasthan-tour-packages-from-delhi': '/rajasthan-tour-packages-from-delhi',
+  'kerala-tour-packages-from-delhi': '/kerala-tour-packages-from-delhi',
+  'dubai-tour-packages-from-delhi': '/dubai-tour-packages-from-delhi',
+  'chardham-yatra-packages-from-delhi': '/chardham-yatra-packages-from-delhi',
 };
 
 // Maps the current URL back to the legacy view id used for nav active-state highlighting
@@ -102,6 +108,12 @@ function pathToView(pathname: string): string {
   if (pathname === '/jaisalmer-tour-packages-from-delhi') return 'jaisalmer-tour-packages-from-delhi';
   if (pathname === '/goa-tour-packages-from-delhi') return 'goa-tour-packages-from-delhi';
   if (pathname === '/tempo-traveller-tour-packages-from-delhi') return 'tempo-traveller-tour-packages-from-delhi';
+  if (pathname === '/shimla-tour-packages-from-delhi') return 'shimla-tour-packages-from-delhi';
+  if (pathname === '/uttarakhand-tour-packages-from-delhi') return 'uttarakhand-tour-packages-from-delhi';
+  if (pathname === '/rajasthan-tour-packages-from-delhi') return 'rajasthan-tour-packages-from-delhi';
+  if (pathname === '/kerala-tour-packages-from-delhi') return 'kerala-tour-packages-from-delhi';
+  if (pathname === '/dubai-tour-packages-from-delhi') return 'dubai-tour-packages-from-delhi';
+  if (pathname === '/chardham-yatra-packages-from-delhi') return 'chardham-yatra-packages-from-delhi';
   return 'home';
 }
 
@@ -547,6 +559,12 @@ export default function App() {
           <Route path="/jaisalmer-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="jaisalmer-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
           <Route path="/goa-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="goa-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
           <Route path="/tempo-traveller-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="tempo-traveller-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/shimla-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="shimla-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/uttarakhand-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="uttarakhand-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/rajasthan-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="rajasthan-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/kerala-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="kerala-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/dubai-tour-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="dubai-tour-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
+          <Route path="/chardham-yatra-packages-from-delhi" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><ExDelhiLandingPage slug="chardham-yatra-packages-from-delhi" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
 
           {/* Unknown paths render a real, noindex 404 page rather than silently
               redirecting to Home, which Google reads as a soft 404. */}
