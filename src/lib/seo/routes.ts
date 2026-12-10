@@ -130,6 +130,7 @@ const SITE_NAV_LINKS = [
   { label: 'Safar Trails home', href: '/' },
   { label: 'All India destinations', href: '/destinations' },
   { label: 'All holiday packages', href: '/packages' },
+  { label: 'Winter & snow tour packages', href: '/winter-tour-packages' },
   { label: 'Honeymoon tour packages', href: '/honeymoon-packages' },
   { label: 'Family holiday packages', href: '/family-tour-packages' },
   { label: 'Weekend getaways from Delhi', href: '/weekend-getaways' },
@@ -387,6 +388,17 @@ const STATIC_PAGES: StaticPageSpec[] = [
       'Send your destination, travel dates and group size and a destination specialist will come back with a custom itinerary and transparent pricing — usually within 30 minutes during working hours.',
     priority: 0.7,
     changefreq: 'monthly',
+  },
+  {
+    path: '/winter-tour-packages',
+    title: 'Winter Holiday & Snow Tour Packages 2027 | Safar Trails',
+    description:
+      'Book custom winter holiday & snowfall packages for Kashmir, Manali, Auli, Jaisalmer & Goa. Heated stays, private cabs & 24x7 WhatsApp support from ₹8,999.',
+    h1: 'Winter Holiday & Snow Tour Packages 2026–2027',
+    intro:
+      'Curated December–March winter getaways across India: Gulmarg & Dal Lake heated houseboats, Manali Atal Tunnel & Sissu snow drives, Auli skiing, plus warm Jaisalmer desert camps and Goa beaches.',
+    priority: 0.9,
+    changefreq: 'weekly',
   },
   {
     path: '/404',

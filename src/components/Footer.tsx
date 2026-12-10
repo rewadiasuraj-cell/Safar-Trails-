@@ -40,7 +40,10 @@ export const Footer: React.FC<FooterProps> = ({
     { name: 'Himachal Snow & Valleys', slug: 'himachal-pradesh' },
     { name: 'Andaman Island & Scuba Tours', slug: 'andaman' },
     { name: 'Northeast & Meghalaya Living Bridges', slug: 'northeast-india' },
-    { name: 'Uttarakhand Rafting & Devbhoomi', slug: 'uttarakhand' }
+    { name: 'Uttarakhand Rafting & Devbhoomi', slug: 'uttarakhand' },
+    { name: 'Auli Skiing & Snow Retreat', slug: 'auli' },
+    { name: 'Jaisalmer Desert & Sonar Qila', slug: 'jaisalmer' },
+    { name: 'Darjeeling Tea & Tiger Hill', slug: 'darjeeling' }
   ];
 
   const handleLinkClick = (
@@ -144,7 +147,7 @@ export const Footer: React.FC<FooterProps> = ({
               Destinations
             </h3>
             <ul className="space-y-2 text-stone-300">
-              {popularDestinations.slice(0, 6).map((d) => (
+              {popularDestinations.map((d) => (
                 <li key={d.slug}>
                   <a
                     href={`/destinations/${d.slug}`}
@@ -190,6 +193,15 @@ export const Footer: React.FC<FooterProps> = ({
                   className="hover:text-luxury-gold transition-colors cursor-pointer"
                 >
                   Curated Holiday Packages
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/winter-tour-packages"
+                  onClick={(e) => handleLinkClick(e, 'winter-tour-packages')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Winter &amp; Snow Packages
                 </a>
               </li>
               <li>

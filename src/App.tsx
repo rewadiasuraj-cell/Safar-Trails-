@@ -61,6 +61,7 @@ const VIEW_TO_PATH: Record<string, string> = {
   'cab-service': '/cab-service',
   'tempo-traveller': '/tempo-traveller',
   'sightseeing-tours': '/sightseeing-tours',
+  'winter-tour-packages': '/winter-tour-packages',
   'honeymoon-packages': '/honeymoon-packages',
   'family-tour-packages': '/family-tour-packages',
   'weekend-getaways': '/weekend-getaways',
@@ -82,6 +83,7 @@ function pathToView(pathname: string): string {
   if (pathname === '/cab-service') return 'cab-service';
   if (pathname === '/tempo-traveller') return 'tempo-traveller';
   if (pathname === '/sightseeing-tours') return 'sightseeing-tours';
+  if (pathname === '/winter-tour-packages') return 'winter-tour-packages';
   if (pathname === '/honeymoon-packages') return 'honeymoon-packages';
   if (pathname === '/family-tour-packages') return 'family-tour-packages';
   if (pathname === '/weekend-getaways') return 'weekend-getaways';
@@ -518,6 +520,7 @@ export default function App() {
           />
 
           {/* ROUTE: PACKAGE THEME HUBS (Yatra-style category SEO pages) */}
+          <Route path="/winter-tour-packages" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><PackageCategoryPage category="winter" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
           <Route path="/honeymoon-packages" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><PackageCategoryPage category="honeymoon" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
           <Route path="/family-tour-packages" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><PackageCategoryPage category="family" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />
           <Route path="/weekend-getaways" element={<div className="pt-20"><Suspense fallback={<SectionSkeleton />}><PackageCategoryPage category="weekend" onNavigate={handleNavigate} onSelectPackage={handleSelectPackage} onOpenQuoteModal={handleOpenQuoteModal} /></Suspense></div>} />

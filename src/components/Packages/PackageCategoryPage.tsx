@@ -3,7 +3,7 @@ import { Sparkles, Calendar, Star, ArrowRight, IndianRupee, CheckCircle2 } from 
 import { packagesData } from '../../data/packagesData';
 import { Package } from '../../types';
 
-export type PackageCategoryKey = 'honeymoon' | 'family' | 'weekend' | 'spiritual' | 'international';
+export type PackageCategoryKey = 'winter' | 'honeymoon' | 'family' | 'weekend' | 'spiritual' | 'international';
 
 interface PackageCategoryPageProps {
   category: PackageCategoryKey;
@@ -23,6 +23,27 @@ interface CategoryMeta {
 }
 
 export const CATEGORY_CONFIG: Record<PackageCategoryKey, CategoryMeta> = {
+  winter: {
+    title: 'Winter Holiday & Snow Tour Packages 2026–2027',
+    subtitle:
+      'Snowfall escapes in Kashmir (Gulmarg & heated Dal Lake houseboats), Manali Atal Tunnel & Sissu, Auli skiing, plus warm winter sun in Jaisalmer desert camps, Goa & Kerala.',
+    badge: 'Winter Specials',
+    filter: (pkg) =>
+      /winter|december|january|february|snow/i.test(pkg.season) ||
+      ['kashmir-winter-snow-gulmarg-holiday-5d4n', 'manali-snow-atal-tunnel-sissu-winter-package-4d3n', 'jaisalmer-jodhpur-winter-desert-camp-tour-4d3n', 'goa-christmas-new-year-winter-escape-4d3n', 'auli-himalayan-retreat'].includes(pkg.slug),
+    faqs: [
+      {
+        question: 'Which are the best winter snowfall destinations in India for December–February?',
+        answer:
+          'Gulmarg (Kashmir), Auli (Uttarakhand), Solang & Sissu via Atal Tunnel (Manali), Shimla-Kufri, and Tsomgo Lake (Sikkim) offer the most reliable winter snowfall.',
+      },
+      {
+        question: 'Are heated hotels and winter-ready cabs included in Safar Trails winter packages?',
+        answer:
+          'Yes, all Kashmir, Auli, and Himachal winter packages include heated rooms/houseboats and experienced mountain drivers with snow-route coordination.',
+      },
+    ],
+  },
   honeymoon: {
     title: 'Honeymoon Tour Packages in India & Abroad',
     subtitle:
@@ -106,7 +127,8 @@ export const CATEGORY_CONFIG: Record<PackageCategoryKey, CategoryMeta> = {
 };
 
 const THEME_TABS: { key: PackageCategoryKey | 'all'; label: string; href: string }[] = [
-  { key: 'all', label: 'All Packages (46+)', href: '/packages' },
+  { key: 'all', label: 'All Packages (50)', href: '/packages' },
+  { key: 'winter', label: 'Winter Specials', href: '/winter-tour-packages' },
   { key: 'honeymoon', label: 'Honeymoon', href: '/honeymoon-packages' },
   { key: 'family', label: 'Family Tours', href: '/family-tour-packages' },
   { key: 'weekend', label: 'Weekend Getaways', href: '/weekend-getaways' },
