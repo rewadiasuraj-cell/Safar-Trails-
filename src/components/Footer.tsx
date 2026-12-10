@@ -405,31 +405,121 @@ export const Footer: React.FC<FooterProps> = ({
         </div>
 
         {/* Verified Platforms & Business Listings Trust Bar */}
-        <div className="py-6 border-t border-white/10">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <span className="text-[11px] font-bold uppercase tracking-widest text-stone-400 shrink-0">
+        <div className="py-7 border-t border-white/10">
+          <div className="flex flex-col gap-3.5">
+            <span className="text-xs font-bold uppercase tracking-widest text-stone-300">
               Verified &amp; Listed On
             </span>
-            <div className="flex flex-wrap items-center gap-2 text-xs">
+            <div className="flex flex-wrap items-center gap-2.5">
               {[
-                { label: 'Google Business (4.9★)', href: 'https://g.page/r/CTW1s_2ahEdtEBM/review' },
-                { label: 'Justdial Verified (4.9★)', href: 'https://www.justdial.com/Delhi/Safar-Trails-Pillar-No-876-Dwarka-More/011PXX11-XX11-260905140822-I4P6_BZDET' },
-                { label: 'TripAdvisor', href: 'https://www.tripadvisor.in/Attraction_Review-g304551-d34865759-Reviews-Safar_Trails-New_Delhi_National_Capital_Territory_of_Delhi.html' },
-                { label: 'IndiaMART Verified', href: 'https://www.indiamart.com/' },
-                { label: 'Sulekha Live', href: 'https://www.sulekha.com/' },
-                { label: 'Pinterest', href: 'https://in.pinterest.com/infosafartrails/' },
-                { label: 'YouTube', href: 'https://www.youtube.com/@safartrails_india' },
-                { label: 'Instagram', href: 'https://www.instagram.com/thesafartrails/' },
-                { label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61594559510760' },
+                {
+                  label: 'Google Business (4.9★)',
+                  href: 'https://g.page/r/CTW1s_2ahEdtEBM/review',
+                  hover: 'hover:border-blue-400/60 hover:bg-blue-500/15',
+                  icon: (
+                    <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0" aria-hidden="true">
+                      <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z" />
+                      <path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.2 0-5.9-2.1-6.8-5H1.2v3.1C3.2 21.3 7.3 24 12 24z" />
+                      <path fill="#FBBC05" d="M5.2 14.3c-.2-.7-.4-1.5-.4-2.3s.1-1.6.4-2.3V6.6H1.2C.4 8.2 0 10.1 0 12s.4 3.8 1.2 5.4l4-3.1z" />
+                      <path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C18 1.2 15.2 0 12 0 7.3 0 3.2 2.7 1.2 6.6l4 3.1c.9-2.9 3.6-4.9 6.8-4.9z" />
+                    </svg>
+                  ),
+                },
+                {
+                  label: 'Justdial Verified (4.9★)',
+                  href: 'https://www.justdial.com/Delhi/Safar-Trails-Pillar-No-876-Dwarka-More/011PXX11-XX11-260905140822-I4P6_BZDET',
+                  hover: 'hover:border-amber-400/60 hover:bg-amber-500/15',
+                  icon: (
+                    <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0" aria-hidden="true">
+                      <rect width="24" height="24" rx="5" fill="#F97316" />
+                      <text x="12" y="16.5" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="800" fontFamily="sans-serif">
+                        Jd
+                      </text>
+                    </svg>
+                  ),
+                },
+                {
+                  label: 'TripAdvisor',
+                  href: 'https://www.tripadvisor.in/Attraction_Review-g304551-d34865759-Reviews-Safar_Trails-New_Delhi_National_Capital_Territory_of_Delhi.html',
+                  hover: 'hover:border-emerald-400/60 hover:bg-emerald-500/15',
+                  icon: (
+                    <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0" aria-hidden="true">
+                      <circle cx="12" cy="12" r="11" fill="#34E0A1" />
+                      <circle cx="8.5" cy="12.5" r="3" fill="#FFFFFF" stroke="#041D33" strokeWidth="1.3" />
+                      <circle cx="15.5" cy="12.5" r="3" fill="#FFFFFF" stroke="#041D33" strokeWidth="1.3" />
+                      <circle cx="8.5" cy="12.5" r="1.1" fill="#041D33" />
+                      <circle cx="15.5" cy="12.5" r="1.1" fill="#041D33" />
+                      <path d="M12 13.8l-1.4 2h2.8z" fill="#041D33" />
+                    </svg>
+                  ),
+                },
+                {
+                  label: 'IndiaMART Verified',
+                  href: 'https://www.indiamart.com/',
+                  hover: 'hover:border-indigo-400/60 hover:bg-indigo-500/15',
+                  icon: (
+                    <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0" aria-hidden="true">
+                      <rect width="24" height="24" rx="5" fill="#2E3192" />
+                      <text x="12" y="16" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="800" fontFamily="sans-serif">
+                        IM
+                      </text>
+                    </svg>
+                  ),
+                },
+                {
+                  label: 'Sulekha Live',
+                  href: 'https://www.sulekha.com/',
+                  hover: 'hover:border-orange-400/60 hover:bg-orange-500/15',
+                  icon: (
+                    <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0" aria-hidden="true">
+                      <circle cx="12" cy="12" r="11" fill="#E11D48" />
+                      <text x="12" y="16.5" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="800" fontFamily="sans-serif">
+                        S
+                      </text>
+                    </svg>
+                  ),
+                },
+                {
+                  label: 'Pinterest',
+                  href: 'https://in.pinterest.com/infosafartrails/',
+                  hover: 'hover:border-rose-400/60 hover:bg-rose-500/15',
+                  icon: (
+                    <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0" aria-hidden="true">
+                      <circle cx="12" cy="12" r="11" fill="#E60023" />
+                      <path
+                        d="M12.2 6.5c-3.1 0-4.9 2.1-4.9 4.2 0 1 .5 2 1.4 2.4.2.1.3 0 .3-.2l.2-.8c0-.1 0-.2-.1-.3-.3-.4-.5-.9-.5-1.5 0-1.5 1.1-2.8 3-2.8 1.6 0 2.6 1 2.6 2.5 0 1.7-.9 2.9-2 2.9-.6 0-1.1-.5-.9-1.2.2-.8.5-1.6.5-2.1 0-.5-.3-.9-.8-.9-.7 0-1.2.7-1.2 1.6 0 .6.2 1 .2 1l-.8 3.4c-.2.9-.1 2.1 0 2.2 0 .1.1.1.2 0 .1-.1 1-1.3 1.3-2.3l.4-1.5c.3.5 1 .9 1.7.9 2.2 0 3.7-2 3.7-4.5 0-2.3-1.9-4-4.3-4z"
+                        fill="#FFFFFF"
+                      />
+                    </svg>
+                  ),
+                },
+                {
+                  label: 'YouTube',
+                  href: 'https://www.youtube.com/@safartrails_india',
+                  hover: 'hover:border-red-400/60 hover:bg-red-500/15',
+                  icon: <Youtube className="w-5 h-5 text-red-400 shrink-0" aria-hidden="true" />,
+                },
+                {
+                  label: 'Instagram',
+                  href: 'https://www.instagram.com/thesafartrails/',
+                  hover: 'hover:border-pink-400/60 hover:bg-pink-500/15',
+                  icon: <Instagram className="w-5 h-5 text-pink-400 shrink-0" aria-hidden="true" />,
+                },
+                {
+                  label: 'Facebook',
+                  href: 'https://www.facebook.com/profile.php?id=61594559510760',
+                  hover: 'hover:border-sky-400/60 hover:bg-sky-500/15',
+                  icon: <Facebook className="w-5 h-5 text-sky-400 shrink-0" aria-hidden="true" />,
+                },
               ].map((item) => (
                 <a
                   key={item.label}
                   href={item.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-stone-200 hover:text-luxury-gold transition-colors text-[11px] font-semibold"
+                  className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white transition-all text-xs sm:text-[13px] font-bold ${item.hover}`}
                 >
-                  <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" aria-hidden="true" />
+                  {item.icon}
                   <span>{item.label}</span>
                 </a>
               ))}
