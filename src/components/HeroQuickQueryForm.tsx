@@ -166,7 +166,7 @@ export const HeroQuickQueryForm: React.FC = () => {
   };
 
   return (
-    <div className="bg-white/97 backdrop-blur-md rounded-2xl sm:rounded-[22px] shadow-[0_20px_55px_-15px_rgba(4,29,51,0.6)] border border-white/80 p-4 sm:p-5 w-full">
+    <div className="bg-white/98 backdrop-blur-md rounded-2xl sm:rounded-[22px] shadow-lg lg:shadow-[0_20px_55px_-15px_rgba(4,29,51,0.6)] border border-stone-200/90 lg:border-white/80 p-4 sm:p-5 w-full">
       {submittedLead ? (
         <div className="py-4 text-center space-y-3.5">
           <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto">
@@ -285,7 +285,7 @@ export const HeroQuickQueryForm: React.FC = () => {
             </datalist>
           </div>
 
-          <div className="grid grid-cols-2 gap-2">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
             <div className="relative">
               <label htmlFor="hero-query-date" className="sr-only">Travel Date</label>
               <Calendar className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-stone-400 pointer-events-none" aria-hidden="true" />

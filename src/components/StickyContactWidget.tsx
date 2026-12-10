@@ -31,7 +31,7 @@ export const StickyContactWidget: React.FC<StickyContactWidgetProps> = ({
   return (
     <div 
       id="sticky-contact-widget"
-      className="fixed right-2.5 sm:right-4 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] lg:bottom-8 z-30 flex flex-col items-center gap-2 sm:gap-3 group select-none"
+      className="hidden lg:flex fixed right-4 bottom-8 z-30 flex-col items-center gap-3 group select-none"
       aria-label="Quick contact and inquiry options"
     >
       {/* 1. Free Itinerary / Quote Form Trigger */}

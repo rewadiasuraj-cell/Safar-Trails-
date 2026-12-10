@@ -197,6 +197,8 @@ export const Footer: React.FC<FooterProps> = ({
             </div>
           </div>
 
+          {/* Column 2 & 3: Destinations & Explore side-by-side on mobile */}
+          <div className="grid grid-cols-2 gap-6 md:contents">
           {/* Column 2: Popular Destinations */}
           <div className="space-y-3 text-xs">
             <h3 className="text-[11px] font-bold text-white uppercase tracking-widest">
@@ -463,6 +465,8 @@ export const Footer: React.FC<FooterProps> = ({
                 </a>
               </li>
             </ul>
+          </div>
+
           </div>
 
           {/* Column 4: Contact & Concierge */}

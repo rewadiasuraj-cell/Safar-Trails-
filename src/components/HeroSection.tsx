@@ -124,7 +124,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
     <section id="hero-section" className="w-full bg-white pt-2 sm:pt-3 pb-2 sm:pb-4">
       <div className="w-full max-w-7xl xl:max-w-[1440px] 2xl:max-w-[1600px] mx-auto px-3 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
         <div
-          className="relative overflow-hidden rounded-[20px] sm:rounded-[28px] lg:rounded-[32px] bg-midnight-blue min-h-[540px] sm:min-h-[580px] lg:min-h-[640px] flex flex-col justify-center"
+          className="relative overflow-hidden rounded-[20px] sm:rounded-[28px] lg:rounded-[32px] bg-midnight-blue min-h-[360px] sm:min-h-[440px] lg:min-h-[640px] flex flex-col justify-center"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
         >
@@ -146,7 +146,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
           <div className="absolute inset-0 hidden xl:block bg-gradient-to-r from-[#041D33]/92 from-10% via-[#041D33]/72 via-62% to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#041D33]/45 via-transparent to-[#041D33]/20" />
 
-          <div className="relative z-10 w-full px-5 sm:px-8 lg:px-12 xl:px-14 pt-12 pb-8 sm:pt-16 sm:pb-10 lg:pt-16 lg:pb-12">
+          <div className="relative z-10 w-full px-4 sm:px-8 lg:px-12 xl:px-14 pt-10 pb-6 sm:pt-14 sm:pb-10 lg:pt-16 lg:pb-12">
             <div className="grid grid-cols-1 lg:grid-cols-[1.25fr_0.75fr] xl:grid-cols-[1.35fr_0.65fr] gap-6 lg:gap-8 xl:gap-10 items-end">
               <div className="min-w-0">
                 <div className="max-w-2xl">
@@ -162,7 +162,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
                         what was asked for; the words are this business's tagline,
                         and the head keyword stays in the eyebrow above, where it
                         was put deliberately. */}
-                    <span className="hero-in hero-in-2 block text-[40px] sm:text-6xl lg:text-6xl xl:text-[72px] font-bold leading-[1.03] drop-shadow-[0_2px_18px_rgba(4,29,51,0.55)]">
+                    <span className="hero-in hero-in-2 block text-[34px] sm:text-5xl lg:text-6xl xl:text-[72px] font-bold leading-[1.05] drop-shadow-[0_2px_18px_rgba(4,29,51,0.55)]">
                       Your Journey.
                       <br />
                       Our Passion.
@@ -172,11 +172,6 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
                   <p className="hero-in hero-in-3 mt-5 sm:mt-6 text-base sm:text-lg text-white leading-relaxed max-w-lg drop-shadow-[0_1px_10px_rgba(4,29,51,0.6)]">
                     Personalized travel powered by AI, refined by experts.
                   </p>
-                </div>
-
-                {/* Mobile & tablet: show quick booking/query form right above the search bar */}
-                <div className="lg:hidden mt-6">
-                  <HeroQuickQueryForm />
                 </div>
 
                 <form onSubmit={handleExplore} className="hero-in hero-in-4 mt-6 sm:mt-8 lg:mt-12">
@@ -307,6 +302,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
               />
             ))}
           </div>
+        </div>
+
+        {/* Mobile & tablet: dedicated breathable card right below the hero image */}
+        <div className="lg:hidden mt-4">
+          <HeroQuickQueryForm />
         </div>
       </div>
     </section>
