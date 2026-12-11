@@ -1180,6 +1180,65 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "bali-honeymoon-package-from-delhi-cost-guide",
+    "destinationSlug": "bali",
+    "destinationName": "Bali",
+    "title": "Bali Honeymoon Package from Delhi – Price, Private Pool Villa & Visa",
+    "subtitle": "5N/6D Ubud private pool villa, Nusa Penida & Kuta/Seminyak beach plans from Delhi starting ₹32,999/person.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/bali/1.jpg",
+    "category": "Honeymoon",
+    "focusKeyword": "bali honeymoon package from delhi cost",
+    "secondaryKeywords": [
+      "bali couple package from delhi with flights",
+      "bali private pool villa honeymoon price",
+      "indonesia visa on arrival cost indian"
+    ],
+    "excerpt": "Planning a Bali honeymoon from Delhi? Check 6D/5N private pool villa costs, Delhi–Denpasar flight fares, Visa on Arrival (VOA) fees & Nusa Penida day-trip pricing.",
+    "seoTitle": "Bali Honeymoon Package from Delhi ₹32,999 | Safar Trails",
+    "seoDescription": "Book Bali honeymoon packages from Delhi starting ₹32,999/person (land). Ubud private pool villa, Nusa Penida West tour, Bali Swing & private airport cab.",
+    "contentSections": [
+      {
+        "heading": "Bali Honeymoon Cost Breakdown from Delhi (5 Nights / 6 Days)",
+        "content": "Bali offers unmatched private pool villa luxury at domestic-trip prices, with easy Visa on Arrival (VOA) for Indian passport holders.",
+        "bulletPoints": [
+          "5N/6D Bali Ubud Pool Villa + Kuta/Seminyak (ex-Denpasar): Starting ₹32,999 per person",
+          "Return Delhi–Bali (DPS) Flights (1-stop via Singapore/KL/Bangkok): ₹28,000 – ₹42,000 per person",
+          "Indonesia Visa on Arrival (VOA): IDR 500,000 (~₹2,750 per person) at Denpasar Airport",
+          "Honeymoon Perks: Floating breakfast in Ubud private pool villa, flower bath & Uluwatu Kecak sunset"
+        ]
+      },
+      {
+        "heading": "Must-Do Couple Experiences in Bali",
+        "content": "Split your stay between Ubud’s jungle villas and Seminyak/Nusa Dua beaches for minimal traffic.",
+        "bulletPoints": [
+          "2 Nights Ubud: Private pool villa, Tegalalang Rice Terraces, Bali Swing & Tirta Empul",
+          "3 Nights Kuta/Seminyak: Nusa Penida West Island speedboat (Kelingking & Angel’s Billabong), Tanah Lot & Jimbaran dinner"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom Bali honeymoon quotes from Delhi with private pool villas."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 6D/5N Bali honeymoon from Delhi cost with flights?",
+        "answer": "Including 5N/6D land package (₹32,999/person with Ubud pool villa, Nusa Penida & private cab) and return Delhi–Denpasar flights, a comfortable Bali honeymoon costs ₹62,000–₹76,000 per person."
+      },
+      {
+        "question": "Do Indians need an advance visa for Bali?",
+        "answer": "No advance embassy visit is needed—Indians get a 30-day Visa on Arrival (or e-VOA online) for IDR 500,000 (~₹2,750) with a passport valid for 6+ months."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "bali-ubud-kuta-nusa-penida-honeymoon-6d5n"
+    ]
+  },
+  {
     "slug": "bali-honeymoon-travel-guide-indian-couples-visa-cost",
     "destinationSlug": "bali",
     "destinationName": "Bali",
@@ -2102,6 +2161,66 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "dubai-family-tour-package-from-delhi-cost-guide",
+    "destinationSlug": "dubai",
+    "destinationName": "Dubai",
+    "title": "Dubai Family Tour Package from Delhi – Price, Visa, Flights & Desert Safari",
+    "subtitle": "4N/5D Dubai & Abu Dhabi family packages from Delhi with UAE e-Visa, Burj Khalifa, Desert Safari & Marina Cruise from ₹38,999.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Rohan Malhotra",
+      "role": "Senior Destination Specialist, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/dubai/1.jpg",
+    "category": "Cost Breakdown",
+    "focusKeyword": "dubai family tour package from delhi cost",
+    "secondaryKeywords": [
+      "dubai package from delhi with flight and visa",
+      "dubai winter tour package price",
+      "uae tourist visa cost from india"
+    ],
+    "excerpt": "Planning a Dubai family holiday from Delhi? Get exact 5D/4N land & flight costs, UAE 30-day e-Visa fees, Burj Khalifa, Desert Safari & Abu Dhabi tour inclusions.",
+    "seoTitle": "Dubai Family Package from Delhi ₹38,999 | Safar Trails",
+    "seoDescription": "Book 5D/4N Dubai family tour packages from Delhi starting ₹38,999/person (land). UAE e-Visa support, Burj Khalifa, Desert Safari, Dhow Cruise & Abu Dhabi.",
+    "contentSections": [
+      {
+        "heading": "Dubai Family Package Cost from Delhi (4 Nights / 5 Days)",
+        "content": "A 3.5-hour direct flight from Delhi makes Dubai India’s #1 international winter holiday from November to March.",
+        "bulletPoints": [
+          "4N/5D Dubai & Abu Dhabi Highlights (ex-Dubai): Starting ₹38,999 per person (4★ hotel + breakfast)",
+          "Return Delhi–Dubai (DXB) Direct Flights: ₹20,000 – ₹28,000 per person",
+          "UAE 30-Day Tourist e-Visa + Travel Insurance: ₹6,500 – ₹7,500 per person (handled by Safar Trails)",
+          "Optional Add-ons for Kids: Dubai Frame, Miracle Garden (winter only), Ferrari World & Museum of the Future"
+        ]
+      },
+      {
+        "heading": "5-Day Family Sightseeing Highlights",
+        "content": "Balanced daily pacing ideal for kids and senior parents.",
+        "bulletPoints": [
+          "Dubai Half-Day City Tour + Burj Khalifa 124th Floor & Dubai Mall Fountain Show",
+          "4x4 Red Dunes Desert Safari with BBQ Dinner, Tanoura & Belly Dance",
+          "Marina Dhow Dinner Cruise + Full-Day Abu Dhabi Sheikh Zayed Grand Mosque"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom Dubai family quotes from Delhi with flights and UAE e-Visa."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the total cost of a 5-day Dubai trip from Delhi with flights and visa?",
+        "answer": "Combining the 5D/4N land package (₹38,999/person), UAE 30-day e-Visa (~₹6,800), and direct Delhi–Dubai return flights, total cost typically ranges from ₹65,000 to ₹75,000 per person."
+      },
+      {
+        "question": "Does Safar Trails handle UAE tourist visas for families?",
+        "answer": "Yes, our visa desk processes 30-day and 60-day UAE tourist e-Visas end-to-end with just passport scans and photographs."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "dubai-burj-khalifa-desert-safari-tour-5d4n"
+    ]
+  },
+  {
     "slug": "dubai-travel-guide-indian-tourists-visa-cost-best-time",
     "destinationSlug": "dubai",
     "destinationName": "Dubai",
@@ -2141,6 +2260,67 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "dubai-burj-khalifa-desert-safari-tour-5d4n"
+    ]
+  },
+  {
+    "slug": "goa-winter-new-year-package-from-delhi-cost-guide",
+    "destinationSlug": "goa",
+    "destinationName": "Goa",
+    "title": "Goa Winter & New Year Package from Delhi – Price, Resorts & Flights",
+    "subtitle": "3N/4D & 4N/5D Goa beach holidays from Delhi with pool resorts, Mopa/Dabolim transfers & private cab from ₹11,999.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Rohan Malhotra",
+      "role": "Senior Destination Specialist, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/goa/1.jpg",
+    "category": "Cost Breakdown",
+    "focusKeyword": "goa winter package from delhi cost",
+    "secondaryKeywords": [
+      "goa new year package from delhi price",
+      "goa couple tour package from delhi",
+      "north vs south goa winter stay"
+    ],
+    "excerpt": "Planning a Goa winter or New Year trip from Delhi? Compare 4D/3N resort package rates, Delhi–Goa flight budgets, North vs South Goa stays & airport transfer costs.",
+    "seoTitle": "Goa Winter Package from Delhi ₹11,999 – Resorts | Safar Trails",
+    "seoDescription": "Book Goa winter & New Year packages from Delhi starting ₹11,999/person. Poolside 3★–4★ resorts, Mopa/Dabolim airport transfers & North-South Goa private cab.",
+    "contentSections": [
+      {
+        "heading": "Goa Winter Package Cost from Delhi (3 Nights / 4 Days)",
+        "content": "A 2.5-hour direct flight from Delhi takes you from winter fog to 29°C sunny beaches. Booking 4–6 weeks ahead avoids peak December surge pricing.",
+        "bulletPoints": [
+          "3N/4D Goa Winter Sun & Beach Package (ex-Goa): Starting ₹11,999 per person",
+          "4N/5D Romantic Goa Boutique Beach Resort: Starting ₹12,999 per person",
+          "Return Delhi–Goa Flights (GOX Mopa / GOI Dabolim): ₹8,500 – ₹14,500 per person (higher during 24 Dec–2 Jan)",
+          "Inclusions: 3★/4★ pool resort with breakfast, private airport transfers & 2 full-day North + South Goa cabs"
+        ]
+      },
+      {
+        "heading": "North Goa vs South Goa: Where Should You Stay?",
+        "content": "Choose your base based on whether you prefer lively beach cafés or peaceful luxury sands.",
+        "bulletPoints": [
+          "North Goa (Candolim, Calangute, Vagator): Best for friends, nightlife, Fort Aguada & sunset shacks",
+          "South Goa (Colva, Benaulim, Palolem): Best for couples and families wanting quiet white-sand beaches & Old Goa heritage"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom Goa winter & New Year packages from Delhi with verified pool resorts."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which Goa airport is better when flying from Delhi?",
+        "answer": "Mopa Airport (GOX) is closest to North Goa beaches (Candolim/Anjuna ~45 mins), while Dabolim (GOI) is closer to South Goa and Panjim (~40 mins). Safar Trails covers private transfers from both."
+      },
+      {
+        "question": "How much does a Goa New Year trip from Delhi cost per person?",
+        "answer": "Expect ₹16,500–₹24,000 per person for a 4D/3N peak Christmas–New Year land package plus return flights, compared to ₹11,999+ on regular winter dates."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "goa-christmas-new-year-winter-escape-4d3n",
+      "romantic-goa-boutique-beach-backwater",
+      "goa-premium-holiday"
     ]
   },
   {
@@ -2196,6 +2376,129 @@ export const guidesData: TravelGuide[] = [
       "kashmir-escape-houseboat-bliss",
       "kashmir-honeymoon-package-luxury-houseboat",
       "kashmir-premium-escape"
+    ]
+  },
+  {
+    "slug": "kashmir-honeymoon-package-from-delhi-cost-guide",
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "Kashmir Honeymoon Package from Delhi – Price, Houseboat & Flights",
+    "subtitle": "5D/4N & 6D/5N romantic Kashmir plans from Delhi with heated Dal Lake houseboat, Shikara ride, Gulmarg Gondola & private cab from ₹16,499.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/kashmir/2.jpg",
+    "category": "Honeymoon",
+    "focusKeyword": "kashmir honeymoon package from delhi cost",
+    "secondaryKeywords": [
+      "kashmir couple package from delhi with flights",
+      "gulmarg honeymoon package price",
+      "dal lake houseboat honeymoon cost"
+    ],
+    "excerpt": "Planning a Kashmir honeymoon from Delhi? Compare 5D/4N & 6D/5N package prices, Delhi–Srinagar flight costs, heated Dal Lake houseboat inclusions & private cab rates.",
+    "seoTitle": "Kashmir Honeymoon Package from Delhi ₹16,499 | Safar Trails",
+    "seoDescription": "Book Kashmir honeymoon packages from Delhi starting ₹16,499/person (land) or with DEL–SXR flights. Heated Dal Lake houseboat, Gulmarg snow & candlelit dinner.",
+    "contentSections": [
+      {
+        "heading": "Kashmir Honeymoon Package Cost for Couples from Delhi",
+        "content": "Direct 90-minute flights from New Delhi (DEL) to Srinagar (SXR) make Kashmir India’s easiest luxury-yet-affordable winter and spring honeymoon escape.",
+        "bulletPoints": [
+          "4N/5D Kashmir Winter Snow & Gulmarg Couple Package (ex-Srinagar): Starting ₹16,499 per person",
+          "5N/6D Kashmir Luxury Houseboat & Pahalgam Honeymoon (ex-Srinagar): Starting ₹21,999 per person",
+          "Return Delhi–Srinagar Flights (45–60 days advance): ₹6,500 – ₹11,000 per person",
+          "Honeymoon Inclusions: Heated Dal/Nigeen Lake houseboat night, Shikara ride, flower bed & candlelit dinner"
+        ]
+      },
+      {
+        "heading": "Top Romantic Experiences in Srinagar, Gulmarg & Pahalgam",
+        "content": "With a private dedicated chauffeur cab, couples explore Kashmir at a relaxed pace without rushing.",
+        "bulletPoints": [
+          "Sunset Shikara ride on Dal Lake with Kahwa tea & floating markets",
+          "Gulmarg Gondola Phase 1 & 2 snow ridge (13,050 ft) & optional skiing",
+          "Pahalgam riverside walk in Betaab Valley & Aru Valley pine meadows"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom Kashmir honeymoon quotes from Delhi with verified heated stays."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a Kashmir honeymoon package from Delhi cost with flights?",
+        "answer": "A 5N/6D Kashmir honeymoon package ex-Srinagar starts at ₹21,999 per person (including heated Dal Lake houseboat, 4★ hotels, meals, Shikara ride & private cab). Adding return Delhi–Srinagar flights brings the total to roughly ₹28,500–₹33,000 per person."
+      },
+      {
+        "question": "Are Srinagar hotels and houseboats warm in December–February?",
+        "answer": "Yes, Safar Trails books centrally heated 4★ hotels and heated Dal/Nigeen Lake houseboats with electric blankets and hot water."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-honeymoon-package-luxury-houseboat",
+      "kashmir-winter-snow-gulmarg-holiday-5d4n",
+      "kashmir-escape-houseboat-bliss"
+    ]
+  },
+  {
+    "slug": "kerala-honeymoon-package-from-delhi-cost-guide",
+    "destinationSlug": "kerala",
+    "destinationName": "Kerala",
+    "title": "Kerala Honeymoon Package from Delhi – Price, Houseboat & Flights",
+    "subtitle": "5N/6D Munnar tea hills, Thekkady & private Alleppey backwater houseboat plans from Delhi starting ₹15,999/person.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/kerala/1.jpg",
+    "category": "Honeymoon",
+    "focusKeyword": "kerala honeymoon package from delhi cost",
+    "secondaryKeywords": [
+      "kerala couple tour package from delhi with flights",
+      "alleppey houseboat honeymoon price",
+      "munnar pool villa honeymoon cost"
+    ],
+    "excerpt": "Planning a Kerala honeymoon from Delhi? See realistic 6D/5N land & flight costs, private Alleppey houseboat rates, Munnar honeymoon resorts & private cab inclusions.",
+    "seoTitle": "Kerala Honeymoon Package from Delhi ₹15,999 | Safar Trails",
+    "seoDescription": "Book Kerala honeymoon packages from Delhi starting ₹15,999/person (ex-Cochin). Includes Munnar misty resort, private Alleppey houseboat, meals & AC cab.",
+    "contentSections": [
+      {
+        "heading": "Kerala Honeymoon Cost Breakdown from Delhi (5 Nights / 6 Days)",
+        "content": "Direct 3-hour flights from New Delhi (DEL) to Kochi (COK) connect couples straight to misty Western Ghats tea estates and serene backwaters.",
+        "bulletPoints": [
+          "5N/6D Kerala Nature & Private Houseboat Package (ex-Cochin): Starting ₹15,999 per person",
+          "Luxury Munnar Pool Villa / Jacuzzi Resort Upgrade: ₹22,999 – ₹29,999 per person",
+          "Return Delhi–Kochi Flights (booked 30–45 days ahead): ₹9,500 – ₹15,000 per person",
+          "Honeymoon Inclusions: Exclusive 1-bedroom AC houseboat in Alleppey with all Kerala meals, flower bed & cake"
+        ]
+      },
+      {
+        "heading": "Best Couple Route: Cochin → Munnar → Thekkady → Alleppey",
+        "content": "Keep driving times light so you spend more time at scenic resorts and backwater decks.",
+        "bulletPoints": [
+          "2 Nights in Munnar: Eravikulam National Park, Mattupetty Dam, tea museum & misty sunrise balconies",
+          "1 Night in Thekkady: Periyar Lake boat cruise, spice plantation walk & Kathakali show",
+          "1 Night in Private Alleppey Houseboat + 1 Night Cochin / Kovalam extension"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom Kerala honeymoon quotes from Delhi with private houseboat options."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 6D/5N Kerala honeymoon from Delhi cost in total?",
+        "answer": "A mid-range 6D/5N Kerala honeymoon ex-Cochin starts at ₹15,999 per person (Munnar, Thekkady, private Alleppey houseboat & AC cab). Including return Delhi–Kochi flights, budget ₹26,000–₹33,000 per person."
+      },
+      {
+        "question": "Is the Alleppey houseboat completely private for couples?",
+        "answer": "Yes, Safar Trails books private 1-bedroom AC deluxe/premium houseboats exclusively for you with an onboard chef and crew."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kerala-nature-munnar-alleppey-houseboat",
+      "kerala-complete-holiday"
     ]
   },
   {

@@ -196,6 +196,45 @@ export const TravelGuideArticleView: React.FC<TravelGuideArticleViewProps> = ({
           "{guide.excerpt}"
         </p>
 
+        {/* Direct Above-the-Fold Inquiry Bar for AI Search & Organic Visitors */}
+        <div className="rounded-2xl bg-[#F2F8FC] border border-sky-200/80 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-wider text-deep-emerald">
+              Custom {guide.destinationName} Quote in 30 Mins
+            </p>
+            <p className="text-sm font-semibold text-stone-900 mt-0.5">
+              Want exact hotel options, cab rates &amp; day-wise itinerary for your dates?
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+            <button
+              type="button"
+              onClick={() =>
+                onOpenQuoteModal(
+                  `Enquiring from ${guide.destinationName} guide: ${guide.title}`,
+                )
+              }
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-warm-orange hover:brightness-105 text-cta-ink text-xs font-bold shadow-sm transition-all cursor-pointer"
+            >
+              <Send className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>Get Free Quote</span>
+            </button>
+            <button
+              type="button"
+              onClick={() =>
+                openWhatsApp(
+                  `Hi Safar Trails! I was reading "${guide.title}" and want a custom ${guide.destinationName} itinerary & price estimate.`,
+                  'guide_top_cta',
+                  guide.destinationName,
+                )
+              }
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-whatsapp hover:bg-whatsapp-hover text-white text-xs font-bold shadow-sm transition-all cursor-pointer"
+            >
+              <span>WhatsApp Specialist</span>
+            </button>
+          </div>
+        </div>
+
         {sectionsToRender.map((sec, idx) => (
           <section key={idx} className="space-y-4 pt-2">
             <h2 className="text-2xl font-serif font-bold text-stone-900 tracking-tight">
