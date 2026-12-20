@@ -104,5 +104,16 @@
   "relatedPackageSlugs": [
     "kerala-nature-munnar-alleppey-houseboat",
     "kerala-complete-holiday"
+  ],
+  "focusKeyword": "kerala tour package guide",
+  "faqs": [
+    {
+      "question": "What is the best time to visit Kerala?",
+      "answer": "September to March is peak season with pleasant weather for Munnar hills, Alleppey houseboats, and Kovalam beaches; June–August is ideal for lush monsoon greenery and Ayurveda."
+    },
+    {
+      "question": "Which airport is best for a Kerala tour package?",
+      "answer": "Cochin International Airport (COK) is best for Munnar–Thekkady–Alleppey circuits, while Trivandrum (TRV) works well if ending at Kovalam or Varkala."
+    }
   ]
 }

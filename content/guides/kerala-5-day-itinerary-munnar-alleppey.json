@@ -49,5 +49,16 @@
   "relatedPackageSlugs": [
     "kerala-nature-munnar-alleppey-houseboat",
     "kerala-complete-holiday"
+  ],
+  "focusKeyword": "kerala 5 day itinerary munnar alleppey",
+  "faqs": [
+    {
+      "question": "Can we cover Munnar, Thekkady, and Alleppey houseboat in 5–6 days?",
+      "answer": "Yes! Day 1–2 Munnar tea estates, Day 3 Thekkady Periyar wildlife & spice gardens, Day 4 overnight Alleppey private backwater houseboat, and Day 5 Kochi departure is the classic Kerala route."
+    },
+    {
+      "question": "How far is Munnar from Cochin Airport (COK)?",
+      "answer": "Munnar is ~110 km (3.5 hours scenic drive via Cheeyappara waterfalls) from Cochin International Airport."
+    }
   ]
 }

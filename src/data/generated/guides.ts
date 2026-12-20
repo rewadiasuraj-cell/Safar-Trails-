@@ -1447,6 +1447,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "andaman-turquoise-havelock-scuba-dream",
       "andaman-premium"
+    ],
+    "focusKeyword": "andaman scuba diving and ferry cost",
+    "faqs": [
+      {
+        "question": "How much does scuba diving cost in Havelock Island, Andaman?",
+        "answer": "Beginner shore scuba diving in Havelock costs ₹3,500–₹4,500 per person including gear, PADI instructor, and underwater photos/videos; boat dives cost ₹5,500–₹6,500."
+      },
+      {
+        "question": "Should we book Makruzz or Nautika ferries in advance for Andaman?",
+        "answer": "Yes, private AC ferries (Makruzz, Nautika, Green Ocean) between Port Blair, Havelock, and Neil Island sell out fast in Oct–Apr and are pre-booked in all Safar Trails Andaman packages."
+      }
     ]
   },
   {
@@ -2237,6 +2248,17 @@ export const guidesData: TravelGuide[] = [
       "kashmir-escape-houseboat-bliss",
       "kashmir-honeymoon-package-luxury-houseboat",
       "kashmir-premium-escape"
+    ],
+    "focusKeyword": "delhi to kashmir tour package cost",
+    "faqs": [
+      {
+        "question": "How much does a Delhi to Kashmir 6D/5N package cost?",
+        "answer": "A 6D/5N Kashmir land package (Dal Lake houseboat, Srinagar, Gulmarg & Pahalgam with private cab and meals) starts at ₹17,499/person; return Delhi–Srinagar flights typically add ₹7,500–₹13,000/person."
+      },
+      {
+        "question": "How long is the direct flight from Delhi to Srinagar?",
+        "answer": "Direct flights from New Delhi (DEL) to Srinagar (SXR) take approximately 1 hour 30 minutes to 1 hour 45 minutes."
+      }
     ]
   },
   {
@@ -2282,6 +2304,17 @@ export const guidesData: TravelGuide[] = [
       "shimla-manali-kasol-tour-package-7d6n",
       "himachal-manali-solang-sissu-retreat",
       "himachal-adventure-tour"
+    ],
+    "focusKeyword": "delhi to kasol manali trip cost",
+    "faqs": [
+      {
+        "question": "How far is Kasol from Delhi and Manali?",
+        "answer": "Kasol is ~515 km (10–11 hrs) from Delhi via Bhuntar and only ~75 km (2.5 hrs) from Manali, making a 6D/5N or 7D/6N Shimla–Manali–Kasol itinerary seamless."
+      },
+      {
+        "question": "What is the cost of a Delhi to Kasol and Manali package?",
+        "answer": "A 6D/5N or 7D/6N Manali–Kasol package from Delhi starts around ₹14,999–₹15,999 per person including stays, meals, and transport."
+      }
     ]
   },
   {
@@ -2325,6 +2358,17 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "ladakh-pangong-nubra-khardungla"
+    ],
+    "focusKeyword": "delhi to ladakh road trip cost",
+    "faqs": [
+      {
+        "question": "Is flying to Leh better than driving from Delhi to Ladakh?",
+        "answer": "Flying Delhi to Leh (1h 20m) saves 4 highway days and fits a 6D/5N–7D/6N holiday; a road trip via Manali/Srinagar needs 10–12 days."
+      },
+      {
+        "question": "What is the total road distance from Delhi to Leh via Manali?",
+        "answer": "Delhi to Leh via Manali, Atal Tunnel, Sarchu, and Tanglang La is approximately 980 km, usually covered with 2 overnight halts (Manali and Jispa/Sarchu)."
+      }
     ]
   },
   {
@@ -2503,6 +2547,17 @@ export const guidesData: TravelGuide[] = [
       "nainital-tour-package-naini-lake-mall-road-3d2n",
       "uttarakhand-rishikesh-mussoorie-corbett",
       "auli-himalayan-retreat"
+    ],
+    "focusKeyword": "delhi to nainital rishikesh tour cost",
+    "faqs": [
+      {
+        "question": "How many days are needed for Nainital, Rishikesh & Mussoorie from Delhi?",
+        "answer": "Plan 4D/3N for Haridwar–Rishikesh–Mussoorie (from ₹9,999/person) or 5D/4N–6D/5N to combine Nainital, Jim Corbett, and Rishikesh."
+      },
+      {
+        "question": "What is the road distance from Delhi to Nainital?",
+        "answer": "Delhi to Nainital is ~305 km (6.5–7 hours) via Hapur, Moradabad, Rampur, and Haldwani/Kaladhungi."
+      }
     ]
   },
   {
@@ -2549,6 +2604,17 @@ export const guidesData: TravelGuide[] = [
       "shimla-tour-package-kufri-mall-road-3d2n",
       "shimla-manali-honeymoon-package-delhi-6d5n",
       "shimla-manali-kasol-tour-package-7d6n"
+    ],
+    "focusKeyword": "delhi to shimla tour package price",
+    "faqs": [
+      {
+        "question": "How far is Shimla from Delhi by car?",
+        "answer": "Delhi to Shimla is ~350 km (7 to 8 hours) via NH44 (Ambala–Chandigarh) and the four-lane Kalka–Shimla Himalayan Expressway."
+      },
+      {
+        "question": "How much does a 3D/2N Delhi to Shimla package cost?",
+        "answer": "A 3D/2N Shimla & Kufri weekend package starts at ₹7,500/person, while a private AC Sedan round-trip cab from Delhi costs ₹10,500–₹12,500."
+      }
     ]
   },
   {
@@ -2593,6 +2659,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "spiti-valley-kaza-chandratal-road-trip-7d6n",
       "himachal-adventure-tour"
+    ],
+    "focusKeyword": "delhi to spiti valley road trip cost",
+    "faqs": [
+      {
+        "question": "Which route is safer for Spiti Valley from Delhi: Shimla or Manali?",
+        "answer": "Starting via Shimla–Kinnaur–Kalpa–Tabo–Kaza allows gradual altitude acclimatization and returns via Kunzum Pass–Chandratal–Atal Tunnel–Manali."
+      },
+      {
+        "question": "How much does a 7D/6N Spiti Valley circuit package cost?",
+        "answer": "A 7D/6N Spiti Valley SUV/Tempo Traveller circuit (Shimla to Manali via Kaza & Chandratal) starts around ₹18,999 per person."
+      }
     ]
   },
   {
@@ -2695,6 +2772,17 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "dubai-burj-khalifa-desert-safari-tour-5d4n"
+    ],
+    "focusKeyword": "dubai tour package cost from india",
+    "faqs": [
+      {
+        "question": "How much does a Dubai tourist visa cost for Indian citizens?",
+        "answer": "A 30-day single-entry Dubai tourist e-visa for Indians costs roughly ₹6,500–₹7,500 and is processed in 3–5 working days with Safar Trails."
+      },
+      {
+        "question": "What is the ideal budget for a 5D/4N Dubai trip from Delhi?",
+        "answer": "A 5D/4N Dubai land package (4-star hotel, Burj Khalifa, Desert Safari, Dhow Cruise, Dubai Frame & transfers) starts around ₹34,999/person plus return flights (₹18,000–₹28,000)."
+      }
     ]
   },
   {
@@ -2978,6 +3066,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "himachal-manali-solang-sissu-retreat",
       "shimla-manali-honeymoon-package-delhi-6d5n"
+    ],
+    "focusKeyword": "manali honeymoon package from delhi",
+    "faqs": [
+      {
+        "question": "What is included in a Delhi to Manali honeymoon package?",
+        "answer": "Packages from ₹9,499–₹15,499/person include Delhi–Manali AC Volvo or private Sedan, mountain-view stay, daily breakfast & dinner, flower bed decoration, candlelit dinner, honeymoon cake, and Solang–Atal Tunnel sightseeing."
+      },
+      {
+        "question": "Which months are best for a snowy Manali honeymoon?",
+        "answer": "Late December to February brings fresh snow in Solang Valley, Atal Tunnel, Sissu, and often Manali town itself."
+      }
     ]
   },
   {
@@ -3075,6 +3174,17 @@ export const guidesData: TravelGuide[] = [
       "kashmir-honeymoon-package-luxury-houseboat",
       "shimla-manali-honeymoon-package-delhi-6d5n",
       "kashmir-premium-escape"
+    ],
+    "focusKeyword": "manali vs kashmir honeymoon",
+    "faqs": [
+      {
+        "question": "Which is better for a honeymoon: Manali or Kashmir?",
+        "answer": "Choose Manali for a budget-friendly road/Volvo trip from Delhi (₹9,499–₹15,499/person) with Solang snow and cafes; choose Kashmir (₹17,499–₹24,999/person) for Dal Lake houseboats, Gulmarg Gondola, and luxury scenic valleys."
+      },
+      {
+        "question": "Which destination has more reliable snowfall?",
+        "answer": "Gulmarg in Kashmir receives deeper, longer-lasting snowfall (Dec–Mar), while Manali’s Atal Tunnel & Sissu offer easy winter snow access from Delhi."
+      }
     ]
   },
   {
@@ -3297,6 +3407,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "sikkim-explorer",
       "gangtok-darjeeling-himalayan-duo-6d5n"
+    ],
+    "focusKeyword": "sikkim nathula pass permit guide",
+    "faqs": [
+      {
+        "question": "How do Indian tourists get Nathula Pass & North Sikkim permits?",
+        "answer": "Permits for Nathula Pass, Tsomgo Lake, Lachung (Yumthang), and Lachen (Gurudongmar) are issued only through registered Sikkim tour operators using voter ID/passport + 2 passport photos — handled fully by Safar Trails."
+      },
+      {
+        "question": "Is Nathula Pass open on all days of the week?",
+        "answer": "No, Nathula Pass is closed to tourists on Mondays and Tuesdays (and during heavy snow blockages)."
+      }
     ]
   },
   {
@@ -3340,6 +3461,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "thailand-bangkok-phuket-krabi-island-tour-6d5n",
       "vietnam-hanoi-halong-bay-danang-bana-hills-6d5n"
+    ],
+    "focusKeyword": "thailand vs vietnam trip cost from india",
+    "faqs": [
+      {
+        "question": "Which is cheaper from India: Thailand or Vietnam?",
+        "answer": "Both are budget-friendly: a 5D/4N Thailand package (Bangkok–Pattaya or Phuket–Krabi) starts around ₹24,999/person land cost, while a 6D/5N Vietnam package (Hanoi–Ha Long Bay–Da Nang) starts around ₹29,999/person."
+      },
+      {
+        "question": "What are the visa rules for Indians visiting Thailand and Vietnam?",
+        "answer": "Thailand offers visa-free / Visa on Arrival entry for Indians (subject to current Thai government policy), while Vietnam provides a fast 3–5 day online e-Visa (~₹2,200)."
+      }
     ]
   },
   {
@@ -3573,6 +3705,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
       "chardham-yatra-premium"
+    ],
+    "focusKeyword": "best time for chardham yatra",
+    "faqs": [
+      {
+        "question": "When do the Chardham Yatra temples open and close each year?",
+        "answer": "Yamunotri, Gangotri, Kedarnath, and Badrinath open around Akshaya Tritiya (late April / early May) and close around Bhai Dooj (late October / early November)."
+      },
+      {
+        "question": "Which months are safest for Chardham Yatra by road?",
+        "answer": "May–June and mid-September to October offer the safest roads and clearest mountain weather; peak monsoon (July–August) carries landslide risks."
+      }
     ]
   },
   {
@@ -3624,6 +3767,17 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "ladakh-pangong-nubra-khardungla"
+    ],
+    "focusKeyword": "best time to visit ladakh",
+    "faqs": [
+      {
+        "question": "When are the Manali–Leh and Srinagar–Leh highways open?",
+        "answer": "The Srinagar–Leh highway typically opens by May and Manali–Leh by late May/June; both stay open until October before heavy winter snowfall closes high passes."
+      },
+      {
+        "question": "How many days are needed to acclimatize in Leh Ladakh?",
+        "answer": "Rest at least 24–36 hours in Leh (11,500 ft) on arrival before crossing Khardung La to Nubra Valley or Chang La to Pangong Lake to prevent AMS."
+      }
     ]
   },
   {
@@ -3747,6 +3901,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "romantic-goa-boutique-beach-backwater",
       "goa-premium-holiday"
+    ],
+    "focusKeyword": "offbeat places in goa",
+    "faqs": [
+      {
+        "question": "What are the top offbeat places in Goa away from crowded beaches?",
+        "answer": "Divar Island, Chorao Island bird sanctuary, Fontainhas Latin Quarter, Dudhsagar Falls, Tambdi Surla Temple, and Ponda spice plantations are Goa’s best offbeat experiences."
+      },
+      {
+        "question": "Can Safar Trails customize a South Goa + offbeat itinerary?",
+        "answer": "Yes, we tailor 4D/3N and 5D/4N boutique Goa stays combining serene South Goa beachfront resorts with heritage walks and spice-farm excursions."
+      }
     ]
   },
   {
@@ -3804,6 +3969,17 @@ export const guidesData: TravelGuide[] = [
       "kashmir-escape-houseboat-bliss",
       "kashmir-honeymoon-package-luxury-houseboat",
       "kashmir-premium-escape"
+    ],
+    "focusKeyword": "kashmir trip cost breakdown",
+    "faqs": [
+      {
+        "question": "How much does a 6D/5N Kashmir couple trip cost in total?",
+        "answer": "Including a 6D/5N Kashmir package (Dal Lake houseboat, 4-star hotels, private cab, meals & sightseeing from ₹17,499–₹21,999/person) plus return Delhi–Srinagar flights, a couple trip totals ₹50,000–₹70,000."
+      },
+      {
+        "question": "Are Gulmarg Gondola tickets included in Kashmir packages?",
+        "answer": "Gulmarg Gondola Phase 1 & 2 tickets are booked online by name/ID on the official J&K Cable Car portal — Safar Trails helps reserve your slots early so they don’t sell out."
+      }
     ]
   },
   {
@@ -3857,6 +4033,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "kerala-nature-munnar-alleppey-houseboat",
       "kerala-complete-holiday"
+    ],
+    "focusKeyword": "kerala 5 day itinerary munnar alleppey",
+    "faqs": [
+      {
+        "question": "Can we cover Munnar, Thekkady, and Alleppey houseboat in 5–6 days?",
+        "answer": "Yes! Day 1–2 Munnar tea estates, Day 3 Thekkady Periyar wildlife & spice gardens, Day 4 overnight Alleppey private backwater houseboat, and Day 5 Kochi departure is the classic Kerala route."
+      },
+      {
+        "question": "How far is Munnar from Cochin Airport (COK)?",
+        "answer": "Munnar is ~110 km (3.5 hours scenic drive via Cheeyappara waterfalls) from Cochin International Airport."
+      }
     ]
   },
   {
@@ -3908,6 +4095,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "kerala-nature-munnar-alleppey-houseboat",
       "kerala-complete-holiday"
+    ],
+    "focusKeyword": "kerala honeymoon package cost",
+    "faqs": [
+      {
+        "question": "How much does a Kerala honeymoon package with pool villa & houseboat cost?",
+        "answer": "A 6D/5N Kerala honeymoon package with a private Alleppey deluxe houseboat, Munnar valley-view resort, candlelit dinner, and private AC Sedan starts around ₹15,999–₹22,499 per person."
+      },
+      {
+        "question": "Are Alleppey houseboats completely private for couples?",
+        "answer": "Yes, Safar Trails books private 1-bedroom AC deluxe/premium houseboats exclusively for the couple with an onboard chef serving fresh Kerala meals."
+      }
     ]
   },
   {
@@ -3959,6 +4157,17 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "ladakh-pangong-nubra-khardungla"
+    ],
+    "focusKeyword": "ladakh inner line permit and cost",
+    "faqs": [
+      {
+        "question": "Do Indian tourists need an Inner Line Permit (ILP) for Ladakh?",
+        "answer": "Yes, Indian travellers need the Ladakh Environment & Wildlife Fee / Inner Line Permit for Nubra Valley, Pangong Lake, Tso Moriri, and Hanle — arranged seamlessly in Safar Trails Ladakh packages."
+      },
+      {
+        "question": "Which mobile SIM works in Leh Ladakh?",
+        "answer": "Only postpaid SIM cards (Jio, Airtel, BSNL) work in Leh Ladakh; prepaid SIMs from outside J&K/Ladakh do not get network signal."
+      }
     ]
   },
   {
@@ -4013,6 +4222,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "meghalaya-living-root-bridges-dawki-shillong",
       "sikkim-explorer"
+    ],
+    "focusKeyword": "meghalaya assam tour package guide",
+    "faqs": [
+      {
+        "question": "How many days are ideal for Meghalaya and Kaziranga?",
+        "answer": "6D/5N covers Shillong, Cherrapunjee (Double Decker Living Root Bridge), Mawlynnong, Dawki crystal river, and Kaziranga Jeep Safari ex-Guwahati."
+      },
+      {
+        "question": "When is Dawki river water crystal clear?",
+        "answer": "November to February is the best window to see the famous crystal-clear emerald water of Umngot River in Dawki."
+      }
     ]
   },
   {
@@ -4064,6 +4284,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "uttarakhand-rishikesh-mussoorie-corbett",
       "nainital-tour-package-naini-lake-mall-road-3d2n"
+    ],
+    "focusKeyword": "rishikesh mussoorie jim corbett tour",
+    "faqs": [
+      {
+        "question": "Can we cover Haridwar, Rishikesh, Mussoorie & Jim Corbett in one trip?",
+        "answer": "Yes! A 5D/4N or 6D/5N Uttarakhand circuit from Delhi easily covers Ganga Aarti, Rishikesh rafting, Mussoorie Mall Road & Kempty Falls, and a Jim Corbett Jeep Safari."
+      },
+      {
+        "question": "How far in advance should Jim Corbett Jeep Safari be booked?",
+        "answer": "Dhikala, Bijrani, and Jhirna safari permits open 45 days in advance for Indian nationals and sell out quickly on weekends."
+      }
     ]
   },
   {
@@ -4114,6 +4345,17 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "spiti-valley-kaza-chandratal-road-trip-7d6n"
+    ],
+    "focusKeyword": "spiti valley road trip itinerary",
+    "faqs": [
+      {
+        "question": "Do Indian citizens need a permit for Spiti Valley?",
+        "answer": "Indian citizens do not need an Inner Line Permit for Spiti Valley (Kaza, Key, Kibber, Chandratal); only foreign nationals require a Protected Area Permit (PAP)."
+      },
+      {
+        "question": "What is the best vehicle for a Spiti Valley road trip?",
+        "answer": "A high-ground-clearance SUV (Innova Crysta, Scorpio, Bolero) or experienced hill-driven 12-Seater Tempo Traveller is recommended for Kaza–Kunzum Pass–Chandratal roads."
+      }
     ]
   },
   {
@@ -4165,6 +4407,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "udaipur-tour-package-city-palace-lake-pichola-3d2n",
       "udaipur-jodhpur-romantic-heritage-5d4n"
+    ],
+    "focusKeyword": "udaipur weekend tour package cost",
+    "faqs": [
+      {
+        "question": "How many days are ideal for a Udaipur romantic weekend?",
+        "answer": "3D/2N is perfect for Udaipur (City Palace, Lake Pichola sunset boat ride, Sajjangarh Monsoon Palace, Fateh Sagar, and Bahubali Hills); add 1 day for Kumbhalgarh Fort & Ranakpur."
+      },
+      {
+        "question": "How much does a 3D/2N Udaipur couple package cost?",
+        "answer": "A 3D/2N Udaipur heritage stay package with breakfast, private cab sightseeing, and airport/station transfers starts at ₹7,999 per person."
+      }
     ]
   },
   {
@@ -4216,6 +4469,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
       "dev-deepawali-kashi-package-varanasi-3d2n"
+    ],
+    "focusKeyword": "varanasi ayodhya prayagraj travel guide",
+    "faqs": [
+      {
+        "question": "How many days are needed for Varanasi, Prayagraj & Ayodhya?",
+        "answer": "5D/4N (2N Varanasi + 1N Prayagraj + 1N Ayodhya) is ideal to experience Dashashwamedh Ganga Aarti, Kashi Vishwanath Corridor, Triveni Sangam, and Shri Ram Janmabhoomi Mandir peacefully."
+      },
+      {
+        "question": "What is the road distance between Varanasi and Ayodhya?",
+        "answer": "Varanasi to Ayodhya is ~215 km (4 to 4.5 hours by private AC cab via Purvanchal Expressway)."
+      }
     ]
   },
   {
@@ -4265,6 +4529,17 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "andaman-turquoise-havelock-scuba-dream"
+    ],
+    "focusKeyword": "andaman tour package guide",
+    "faqs": [
+      {
+        "question": "How many days are enough for an Andaman Islands trip?",
+        "answer": "5 Nights / 6 Days is ideal for Andaman, covering Port Blair (Cellular Jail & Ross Island), Havelock Island (Radhanagar & Elephant Beach), and Neil Island via private Makruzz/Nautika ferries."
+      },
+      {
+        "question": "What is the best time to visit Andaman and Nicobar Islands?",
+        "answer": "October to May offers calm turquoise seas, clear underwater visibility for scuba diving, and reliable ferry operations between Port Blair, Havelock, and Neil Island."
+      }
     ]
   },
   {
@@ -4322,6 +4597,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "royal-rajasthan-heritage-desert-dunes",
       "udaipur-tour-package-city-palace-lake-pichola-3d2n"
+    ],
+    "focusKeyword": "rajasthan tour package guide",
+    "faqs": [
+      {
+        "question": "What is the best route for a first-time 7-day Rajasthan trip?",
+        "answer": "Jaipur (2N) → Jodhpur (1N) → Jaisalmer Desert Camp (2N) → Udaipur (2N) or Delhi–Agra–Jaipur–Udaipur is the most rewarding first-time Rajasthan circuit."
+      },
+      {
+        "question": "What is the best time to visit Rajasthan?",
+        "answer": "October to March brings comfortable 18–28°C days ideal for fort sightseeing, Udaipur lakes, and Thar desert camping."
+      }
     ]
   },
   {
@@ -4374,6 +4660,17 @@ export const guidesData: TravelGuide[] = [
       "shimla-manali-kasol-tour-package-7d6n",
       "himachal-manali-solang-sissu-retreat",
       "shimla-tour-package-kufri-mall-road-3d2n"
+    ],
+    "focusKeyword": "shimla manali kasol tour guide",
+    "faqs": [
+      {
+        "question": "How many days are needed for Shimla, Manali & Kasol from Delhi?",
+        "answer": "6D/5N covers Shimla–Kufri + Manali–Solang–Atal Tunnel comfortably; add 1 extra night (7D/6N) to include Kasol and Manikaran Sahib."
+      },
+      {
+        "question": "How far is Manali from Shimla by road?",
+        "answer": "Shimla to Manali is ~245 km (7 to 8 hours scenic drive via Mandi, Sundernagar Lake, and Kullu Valley)."
+      }
     ]
   },
   {
@@ -4483,6 +4780,17 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "darjeeling-tour-package-tiger-hill-toy-train-5d4n"
+    ],
+    "focusKeyword": "darjeeling tour package cost",
+    "faqs": [
+      {
+        "question": "What is the nearest airport and railway station to Darjeeling?",
+        "answer": "Bagdogra Airport (IXB) and New Jalpaiguri Railway Station (NJP) are both ~70 km (2.5–3 hours by private cab) from Darjeeling."
+      },
+      {
+        "question": "How much does a 4D/3N Darjeeling tour package cost?",
+        "answer": "A 4D/3N Darjeeling package (Tiger Hill sunrise, Toy Train, tea estates, private NJP/IXB transfers & 3-star hotel with meals) starts around ₹11,499 per person."
+      }
     ]
   },
   {
@@ -4591,6 +4899,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "romantic-goa-boutique-beach-backwater",
       "goa-premium-holiday"
+    ],
+    "focusKeyword": "goa tour package cost north vs south",
+    "faqs": [
+      {
+        "question": "Should we choose North Goa or South Goa for a holiday?",
+        "answer": "Choose North Goa (Calangute, Baga, Anjuna, Vagator) for nightlife, beach shacks, and water sports; choose South Goa (Palolem, Colva, Benaulim) for peaceful beachfront resorts and honeymoon privacy."
+      },
+      {
+        "question": "How much does a 4D/3N Goa tour package cost?",
+        "answer": "A 4D/3N Goa package with 3-star/4-star resort stay, breakfast, airport transfers, and North + South Goa sightseeing starts around ₹11,999 per person."
+      }
     ]
   },
   {
@@ -4699,6 +5018,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "kerala-nature-munnar-alleppey-houseboat",
       "kerala-complete-holiday"
+    ],
+    "focusKeyword": "kerala tour package guide",
+    "faqs": [
+      {
+        "question": "What is the best time to visit Kerala?",
+        "answer": "September to March is peak season with pleasant weather for Munnar hills, Alleppey houseboats, and Kovalam beaches; June–August is ideal for lush monsoon greenery and Ayurveda."
+      },
+      {
+        "question": "Which airport is best for a Kerala tour package?",
+        "answer": "Cochin International Airport (COK) is best for Munnar–Thekkady–Alleppey circuits, while Trivandrum (TRV) works well if ending at Kovalam or Varkala."
+      }
     ]
   },
   {

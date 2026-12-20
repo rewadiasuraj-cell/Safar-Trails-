@@ -42,7 +42,7 @@ export function travelAgencySchema(): JsonLd {
     logo: `${SITE_URL}/logo.svg`,
     image: DEFAULT_OG_IMAGE,
     description:
-      'Indian travel agency crafting custom tour packages across India and abroad — hand-planned itineraries, verified stays, transparent pricing and 24x7 on-trip support.',
+      'Registered Indian travel agency in Dwarka Mor, New Delhi offering domestic & international flight ticket booking, custom India & global tour packages, AI trip planning, and private outstation cab & Tempo Traveller rentals with transparent pricing and 24x7 WhatsApp support.',
     telephone: PRIMARY_PHONE,
     email: PRIMARY_EMAIL,
     priceRange: '₹₹ - ₹₹₹₹',
@@ -92,18 +92,26 @@ export function travelAgencySchema(): JsonLd {
     ],
     knowsAbout: [
       'Custom India Tour Packages',
+      'Domestic and International Flight Ticket Booking',
+      'Group Airfare and Corporate Flight Booking',
       'Private Cab Outstation Tours from Delhi',
+      'Tempo Traveller and Force Urbania Rental Delhi',
+      'Delhi to Kainchi Dham and Khatu Shyam Ji Cab Tours',
       'Kashmir Houseboat & Gulmarg Tours',
       'Manali, Shimla & Spiti Valley Road Trips',
       'Rajasthan Heritage & Desert Tours',
       'Kerala Backwater & Houseboat Holidays',
       'Chardham Yatra & Pilgrimage Tours',
+      'International Holiday Packages (Dubai, Bali, Thailand, Vietnam)',
+      'AI Trip Planner for India Holidays',
     ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Safar Trails Tour Packages & Private Cab Holidays',
+      name: 'Safar Trails Tour Packages, Flight Booking & Private Cab Holidays',
       itemListElement: [
+        { '@type': 'OfferCatalog', name: 'Domestic, International & Group Flight Ticket Booking' },
         { '@type': 'OfferCatalog', name: 'North India & Himalayan Road Trips' },
+        { '@type': 'OfferCatalog', name: 'Delhi Outstation Cab & Tempo Traveller Rental (₹11–₹34/km)' },
         { '@type': 'OfferCatalog', name: 'Rajasthan & Golden Triangle Private Cab Tours' },
         { '@type': 'OfferCatalog', name: 'Kashmir, Kerala & Goa Honeymoon Packages' },
         { '@type': 'OfferCatalog', name: 'Chardham Yatra & Spiritual Circuits' },
@@ -295,6 +303,11 @@ export function guideArticleSchema(guide: TravelGuide): JsonLd {
     publisher: { '@id': ORGANIZATION_ID },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     about: guide.destinationName,
+    ...(guide.focusKeyword ? { keywords: [guide.focusKeyword, ...(guide.secondaryKeywords ?? [])].join(', ') } : {}),
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['h1', 'h2', 'article p'],
+    },
   };
 }
 
