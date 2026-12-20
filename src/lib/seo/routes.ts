@@ -141,6 +141,7 @@ const SITE_NAV_LINKS = [
   { label: 'Spiritual & yatra packages', href: '/spiritual-yatra-packages' },
   { label: 'International tour packages', href: '/international-tour-packages' },
   { label: 'Outstation cab & taxi service Delhi', href: '/cab-service' },
+  { label: 'Instant cab & tempo fare calculator', href: '/cab-fare-calculator' },
   { label: 'Tempo traveller rental Delhi', href: '/tempo-traveller' },
   { label: 'Same-day & local sightseeing tours', href: '/sightseeing-tours' },
   { label: 'India travel guides', href: '/guides' },
@@ -467,6 +468,64 @@ const STATIC_PAGES: StaticPageSpec[] = [
         serviceType: 'Outstation Taxi & Car Rental Service',
         lowPrice: 2499,
         highPrice: 35000,
+      }),
+    ],
+    priority: 0.9,
+    changefreq: 'weekly',
+  },
+  {
+    path: '/cab-fare-calculator',
+    title: 'Delhi Outstation Cab & Tempo Traveller Fare Calculator | Safar Trails',
+    description:
+      'Calculate instant Delhi outstation cab & Tempo Traveller fare per km — Sedan ₹11/km, Ertiga ₹14/km, Innova Crysta ₹18/km, 12S–20S Tempo & Force Urbania.',
+    keywords:
+      'delhi cab fare calculator, outstation taxi fare calculator delhi, tempo traveller fare calculator delhi, delhi to kainchi dham cab fare, delhi to khatu shyam cab cost, innova crysta per km rate delhi',
+    h1: 'Delhi Outstation Cab & Tempo Traveller Fare Calculator',
+    intro:
+      'Estimate your exact round-trip or one-way outstation cab fare from Delhi NCR in seconds. Compare AC Sedan (₹11/km), Ertiga (₹14/km), Innova Crysta (₹18/km), 9–20 Seater Tempo Traveller, and Force Urbania with transparent 250 km/day billing.',
+    sections: [
+      {
+        heading: 'How Delhi outstation cab & Tempo Traveller billing works',
+        bullets: [
+          'AC Sedan (Swift Dzire/Aura, 4+1): ₹11/km + ₹300/day driver allowance (min 250 km/day).',
+          'AC SUV (Maruti Ertiga, 6+1): ₹14/km + ₹400/day driver allowance (min 250 km/day).',
+          'Toyota Innova Crysta (6/7+1): ₹18/km + ₹500/day driver allowance (min 250 km/day).',
+          '12-Seater & 17-Seater AC Tempo Traveller: ₹24–₹26/km + ₹500–₹600/day driver allowance.',
+          'Force Urbania Luxury (12/17-Seater): ₹34/km + ₹700/day driver allowance.',
+        ],
+      },
+      {
+        heading: 'Popular Delhi spiritual & hill weekend routes',
+        bullets: [
+          'Delhi to Kainchi Dham & Nainital (320 km): 2D/1N Sedan from ₹8,500.',
+          'Delhi to Khatu Shyam Ji & Salasar Balaji (275 km): Sedan from ₹6,500.',
+          'Delhi to Mehandipur Balaji (265 km via NE4): Same-day Sedan from ₹5,800.',
+          'Delhi to Mathura, Vrindavan, Barsana & Govardhan (165 km): Sedan from ₹3,800.',
+          'Delhi to Manali & Solang Valley (530 km): 4D Sedan from ₹13,500.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How is outstation cab fare calculated from Delhi?',
+        answer:
+          'Outstation cabs and Tempo Travellers from Delhi are billed per km (starting ₹11/km for AC Sedan, ₹18/km for Innova Crysta, ₹24/km for 12-Seater Tempo Traveller) with a 250 km/day minimum running rule plus daily driver allowance.',
+      },
+      {
+        question: 'Can I book a fixed all-inclusive cab rate from Safar Trails?',
+        answer:
+          'Yes. Use the calculator to send your route on WhatsApp (+91 80766 65782) and receive a written all-inclusive quote covering fuel, tolls, state border tax, and driver allowance within 15 minutes.',
+      },
+    ],
+    extraSchema: () => [
+      taxiServiceSchema({
+        name: 'Safar Trails Delhi Outstation Cab & Tempo Traveller Fare Calculator',
+        description:
+          'Instant per-km fare calculator for outstation cabs, Innova Crysta, and 9–20 seater Tempo Travellers from New Delhi.',
+        path: '/cab-fare-calculator',
+        serviceType: 'Outstation Taxi & Tempo Traveller Rental',
+        lowPrice: 2499,
+        highPrice: 55000,
       }),
     ],
     priority: 0.9,

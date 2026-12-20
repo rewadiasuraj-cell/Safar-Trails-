@@ -426,6 +426,15 @@ export const Footer: React.FC<FooterProps> = ({
               </li>
               <li>
                 <a
+                  href="/cab-fare-calculator"
+                  onClick={(e) => handleLinkClick(e, 'cab-fare-calculator')}
+                  className="hover:text-luxury-gold transition-colors cursor-pointer"
+                >
+                  Cab Fare Calculator
+                </a>
+              </li>
+              <li>
+                <a
                   href="/sightseeing-tours"
                   onClick={(e) => handleLinkClick(e, 'sightseeing-tours')}
                   className="hover:text-luxury-gold transition-colors cursor-pointer"

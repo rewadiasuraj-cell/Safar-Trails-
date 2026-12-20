@@ -1,6 +1,7 @@
 import React from 'react';
 import { Car, Users, MapPin, Phone, MessageCircle, ShieldCheck, CheckCircle2, ArrowRight } from 'lucide-react';
 import { PRIMARY_PHONE, PRIMARY_PHONE_DISPLAY, WHATSAPP_NUMBER } from '../lib/seo/siteConfig';
+import { CabFareCalculator } from './CabFareCalculator';
 
 export type CabServiceMode = 'cab' | 'tempo' | 'sightseeing';
 
@@ -130,8 +131,26 @@ export const CabServicesPage: React.FC<CabServicesPageProps> = ({
           >
             City Sightseeing Tours
           </a>
+          <a
+            href="/cab-fare-calculator"
+            onClick={(e) => { e.preventDefault(); onNavigate('cab-fare-calculator'); }}
+            className="px-3.5 py-2 rounded-lg font-semibold transition-colors bg-luxury-gold/20 border border-luxury-gold/50 text-luxury-gold hover:bg-luxury-gold hover:text-midnight-blue"
+          >
+            Instant Fare Calculator
+          </a>
         </div>
       </section>
+
+      {/* Embedded Instant Fare Calculator */}
+      {!isSightseeing && (
+        <section>
+          <CabFareCalculator
+            compact
+            defaultVehicleId={isTempo ? 'tempo-12' : 'sedan'}
+            onRequestQuote={onRequestQuote}
+          />
+        </section>
+      )}
 
       {/* Rate Card Table */}
       <section className="space-y-4">

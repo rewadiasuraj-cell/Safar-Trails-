@@ -1098,6 +1098,316 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "delhi-to-mehandipur-balaji-cab-cost-darshan-guide",
+    "displayOrder": 72,
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Delhi to Mehandipur Balaji Cab Cost, Distance & Same-Day Darshan Guide",
+    "subtitle": "265 km via Delhi–Mumbai Expressway (NE4) — complete 1-day & 2-day Mehandipur Balaji + Khatu Shyam Ji cab & Tempo Traveller fare breakdown.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/guides/delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost/0.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Mehandipur Balaji darshan from Delhi? Check 265 km NE4 expressway route time (~4.5 hrs), Sedan/Ertiga/Innova/Tempo Traveller fares from ₹5,800, and darshan rules.",
+    "seoTitle": "Delhi to Mehandipur Balaji Cab Cost (2026–27): ₹5,800 & Route",
+    "seoDescription": "Book Delhi to Mehandipur Balaji cab from ₹5,800. Check 265 km Delhi-Mumbai Expressway route (4.5 hrs), Sedan/Innova/Tempo Traveller rates & darshan rules.",
+    "focusKeyword": "delhi to mehandipur balaji cab fare",
+    "secondaryKeywords": [
+      "delhi to mehandipur balaji distance by car",
+      "mehandipur balaji same day taxi from delhi",
+      "mehandipur balaji tempo traveller from delhi",
+      "delhi to mehandipur balaji khatu shyam cab cost"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Mehandipur Balaji Distance, Route & Travel Time",
+        "content": "With the Delhi–Mumbai Expressway (NE4) open up to Dausa, Mehandipur Balaji Temple in Karauli/Dausa district is now a super-smooth 4.5 to 5-hour drive from Delhi, Gurugram, and Noida — making same-day darshan easy for families.",
+        "bulletPoints": [
+          "Distance: ~265 km from Delhi via Sohna – Delhi–Mumbai Expressway (NE4) – Bandikui/Dausa – NH21 – Mehandipur Balaji",
+          "Travel Time: 4.5 to 5 hours one way (start by 5:30 AM to beat Gurgaon/Sohna traffic)",
+          "Temple Darshan Timings: Typically 6:00 AM – 8:30 PM (Aarti timings around 6:30 AM & 7:00 PM)",
+          "Important Temple Rule: Prasad offered inside Mehandipur Balaji is not carried back home — devotees consume or leave it within temple premises"
+        ]
+      },
+      {
+        "heading": "Private Cab & Tempo Traveller Cost (Delhi to Mehandipur Balaji)",
+        "content": "Choose a same-day round trip for Mehandipur Balaji alone, or a comfortable 2D/1N pilgrimage combining Mehandipur Balaji with Khatu Shyam Ji or Jaipur.",
+        "bulletPoints": [
+          "Same-Day AC Sedan (Swift Dzire/Aura, 4+1): ₹5,800 – ₹6,800 round trip",
+          "Same-Day AC SUV (Maruti Ertiga, 6+1): ₹7,400 – ₹8,500 round trip",
+          "Same-Day Toyota Innova Crysta (6/7+1): ₹9,400 – ₹10,800 round trip",
+          "12-Seater AC Tempo Traveller (Same-Day Group Yatra): ₹12,500 – ₹14,500 total vehicle",
+          "2D/1N Combined Mehandipur Balaji + Khatu Shyam Ji (Sedan): ₹8,800 – ₹10,200"
+        ]
+      },
+      {
+        "heading": "Recommended Same-Day & 2-Day Darshan Plan",
+        "content": "Tuesdays and Saturdays see the heaviest devotee rush at Mehandipur Balaji, so arriving before 10:30 AM ensures smooth darshan.",
+        "bulletPoints": [
+          "Same-Day Plan: Depart Delhi 5:30 AM -> Reach Mehandipur Balaji 10:15 AM -> Darshan & Bhog -> Lunch on NH21 -> Optional Chand Baori (Abhaneri Stepwell, 35 km away) -> Return to Delhi by 8:30 PM",
+          "2D/1N Circuit: Day 1 Delhi -> Mehandipur Balaji -> Jaipur/Sikar overnight; Day 2 Khatu Shyam Ji & Salasar Balaji -> Return to Delhi"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 or use our Instant Cab Fare Calculator for an exact all-inclusive Mehandipur Balaji cab quote."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "khatu-shyam-ji-salasar-balaji-jaipur-tour-package-3d2n",
+      "golden-triangle-delhi-agra-jaipur-tour-package-5d4n",
+      "rajasthan-heritage-tour"
+    ],
+    "faqs": [
+      {
+        "question": "How much does a same-day taxi from Delhi to Mehandipur Balaji cost?",
+        "answer": "A same-day round-trip AC Sedan (Dzire/Aura) from Delhi to Mehandipur Balaji starts around ₹5,800–₹6,800, while an Innova Crysta costs ₹9,400–₹10,800 depending on pickup location and toll inclusions."
+      },
+      {
+        "question": "Which is the fastest road route from Delhi to Mehandipur Balaji?",
+        "answer": "The Delhi–Mumbai Expressway (NE4) via Sohna to the Dausa/Bandikui exit and then NH21 to Mehandipur Balaji is the fastest route, taking roughly 4.5 to 5 hours for 265 km."
+      },
+      {
+        "question": "Can we cover Mehandipur Balaji and Khatu Shyam Ji in one trip from Delhi?",
+        "answer": "Yes. Mehandipur Balaji to Khatu Shyam Ji is ~185 km (3.5–4 hours via Jaipur bypass), so a relaxed 2-day / 1-night family cab package covers both temples comfortably."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-prem-mandir-barsana-govardhan-parikrama-cab-cost",
+    "displayOrder": 73,
+    "destinationSlug": "rajasthan",
+    "destinationName": "Mathura & Vrindavan",
+    "title": "Delhi to Prem Mandir, Barsana & Govardhan Parikrama Cab Cost Guide",
+    "subtitle": "165 km via Yamuna Expressway — complete 1D & 2D/1N Braj Bhoomi cab rates covering Banke Bihari, Prem Mandir light show, Barsana Radha Rani & Govardhan.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/jaipur/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Braj Bhoomi darshan from Delhi? Check exact Yamuna Expressway cab fares from ₹3,800 for Prem Mandir, Banke Bihari, Barsana Radha Rani & Govardhan Parikrama.",
+    "seoTitle": "Delhi to Prem Mandir, Barsana & Govardhan Cab Cost (2026–27)",
+    "seoDescription": "Book Delhi to Prem Mandir, Barsana & Govardhan cab from ₹3,800. Check 165 km Yamuna Expressway route, Sedan/Innova/Tempo rates & 2D/1N Braj darshan plan.",
+    "focusKeyword": "delhi to barsana govardhan cab fare",
+    "secondaryKeywords": [
+      "delhi to prem mandir vrindavan taxi cost",
+      "govardhan parikrama cab from delhi",
+      "barsana radha rani temple distance from delhi",
+      "mathura vrindavan barsana 2 day cab package"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Vrindavan, Barsana & Govardhan Route & Distance",
+        "content": "The Braj spiritual circuit — Mathura, Vrindavan (Prem Mandir & Banke Bihari), Barsana (Shri Radha Rani Temple), Nandgaon, and Govardhan Hill — sits just 3 to 3.5 hours from Delhi via the smooth Yamuna Expressway or NH19.",
+        "bulletPoints": [
+          "Delhi to Vrindavan (Prem Mandir): ~165 km (3 to 3.5 hours via Noida – Yamuna Expressway – Vrindavan Cut)",
+          "Vrindavan to Govardhan (Daan Ghati / Kusum Sarovar): ~26 km (45 minutes)",
+          "Govardhan to Barsana (Radha Rani Temple): ~22 km (40 minutes)",
+          "Prem Mandir Evening Light & Musical Fountain Show: 7:00 PM – 8:00 PM (Winter) / 7:30 PM – 8:30 PM (Summer)"
+        ]
+      },
+      {
+        "heading": "Cab & Tempo Traveller Rates for Braj Darshan from Delhi",
+        "content": "Because Banke Bihari Temple closes in the afternoon (12:00 PM – 4:30 PM in winter) and Prem Mandir shines best after sunset, a 2D/1N trip lets senior citizens and families enjoy every temple without rushing.",
+        "bulletPoints": [
+          "Same-Day AC Sedan (Delhi – Mathura – Vrindavan – Prem Mandir – Delhi): ₹3,800 – ₹4,500",
+          "2D/1N AC Sedan (Covering Mathura, Vrindavan, Govardhan & Barsana): ₹5,800 – ₹6,800",
+          "2D/1N AC Innova Crysta (6/7 Guests): ₹9,500 – ₹11,200",
+          "2D/1N 12-Seater AC Tempo Traveller (Family Group): ₹13,500 – ₹15,500"
+        ]
+      },
+      {
+        "heading": "Ideal 2-Day / 1-Night Braj Bhoomi Darshan Itinerary",
+        "content": "Plan around temple opening hours and note that narrow lanes near Banke Bihari require a short e-rickshaw ride from the designated cab parking.",
+        "bulletPoints": [
+          "Day 1: Depart Delhi 6:00 AM -> Shri Krishna Janmabhoomi & Dwarkadhish Temple (Mathura) -> Check-in Vrindavan -> Evening Banke Bihari Darshan, ISKCON & Prem Mandir Illuminated Light Show",
+          "Day 2: Morning drive to Barsana (Radha Rani Temple — ropeway available for seniors) -> Nandgaon -> Govardhan Parikrama (21 km by e-rickshaw or on foot) & Kusum Sarovar -> Return to Delhi by 8:30 PM"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for verified Vrindavan family hotels + private AC Sedan, Innova Crysta, or Tempo Traveller."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "mathura-vrindavan-agra-taj-mahal-tour-package-3d2n",
+      "golden-triangle-delhi-agra-jaipur-tour-package-5d4n"
+    ],
+    "faqs": [
+      {
+        "question": "Can senior citizens visit Barsana Radha Rani Temple easily?",
+        "answer": "Yes! The Barsana ropeway (aerial tramway) connects the base directly to the hilltop Shri Radha Rani Temple, avoiding the steep steps and making darshan very comfortable for elderly devotees."
+      },
+      {
+        "question": "How much does a 2-day Delhi to Vrindavan, Barsana & Govardhan cab cost?",
+        "answer": "A 2D/1N private AC Sedan covering Mathura, Vrindavan, Barsana, and Govardhan costs approximately ₹5,800–₹6,800, while a 7-seater Innova Crysta ranges from ₹9,500–₹11,200."
+      },
+      {
+        "question": "Can we add Agra Taj Mahal on Day 2?",
+        "answer": "Yes. Mathura/Vrindavan is only 58 km (1 hour) from Agra, so many families opt for a 3D/2N Mathura–Vrindavan–Agra package."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-ayodhya-ram-mandir-varanasi-cab-tour-package-cost",
+    "displayOrder": 74,
+    "destinationSlug": "varanasi",
+    "destinationName": "Varanasi",
+    "title": "Delhi to Ayodhya Ram Mandir & Varanasi Cab & 4D/3N Tour Cost Guide",
+    "subtitle": "690 km via Agra–Lucknow & Purvanchal Expressways — complete Sedan, Innova Crysta, Tempo Traveller rates & 4D/3N Ayodhya–Kashi–Prayagraj itinerary.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/varanasi/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Ayodhya Ram Mandir & Kashi Vishwanath from Delhi? Check 690 km expressway drive time, private cab & 12-seater Tempo Traveller rates, and 4D/3N–5D/4N tour packages.",
+    "seoTitle": "Delhi to Ayodhya & Varanasi Cab Cost (2026–27): 4D/3N Guide",
+    "seoDescription": "Delhi to Ayodhya Ram Mandir & Varanasi cab cost, expressway route (690 km), Innova & Tempo Traveller rates, plus 4D/3N & 5D/4N Kashi-Prayagraj packages.",
+    "focusKeyword": "delhi to ayodhya varanasi cab cost",
+    "secondaryKeywords": [
+      "delhi to ayodhya ram mandir taxi fare",
+      "delhi to ayodhya varanasi prayagraj tour package",
+      "ayodhya tempo traveller from delhi",
+      "delhi to ayodhya distance by expressway"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Ayodhya & Varanasi Distance via Expressways",
+        "content": "Thanks to the Yamuna Expressway, Agra–Lucknow Expressway, and Purvanchal Expressway, driving from Delhi to Ayodhya Ram Mandir and continuing to Varanasi (Kashi Vishwanath) and Prayagraj (Triveni Sangam) is fast and comfortable for families and senior citizens.",
+        "bulletPoints": [
+          "Delhi to Ayodhya (Ram Janmabhoomi): ~690 km (9.5 to 10.5 hours via Yamuna + Agra–Lucknow Expressway + NH27)",
+          "Ayodhya to Varanasi (Kashi Vishwanath Corridor): ~215 km (4 to 4.5 hours via Purvanchal Expressway)",
+          "Varanasi to Prayagraj (Triveni Sangam): ~125 km (2.5 to 3 hours)",
+          "Total Golden Spiritual Circuit (Delhi – Ayodhya – Varanasi – Prayagraj – Delhi): ~1,750 km"
+        ]
+      },
+      {
+        "heading": "Private Cab, Tempo Traveller & Complete Package Cost",
+        "content": "For 4–6 family members or 10–17 group devotees, hiring a dedicated Innova Crysta or Tempo Traveller from Delhi gives door-to-door comfort and flexible temple timings.",
+        "bulletPoints": [
+          "4D/3N AC Sedan (Delhi – Ayodhya – Varanasi – Delhi): ₹19,500 – ₹22,500 total cab",
+          "4D/3N Toyota Innova Crysta (6/7 Guests): ₹31,500 – ₹36,000 total cab",
+          "5D/4N 12-Seater AC Tempo Traveller (Ayodhya + Varanasi + Prayagraj): ₹44,000 – ₹49,500 total vehicle",
+          "5D/4N Complete Package (Hotels, Breakfast, Dinner & Private Cab — ex-Varanasi/Ayodhya Airport or Delhi): Starting ₹13,999 per person"
+        ]
+      },
+      {
+        "heading": "Recommended 5D/4N Ayodhya – Varanasi – Prayagraj Plan",
+        "content": "Combining Shri Ram Janmabhoomi, Kashi Vishwanath, and Triveni Sangam in one circuit is North India's most fulfilling family pilgrimage.",
+        "bulletPoints": [
+          "Day 1: Delhi to Ayodhya via Agra–Lucknow Expressway -> Evening Saryu Ghat Aarti & Ram Ki Paidi",
+          "Day 2: Early morning Shri Ram Janmabhoomi Mandir, Hanuman Garhi & Kanak Bhawan -> Drive to Varanasi",
+          "Day 3: Kashi Vishwanath Corridor, Kaal Bhairav, Sarnath & evening Dashashwamedh Ghat Ganga Aarti + Boat Ride",
+          "Day 4: Morning Subah-e-Banaras -> Drive to Prayagraj for Triveni Sangam Snan & Bade Hanuman Ji -> Overnight stay",
+          "Day 5: Return to Delhi via Kanpur/Agra–Lucknow Expressway"
+        ],
+        "highlightQuote": "Want to skip the highway drive? Fly Delhi -> Ayodhya and return Varanasi -> Delhi — WhatsApp +91 80766 65782 for our flight + private cab land packages!"
+      }
+    ],
+    "relatedPackageSlugs": [
+      "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
+      "dev-deepawali-kashi-package-varanasi-3d2n"
+    ],
+    "faqs": [
+      {
+        "question": "How long does it take to drive from Delhi to Ayodhya Ram Mandir?",
+        "answer": "Via the Yamuna Expressway and Agra–Lucknow Expressway, the 690 km drive from Delhi to Ayodhya takes about 9.5 to 10.5 hours with meal breaks."
+      },
+      {
+        "question": "Is prior booking required for Shri Ram Janmabhoomi Sugam Darshan?",
+        "answer": "General darshan is free and open daily (roughly 7 AM – 10 PM), while free Sugam Darshan and Aarti passes can be pre-booked online on the official Shri Ram Janmbhoomi Teerth Kshetra website."
+      },
+      {
+        "question": "Can Safar Trails arrange a Tempo Traveller for 12–17 family members from Delhi to Ayodhya and Kashi?",
+        "answer": "Yes, we provide clean 12-seater and 17-seater AC Pushback Tempo Travellers and Force Urbania vans from Delhi NCR with experienced highway drivers for the full Ayodhya–Varanasi–Prayagraj yatra."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-amritsar-golden-temple-wagah-border-cab-cost-guide",
+    "displayOrder": 75,
+    "destinationSlug": "himachal-pradesh",
+    "destinationName": "Amritsar & Punjab",
+    "title": "Delhi to Amritsar Golden Temple & Wagah Border Cab Cost Guide",
+    "subtitle": "455 km via NH44 (GT Road) — complete 2D/1N & 3D/2N Sedan, Innova Crysta & Tempo Traveller fares, Wagah retreat timings & Amritsar food trail.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/himachal-pradesh/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Amritsar Golden Temple & Wagah Border from Delhi? Check 455 km NH44 highway route (7.5–8.5 hrs), Sedan/Innova/Tempo Traveller cab fares from ₹10,500 & 2D/3D plans.",
+    "seoTitle": "Delhi to Amritsar Golden Temple Cab Cost (2026–27): ₹10,500",
+    "seoDescription": "Book Delhi to Amritsar Golden Temple & Wagah Border cab from ₹10,500. Check 455 km NH44 route, Sedan/Innova/Tempo rates, Wagah ceremony timings & 2D/3D plans.",
+    "focusKeyword": "delhi to amritsar cab fare",
+    "secondaryKeywords": [
+      "delhi to golden temple taxi cost",
+      "delhi to amritsar wagah border tour package",
+      "amritsar tempo traveller from delhi",
+      "delhi to amritsar distance by road"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Amritsar Distance, Highway Route & Travel Time",
+        "content": "Amritsar is one of North India's most rewarding weekend road trips from Delhi — smooth 6-lane GT Road (NH44), iconic Murthal parathas on the way, and the spiritual serenity of Sri Harmandir Sahib (Golden Temple).",
+        "bulletPoints": [
+          "Distance: ~455 km from Delhi via Panipat – Karnal – Ambala – Ludhiana – Jalandhar – Amritsar (NH44)",
+          "Travel Time: 7.5 to 8.5 hours by private AC cab (departing 5:30 AM reaches by 2:00 PM)",
+          "Attari–Wagah Border Beating Retreat Ceremony: Starts ~4:15 PM in Winter (Oct–Mar) and ~5:15 PM in Summer (Apr–Sep) — reach 60–90 mins early for seating",
+          "Golden Temple Darshan: Open 24 hours; Palki Sahib ceremony at dawn and night is unforgettable"
+        ]
+      },
+      {
+        "heading": "Private Cab & Tempo Traveller Cost (Delhi to Amritsar)",
+        "content": "Total round-trip running including Wagah Border (30 km from Amritsar) and local sightseeing is roughly 1,000–1,050 km.",
+        "bulletPoints": [
+          "2D/1N or 3D/2N AC Sedan (Swift Dzire/Aura, 4+1): ₹10,500 – ₹12,500 total cab",
+          "2D/1N or 3D/2N AC SUV (Maruti Ertiga, 6+1): ₹13,800 – ₹15,800 total cab",
+          "3D/2N Toyota Innova Crysta (6/7+1): ₹18,500 – ₹21,000 total cab",
+          "3D/2N 12-Seater AC Tempo Traveller (Family Group): ₹25,500 – ₹28,500 total vehicle"
+        ]
+      },
+      {
+        "heading": "Recommended 3-Day / 2-Night Amritsar Itinerary",
+        "content": "A 2-night stay lets you experience Golden Temple both illuminated at night and peacefully at dawn, without rushing the highway drive.",
+        "bulletPoints": [
+          "Day 1: Depart Delhi 6:00 AM -> Murthal breakfast -> Check-in Amritsar by 2:30 PM -> Evening Attari–Wagah Border ceremony -> Night Golden Temple darshan & Langar",
+          "Day 2: Early morning Golden Temple -> Jallianwala Bagh -> Partition Museum -> Heritage Walk & Amritsari Kulcha / Lassi food trail -> Gobindgarh Fort",
+          "Day 3: Morning Durgiana Temple & shopping -> Return to Delhi (or extend to Dalhousie/Dharamshala, 4.5 hrs ahead)"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for Delhi–Amritsar weekend cabs or 6D/5N Amritsar + Dharamshala + Dalhousie family packages."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "amritsar-dharamshala-dalhousie-family-tour-package-6d5n",
+      "himachal-manali-solang-sissu-retreat"
+    ],
+    "faqs": [
+      {
+        "question": "How much does a Delhi to Amritsar round-trip cab cost?",
+        "answer": "A round-trip AC Sedan from Delhi to Amritsar including Wagah Border (~1,000 km total) costs around ₹10,500–₹12,500, while a Toyota Innova Crysta costs ₹18,500–₹21,000 plus tolls/parking at actuals or as a fixed all-inclusive package."
+      },
+      {
+        "question": "What time should we reach Wagah Border from Amritsar?",
+        "answer": "Aim to leave your Amritsar hotel by 2:30 PM in winter (3:30 PM in summer) to pass security checks and get good gallery seats before the Beating Retreat ceremony starts."
+      },
+      {
+        "question": "Can we combine Amritsar with Dalhousie or Dharamshala?",
+        "answer": "Yes! Dalhousie is only 200 km (4.5–5 hrs) and Dharamshala is 205 km (4.5 hrs) from Amritsar, making a 5N/6D Amritsar–Dharamshala–Dalhousie family tour very popular."
+      }
+    ]
+  },
+  {
     "slug": "andaman-scuba-diving-ferry-booking-budget-guide",
     "destinationSlug": "andaman",
     "destinationName": "Andaman & Nicobar",
