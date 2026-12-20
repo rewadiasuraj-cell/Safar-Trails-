@@ -1189,7 +1189,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/jaipur/1.jpg",
+    "heroImage": "/content/guides/delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost/0.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Braj Bhoomi darshan from Delhi? Check exact Yamuna Expressway cab fares from ₹3,800 for Prem Mandir, Banke Bihari, Barsana Radha Rani & Govardhan Parikrama.",
     "seoTitle": "Delhi to Prem Mandir, Barsana & Govardhan Cab Cost (2026–27)",
@@ -1265,7 +1265,7 @@ export const guidesData: TravelGuide[] = [
       "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
     },
     "publishedDate": "December 2026",
-    "heroImage": "/content/destinations/varanasi/1.jpg",
+    "heroImage": "/content/packages/dev-deepawali-kashi-package-varanasi-3d2n/ganga-aarti.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Ayodhya Ram Mandir & Kashi Vishwanath from Delhi? Check 690 km expressway drive time, private cab & 12-seater Tempo Traveller rates, and 4D/3N–5D/4N tour packages.",
     "seoTitle": "Delhi to Ayodhya & Varanasi Cab Cost (2026–27): 4D/3N Guide",
