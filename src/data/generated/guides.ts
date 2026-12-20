@@ -1408,6 +1408,292 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "group-flight-ticket-booking-india-9-plus-passengers-guide",
+    "displayOrder": 76,
+    "destinationSlug": "goa",
+    "destinationName": "Pan-India & Global Flights",
+    "title": "Group Flight Ticket Booking in India (9+ Passengers): Wedding & Corporate Guide",
+    "subtitle": "How to lock cheaper airline group fares for 10–100+ guests on IndiGo, Air India & international flights — flexible name rules, GST invoice & booking timeline.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/og-image.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Booking flights for 9+ passengers for a destination wedding, family yatra, or corporate offsite? Learn how airline group fares work in India and how to save 15–25%.",
+    "seoTitle": "Group Flight Booking India (9+ Pax): Wedding & Corporate Fares",
+    "seoDescription": "Book group flight tickets (9+ passengers) in India for weddings, families & corporate trips. Learn airline group fare rules, GST invoicing & how to save 15–25%.",
+    "focusKeyword": "group flight ticket booking india",
+    "secondaryKeywords": [
+      "bulk flight booking for wedding india",
+      "corporate group airfare delhi",
+      "indigo group booking 10 passengers",
+      "flight ticket booking agency delhi"
+    ],
+    "contentSections": [
+      {
+        "heading": "Why Airline Group Booking Beats Retail Portal Checkout for 9+ Passengers",
+        "content": "When you try to book 10 or 20 seats on consumer flight websites, dynamic pricing pushes the entire group into the highest fare bucket immediately. Airline group-series desks quote one uniform rate for everyone.",
+        "bulletPoints": [
+          "Eligibility: Minimum 9–10 passengers travelling together on the same flight & date (domestic or international)",
+          "Uniform Fixed Fare: All guests pay the same per-seat rate instead of escalating bucket prices",
+          "Flexible Name Submission: Lock seats with a partial deposit first and submit final passenger names 7–14 days before departure",
+          "GST Tax Invoice: Clean corporate GST billing for company offsites, dealer meets, and MICE travel"
+        ]
+      },
+      {
+        "heading": "Best Routes & Timeline for Wedding, Yatra & Corporate Group Flights",
+        "content": "Locking inventory 30–60 days ahead gives the sharpest savings on high-demand routes from New Delhi (DEL), Mumbai (BOM), and Bengaluru (BLR).",
+        "bulletPoints": [
+          "Destination Weddings: Delhi to Udaipur, Jaipur, Goa, Jodhpur, Dehradun, and Jim Corbett (Pantnagar)",
+          "Family & Spiritual Groups: Delhi to Srinagar, Ayodhya, Varanasi, Jammu (Vaishno Devi), and Bagdogra",
+          "International Corporate Offsites: Delhi to Dubai, Bangkok, Phuket, Bali, Hanoi, and Singapore",
+          "Combo Advantage: Bundle group flights with verified hotels and 17/26-seater AC Tempo Travellers or luxury coaches through Safar Trails"
+        ],
+        "highlightQuote": "Visit safartrails.co.in/flight-booking or WhatsApp +91 80766 65782 with your route, travel dates & headcount for a written airline group quote within 30 minutes."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "goa-christmas-new-year-winter-escape-4d3n",
+      "dubai-burj-khalifa-desert-safari-tour-5d4n",
+      "kashmir-winter-snow-gulmarg-holiday-5d4n"
+    ],
+    "faqs": [
+      {
+        "question": "How many passengers are required for group flight booking in India?",
+        "answer": "Most domestic and international airlines (IndiGo, Air India, Air India Express, Akasa, Emirates) offer dedicated group fares starting at 9 or 10 passengers travelling on the same flight."
+      },
+      {
+        "question": "Do I have to pay 100% upfront for wedding or corporate group flight tickets?",
+        "answer": "No. Airline group blocks usually let you hold seats with a 25%–30% advance deposit and pay the balance with final passenger names 10–15 days prior to departure (terms vary by airline)."
+      },
+      {
+        "question": "Can Safar Trails provide a GST invoice for corporate group flight bookings?",
+        "answer": "Yes, our New Delhi air-ticketing desk issues verified airline PNRs and GST-compliant tax invoices for all corporate and business flight bookings."
+      }
+    ]
+  },
+  {
+    "slug": "cheapest-international-flight-holiday-packages-from-delhi-2027",
+    "displayOrder": 77,
+    "destinationSlug": "dubai",
+    "destinationName": "International Holidays",
+    "title": "Cheapest International Flight + Holiday Packages from Delhi (2027 Guide)",
+    "subtitle": "Compare total 5D/6D trip budgets (flights + visa + 4-star stays + sightseeing) for Dubai, Thailand, Vietnam & Bali from New Delhi (DEL).",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/dubai/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning an affordable foreign trip from Delhi in 2027? Compare direct flight times, visa costs, and total Flight + Hotel package budgets for Thailand, Vietnam, Dubai & Bali.",
+    "seoTitle": "Cheapest International Flight + Packages from Delhi (2027)",
+    "seoDescription": "Compare cheapest international flight + holiday packages from Delhi for 2027: Thailand, Vietnam, Dubai & Bali flight times, visa fees & 5D/6D budgets.",
+    "focusKeyword": "cheapest international tour packages from delhi",
+    "secondaryKeywords": [
+      "delhi to dubai flight and package cost",
+      "delhi to thailand budget trip 2027",
+      "delhi to vietnam flight package cost",
+      "delhi to bali honeymoon flight cost"
+    ],
+    "contentSections": [
+      {
+        "heading": "Top 4 Budget-Friendly International Destinations from Delhi (DEL)",
+        "content": "Direct flights from Indira Gandhi International Airport (DEL) make Southeast Asia and the UAE often cheaper than peak-season luxury domestic trips.",
+        "bulletPoints": [
+          "Thailand (Bangkok, Pattaya / Phuket & Krabi): ~4h 15m direct flight | Return flight ₹16,000–₹24,000 | 6D/5N Land Package from ₹24,999/person",
+          "Vietnam (Hanoi, Ha Long Bay & Da Nang): ~4h 30m direct flight | Return flight ₹18,000–₹26,000 | 6D/5N Land Package from ₹29,999/person | e-Visa ~₹2,200",
+          "Dubai (UAE): ~3h 45m direct flight | Return flight ₹18,000–₹28,000 | 5D/4N Land Package from ₹34,999/person | 30-day e-Visa ~₹6,800",
+          "Bali (Indonesia): ~8h 30m (1-stop/direct) | Return flight ₹26,000–₹38,000 | 6D/5N Couple Land Package from ₹29,999/person | Visa on Arrival ~₹2,700"
+        ]
+      },
+      {
+        "heading": "How to Save ₹8,000–₹15,000 Per Person on International Bookings",
+        "content": "Smart timing and bundled Flight + Hotel + Transfer packages cut out double markups and airport taxi stress.",
+        "bulletPoints": [
+          "Book Flights 45–60 Days Early: Tuesday/Wednesday departures from Delhi are typically 15–20% cheaper than Friday/Saturday flights",
+          "Bundle Flights + Land Package: Booking air tickets, e-visa, airport transfers & verified 4-star hotels together through Safar Trails locks better negotiated hotel rates",
+          "Travel Shoulder Months: Feb–Apr (Dubai, Thailand, Vietnam) and Apr–Jun or Sep–Oct (Bali) deliver clear skies without peak New Year hotel surcharges"
+        ],
+        "highlightQuote": "Check live international flight fares at safartrails.co.in/flight-booking or WhatsApp +91 80766 65782 for a custom Flight + Hotel + Visa quote from Delhi."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "dubai-burj-khalifa-desert-safari-tour-5d4n",
+      "thailand-bangkok-phuket-krabi-island-tour-6d5n",
+      "vietnam-hanoi-halong-bay-danang-bana-hills-6d5n",
+      "bali-ubud-kuta-nusa-penida-honeymoon-6d5n"
+    ],
+    "faqs": [
+      {
+        "question": "Which is the cheapest foreign trip from Delhi including flights in 2027?",
+        "answer": "Thailand (Bangkok–Pattaya) and Vietnam (Hanoi–Ha Long Bay–Da Nang) are the most affordable international trips from Delhi, with total 5D/6D budgets (flights + 4-star stays + sightseeing) starting around ₹42,000–₹52,000 per person."
+      },
+      {
+        "question": "Does Safar Trails handle international flights and tourist visas together?",
+        "answer": "Yes! We arrange return international flights from Delhi, tourist e-visas (Dubai, Vietnam, Bali VoA guidance), verified 4-star/5-star hotels, private airport transfers, and daily sightseeing in one transparent package."
+      },
+      {
+        "question": "Which international destinations from Delhi have the shortest direct flights?",
+        "answer": "Dubai (~3h 45m), Bangkok (~4h 15m), and Hanoi (~4h 30m) have the fastest non-stop flights from New Delhi (DEL)."
+      }
+    ]
+  },
+  {
+    "slug": "republic-day-long-weekend-2027-trips-from-delhi-snow-heritage",
+    "displayOrder": 78,
+    "destinationSlug": "manali",
+    "destinationName": "Manali & North India",
+    "title": "Republic Day Long Weekend (Jan 23–26, 2027): Top 10 Trips from Delhi",
+    "subtitle": "Make the most of the 4-day January 2027 Republic Day weekend — best snowfall hill stations, desert camps & spiritual getaways from Delhi with cab & package costs.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/manali/1.jpg",
+    "category": "Best Time",
+    "excerpt": "Planning a Jan 23–26, 2027 Republic Day long weekend trip from Delhi? Explore top 10 snow & heritage getaways — Manali, Auli, Gulmarg, Shimla, Jaisalmer & Jim Corbett.",
+    "seoTitle": "Republic Day Weekend Trips from Delhi (Jan 2027): Snow & Cost",
+    "seoDescription": "Top 10 Republic Day long weekend (Jan 23–26, 2027) trips from Delhi: Manali, Auli, Shimla, Gulmarg, Jaisalmer & Corbett packages + cab costs from ₹7,500.",
+    "focusKeyword": "republic day long weekend trips from delhi 2027",
+    "secondaryKeywords": [
+      "january 26 long weekend packages from delhi",
+      "snowfall trips from delhi in january",
+      "3 night 4 day january trips from delhi",
+      "winter weekend getaways delhi ncr"
+    ],
+    "contentSections": [
+      {
+        "heading": "Top 5 Snowfall Getaways from Delhi for Jan 23–26, 2027",
+        "content": "Late January is India’s peak snow window — with fresh snowfall across Himachal, Uttarakhand, and Kashmir. Taking just 1 leave (Monday, Jan 25) gives you a full 4-day weekend!",
+        "bulletPoints": [
+          "1. Manali, Solang Valley & Atal Tunnel (Sissu): 530 km | 4D/3N Volvo/Cab snow packages from ₹9,499/person",
+          "2. Auli Skiing & Joshimath Ropeway: 500 km | Peak powder snow & ski slopes | 4D/3N–5D/4N from ₹13,999/person",
+          "3. Shimla, Kufri & Narkanda: 350 km (7–8 hrs) | Easiest family snow drive from Delhi | 3D/2N from ₹7,500/person",
+          "4. Kashmir (Srinagar & Gulmarg Snow): 1.5 hr flight from Delhi | Dal Lake houseboat + Gulmarg Gondola | 5D/4N from ₹17,499/person",
+          "5. Chopta & Tungnath (Mini Switzerland): 450 km | Quiet pine-forest snow trek & Swiss camps from ₹8,999/person"
+        ]
+      },
+      {
+        "heading": "Top 5 Sunny Heritage, Wildlife & Spiritual Trips from Delhi",
+        "content": "Prefer crisp sunny days over freezing snow? Rajasthan, wildlife parks, and spiritual circuits shine in late January.",
+        "bulletPoints": [
+          "6. Jaisalmer Sam Sand Dunes & Jodhpur: Desert camp, dune bashing & cultural night | 4D/3N from ₹11,999/person",
+          "7. Udaipur Lakes & Kumbhalgarh: Romantic lakeside stays & palaces | 3D/2N from ₹7,999/person",
+          "8. Jim Corbett Jungle Safari & Nainital: 245 km | Jeep safari + lakeside resort | 3D/2N from ₹8,499/person",
+          "9. Kainchi Dham (Neem Karoli Baba) & Bhimtal: 320 km | 2D/1N AC Sedan cab from ₹8,500",
+          "10. Khatu Shyam Ji, Salasar Balaji & Jaipur: 275 km | 2D/1N family cab from ₹7,800"
+        ],
+        "highlightQuote": "Republic Day long weekend hotels & Innova/Tempo Travellers sell out 2–3 weeks early. WhatsApp +91 80766 65782 or use safartrails.co.in/cab-fare-calculator to lock your dates now!"
+      }
+    ],
+    "relatedPackageSlugs": [
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
+      "kashmir-winter-snow-gulmarg-holiday-5d4n",
+      "auli-himalayan-retreat",
+      "shimla-manali-honeymoon-package-delhi-6d5n"
+    ],
+    "faqs": [
+      {
+        "question": "How many days is the Republic Day 2027 long weekend?",
+        "answer": "Republic Day 2027 falls on Tuesday, January 26. Taking one leave on Monday, January 25 creates a 4-day long weekend (Saturday Jan 23 to Tuesday Jan 26) ideal for 3N/4D hill or desert trips from Delhi."
+      },
+      {
+        "question": "Which snowfall place near Delhi is best for a 3-day Republic Day trip?",
+        "answer": "Shimla–Kufri–Narkanda (7–8 hrs drive) and Manali–Solang–Atal Tunnel (overnight Volvo or 10-hr drive) are the best 3N/4D snowfall destinations from Delhi in late January."
+      },
+      {
+        "question": "Are Tempo Travellers available from Delhi for Republic Day group trips?",
+        "answer": "Yes, Safar Trails offers 9, 12, 17, and 20-seater AC Tempo Travellers and Force Urbania vans from Delhi NCR starting ₹22/km — pre-booking by early January is strongly advised."
+      }
+    ]
+  },
+  {
+    "slug": "holi-2027-mathura-vrindavan-barsana-lathmar-holi-cab-cost-guide",
+    "displayOrder": 79,
+    "destinationSlug": "rajasthan",
+    "destinationName": "Mathura & Vrindavan",
+    "title": "Holi 2027 in Mathura, Vrindavan & Barsana: Lathmar Holi & Cab Cost Guide",
+    "subtitle": "Complete Braj Holi 2027 travel guide from Delhi — Barsana Lathmar Holi, Nandgaon, Phoolon Wali Holi at Banke Bihari, exact cab fares & safety tips.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/guides/delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost/0.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Braj Holi 2027 from Delhi? Check Barsana Lathmar Holi, Vrindavan Banke Bihari Phoolon Wali Holi schedule, Yamuna Expressway cab fares from ₹4,200 & 2D/3D plans.",
+    "seoTitle": "Mathura, Vrindavan & Barsana Holi 2027 Cab Cost & Guide",
+    "seoDescription": "Plan Holi 2027 in Mathura, Vrindavan & Barsana from Delhi. Check Lathmar Holi, Phoolon Wali Holi schedule, Sedan/Innova/Tempo cab fares from ₹4,200 & tips.",
+    "focusKeyword": "mathura vrindavan barsana holi 2027 cab cost",
+    "secondaryKeywords": [
+      "barsana lathmar holi 2027 from delhi",
+      "vrindavan banke bihari holi tour package",
+      "delhi to mathura holi taxi fare",
+      "braj holi 2027 schedule and itinerary"
+    ],
+    "contentSections": [
+      {
+        "heading": "Why Braj Holi (Barsana, Mathura & Vrindavan) Is a 10-Day Celebration",
+        "content": "Unlike the rest of India, Holi in Braj Bhoomi unfolds over more than a week before Rangwali Holi — letting Delhi travellers pick their favourite festival day.",
+        "bulletPoints": [
+          "Laddoo Mar Holi & Lathmar Holi (Barsana): Celebrated at Shri Radha Rani Temple ~6–7 days before main Holi",
+          "Nandgaon Lathmar Holi: Celebrated the very next day after Barsana Lathmar Holi",
+          "Phoolon Wali Holi & Rangbharni Ekadashi (Vrindavan): Banke Bihari Temple showers devotees with fresh petals & organic gulal",
+          "Widows' Holi (Gopinath Temple) & Huranga (Dauji Temple): Iconic photography and cultural moments around main Holi"
+        ]
+      },
+      {
+        "heading": "Delhi to Mathura, Vrindavan & Barsana Holi Cab & Tempo Traveller Fares",
+        "content": "Because festival traffic diversions restrict private cars outside inner temple zones, hiring a private cab from Delhi with an experienced local driver saves hours of parking stress.",
+        "bulletPoints": [
+          "Same-Day AC Sedan (Delhi – Barsana / Vrindavan – Delhi): ₹4,200 – ₹5,200 round trip",
+          "2D/1N AC Sedan (Barsana + Vrindavan + Mathura): ₹6,500 – ₹7,800",
+          "2D/1N Toyota Innova Crysta (6/7 Guests): ₹10,500 – ₹12,500",
+          "2D/1N 12-Seater AC Tempo Traveller (Friends / Family Group): ₹14,500 – ₹17,500"
+        ]
+      },
+      {
+        "heading": "Essential Safety & Comfort Tips for Braj Holi Travellers",
+        "content": "Arriving early (before 8:30 AM) and wearing old full-sleeve cotton clothes makes Braj Holi joyful and stress-free.",
+        "bulletPoints": [
+          "Leave Delhi by 5:00 AM via Yamuna Expressway to reach Barsana or Vrindavan before peak police barricading",
+          "Carry a waterproof phone pouch, sunglasses, and coconut oil/moisturizer for skin and hair",
+          "Book Vrindavan/Mathura hotels at least 3–4 weeks ahead — Holi week sells out faster than any other time of year"
+        ],
+        "highlightQuote": "Book your Braj Holi 2027 private cab, Tempo Traveller, or 2D/1N hotel package early — WhatsApp +91 80766 65782 or calculate fare at safartrails.co.in/cab-fare-calculator."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "mathura-vrindavan-agra-taj-mahal-tour-package-3d2n"
+    ],
+    "faqs": [
+      {
+        "question": "How far is Barsana from Delhi for Lathmar Holi?",
+        "answer": "Barsana (Shri Radha Rani Temple) is approximately 155–165 km from Delhi (~3 to 3.5 hours via NH19/Kosi Kalan or Yamuna Expressway)."
+      },
+      {
+        "question": "Can we do Barsana Lathmar Holi as a same-day cab trip from Delhi?",
+        "answer": "Yes! Most Delhi travellers depart at 5:00 AM, experience Lathmar Holi festivities in Barsana from 9:00 AM to 3:00 PM, and return comfortably to Delhi by 8:30 PM in a private AC Sedan or Innova."
+      },
+      {
+        "question": "Is Vrindavan Banke Bihari Holi safe for families and solo travellers?",
+        "answer": "Phoolon Wali Holi and early-morning darshan are family-friendly, though inner temple lanes get densely crowded during peak Holi week. Going early with a planned drop/pickup point makes it much safer and smoother."
+      }
+    ]
+  },
+  {
     "slug": "andaman-scuba-diving-ferry-booking-budget-guide",
     "destinationSlug": "andaman",
     "destinationName": "Andaman & Nicobar",
