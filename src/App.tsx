@@ -6,6 +6,7 @@ import { MobileBottomNav } from './components/MobileBottomNav';
 import { FestiveOfferBanner } from './components/FestiveOfferBanner';
 import { HeroSection } from './components/HeroSection';
 import { TrustStrip } from './components/TrustStrip';
+import { QuickServicesStrip } from './components/QuickServicesStrip';
 import { StickyContactWidget } from './components/StickyContactWidget';
 import { Footer } from './components/Footer';
 import { Reveal } from './components/Reveal';
@@ -233,6 +234,8 @@ export default function App() {
                     four promises in one band, where a first-time visitor
                     actually decides whether to keep reading. */}
                 <TrustStrip />
+
+                <QuickServicesStrip onNavigate={handleNavigate} />
 
                 {/* HandpickedExperiencesSection was here: a marquee of eight
                     hardcoded destinations, sitting directly above
