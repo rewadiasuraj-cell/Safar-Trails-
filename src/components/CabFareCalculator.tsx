@@ -55,8 +55,8 @@ export const ROUTE_PRESETS: RoutePreset[] = [
   { id: 'jaipur', label: 'Delhi → Jaipur Pink City', oneWayKm: 280, defaultDays: 2, localKm: 60 },
   { id: 'manali', label: 'Delhi → Manali & Solang Valley', oneWayKm: 530, defaultDays: 4, localKm: 80, guideSlug: '/guides/delhi-to-manali-tour-package-price-distance-guide' },
   { id: 'shimla', label: 'Delhi → Shimla & Kufri', oneWayKm: 350, defaultDays: 3, localKm: 60 },
-  { id: 'amritsar', label: 'Delhi → Amritsar Golden Temple', oneWayKm: 455, defaultDays: 3, localKm: 60, guideSlug: '/guides/delhi-to-amritsar-golden-temple-wagah-border-cab-cost-guide' },
-  { id: 'ayodhya-varanasi', label: 'Delhi → Ayodhya & Varanasi', oneWayKm: 690, defaultDays: 4, localKm: 250, guideSlug: '/guides/delhi-to-ayodhya-ram-mandir-varanasi-cab-tour-package-cost' },
+  { id: 'amritsar', label: 'Delhi → Amritsar Golden Temple', oneWayKm: 455, defaultDays: 3, localKm: 60, guideSlug: '/guides/delhi-to-amritsar-golden-temple-wagah-border-tour-cost' },
+  { id: 'ayodhya-varanasi', label: 'Delhi → Ayodhya & Varanasi', oneWayKm: 690, defaultDays: 4, localKm: 250, guideSlug: '/guides/delhi-to-ayodhya-ram-mandir-varanasi-tour-package-cost' },
   { id: 'custom', label: 'Custom Outstation Route', oneWayKm: 300, defaultDays: 2, localKm: 30 },
 ];
 

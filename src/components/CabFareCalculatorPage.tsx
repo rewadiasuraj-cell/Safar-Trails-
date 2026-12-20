@@ -29,14 +29,14 @@ const SPIRITUAL_AND_POPULAR_GUIDES = [
     slug: 'delhi-to-prem-mandir-barsana-govardhan-parikrama-cab-cost',
   },
   {
-    title: 'Delhi to Ayodhya Ram Mandir & Varanasi Cab Cost',
+    title: 'Delhi to Ayodhya Ram Mandir & Varanasi Tour Cost',
     meta: '690 km • 4D/3N Sedan, Innova & Tempo Traveller',
-    slug: 'delhi-to-ayodhya-ram-mandir-varanasi-cab-tour-package-cost',
+    slug: 'delhi-to-ayodhya-ram-mandir-varanasi-tour-package-cost',
   },
   {
-    title: 'Delhi to Amritsar Golden Temple & Wagah Cab Cost',
+    title: 'Delhi to Amritsar Golden Temple & Wagah Tour Cost',
     meta: '455 km • From ₹10,500 (2D/3D Round Trip)',
-    slug: 'delhi-to-amritsar-golden-temple-wagah-border-cab-cost-guide',
+    slug: 'delhi-to-amritsar-golden-temple-wagah-border-tour-cost',
   },
   {
     title: 'Delhi to Manali Package & Cab/Volvo Cost Guide',

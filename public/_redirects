@@ -35,6 +35,8 @@ http://www.safartrails.co.in/* https://safartrails.co.in/:splat 301!
 /reviews         /about-us     301
 /blog            /guides       301
 /blog/*          /guides       301
+/guides/delhi-to-amritsar-golden-temple-wagah-border-cab-cost-guide  /guides/delhi-to-amritsar-golden-temple-wagah-border-tour-cost  301
+/guides/delhi-to-ayodhya-ram-mandir-varanasi-cab-tour-package-cost   /guides/delhi-to-ayodhya-ram-mandir-varanasi-tour-package-cost  301
 /thank-you       /             301
 
 # --- Retired package URLs ---------------------------------------------------
