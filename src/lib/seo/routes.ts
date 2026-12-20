@@ -140,6 +140,7 @@ const SITE_NAV_LINKS = [
   { label: 'Weekend getaways from Delhi', href: '/weekend-getaways' },
   { label: 'Spiritual & yatra packages', href: '/spiritual-yatra-packages' },
   { label: 'International tour packages', href: '/international-tour-packages' },
+  { label: 'Domestic & international flight booking Delhi', href: '/flight-booking' },
   { label: 'Outstation cab & taxi service Delhi', href: '/cab-service' },
   { label: 'Instant cab & tempo fare calculator', href: '/cab-fare-calculator' },
   { label: 'Tempo traveller rental Delhi', href: '/tempo-traveller' },
@@ -469,6 +470,49 @@ const STATIC_PAGES: StaticPageSpec[] = [
         lowPrice: 2499,
         highPrice: 35000,
       }),
+    ],
+    priority: 0.9,
+    changefreq: 'weekly',
+  },
+  {
+    path: '/flight-booking',
+    title: 'Flight Ticket Booking Agency in Delhi NCR – Domestic & International | Safar Trails',
+    description:
+      'Book domestic, international & group flight tickets (9+ pax) from New Delhi with Safar Trails. Transparent fares, GST invoice, 24x7 WhatsApp support & Flight + Hotel combos.',
+    keywords:
+      'flight ticket booking Delhi, airline ticket agency Dwarka Mor, domestic flight booking New Delhi, international air tickets Delhi, group flight booking India, Safar Trails flights',
+    h1: 'Flight Ticket Booking Agency in Delhi NCR',
+    intro:
+      'Book domestic & international air tickets, corporate & wedding group fares (9+ seats), and Flight + Hotel holiday combos from our Dwarka Mor, New Delhi travel desk with transparent pricing, GST invoicing, and 24x7 WhatsApp support.',
+    sections: [
+      {
+        heading: 'Air ticketing services offered by Safar Trails',
+        bullets: [
+          'Domestic Flight Ticket Booking across IndiGo, Air India, Air India Express & Akasa Air.',
+          'International Flight Tickets to Dubai, Bali, Thailand, Vietnam, Singapore, Europe & more.',
+          'Group Airfares (9+ passengers) for destination weddings, families, yatras & corporate teams.',
+          'Flight + Hotel + Airport Cab Holiday Combos with single-point WhatsApp support.',
+        ],
+      },
+      {
+        heading: 'Popular flight routes from New Delhi (DEL)',
+        bullets: [
+          'Delhi (DEL) to Srinagar (SXR), Goa (GOI/GOX), Kochi (COK), Leh (IXL) & Port Blair (IXZ).',
+          'Delhi (DEL) to Dubai (DXB), Bali (DPS), Bangkok/Phuket & Hanoi/Ho Chi Minh City.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Why book flight tickets through Safar Trails instead of online portals?',
+        answer:
+          'You get transparent fares without surprise convenience-fee spikes, access to special corporate and group airfares (9+ passengers), instant WhatsApp support for date changes or cancellations, and combo savings when bundled with hotels and airport cabs.',
+      },
+      {
+        question: 'Do you offer group flight booking for weddings, families & corporate teams?',
+        answer:
+          'Yes. For 9 or more passengers travelling together on domestic or international routes, our Delhi air-ticketing desk secures airline group-series fares with flexible name submission windows and GST invoices.',
+      },
     ],
     priority: 0.9,
     changefreq: 'weekly',

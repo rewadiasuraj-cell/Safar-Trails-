@@ -42,6 +42,7 @@ const DestinationDetailRoute = lazy(() => import('./components/routes/Destinatio
 const GuideArticleRoute = lazy(() => import('./components/routes/GuideArticleRoute').then(m => ({ default: m.GuideArticleRoute })));
 const CabServicesPage = lazy(() => import('./components/CabServicesPage').then(m => ({ default: m.CabServicesPage })));
 const CabFareCalculatorPage = lazy(() => import('./components/CabFareCalculatorPage').then(m => ({ default: m.CabFareCalculatorPage })));
+const FlightBookingPage = lazy(() => import('./components/FlightBookingPage').then(m => ({ default: m.FlightBookingPage })));
 const PackageCategoryPage = lazy(() => import('./components/Packages/PackageCategoryPage').then(m => ({ default: m.PackageCategoryPage })));
 const ExDelhiLandingPage = lazy(() => import('./components/Packages/ExDelhiLandingPage').then(m => ({ default: m.ExDelhiLandingPage })));
 
@@ -62,6 +63,7 @@ const VIEW_TO_PATH: Record<string, string> = {
   'contact-us': '/contact-us',
   'cab-service': '/cab-service',
   'cab-fare-calculator': '/cab-fare-calculator',
+  'flight-booking': '/flight-booking',
   'tempo-traveller': '/tempo-traveller',
   'sightseeing-tours': '/sightseeing-tours',
   'winter-tour-packages': '/winter-tour-packages',
@@ -97,6 +99,7 @@ function pathToView(pathname: string): string {
   if (pathname === '/contact-us') return 'contact-us';
   if (pathname === '/cab-service') return 'cab-service';
   if (pathname === '/cab-fare-calculator') return 'cab-fare-calculator';
+  if (pathname === '/flight-booking') return 'flight-booking';
   if (pathname === '/tempo-traveller') return 'tempo-traveller';
   if (pathname === '/sightseeing-tours') return 'sightseeing-tours';
   if (pathname === '/winter-tour-packages') return 'winter-tour-packages';
@@ -507,6 +510,21 @@ export default function App() {
                 <Suspense fallback={<SectionSkeleton />}>
                   <CabServicesPage
                     mode="cab"
+                    onNavigate={handleNavigate}
+                    onRequestQuote={(summary, dest) => handleOpenQuoteModal(summary, dest)}
+                  />
+                </Suspense>
+              </div>
+            }
+          />
+
+          {/* ROUTE: FLIGHT BOOKING */}
+          <Route
+            path="/flight-booking"
+            element={
+              <div className="pt-20">
+                <Suspense fallback={<SectionSkeleton />}>
+                  <FlightBookingPage
                     onNavigate={handleNavigate}
                     onRequestQuote={(summary, dest) => handleOpenQuoteModal(summary, dest)}
                   />
