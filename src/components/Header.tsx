@@ -267,6 +267,25 @@ export const Header: React.FC<HeaderProps> = ({
               <span className="whitespace-nowrap">Blog</span>
             </a>
 
+            {/* 5. Flights */}
+            <a
+              id="nav-link-flights"
+              href="/flight-booking"
+              onClick={(e) =>
+                handleLinkClick(e, 'flight-booking', undefined, () => {
+                  setDestinationsDropdown(false);
+                  setContactDropdown(false);
+                })
+              }
+              className={`py-1.5 transition-colors inline-flex items-center cursor-pointer select-none whitespace-nowrap ${
+                currentView === 'flight-booking'
+                  ? 'text-accent-ink font-bold underline decoration-2 underline-offset-8 decoration-accent-ink'
+                  : 'text-stone-800 hover:text-accent-ink'
+              }`}
+            >
+              <span className="whitespace-nowrap">Flights</span>
+            </a>
+
             {/* 5. Contact Us, carrying About Us with it.
                 Right-aligned because this is the last item before the button
                 cluster - a left-aligned panel would run off the viewport. */}
@@ -489,6 +508,8 @@ export const Header: React.FC<HeaderProps> = ({
                 </div>
                 <div className="space-y-1 text-sm font-medium text-stone-800">
                   {[
+                    { label: 'Flights', id: 'mobile-nav-flights', view: 'flight-booking', href: '/flight-booking', active: currentView === 'flight-booking' },
+                    { label: 'Cab Fare Calculator', id: 'mobile-nav-cab-calc', view: 'cab-fare-calculator', href: '/cab-fare-calculator', active: currentView === 'cab-fare-calculator' },
                     { label: 'Blog', id: 'mobile-nav-blog', view: 'guides', href: '/guides', active: currentView === 'guides' || currentView === 'guide-detail' || currentView === 'blog' },
                     { label: 'Travel Guides', id: 'mobile-nav-guides', view: 'guides', href: '/guides', active: currentView === 'guides' || currentView === 'guide-detail' },
                     { label: 'About Us', id: 'mobile-nav-about', view: 'why-us', href: '/about-us', active: currentView === 'why-us' },
