@@ -156,7 +156,7 @@
   ],
   "seoTitle": "Best Places to Visit in Kashmir for First-Time Travelers",
   "seoDescription": "Explore the best places to visit in Kashmir, including Srinagar, Gulmarg, Pahalgam and Sonamarg. Discover travel tips and plan your first trip.",
-  "focusKeyword": "best places to visit in Kashmir",
+  "focusKeyword": "best places to visit in kashmir",
   "secondaryKeywords": [
     "Kashmir tourist places",
     "Places to visit in Kashmir",
@@ -167,5 +167,15 @@
     "Kashmir tourism"
   ],
   "robots": "index, follow",
-  "canonical": "https://safartrails.co.in/guides/best-places-to-visit-in-kashmir-first-trip/"
+  "canonical": "https://safartrails.co.in/guides/best-places-to-visit-in-kashmir-first-trip/",
+  "faqs": [
+    {
+      "question": "How many days are ideal for a first-time Kashmir trip?",
+      "answer": "5 Nights / 6 Days is ideal for first-timers — covering Srinagar (Dal Lake houseboat & Mughal Gardens), Gulmarg (Gondola), Pahalgam (Betaab & Aru Valley), and a Sonamarg day trip."
+    },
+    {
+      "question": "Is Kashmir safe for family and honeymoon travellers?",
+      "answer": "Yes. Tourist circuits in Srinagar, Gulmarg, Pahalgam, and Sonamarg welcome thousands of families and couples year-round, and Safar Trails provides verified local drivers and 24x7 WhatsApp support."
+    }
+  ]
 }

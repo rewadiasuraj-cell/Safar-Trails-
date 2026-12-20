@@ -257,9 +257,9 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/packages',
-    title: 'India & Global Holiday Packages – 46+ Curated Tours | Safar Trails',
+    title: 'India & Global Tour Packages (50+ Tours) | Safar Trails',
     description:
-      'Compare 46+ curated India & global holiday packages from ₹7,499 with day-wise itineraries, verified stays & clear pricing. Customise to your dates!',
+      'Compare 50+ curated India & global holiday packages from ₹7,499 with day-wise itineraries, verified stays & clear pricing. Customise to your dates!',
     keywords:
       'India holiday packages, India tour packages, honeymoon packages India, family tour packages, weekend getaways from Delhi, Chardham Yatra package, Safar Trails packages',
     h1: 'India & Global Holiday Packages',
@@ -420,7 +420,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/cab-service',
-    title: 'Outstation Cab & Taxi Service in Delhi NCR – ₹11/km | Safar Trails',
+    title: 'Outstation Cab Service Delhi NCR – ₹11/km | Safar Trails',
     description:
       'Book reliable outstation cabs, airport transfers & Innova Crysta taxi service from Delhi NCR starting ₹11/km. Verified drivers, zero hidden charges. Call 8076665782.',
     keywords:
@@ -476,7 +476,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/flight-booking',
-    title: 'Flight Ticket Booking Agency in Delhi NCR – Domestic & International | Safar Trails',
+    title: 'Flight Ticket Booking Delhi – Domestic & Intl | Safar Trails',
     description:
       'Book domestic, international & group flight tickets (9+ pax) from New Delhi with Safar Trails. Transparent fares, GST invoice, 24x7 WhatsApp support & Flight + Hotel combos.',
     keywords:
@@ -519,7 +519,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/cab-fare-calculator',
-    title: 'Delhi Outstation Cab & Tempo Traveller Fare Calculator | Safar Trails',
+    title: 'Delhi Cab & Tempo Traveller Fare Calculator | Safar Trails',
     description:
       'Calculate instant Delhi outstation cab & Tempo Traveller fare per km — Sedan ₹11/km, Ertiga ₹14/km, Innova Crysta ₹18/km, 12S–20S Tempo & Force Urbania.',
     keywords:
@@ -577,7 +577,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/tempo-traveller',
-    title: 'Tempo Traveller & Force Urbania on Rent in Delhi – ₹22/km | Safar Trails',
+    title: 'Tempo Traveller on Rent in Delhi – ₹22/km | Safar Trails',
     description:
       'Hire 9, 12, 17, 20 & 26-seater AC Tempo Traveller & Force Urbania in Delhi NCR starting ₹22/km for Manali, Chardham, Rajasthan & corporate group tours.',
     keywords:
@@ -620,7 +620,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/sightseeing-tours',
-    title: 'Same-Day & Local Sightseeing Cab Tours – Delhi, Agra, Jaipur | Safar Trails',
+    title: 'Same-Day Sightseeing Cab Tours Delhi & Agra | Safar Trails',
     description:
       'Book fixed-price full-day local sightseeing cab tours in Delhi, Agra Taj Mahal, Jaipur, Udaipur, Mathura-Vrindavan & Haridwar starting ₹2,499.',
     keywords:
@@ -832,7 +832,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/international-tour-packages',
-    title: 'International Holiday Packages from India – Dubai, Bali, Thailand | Safar Trails',
+    title: 'International Tour Packages: Dubai, Bali & More | Safar Trails',
     description:
       'Book affordable international tour packages from India to Dubai, Bali, Thailand & Vietnam with airport transfers, hotels, sightseeing & visa assistance.',
     keywords:

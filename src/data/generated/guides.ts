@@ -263,7 +263,7 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/0.jpg",
     "category": "Itinerary",
     "excerpt": "Planning a Delhi to Haridwar & Rishikesh weekend trip? Check 220 km expressway drive time, Sedan/Innova/Tempo Traveller cab cost, Ganga Aarti timings, and 3D/2N packages.",
-    "seoTitle": "Delhi to Haridwar & Rishikesh Cab Fare – Distance & 2D/1N Plan",
+    "seoTitle": "Delhi to Haridwar & Rishikesh Cab Cost (2026–27): ₹5,299",
     "seoDescription": "Book Delhi to Haridwar & Rishikesh cab tour from ₹5,500. Check 220 km Delhi-Meerut Expressway time, Ganga Aarti, river rafting & 3D/2N packages.",
     "focusKeyword": "delhi to haridwar rishikesh cab fare",
     "secondaryKeywords": [
@@ -1348,7 +1348,7 @@ export const guidesData: TravelGuide[] = [
     "category": "Cost Breakdown",
     "excerpt": "Planning Amritsar Golden Temple & Wagah Border from Delhi? Check 455 km NH44 highway route (7.5–8.5 hrs), Sedan/Innova/Tempo Traveller cab fares from ₹10,500 & 2D/3D plans.",
     "seoTitle": "Delhi to Amritsar Golden Temple Cab Cost (2026–27): ₹10,500",
-    "seoDescription": "Book Delhi to Amritsar Golden Temple & Wagah Border cab from ₹10,500. Check 455 km NH44 route, Sedan/Innova/Tempo rates, Wagah ceremony timings & 2D/3D plans.",
+    "seoDescription": "Book Delhi to Amritsar Golden Temple & Wagah Border cab from ₹10,500. Check 455 km NH44 route, Sedan/Innova/Tempo rates & 2D/3D itinerary.",
     "focusKeyword": "delhi to amritsar cab fare",
     "secondaryKeywords": [
       "delhi to golden temple taxi cost",
@@ -1464,7 +1464,7 @@ export const guidesData: TravelGuide[] = [
     "publishedDate": "December 2026",
     "heroImage": "/content/destinations/uttarakhand/1.jpg",
     "category": "Cost Breakdown",
-    "focusKeyword": "auli skiing snow travel guide 2027",
+    "focusKeyword": "auli skiing tour package cost",
     "secondaryKeywords": [
       "auli snowfall time",
       "delhi to auli winter trip cost",
@@ -1505,6 +1505,20 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "auli-himalayan-retreat",
       "uttarakhand-rishikesh-mussoorie-corbett"
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time for skiing and snow in Auli?",
+        "answer": "Mid-January to late February is peak skiing season in Auli with deep powder snow and active ski slopes, while late December to March also offers snow views."
+      },
+      {
+        "question": "How much does the Joshimath to Auli ropeway ticket cost?",
+        "answer": "The iconic 4 km Joshimath–Auli gondola ropeway round-trip ticket typically costs around ₹1,000 per person, and the Auli chairlift costs around ₹500 round trip (subject to GMVN updates)."
+      },
+      {
+        "question": "How many days are needed for a Delhi to Auli snow trip?",
+        "answer": "Plan 4 Nights / 5 Days (or 5D/4N) from Delhi via Rishikesh/Haridwar and Joshimath so you get 2 full days in Auli for skiing, Gorson Bugyal, and ropeway rides."
+      }
     ]
   },
   {
@@ -1605,6 +1619,17 @@ export const guidesData: TravelGuide[] = [
     ],
     "relatedPackageSlugs": [
       "bali-ubud-kuta-nusa-penida-honeymoon-6d5n"
+    ],
+    "focusKeyword": "bali honeymoon package cost from india",
+    "faqs": [
+      {
+        "question": "Do Indian citizens get Visa on Arrival in Bali?",
+        "answer": "Yes! Indian passport holders are eligible for Indonesia Visa on Arrival (VoA / e-VoA) valid for 30 days, costing IDR 500,000 (~₹2,700 per person)."
+      },
+      {
+        "question": "How much does a 6D/5N Bali honeymoon package cost from India?",
+        "answer": "A 6D/5N Bali couple land package (Ubud private pool villa + Kuta/Seminyak beach resort, Nusa Penida tour, candlelit dinner & private AC car) starts around ₹29,999 per person excluding flights."
+      }
     ]
   },
   {
@@ -1729,7 +1754,7 @@ export const guidesData: TravelGuide[] = [
     "publishedDate": "December 2026",
     "heroImage": "/content/destinations/kashmir/1.jpg",
     "category": "Best Time",
-    "focusKeyword": "best snowfall destinations in india winter 2027",
+    "focusKeyword": "best snowfall destinations in india winter",
     "secondaryKeywords": [
       "snowfall places in india in december january",
       "gulmarg vs auli vs manali snow",
@@ -1737,7 +1762,7 @@ export const guidesData: TravelGuide[] = [
     ],
     "excerpt": "Planning a snow holiday in December, January, or February? Compare India’s top 5 winter snowfall destinations—snow reliability, realistic package costs, road conditions, and who each suits best.",
     "seoTitle": "Best Snowfall Places in India Winter 2027 | Safar Trails",
-    "seoDescription": "Compare India’s top winter snowfall destinations for 2026–2027: Gulmarg, Auli, Manali-Sissu, Shimla-Kufri & Sikkim with snow months, cab tips & package costs.",
+    "seoDescription": "Top snowfall places in India for Winter 2026–27: Gulmarg, Manali–Sissu, Auli, Shimla–Kufri & Chopta with snow months & packages from ₹8,999.",
     "contentSections": [
       {
         "heading": "1. Gulmarg & Pahalgam, Kashmir — Best Overall Powder Snow & Luxury Stays",
@@ -1791,6 +1816,20 @@ export const guidesData: TravelGuide[] = [
       "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
       "auli-himalayan-retreat",
       "sikkim-explorer"
+    ],
+    "faqs": [
+      {
+        "question": "Which places in India get guaranteed snowfall in December and January?",
+        "answer": "Gulmarg (Kashmir), Auli (Uttarakhand), Solang Valley & Atal Tunnel/Sissu (Manali), Chopta, and Kufri/Narkanda (Shimla) are the most reliable snowfall destinations between late December and February."
+      },
+      {
+        "question": "What is the cheapest snowfall trip from Delhi?",
+        "answer": "A 3D/2N or 4D/3N Manali–Solang–Atal Tunnel AC Volvo package from Delhi starts at ₹9,499/person, while a Shimla–Kufri winter weekend trip starts around ₹8,499/person."
+      },
+      {
+        "question": "Do winter packages include room heaters and snow transfers?",
+        "answer": "Safar Trails winter packages include verified heated stays and 4x4/local union snow-transfer planning for Gulmarg, Solang–Sissu, and Auli so your trip runs smoothly even during heavy snowfall."
+      }
     ]
   },
   {
@@ -1855,6 +1894,20 @@ export const guidesData: TravelGuide[] = [
       "goa-christmas-new-year-winter-escape-4d3n",
       "kashmir-winter-snow-gulmarg-holiday-5d4n",
       "manali-snow-atal-tunnel-sissu-winter-package-4d3n"
+    ],
+    "faqs": [
+      {
+        "question": "What are the best warm winter holiday places in India in December–January?",
+        "answer": "Goa, Kerala (Munnar & Alleppey houseboats), Rajasthan (Jaipur, Udaipur & Jaisalmer desert camps), and the Andaman Islands offer pleasant sunny weather in December and January."
+      },
+      {
+        "question": "Where should families go for snow in December and January?",
+        "answer": "Kashmir (Srinagar, Gulmarg & Pahalgam), Manali (Solang & Sissu), Auli, and Shimla–Kufri are the top family-friendly snow destinations with private Innova/Tempo Traveller access."
+      },
+      {
+        "question": "How early should we book Christmas and New Year India packages?",
+        "answer": "Book 3 to 6 weeks in advance for December 20 – January 5 travel to lock verified hotels and avoid peak flight/cab surge pricing."
+      }
     ]
   },
   {
@@ -1955,6 +2008,17 @@ export const guidesData: TravelGuide[] = [
       "auli-himalayan-retreat",
       "uttarakhand-rishikesh-mussoorie-corbett",
       "nainital-tour-package-naini-lake-mall-road-3d2n"
+    ],
+    "focusKeyword": "delhi to auli chopta trip cost",
+    "faqs": [
+      {
+        "question": "Can we cover both Auli and Chopta in one trip from Delhi?",
+        "answer": "Yes! Auli (Joshimath) and Chopta (Tungnath–Chandrashila) are about 145 km (~5 hrs) apart, making a 5N/6D Delhi – Rishikesh – Chopta – Auli circuit very popular."
+      },
+      {
+        "question": "What is the cab cost from Delhi to Auli and Chopta?",
+        "answer": "A 5-day round-trip AC Sedan from Delhi to Auli & Chopta starts around ₹18,500–₹21,500, while an Innova Crysta costs ₹26,500–₹31,000 depending on snow conditions."
+      }
     ]
   },
   {
@@ -2002,6 +2066,17 @@ export const guidesData: TravelGuide[] = [
       "jaipur-ranthambore-royal-tiger-safari-4d3n",
       "udaipur-tour-package-city-palace-lake-pichola-3d2n",
       "udaipur-jodhpur-romantic-heritage-5d4n"
+    ],
+    "focusKeyword": "delhi to jaipur udaipur tour package cost",
+    "faqs": [
+      {
+        "question": "How many days are needed for a Delhi to Jaipur & Udaipur road trip?",
+        "answer": "Plan 5 Days / 4 Nights (2 nights Jaipur + 2 nights Udaipur, or add Jodhpur/Pushkar for 6D/5N) to enjoy forts, palaces, and Lake Pichola without rushing."
+      },
+      {
+        "question": "How far is Jaipur and Udaipur from Delhi by car?",
+        "answer": "Delhi to Jaipur is ~280 km (4.5–5 hrs via NE4/NH48), and Jaipur to Udaipur is ~395 km (6–6.5 hrs via Ajmer/Kishangarh expressway)."
+      }
     ]
   },
   {
@@ -2047,6 +2122,17 @@ export const guidesData: TravelGuide[] = [
       "royal-rajasthan-heritage-desert-dunes",
       "rajasthan-heritage-tour",
       "udaipur-jodhpur-romantic-heritage-5d4n"
+    ],
+    "focusKeyword": "delhi to jaisalmer desert camp package cost",
+    "faqs": [
+      {
+        "question": "What is included in a Jaisalmer Sam Sand Dunes desert camp package?",
+        "answer": "Our verified Jaisalmer desert camps include luxury AC Swiss tent stay, camel & jeep dune bashing safari, sunset views, Rajasthani folk dance & cultural evening, bonfire, buffet dinner, and breakfast."
+      },
+      {
+        "question": "What is the best time to visit Jaisalmer from Delhi?",
+        "answer": "October to March is the best season for Jaisalmer, with pleasant daytime temperatures (22–28°C) and crisp desert nights ideal for camping."
+      }
     ]
   },
   {
@@ -3414,7 +3500,7 @@ export const guidesData: TravelGuide[] = [
     ],
     "seoTitle": "Best Places to Visit in Kashmir for First-Time Travelers",
     "seoDescription": "Explore the best places to visit in Kashmir, including Srinagar, Gulmarg, Pahalgam and Sonamarg. Discover travel tips and plan your first trip.",
-    "focusKeyword": "best places to visit in Kashmir",
+    "focusKeyword": "best places to visit in kashmir",
     "secondaryKeywords": [
       "Kashmir tourist places",
       "Places to visit in Kashmir",
@@ -3425,7 +3511,17 @@ export const guidesData: TravelGuide[] = [
       "Kashmir tourism"
     ],
     "robots": "index, follow",
-    "canonical": "https://safartrails.co.in/guides/best-places-to-visit-in-kashmir-first-trip/"
+    "canonical": "https://safartrails.co.in/guides/best-places-to-visit-in-kashmir-first-trip/",
+    "faqs": [
+      {
+        "question": "How many days are ideal for a first-time Kashmir trip?",
+        "answer": "5 Nights / 6 Days is ideal for first-timers — covering Srinagar (Dal Lake houseboat & Mughal Gardens), Gulmarg (Gondola), Pahalgam (Betaab & Aru Valley), and a Sonamarg day trip."
+      },
+      {
+        "question": "Is Kashmir safe for family and honeymoon travellers?",
+        "answer": "Yes. Tourist circuits in Srinagar, Gulmarg, Pahalgam, and Sonamarg welcome thousands of families and couples year-round, and Safar Trails provides verified local drivers and 24x7 WhatsApp support."
+      }
+    ]
   },
   {
     "slug": "best-time-for-chardham-yatra",
@@ -3588,6 +3684,17 @@ export const guidesData: TravelGuide[] = [
     "relatedPackageSlugs": [
       "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
       "chardham-yatra-premium"
+    ],
+    "focusKeyword": "chardham yatra package cost from delhi",
+    "faqs": [
+      {
+        "question": "How much does a Chardham Yatra package from Delhi or Haridwar cost?",
+        "answer": "A 10D/9N Chardham Yatra package by road starts around ₹24,500–₹29,500 per person from Haridwar/Delhi depending on hotel category and vehicle (Sedan, Innova Crysta, or 12-Seater Tempo Traveller)."
+      },
+      {
+        "question": "Is online registration mandatory for Chardham Yatra?",
+        "answer": "Yes, biometric/online Uttarakhand Tourism Yatra registration is mandatory for all pilgrims visiting Yamunotri, Gangotri, Kedarnath, and Badrinath. Safar Trails assists guests with registration and Kedarnath helicopter/pony planning."
+      }
     ]
   },
   {
@@ -4664,6 +4771,17 @@ export const guidesData: TravelGuide[] = [
       "kashmir-escape-houseboat-bliss",
       "kashmir-honeymoon-package-luxury-houseboat",
       "kashmir-premium-escape"
+    ],
+    "focusKeyword": "best time to visit kashmir",
+    "faqs": [
+      {
+        "question": "Which month is best for snowfall in Kashmir?",
+        "answer": "Mid-December to February is peak snowfall season in Gulmarg, Pahalgam, and Srinagar. For snow without extreme cold, March and early April in Gulmarg Phase 2 & Sonamarg are great."
+      },
+      {
+        "question": "When is the Kashmir Tulip Garden open?",
+        "answer": "Indira Gandhi Memorial Tulip Garden in Srinagar typically opens from late March to late April every year, coinciding with pleasant spring weather."
+      }
     ]
   }
 ];
