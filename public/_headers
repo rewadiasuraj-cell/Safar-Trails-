@@ -26,6 +26,11 @@
 /*.png
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
+# Prevent Cloudflare Pages preview/subdomain URLs (*.pages.dev) from being indexed
+# so they never cannibalize safartrails.co.in brand searches in Google Search.
+https://*.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+
 # Security and caching headers for all routes
 /*
   X-Content-Type-Options: nosniff

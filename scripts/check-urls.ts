@@ -184,10 +184,11 @@ function checkSitemapIsServable(built: string[]): string[] {
     // A 200 rewrite is fine - it names the file to serve. Otherwise the
     // prerendered file has to be there, or the edge has nothing to answer with.
     if (!firstMatch || firstMatch.status !== '200') {
+      const cleanPath = urlPath.startsWith('/') ? urlPath.slice(1) : urlPath;
       const file =
         urlPath === '/'
           ? path.join(ROOT, 'dist', 'index.html')
-          : path.join(ROOT, 'dist', urlPath, 'index.html');
+          : path.join(ROOT, 'dist', `${cleanPath}.html`);
       if (!fs.existsSync(file)) {
         problems.push(`${urlPath} is in the sitemap but ${path.relative(ROOT, file)} was not built`);
       }

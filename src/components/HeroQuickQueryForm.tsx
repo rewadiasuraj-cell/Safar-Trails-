@@ -205,9 +205,9 @@ export const HeroQuickQueryForm: React.FC = () => {
         <form onSubmit={handleSubmit} className="space-y-3" noValidate>
           <div className="flex items-start justify-between gap-2">
             <div>
-              <h2 className="text-base sm:text-lg font-serif font-bold text-stone-900 leading-tight">
+              <p className="text-base sm:text-lg font-serif font-bold text-stone-900 leading-tight">
                 Book or Enquire Now
-              </h2>
+              </p>
               <p className="text-[11px] sm:text-xs text-stone-600 mt-0.5">
                 Get custom itinerary &amp; pricing in 30 mins
               </p>

@@ -199,13 +199,10 @@ function writeRoute(templateHtml: string, seo: RouteSeo): void {
     fs.writeFileSync(path.join(DIST, 'index.html'), html, 'utf8');
     return;
   }
-  // 1. Directory-based output (dist/<path>/index.html) for trailing-slash URLs
-  const outDir = path.join(DIST, seo.path);
-  fs.mkdirSync(outDir, { recursive: true });
-  fs.writeFileSync(path.join(outDir, 'index.html'), html, 'utf8');
-
-  // 2. Flat HTML file (dist/<path>.html) so Cloudflare Pages serves non-trailing-slash
-  // canonical URLs with 200 OK directly, eliminating 308 redirect loops in Search Console
+  // Flat HTML file (dist/<path>.html) ONLY — no duplicate dist/<path>/index.html.
+  // Cloudflare Pages serves /<path> with 200 OK directly from dist/<path>.html
+  // and automatically 308-redirects trailing-slash /<path>/ -> /<path>,
+  // eliminating the 42 "Alternate page with proper canonical tag" duplicates in GSC.
   const cleanPath = seo.path.startsWith('/') ? seo.path.slice(1) : seo.path;
   const flatHtmlPath = path.join(DIST, `${cleanPath}.html`);
   const flatDir = path.dirname(flatHtmlPath);

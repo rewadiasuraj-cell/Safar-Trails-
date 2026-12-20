@@ -619,8 +619,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/guides/delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost/0.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Khatu Shyam Ji & Salasar Balaji darshan from Delhi? Check exact highway distance (275 km), Sedan/Innova/Tempo Traveller cab fare, darshan timings, and 2D/1N circuit plan.",
-    "seoTitle": "Delhi to Khatu Shyam Ji & Salasar Balaji Cab Cost & Guide",
-    "seoDescription": "Book Delhi to Khatu Shyam Ji & Salasar Balaji cab tour from ₹6,500. Check 275 km route, Sedan/Innova/Tempo Traveller rates & 2D/1N darshan itinerary.",
+    "seoTitle": "Delhi to Khatu Shyam & Salasar Cab Cost (2026–27): ₹6,500",
+    "seoDescription": "Delhi to Khatu Shyam Ji & Salasar Balaji cab fare from ₹6,500. Check 275 km NH48 route, Sedan/Innova/Tempo Traveller rates & 2D/1N darshan plan.",
     "focusKeyword": "delhi to khatu shyam ji cab fare",
     "secondaryKeywords": [
       "delhi to khatu shyam salasar balaji tour",
@@ -904,8 +904,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/kainchi-dham.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Kainchi Dham (Neem Karoli Baba Ashram) from Delhi? Check 320 km road distance, ashram darshan timings, Sedan/Innova/Tempo Traveller fare & 3D/2N Nainital packages.",
-    "seoTitle": "Delhi to Kainchi Dham (Neem Karoli Baba) Cab Cost & Guide",
-    "seoDescription": "Book Delhi to Kainchi Dham (Neem Karoli Baba) & Nainital cab tour from ₹8,500. Check 320 km route, darshan rules, Sedan/Innova rates & 3D/2N packages.",
+    "seoTitle": "Delhi to Kainchi Dham Cab Cost (2026–27): ₹8,500 & Route",
+    "seoDescription": "Delhi to Kainchi Dham (Neem Karoli Baba) cab fare from ₹8,500. Check 320 km route, ashram darshan timings, Sedan/Innova/Tempo rates & 2D/3D Nainital packages.",
     "focusKeyword": "delhi to kainchi dham cab fare",
     "secondaryKeywords": [
       "delhi to neem karoli baba distance by car",
@@ -934,6 +934,16 @@ export const guidesData: TravelGuide[] = [
           "12-Seater AC Tempo Traveller (2D/1N Group Yatra): ₹17,500 – ₹21,000 total vehicle"
         ],
         "highlightQuote": "Call or WhatsApp +91 80766 65782 for peaceful Kainchi Dham, Nainital, Bhimtal & Jageshwar Dham packages."
+      },
+      {
+        "heading": "Best Time, Darshan Tips & Avoiding Weekend Traffic",
+        "content": "Weekend and Tuesday/Saturday devotee rush on the Bhowali–Kainchi Dham stretch can add 1–2 hours if you arrive late morning. Planning your timing right makes darshan effortless.",
+        "bulletPoints": [
+          "Best Darshan Slot: Reach the ashram gate between 6:45 AM and 8:30 AM before Nainital day-trippers arrive",
+          "Parking & Drop: Private cabs drop you near the main gate; during peak festival days police shuttle cabs operate from Bhowali/Bhimtal",
+          "Nearby Spiritual Add-ons: Combine with Golu Devta Temple (Ghorakhal), Naina Devi Temple (Nainital), or Jageshwar Dham (3D/2N)",
+          "Best Months: March–June for pleasant hills and October–February for crisp winter weather and fewer crowds"
+        ]
       }
     ],
     "relatedPackageSlugs": [
@@ -948,6 +958,14 @@ export const guidesData: TravelGuide[] = [
       {
         "question": "Is advance pass required for Neem Karoli Baba Kainchi Dham?",
         "answer": "No paid VIP pass is required for normal daily darshan, though during the annual June 15 Bhandara festival heavy police traffic diversions apply—book shuttle/local cab drops accordingly."
+      },
+      {
+        "question": "How much does a Delhi to Kainchi Dham round-trip taxi cost?",
+        "answer": "A 2D/1N AC Sedan (Dzire/Etios) round trip from Delhi to Kainchi Dham and Nainital starts around ₹8,500–₹10,200, while a 3D/2N Toyota Innova Crysta costs ₹14,500–₹17,500."
+      },
+      {
+        "question": "What is the nearest railway station to Kainchi Dham?",
+        "answer": "Kathgodam Railway Station (KGM) is the closest railhead at 38 km (~1.5 hours by cab). You can take the Ranikhet Express or Shatabdi from Delhi and hire a local taxi from Kathgodam."
       }
     ]
   },
@@ -1929,8 +1947,15 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/manali/1.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Delhi to Manali? Check exact road distance (530 km), Volvo vs private cab fare, Solang & Sissu sightseeing costs, and 3N/4D packages starting ₹9,499/person.",
-    "seoTitle": "Delhi to Manali Tour Package from ₹9,499 – Distance & Fare",
-    "seoDescription": "Delhi to Manali tour package price from ₹9,499/person. Compare Volvo vs Sedan/Innova cab fare, 530 km route time & 3N/4D Solang-Sissu itinerary.",
+    "seoTitle": "Delhi to Manali Package & Cab Cost (2026–27): From ₹9,499",
+    "seoDescription": "Delhi to Manali tour package from ₹9,499/person & cab fare from ₹13,500. Compare Volvo vs Sedan/Innova, 530 km NH44 route & 3N/4D Solang-Sissu itinerary.",
+    "focusKeyword": "delhi to manali tour package price",
+    "secondaryKeywords": [
+      "delhi to manali cab fare",
+      "delhi to manali distance by road",
+      "delhi to manali volvo package",
+      "delhi to manali 3n 4d itinerary"
+    ],
     "contentSections": [
       {
         "heading": "Delhi to Manali Distance, Route & Travel Time",
@@ -1968,6 +1993,20 @@ export const guidesData: TravelGuide[] = [
       "himachal-manali-solang-sissu-retreat",
       "shimla-manali-honeymoon-package-delhi-6d5n",
       "shimla-manali-kasol-tour-package-7d6n"
+    ],
+    "faqs": [
+      {
+        "question": "How much does a Delhi to Manali 3N/4D tour package cost?",
+        "answer": "A Delhi to Manali 3N/4D Volvo package starts at ₹9,499 per person including AC Volvo tickets, 3-star hotel, daily breakfast & dinner, and local sightseeing. Private Sedan packages start around ₹12,500–₹15,000 per person for 2–4 travellers."
+      },
+      {
+        "question": "Which is better from Delhi to Manali: AC Volvo or Private Cab?",
+        "answer": "Overnight AC Volvo is best for budget couples and solo travellers (saves daytime hours), while a private Sedan or Innova Crysta is ideal for families, senior citizens, and groups who want flexible highway stops."
+      },
+      {
+        "question": "How long does Delhi to Manali take via the new Kiratpur–Nerchowk four-lane tunnels?",
+        "answer": "With the Kiratpur–Nerchowk four-lane highway tunnels open, the 530 km drive from Delhi to Manali takes about 10 to 11 hours by private car and 12 to 13 hours by overnight Volvo."
+      }
     ]
   },
   {
@@ -2767,8 +2806,15 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/himachal-pradesh/5.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Travelling from Mumbai to Manali? Compare flying into Chandigarh (IXC) vs Delhi (DEL) vs Bhuntar (KUU), private cab transfer cost & Manali packages from ₹9,499.",
-    "seoTitle": "Mumbai to Manali Tour Package from ₹9,499 – Flight & Route",
-    "seoDescription": "Mumbai to Manali tour package cost from ₹9,499/person (ex-Delhi) or via Chandigarh flight + cab. Compare flight routes, Solang & Sissu stays.",
+    "seoTitle": "Mumbai to Manali Distance, Flight, Train & Package (2026)",
+    "seoDescription": "How to reach Manali from Mumbai: compare direct flights to Chandigarh/Delhi, trains, 1,920 km route time & 5D/6D packages from ₹9,499/person.",
+    "focusKeyword": "mumbai to manali",
+    "secondaryKeywords": [
+      "mumbai to manali tour package",
+      "mumbai to manali distance",
+      "mumbai to manali flight and cab cost",
+      "how to reach manali from mumbai"
+    ],
     "contentSections": [
       {
         "heading": "Fastest Routes from Mumbai to Manali",
@@ -2788,6 +2834,15 @@ export const guidesData: TravelGuide[] = [
           "Mumbai–Chandigarh/Delhi Return Flights: ₹8,000 – ₹13,000 per person"
         ],
         "highlightQuote": "Flying into Chandigarh cuts highway driving from 11 hours down to 6.5 hours via the new Mandi–Kiratpur tunnels."
+      },
+      {
+        "heading": "Mumbai to Manali Distance & Train Options",
+        "content": "By road, Mumbai to Manali is roughly 1,920 km (34–38 hours), so most travellers take a flight or superfast train to Chandigarh/Delhi and transfer by cab.",
+        "bulletPoints": [
+          "By Train to Chandigarh (CDG): Paschim Express or Goa Sampark Kranti (22–26 hrs) + 6.5 hr private cab to Manali",
+          "By Train to Delhi (NDLS/BDTS): Rajdhani Express / August Kranti (15.5–17 hrs) + overnight AC Volvo or private cab",
+          "Recommended Trip Length from Mumbai: 5 Nights / 6 Days (or 6N/7D to include Shimla or Kasol)"
+        ]
       }
     ],
     "faqs": [
