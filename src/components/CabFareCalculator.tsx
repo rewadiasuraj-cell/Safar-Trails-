@@ -12,6 +12,7 @@ import {
   Phone,
 } from 'lucide-react';
 import { PRIMARY_PHONE, PRIMARY_PHONE_DISPLAY, WHATSAPP_NUMBER } from '../lib/seo/siteConfig';
+import { trackPhoneCallClick, trackWhatsAppClick } from '../lib/analytics';
 
 export interface VehicleOption {
   id: string;
@@ -391,6 +392,7 @@ export const CabFareCalculator: React.FC<CabFareCalculatorProps> = ({
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackWhatsAppClick('cab_fare_calculator', routeLabel)}
               className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition-colors shadow-sm"
             >
               <MessageCircle className="w-4 h-4" />
@@ -410,6 +412,7 @@ export const CabFareCalculator: React.FC<CabFareCalculatorProps> = ({
 
             <a
               href={`tel:${PRIMARY_PHONE}`}
+              onClick={() => trackPhoneCallClick('cab_fare_calculator')}
               className="w-full inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-stone-600 hover:text-midnight-blue pt-1"
             >
               <Phone className="w-3.5 h-3.5" />

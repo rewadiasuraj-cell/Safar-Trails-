@@ -1269,7 +1269,7 @@ export const guidesData: TravelGuide[] = [
     "category": "Cost Breakdown",
     "excerpt": "Booking flights for 9+ passengers for a destination wedding, family yatra, or corporate offsite? Learn how airline group fares work in India and how to save 15–25%.",
     "seoTitle": "Group Flight Booking India (9+ Pax): Wedding & Corporate Fares",
-    "seoDescription": "Book group flight tickets (9+ passengers) in India for weddings, families & corporate trips. Learn airline group fare rules, GST invoicing & how to save 15–25%.",
+    "seoDescription": "Book group flight tickets (9+ pax) in India for weddings, families & corporate trips. Learn airline group fare rules, GST invoicing & save 15–25%.",
     "focusKeyword": "group flight ticket booking india",
     "secondaryKeywords": [
       "bulk flight booking for wedding india",
@@ -1534,6 +1534,143 @@ export const guidesData: TravelGuide[] = [
       {
         "question": "Is Vrindavan Banke Bihari Holi safe for families and solo travellers?",
         "answer": "Phoolon Wali Holi and early-morning darshan are family-friendly, though inner temple lanes get densely crowded during peak Holi week. Going early with a planned drop/pickup point makes it much safer and smoother."
+      }
+    ]
+  },
+  {
+    "slug": "on-the-beach-goa-resorts-tour-package-cost-2027",
+    "displayOrder": 80,
+    "destinationSlug": "goa",
+    "destinationName": "Goa",
+    "title": "On-the-Beach Goa Resorts & Beachfront Tour Packages (2027 Cost Guide)",
+    "subtitle": "Wake up steps from the Arabian Sea — compare North Goa (Calangute, Baga, Candolim) vs South Goa (Palolem, Benaulim, Colva) beachfront resort packages from ₹12,999.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/goa/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Looking for an on-the-beach Goa package (ऑन द बीच गोवा पैकेज)? Compare verified beachfront resorts in North & South Goa, 4D/3N package prices from ₹12,999 & direct flight combos.",
+    "seoTitle": "On-the-Beach Goa Package (2027): Beachfront Resorts ₹12,999",
+    "seoDescription": "Book on-the-beach Goa tour packages (ऑन द बीच गोवा पैकेज) from ₹12,999. Compare North & South Goa beachfront resorts, airport transfers & flight combos.",
+    "focusKeyword": "on the beach goa package",
+    "secondaryKeywords": [
+      "ऑन द बीच गोवा पैकेज",
+      "beachfront resort goa tour package",
+      "south goa beach resort package for couples",
+      "goa 3 nights 4 days beach package from delhi"
+    ],
+    "contentSections": [
+      {
+        "heading": "Best On-the-Beach Areas in Goa: North Goa vs South Goa",
+        "content": "Choosing the right beach decides your whole Goa experience — North Goa is vibrant and walkable to shacks and nightlife, while South Goa offers quiet private-access beachfront resorts ideal for couples and families.",
+        "bulletPoints": [
+          "North Goa Beachfront (Candolim, Calangute, Baga, Morjim, Ashwem): Steps from beach shacks, water sports, Fort Aguada & Tito’s Lane",
+          "South Goa Beachfront (Benaulim, Colva, Varca, Cavelossim, Palolem): Clean uncrowded beaches, sunset lawns & 4-star/5-star beach-access resorts",
+          "Nearest Airports: Mopa (GOX) for North Goa (45–60 mins) and Dabolim (GOI) for South Goa (35–50 mins)"
+        ]
+      },
+      {
+        "heading": "On-the-Beach Goa Tour Package Prices (4D/3N & 5D/4N)",
+        "content": "Every Safar Trails Goa beachfront package includes verified sea-facing or direct-beach-access resorts, daily buffet breakfast, private AC airport pickup/drop, and North + South Goa sightseeing.",
+        "bulletPoints": [
+          "3-Star Beach-Access Resort (North Goa, 4D/3N): Starting ₹12,999 per person (land package)",
+          "4-Star Beachfront Honeymoon Resort (South Goa, 4D/3N): Starting ₹16,999 per person with candlelit dinner & floral bed setup",
+          "5-Star Private Beach Resort (South Goa / Candolim, 4D/3N): Starting ₹26,999 per person",
+          "Delhi / Mumbai Return Flights + Goa Beachfront Combo: Ask our Flight Desk at safartrails.co.in/flight-booking for bundled airfare savings"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for verified Goa beachfront resort photos, exact room categories & transparent all-inclusive quotes in 15 mins."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "goa-christmas-new-year-winter-escape-4d3n",
+      "goa-premium-holiday",
+      "romantic-goa-boutique-beach-backwater"
+    ],
+    "faqs": [
+      {
+        "question": "How much does an on-the-beach Goa tour package (ऑन द बीच गोवा पैकेज) cost?",
+        "answer": "A 4D/3N on-the-beach Goa package with a verified beach-access 3-star/4-star resort, daily breakfast, private airport transfers, and North + South Goa sightseeing starts at ₹12,999 per person (excluding flights)."
+      },
+      {
+        "question": "Which beaches in Goa have direct beachfront resorts for couples and families?",
+        "answer": "Candolim, Morjim, and Ashwem in North Goa and Benaulim, Varca, Colva, Cavelossim, and Palolem in South Goa have the cleanest direct-access beachfront resorts."
+      },
+      {
+        "question": "Can we book Delhi or Mumbai to Goa flights along with the beachfront resort?",
+        "answer": "Yes! Safar Trails bundles return domestic flights (DEL/BOM to GOX or GOI) with verified beachfront resorts and private airport cabs in one transparent package."
+      }
+    ]
+  },
+  {
+    "slug": "kedarnath-yatra-2027-opening-dates-helicopter-price-delhi-cab-cost",
+    "displayOrder": 81,
+    "destinationSlug": "chardham-yatra",
+    "destinationName": "Chardham Yatra",
+    "title": "Kedarnath Yatra 2027: Opening Dates, Helicopter Fare & Delhi Cab Cost",
+    "subtitle": "Complete 2027 Kedarnath Dham planning guide — expected Akshaya Tritiya opening window, IRCTC HeliYatra ticket rates, Sonprayag trek, and Delhi cab & package costs.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Kedarnath Yatra 2027 from Delhi or Haridwar? Check expected May opening dates, Phata/Guptkashi/Sersi helicopter ticket fares, mandatory registration & 5D/4N costs.",
+    "seoTitle": "Kedarnath Yatra 2027: Dates, Helicopter Fare & Delhi Cost",
+    "seoDescription": "Plan Kedarnath Yatra 2027 from Delhi: expected May opening dates, Phata/Sersi/Guptkashi helicopter ticket prices, online registration & 5D/4N package cost.",
+    "focusKeyword": "kedarnath yatra 2027 package cost",
+    "secondaryKeywords": [
+      "kedarnath helicopter ticket price 2027",
+      "delhi to kedarnath cab fare",
+      "kedarnath yatra 2027 opening date",
+      "do dham kedarnath badrinath package from delhi"
+    ],
+    "contentSections": [
+      {
+        "heading": "Kedarnath Yatra 2027 Opening Dates & Mandatory Registration",
+        "content": "Shri Kedarnath Dham portals open around Akshaya Tritiya (early May) and remain open until Bhai Dooj (late October/early November). Exact ceremonial opening dates are announced by the Badrinath–Kedarnath Temple Committee (BKTC) on Maha Shivratri.",
+        "bulletPoints": [
+          "Mandatory Registration: Free biometric/online registration via the official Uttarakhand Tourism portal is compulsory before crossing Sonprayag",
+          "Best Months to Visit: May–June (pleasant daytime weather, high rush) and mid-September to October (clear post-monsoon views & fewer crowds)",
+          "Trek Distance: 16–18 km from Gaurikund to Kedarnath Temple (pony/palki/dandi-kandi available at government-fixed rates)"
+        ]
+      },
+      {
+        "heading": "Kedarnath Helicopter Ticket Price (IRCTC HeliYatra) & Delhi Cab Cost",
+        "content": "Shuttle helicopter tickets are sold exclusively on the official IRCTC HeliYatra portal once Yatra registration opens. Meanwhile, booking your Delhi/Haridwar cab & Guptkashi/Sitapur stays early locks clean rooms near the helipads.",
+        "bulletPoints": [
+          "Sersi to Kedarnath Round-Trip Helicopter: Approx. ₹6,060 per person (official IRCTC HeliYatra slab)",
+          "Phata to Kedarnath Round-Trip Helicopter: Approx. ₹6,060 per person",
+          "Guptkashi to Kedarnath Round-Trip Helicopter: Approx. ₹8,530 per person",
+          "5D/4N Delhi – Haridwar – Guptkashi – Kedarnath – Delhi Cab (AC Sedan / Innova / 12S Tempo): Sedan from ₹18,500 | Innova Crysta from ₹27,500 | 12S Tempo from ₹38,500",
+          "5D/4N Kedarnath Complete Package (Hotels, Meals & Private Cab): Starting ₹14,999 per person | 10D/9N Full Chardham Yatra from ₹24,999 per person"
+        ],
+        "highlightQuote": "Pre-register your 2027 Kedarnath or Do Dham / Chardham group dates early — WhatsApp +91 80766 65782 for verified Guptkashi, Sitapur & Badrinath stays + hill-expert drivers."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
+      "chardham-yatra-premium",
+      "haridwar-rishikesh-mussoorie-weekend-tour-package-4d3n"
+    ],
+    "faqs": [
+      {
+        "question": "When will Kedarnath Yatra 2027 open?",
+        "answer": "Kedarnath Dham is expected to open in early May 2027 around Akshaya Tritiya, with the exact date officially announced by the Badrinath–Kedarnath Temple Committee on Maha Shivratri."
+      },
+      {
+        "question": "How much does a Kedarnath helicopter ticket cost in 2027?",
+        "answer": "Official IRCTC HeliYatra round-trip shuttle helicopter tickets cost approximately ₹6,060 per person from Phata or Sersi and around ₹8,530 per person from Guptkashi."
+      },
+      {
+        "question": "How many days are needed for Kedarnath Yatra from Delhi?",
+        "answer": "Plan 5 Days / 4 Nights (or 6D/5N for senior citizens) from Delhi via Haridwar and Guptkashi/Sonprayag, including 1 overnight stay near Kedarnath Temple or a same-day helicopter darshan."
       }
     ]
   },

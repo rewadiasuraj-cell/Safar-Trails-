@@ -14,6 +14,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { PRIMARY_PHONE, PRIMARY_PHONE_DISPLAY, WHATSAPP_NUMBER } from '../lib/seo/siteConfig';
+import { trackPhoneCallClick, trackWhatsAppClick } from '../lib/analytics';
 
 interface FlightBookingPageProps {
   onNavigate: (view: string, param?: string) => void;
@@ -128,6 +129,7 @@ export const FlightBookingPage: React.FC<FlightBookingPageProps> = ({
             <div className="pt-2 flex flex-wrap gap-3">
               <a
                 href={`tel:${PRIMARY_PHONE}`}
+                onClick={() => trackPhoneCallClick('flight_booking_hero')}
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-bold text-xs sm:text-sm transition-colors"
               >
                 <Phone className="w-4 h-4" />
@@ -312,6 +314,7 @@ export const FlightBookingPage: React.FC<FlightBookingPageProps> = ({
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackWhatsAppClick('flight_booking_form', `${fromCity} to ${toCity}`)}
                 className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition-colors shadow-sm"
               >
                 <MessageCircle className="w-4 h-4" />
