@@ -20,13 +20,13 @@
 
 | # | Platform | DR | Link Type | Submission URL | Target Page | Status | Live Profile URL / Notes |
 |---|---|---|---|---|---|---|---|
-| 1 | **Bing Places** | 93 | Local Citation + Maps + Copilot | `https://www.bingplaces.com/` | `https://safartrails.co.in` | In Progress | 1-click import from GMB (`info.safartrails@gmail.com`) |
-| 2 | **Pinterest Business** | 94 | Visual Backlinks (6 Ready Pins) | `https://in.pinterest.com/` | `/packages`, `/tempo-traveller`, `/winter-tour-packages` | To Submit | 6 ready 2:3 pins in `public/pins/` |
+| 1 | **Bing Places** | 93 | Local Citation + Maps + Copilot | `https://www.bing.com/forbusiness/singleEntity?bizid=d30e27e4-9909-4e4d-8be7-55ce674556ba` | `https://safartrails.co.in` | Pending Publish ✅ | Already imported from GMB (`info.safartrails@gmail.com`); Publishing ETA 7–12 days |
+| 2 | **Pinterest Business** | 94 | Verified Domain + Visual Backlinks | `https://in.pinterest.com/infosafartrails/` | `https://safartrails.co.in` | Domain Verified ✅ | **Claimed & Connected** via `p:domain_verify` meta tag (`ad517b2`); Pin #1 draft saved (awaiting Pinterest 24h link-block clear / appeal) |
 | 3 | **Trustpilot** | 93 | Brand Trust + Review Citation | `https://business.trustpilot.com/` | `https://safartrails.co.in` | To Submit | Claim `safartrails.co.in` domain |
 | 4 | **TripAdvisor** | 93 | Travel Directory (Top Authority) | `https://www.tripadvisor.in/Owners` | `https://safartrails.co.in` | To Submit | Register as Tour Operator / Travel Agency |
-| 5 | **LinkedIn Company Page** | 98 | Corporate & Group Travel Authority | `https://www.linkedin.com/company/setup/new/` | `https://safartrails.co.in/flight-booking` | To Submit | Target Corporate Offsites & Group Flights (GST) |
+| 5 | **LinkedIn Company Page** | 98 | Corporate & Group Travel Authority | `https://www.linkedin.com/company/setup/new/` | `https://safartrails.co.in/flight-booking` | Account New | LinkedIn personal account needs onboarding/connections before creating Company Page |
 | 6 | **Apple Business Connect** | 99 | Apple Maps Local Citation | `https://businessconnect.apple.com/` | `https://safartrails.co.in` | To Submit | Gets Safar Trails on iPhone Maps & Siri |
-| 7 | **Medium** | 95 | Contextual Editorial Backlinks | `https://medium.com/new-story` | `/guides/...`, `/cab-fare-calculator`, `/flight-booking` | To Submit | Set Canonical URL in Story Settings |
+| 7 | **Medium** | 95 | Contextual Editorial Backlinks | `https://medium.com/@info.safartrails` | `/guides/delhi-to-kainchi-dham-...` + `/guides/delhi-to-khatu-shyam-...` | Live ✅ (2 Stories) | Story 1: `https://medium.com/@info.safartrails/delhi-to-kainchi-dham-cab-cost-2026-27-8-500-route-892bd5fbd5be` • Story 2: `https://medium.com/@info.safartrails/delhi-to-khatu-shyam-salasar-cab-cost-2026-27-6-500-df85f70f3df8` (both with `rel="canonical"`!) |
 | 8 | **Quora** | 93 | High-Intent Q&A + AI Citation | `https://www.quora.com/` | `/cab-fare-calculator`, `/flight-booking`, `/guides/...` | To Submit | 5 ready answers in `backlink-content-pack.md` |
 | 9 | **IndiaMART** | 82 | Indian B2B/B2C Directory | `https://seller.indiamart.com/` | `https://safartrails.co.in/tempo-traveller` | To Submit | Tempo Traveller, Corporate Cabs, Group Flights |
 | 10 | **Sulekha** | 78 | Indian Local Travel Directory | `https://www.sulekha.com/business-listings` | `https://safartrails.co.in` | To Submit | Travel Agents & Car Rentals in Dwarka Mor |
