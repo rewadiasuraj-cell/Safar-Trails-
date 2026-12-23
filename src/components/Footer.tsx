@@ -18,6 +18,7 @@ import { trackPhoneCallClick } from '../lib/analytics';
 import {
   BRAND_TAGLINE,
   DISPLAY_ADDRESS,
+  GST_NUMBER,
   PRIMARY_EMAIL,
   PRIMARY_PHONE,
   PRIMARY_PHONE_DISPLAY,
@@ -95,8 +96,8 @@ export const Footer: React.FC<FooterProps> = ({
                 Recognised Travel Agent" and add the certificate number - that is
                 a far stronger claim precisely because it is checkable. */}
             <div className="pt-2 flex items-center gap-3 text-xs text-stone-300 font-medium">
-              <ShieldCheck className="w-4 h-4 text-luxury-gold" />
-              <span>GST Registered</span>
+              <ShieldCheck className="w-4 h-4 text-luxury-gold shrink-0" />
+              <span>GST Registered • GSTIN: {GST_NUMBER}</span>
             </div>
 
             {/* Verified social & directory platform profiles */}

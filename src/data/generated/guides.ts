@@ -2207,6 +2207,83 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "chandigarh-to-manali-cab-fare-snow-tour-package",
+    "destinationSlug": "manali",
+    "destinationName": "Manali",
+    "title": "Chandigarh to Manali Cab Fare & Snow Tour Package (2027)",
+    "subtitle": "295 km via Kiratpur–Manali 4-lane highway & tunnels (~6.5–7 hrs): exact Sedan, Innova Crysta & Tempo Traveller taxi cost + 4D/3N snow packages.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/manali/1.jpg",
+    "category": "Cost Breakdown",
+    "focusKeyword": "chandigarh to manali cab fare",
+    "secondaryKeywords": [
+      "chandigarh to manali taxi cost",
+      "chandigarh airport to manali cab fare",
+      "chandigarh to manali snow tour package",
+      "chandigarh to manali innova crysta fare",
+      "chandigarh to manali distance and time"
+    ],
+    "excerpt": "Landing at Chandigarh Airport (IXC) or Railway Station for Manali? Check 2027 Chandigarh to Manali cab fare (Sedan ₹4,800+, Innova Crysta ₹7,500+), 6.5-hr tunnel route & 4D/3N snow packages.",
+    "seoTitle": "Chandigarh to Manali Cab Fare (2027): ₹4,800 Taxi & Tour",
+    "seoDescription": "Check 2027 Chandigarh to Manali cab fare (295 km / 6.5 hrs) — Sedan from ₹4,800, Innova Crysta ₹7,500, Tempo Traveller & 4D/3N snow packages from ₹9,999.",
+    "contentSections": [
+      {
+        "heading": "Chandigarh to Manali Distance, New Tunnel Route & Travel Time",
+        "content": "With the upgraded Kiratpur–Nerchowk–Mandi four-lane highway and tunnels, Chandigarh to Manali is now ~295 km and takes just 6.5 to 7 hours — making Chandigarh Airport (IXC) the fastest gateway to Manali for Mumbai, Bangalore, Pune, and Hyderabad travellers.",
+        "bulletPoints": [
+          "Total Distance: ~295 km via Rupnagar – Kiratpur – Bilaspur – Sundernagar – Mandi – Kullu – Manali",
+          "Travel Time: 6.5 to 7.5 hours by private AC cab (saving ~4.5 hours compared to driving from Delhi)",
+          "Airport Pickup: Direct chauffeur pickup from Shaheed Bhagat Singh International Airport, Chandigarh (IXC) or Chandigarh Railway Station (CDG)"
+        ]
+      },
+      {
+        "heading": "2027 Chandigarh to Manali Cab Fare Chart (One-Way & 4D/3N Round Trip)",
+        "content": "Choose a one-way airport drop or a dedicated 4D/3N private cab covering Manali local sightseeing, Solang Valley snow point, Atal Tunnel, Sissu, and Naggar.",
+        "bulletPoints": [
+          "AC Sedan (Dzire / Aura, up to 4 guests): One-Way ₹4,800 – ₹5,500 | 4D/3N Round-Trip with Sightseeing ₹12,500 – ₹14,500",
+          "AC SUV (Maruti Ertiga, up to 6 guests): One-Way ₹6,200 – ₹7,000 | 4D/3N Round-Trip ₹15,500 – ₹17,500",
+          "Toyota Innova Crysta (6+1 / 7+1): One-Way ₹7,500 – ₹8,500 | 4D/3N Round-Trip ₹18,500 – ₹21,500",
+          "12-Seater AC Tempo Traveller (Groups): 4D/3N Full Manali & Solang Circuit ₹26,000 – ₹31,000"
+        ],
+        "highlightQuote": "For couples and families flying from Mumbai or Bangalore, booking a morning flight into Chandigarh (landing before 11 AM) gets you to your Manali hotel by early evening the same day."
+      },
+      {
+        "heading": "Complete Chandigarh to Manali Snow Tour Package Cost (Hotels + Meals + Cab)",
+        "content": "Bundling your Chandigarh airport cab with a heated 3★/4★ Manali hotel, breakfast & dinner (MAP), and Solang–Atal Tunnel–Sissu sightseeing saves 15–20% over booking separately.",
+        "bulletPoints": [
+          "4D/3N Manali Snow & Atal Tunnel Package (ex-Chandigarh Private Cab): Starting ₹9,999 – ₹13,999 per person (tax-inclusive)",
+          "6D/5N Shimla + Manali + Solang Valley Package (ex-Chandigarh Private Cab): Starting ₹15,499 per person",
+          "Inclusions: Heated stay, daily breakfast & dinner, private mountain cab, tolls, parking, driver allowance & 24x7 WhatsApp support"
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
+      "himachal-manali-solang-sissu-retreat",
+      "shimla-manali-honeymoon-package-delhi-6d5n"
+    ],
+    "faqs": [
+      {
+        "question": "How much is a private cab from Chandigarh Airport to Manali?",
+        "answer": "A one-way private AC Sedan from Chandigarh Airport (IXC) to Manali costs ₹4,800–₹5,500, while a Toyota Innova Crysta costs ₹7,500–₹8,500. A full 4D/3N round-trip cab including Solang Valley and Atal Tunnel sightseeing starts at ₹12,500 (Sedan) or ₹18,500 (Innova Crysta)."
+      },
+      {
+        "question": "How long does it take from Chandigarh to Manali now?",
+        "answer": "After the Kiratpur–Mandi tunnel corridor opened, the ~295 km drive from Chandigarh to Manali takes about 6.5 to 7.5 hours in normal weather."
+      },
+      {
+        "question": "Can Safar Trails pick us up from Chandigarh Airport and drop us back after Manali & Shimla?",
+        "answer": "Yes! Safar Trails provides doorstep pickup and drop at Chandigarh Airport (IXC) or Railway Station with experienced mountain drivers and written all-inclusive quotes."
+      }
+    ]
+  },
+  {
     "slug": "delhi-agra-jaipur-golden-triangle-tour-cost",
     "destinationSlug": "rajasthan",
     "destinationName": "Rajasthan",
@@ -2325,6 +2402,80 @@ export const guidesData: TravelGuide[] = [
       {
         "question": "What is the cab cost from Delhi to Auli and Chopta?",
         "answer": "A 5-day round-trip AC Sedan from Delhi to Auli & Chopta starts around ₹18,500–₹21,500, while an Innova Crysta costs ₹26,500–₹31,000 depending on snow conditions."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-jaipur-khatu-shyam-salasar-3-day-tour-package",
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Delhi to Khatu Shyam Ji, Salasar Balaji & Jaipur 3D/2N Tour Package (2027)",
+    "subtitle": "Complete 3-day Rajasthan spiritual + Pink City family itinerary (760 km loop) with exact Sedan, Innova Crysta, Tempo Traveller & hotel package rates.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/guides/delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost/0.jpg",
+    "category": "Itinerary",
+    "focusKeyword": "delhi to khatu shyam salasar jaipur tour package",
+    "secondaryKeywords": [
+      "khatu shyam salasar jaipur 3 day itinerary",
+      "delhi to khatu shyam salasar jaipur cab cost",
+      "khatu shyam ji to jaipur distance",
+      "delhi to khatu shyam family tour package",
+      "salasar balaji jaipur tempo traveller from delhi"
+    ],
+    "excerpt": "Combine Khatu Shyam Ji, Salasar Balaji & Jaipur Pink City in one comfortable 3D/2N road trip from Delhi NCR. Check 2027 cab-only fares (₹10,500+) and complete hotel + cab packages.",
+    "seoTitle": "Delhi to Khatu Shyam, Salasar & Jaipur 3D/2N Tour (2027)",
+    "seoDescription": "Book 3D/2N Delhi to Khatu Shyam Ji, Salasar Balaji & Jaipur tour package. Check 760 km route, Sedan/Innova/Tempo Traveller cab cost & 3★/4★ hotel packages.",
+    "contentSections": [
+      {
+        "heading": "Why Combine Khatu Shyam Ji, Salasar Balaji & Jaipur in 3 Days?",
+        "content": "Khatu Shyam Ji is only ~80 km (1.5 hours) from Jaipur, making a 3 Days / 2 Nights Delhi–Khatu Shyam–Salasar Balaji–Jaipur circuit the most popular family weekend spiritual + heritage road trip from Delhi NCR.",
+        "bulletPoints": [
+          "Delhi to Khatu Shyam Ji: ~275 km (5–5.5 hrs via NH48 – Behror – Ringas)",
+          "Khatu Shyam Ji to Salasar Balaji: ~105 km (2 hrs via Sikar)",
+          "Salasar Balaji to Jaipur: ~175 km (3.5 hrs via Sikar highway)",
+          "Jaipur to Delhi Return: ~275 km (4–4.5 hrs via Delhi–Mumbai Expressway / NH48)"
+        ]
+      },
+      {
+        "heading": "2027 Cab-Only vs Complete 3D/2N Package Cost (Ex-Delhi)",
+        "content": "Book either a dedicated chauffeur-driven vehicle or a complete 3D/2N tax-inclusive package with verified hotels near Khatu/Jaipur and daily breakfast.",
+        "bulletPoints": [
+          "3D/2N Complete Family Package (3★/4★ Hotels + Breakfast + Private Cab): Starting ₹7,999 – ₹10,999 per person",
+          "AC Sedan (Dzire / Aura, 3D/2N Full 760 km Circuit): ₹10,500 – ₹12,500 total cab",
+          "Toyota Innova Crysta (6+1 / 7+1 Family SUV, 3D/2N): ₹15,500 – ₹18,500 total cab",
+          "12-Seater AC Tempo Traveller (Joint Family / Group, 3D/2N): ₹22,000 – ₹26,000 total vehicle"
+        ],
+        "highlightQuote": "Call or WhatsApp +91 80766 65782 for custom Ekadashi or weekend Khatu Shyam Ji + Salasar + Jaipur departures from Delhi, Gurugram, Noida & Faridabad."
+      },
+      {
+        "heading": "Ideal 3-Day / 2-Night Family Itinerary",
+        "content": "Paced cleanly for parents, elders, and kids with early-morning darshan slots to avoid afternoon crowds.",
+        "bulletPoints": [
+          "Day 1 (Delhi → Khatu Shyam Ji → Salasar): Depart Delhi 5:30 AM, complete Khatu Shyam Ji darshan & Shyam Kund, optional Jeen Mata stop, evening drive to Salasar. Overnight near Salasar/Sikar.",
+          "Day 2 (Salasar Balaji → Jaipur): Early morning Salasar Balaji darshan & prasad, drive to Jaipur (3.5 hrs). Afternoon visit Hawa Mahal, City Palace, Jal Mahal & Bapu Bazaar. Overnight in Jaipur.",
+          "Day 3 (Jaipur Amer Fort → Delhi): Morning Amer Fort & Birla Mandir sightseeing, post-lunch expressway drive back to Delhi NCR by 8:30 PM."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "khatu-shyam-ji-salasar-balaji-jaipur-tour-package-3d2n",
+      "golden-triangle-delhi-agra-jaipur-tour-package-5d4n",
+      "jaipur-ranthambore-royal-tiger-safari-4d3n"
+    ],
+    "faqs": [
+      {
+        "question": "How far is Jaipur from Khatu Shyam Ji Temple?",
+        "answer": "Khatu Shyam Ji Temple is approximately 80 km from Jaipur (~1.5 to 2 hours by car via Reengus and Chomu), making it effortless to combine both on a 3-day trip from Delhi."
+      },
+      {
+        "question": "What is the cost of an Innova Crysta for 3 days from Delhi to Khatu Shyam, Salasar & Jaipur?",
+        "answer": "A 3D/2N private Toyota Innova Crysta covering Delhi, Khatu Shyam Ji, Salasar Balaji, and Jaipur costs approximately ₹15,500–₹18,500 total depending on tolls/state tax inclusions."
       }
     ]
   },
@@ -2746,6 +2897,79 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "delhi-to-manali-volvo-vs-private-cab-cost-2027",
+    "destinationSlug": "manali",
+    "destinationName": "Manali",
+    "title": "Delhi to Manali Volvo vs Private Cab Cost (2027): Which Is Better?",
+    "subtitle": "Direct 2027 price & comfort comparison for couples, friends, and families travelling 510 km from Delhi NCR to Manali, Solang Valley & Atal Tunnel.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/manali/2.avif",
+    "category": "Cost Breakdown",
+    "focusKeyword": "delhi to manali volvo vs cab",
+    "secondaryKeywords": [
+      "delhi to manali volvo package cost",
+      "delhi to manali private cab fare 2027",
+      "delhi to manali innova crysta cost",
+      "manali trip cost from delhi for couples",
+      "manali tour package from delhi by volvo"
+    ],
+    "excerpt": "Confused between Delhi to Manali AC Volvo bus (₹8,999 package) vs Private Cab (₹13,500+ total)? Compare exact 2027 costs for 2, 4, and 6+ travellers, comfort, and sightseeing flexibility.",
+    "seoTitle": "Delhi to Manali Volvo vs Cab Cost (2027): ₹8,999 Guide",
+    "seoDescription": "Compare 2027 Delhi to Manali AC Volvo package (from ₹8,999/person) vs Private Sedan/Innova Crysta cab (₹13,500–₹24,000). Best option for couples & families.",
+    "contentSections": [
+      {
+        "heading": "Quick Verdict: Volvo vs Private Cab from Delhi to Manali",
+        "content": "For 2 travellers on a budget, an overnight AC Semi-Sleeper Volvo package from Delhi (starting ₹8,999/person) is ~30–40% cheaper than hiring a private cab. For 4+ friends or families with kids/seniors, splitting a private Sedan, Innova Crysta, or Tempo Traveller costs nearly the same per person with doorstep pickup and total flexibility.",
+        "bulletPoints": [
+          "2 Travellers (Couple / Duo): AC Volvo Package = ₹17,998 total (₹8,999/person) vs Private Sedan Package = ₹24,000–₹28,000 total",
+          "4 Travellers (Friends / Small Family): Private Sedan / Ertiga Package = ₹9,999–₹11,999/person (beats Volvo on convenience!)",
+          "6 Travellers (Family Group): Private Toyota Innova Crysta = ₹22,000–₹26,500 total cab (~₹3,700–₹4,400/person for 5 days!)",
+          "10–14 Travellers (Large Group): 12/17-Seater AC Tempo Traveller = ₹8,499–₹10,999/person all-inclusive"
+        ]
+      },
+      {
+        "heading": "Exact 2027 Cost Breakdown: Volvo Tickets vs Outstation Cab",
+        "content": "Here is the transparent transport-only comparison for the 510 km Delhi–Manali–Delhi highway & mountain route (11–12 hours each way).",
+        "bulletPoints": [
+          "Delhi–Manali–Delhi AC Semi-Sleeper Volvo Tickets: ₹2,200 – ₹3,400 per person (return) + ₹4,500–₹6,000 local sightseeing cab in Manali",
+          "Private AC Sedan (4D/3N or 5D/4N ex-Delhi): ₹13,500 – ₹16,500 total (covers Delhi pickup, Manali, Solang Valley & Atal Tunnel)",
+          "Private Toyota Innova Crysta (5D/4N ex-Delhi): ₹22,000 – ₹26,500 total (captain seats, roof carrier & hill chauffeur)",
+          "12-Seater Pushback Tempo Traveller (5D/4N ex-Delhi): ₹32,000 – ₹38,000 total"
+        ],
+        "highlightQuote": "All Safar Trails Volvo packages still include a dedicated private local cab inside Manali for Hadimba Temple, Solang Valley, Atal Tunnel, Sissu, and Naggar."
+      },
+      {
+        "heading": "Which Should You Choose?",
+        "content": "Match your transport to your group size and travel style so you don't overspend or lose comfort on mountain roads.",
+        "bulletPoints": [
+          "Choose AC Volvo Package if: You are a couple or 2–3 friends wanting the lowest all-inclusive 4D/3N winter snow deal (₹8,999/person) with overnight travel saving 2 daytime hours.",
+          "Choose Private Cab (Sedan / Innova) if: You are 4+ people, travelling with toddlers or parents, want doorstep pickup in Noida/Gurugram/Dwarka, or want to stop at Pandoh Dam, Kullu rafting & Kasol on the way."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
+      "himachal-manali-solang-sissu-retreat",
+      "shimla-manali-honeymoon-package-delhi-6d5n"
+    ],
+    "faqs": [
+      {
+        "question": "Is Volvo or private cab cheaper from Delhi to Manali?",
+        "answer": "For 2 people, an overnight AC Volvo package (from ₹8,999/person) is cheaper by ₹6,000–₹10,000 total. For 4 to 6 people splitting the vehicle, a private cab or Innova Crysta costs almost the same per person with doorstep Delhi NCR pickup."
+      },
+      {
+        "question": "Where do Delhi to Manali Volvo buses board?",
+        "answer": "Most Manali AC Volvo buses depart between 5:30 PM and 9:30 PM from Majnu Ka Tila, RK Ashram Marg, or ISBT Kashmere Gate, reaching Manali around 7:00–9:00 AM the next morning."
+      }
+    ]
+  },
+  {
     "slug": "delhi-to-mussoorie-dhanaulti-tour-package-cost",
     "destinationSlug": "uttarakhand",
     "destinationName": "Uttarakhand",
@@ -2853,6 +3077,72 @@ export const guidesData: TravelGuide[] = [
       {
         "question": "What is the road distance from Delhi to Nainital?",
         "answer": "Delhi to Nainital is ~305 km (6.5–7 hours) via Hapur, Moradabad, Rampur, and Haldwani/Kaladhungi."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-shimla-manali-6-day-winter-snow-tour-package-cost",
+    "destinationSlug": "himachal-pradesh",
+    "destinationName": "Himachal Pradesh",
+    "title": "Delhi to Shimla & Manali 6D/5N Winter Snow Tour Package Cost (2027)",
+    "subtitle": "Complete 6-day Himachal winter itinerary (Delhi – Shimla – Kufri – Kullu – Manali – Solang Valley – Atal Tunnel – Delhi) with cab & hotel pricing.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/himachal-pradesh/5.jpg",
+    "category": "Cost Breakdown",
+    "focusKeyword": "shimla manali tour package from delhi 2027",
+    "secondaryKeywords": [
+      "delhi to shimla manali 6 days tour package cost",
+      "shimla manali snow tour package from delhi",
+      "delhi to shimla manali cab cost 6 days",
+      "shimla manali honeymoon package from delhi price",
+      "shimla kufri manali solang itinerary"
+    ],
+    "excerpt": "Planning a 6D/5N Shimla & Manali snow trip from Delhi? Check 2027 package prices (from ₹15,499/person), day-wise Kufri–Solang–Atal Tunnel itinerary, and Sedan/Innova/Tempo cab costs.",
+    "seoTitle": "Shimla Manali Tour Package from Delhi (2027): 6D ₹15,499",
+    "seoDescription": "Book 6D/5N Delhi to Shimla & Manali winter snow package from ₹15,499/person. Includes heated 3★/4★ hotels, Kufri, Solang Valley, Atal Tunnel & private cab.",
+    "contentSections": [
+      {
+        "heading": "2027 Shimla & Manali 6D/5N Package Price Breakdown (Ex-Delhi)",
+        "content": "Combining Shimla (2 nights) and Manali (3 nights) in a single 6-day private cab loop from Delhi NCR is India's most booked winter family and honeymoon holiday.",
+        "bulletPoints": [
+          "Standard 3★ Heated Hotels + Breakfast & Dinner + Private AC Sedan (Couple / Family): ₹15,499 – ₹18,999 per person (tax-inclusive)",
+          "Deluxe 4★ Mountain-View Resorts + Private Innova Crysta + Honeymoon Inclusions: ₹20,500 – ₹26,500 per person",
+          "Private Cab-Only (6D/5N Full Delhi–Shimla–Manali–Delhi ~1,250 km): Sedan ₹18,500–₹21,500 | Innova Crysta ₹28,500–₹33,000 | 12S Tempo Traveller ₹38,000–₹44,000"
+        ],
+        "highlightQuote": "Every Safar Trails Shimla–Manali package includes written inclusions, heated winter rooms, mountain-experienced drivers, tolls, state taxes, and 24x7 WhatsApp concierge."
+      },
+      {
+        "heading": "Best 6-Day / 5-Night Shimla–Manali Snow Itinerary",
+        "content": "Covers Kufri snow slopes, Mall Road, Kullu Valley, Solang Valley snow activities, and Atal Tunnel / Sissu without rushing.",
+        "bulletPoints": [
+          "Day 1: Delhi NCR doorstep pickup → Scenic 7–8 hr drive to Shimla → Evening Mall Road & Ridge walk.",
+          "Day 2: Kufri Winter Fun World snow play, Green Valley & Jakhoo Temple → Overnight Shimla.",
+          "Day 3: Shimla to Manali scenic drive (~250 km / 7–8 hrs) via Sundernagar Lake, Pandoh Dam & Kullu Shawl Factory → Overnight Manali.",
+          "Day 4: Solang Valley snow activities (skiing, tube slide, ATV, ropeway) + Atal Tunnel & frozen Sissu Waterfall (weather permitting) → Overnight Manali.",
+          "Day 5: Hadimba Devi Temple, Vashisht Hot Springs, Van Vihar & Old Manali cafés → Overnight Manali.",
+          "Day 6: Morning checkout & return highway drive to Delhi NCR (or Chandigarh Airport drop)."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "shimla-manali-honeymoon-package-delhi-6d5n",
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
+      "shimla-manali-kasol-tour-package-7d6n"
+    ],
+    "faqs": [
+      {
+        "question": "How much does a 6D/5N Shimla Manali tour package from Delhi cost for a couple?",
+        "answer": "A complete 6D/5N Shimla & Manali couple package from Delhi with heated 3★ hotels, daily breakfast & dinner, private AC cab, and Kufri + Solang + Atal Tunnel sightseeing costs approximately ₹31,000 to ₹38,000 for two people (tax-inclusive)."
+      },
+      {
+        "question": "When is the best time to see snow on a Shimla Manali trip?",
+        "answer": "Late December through February offers the highest chance of fresh snowfall in Kufri, Shimla, and Manali town, while Solang Valley and Sissu (via Atal Tunnel) hold snow through March."
       }
     ]
   },
