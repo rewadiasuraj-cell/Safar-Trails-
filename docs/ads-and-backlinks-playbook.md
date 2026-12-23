@@ -63,10 +63,16 @@
 
 ### Ad Group C: Winter & Holiday Tour Packages from Delhi
 - **Landing URL:** `https://safartrails.co.in/winter-tour-packages?utm_source=google&utm_medium=cpc&utm_campaign=winter_packages`
-- **Keywords:**
+- **Keywords (Updated with Dec 2026 Live GSC + Competitor Terms):**
+  - `"winter tour packages in india"`
+  - `"snow package holidays"`
   - `"manali tour package from delhi"`
+  - `"manali snow tour package from delhi"`
+  - `"mumbai to manali tour package"`
   - `"kashmir tour package from delhi"`
   - `"auli tour package from delhi"`
+  - `"delhi agra jaipur tour package"`
+  - `"chardham yatra package 2027"`
   - `"goa tour package from delhi"`
   - `"dubai tour package from delhi"`
 
@@ -83,7 +89,7 @@
   - *Visual:* Use `public/pins/manali-winter-package.jpg` or `public/pins/kashmir-winter-package.jpg`
   - *Primary Text (Hinglish):*
     > ❄️ **Jan–Feb Snowfall & Republic Day Long Weekend Plan Kar Rahe Ho?**
-    > Delhi se Manali–Atal Tunnel (`₹9,499+`), Auli Skiing (`₹13,999+`), aur Kashmir–Gulmarg (`₹17,499+`) ke verified 3★/4★ heated stays + private AC Cab / Volvo / Tempo Traveller packages!
+    > Delhi se Manali–Atal Tunnel (`₹8,999+`), Auli Skiing (`₹14,999+`), aur Kashmir–Gulmarg (`₹16,499+`) ke verified 3★/4★ heated stays + private AC Cab / Volvo / Tempo Traveller packages!
     > ✅ Transparent Tax-Inclusive Price
     > ✅ Verified Stays & Local Drivers
     > ✅ 24x7 WhatsApp Support (4.7★ Google Rated)
