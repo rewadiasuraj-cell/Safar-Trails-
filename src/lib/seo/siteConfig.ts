@@ -125,6 +125,7 @@ export const SOCIAL_PROFILES = [
   'https://www.tripadvisor.in/Attraction_Review-g304551-d34865759-Reviews-Safar_Trails-New_Delhi_National_Capital_Territory_of_Delhi.html',
   'https://in.pinterest.com/infosafartrails/',
   'https://www.trustpilot.com/review/safartrails.co.in',
+  'https://www.indiamart.com/safar-trails/',
   'https://medium.com/@info.safartrails',
   'https://www.quora.com/profile/Safar-Trails',
 ];

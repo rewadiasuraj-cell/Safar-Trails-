@@ -167,6 +167,63 @@ export const Footer: React.FC<FooterProps> = ({
                         ),
                       };
                     }
+                    if (url.includes('trustpilot')) {
+                      return {
+                        label: 'Trustpilot',
+                        badgeClass: 'hover:border-emerald-400/60 hover:bg-emerald-500/15',
+                        icon: (
+                          <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0" aria-hidden="true">
+                            <rect width="24" height="24" rx="5" fill="#00B67A" />
+                            <path
+                              d="M12 4.8l1.95 5.95h6.25l-5.05 3.68 1.93 5.97L12 16.72 6.92 20.4l1.93-5.97L3.8 10.75h6.25z"
+                              fill="#FFFFFF"
+                            />
+                          </svg>
+                        ),
+                      };
+                    }
+                    if (url.includes('indiamart')) {
+                      return {
+                        label: 'IndiaMART',
+                        badgeClass: 'hover:border-teal-400/60 hover:bg-teal-500/15',
+                        icon: (
+                          <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0" aria-hidden="true">
+                            <rect width="24" height="24" rx="5" fill="#2E3192" />
+                            <text x="12" y="16.2" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="800" fontFamily="sans-serif">
+                              IM
+                            </text>
+                          </svg>
+                        ),
+                      };
+                    }
+                    if (url.includes('medium.com')) {
+                      return {
+                        label: 'Medium',
+                        badgeClass: 'hover:border-stone-300/60 hover:bg-white/20',
+                        icon: (
+                          <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0" aria-hidden="true">
+                            <rect width="24" height="24" rx="5" fill="#111827" />
+                            <circle cx="7.5" cy="12" r="4.2" fill="#FFFFFF" />
+                            <ellipse cx="14.5" cy="12" rx="2.2" ry="4" fill="#FFFFFF" />
+                            <ellipse cx="18.7" cy="12" rx="0.95" ry="3.6" fill="#FFFFFF" />
+                          </svg>
+                        ),
+                      };
+                    }
+                    if (url.includes('quora.com')) {
+                      return {
+                        label: 'Quora',
+                        badgeClass: 'hover:border-red-400/60 hover:bg-red-500/15',
+                        icon: (
+                          <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0" aria-hidden="true">
+                            <rect width="24" height="24" rx="5" fill="#B92B27" />
+                            <text x="12" y="16.5" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="800" fontFamily="Georgia, serif">
+                              Q
+                            </text>
+                          </svg>
+                        ),
+                      };
+                    }
                     return {
                       label: 'Facebook',
                       badgeClass: 'hover:border-sky-400/60 hover:bg-sky-500/15',
