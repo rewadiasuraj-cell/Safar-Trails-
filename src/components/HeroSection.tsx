@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import { ArrowRight, MapPin, Calendar, Clock, Users } from 'lucide-react';
 import { trackAIPlanRequested } from '../lib/analytics';
 import { HeroQuickQueryForm } from './HeroQuickQueryForm';
@@ -9,26 +9,10 @@ interface HeroSectionProps {
   onOpenQuoteModal: () => void;
 }
 
-const HERO_SLIDES = [
-  {
-    src: 'https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=2000&auto=format&fit=crop',
-    alt: 'Houseboats on Dal Lake, Kashmir, below the snow line',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=2000&auto=format&fit=crop',
-    alt: 'Kerala backwaters, a canal lined with coconut palms',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1477587458883-47145ed94245?q=80&w=2000&auto=format&fit=crop',
-    alt: 'Rajasthan — desert dunes and a heritage fort at dusk',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=2000&auto=format&fit=crop',
-    alt: 'A Goa beach at golden hour',
-  },
-];
-
-const SLIDE_MS = 6000;
+const HERO_IMAGE = {
+  src: '/hero-india-collage.jpg',
+  alt: 'Explore India multi-destination collage — Himalayas snow mountains, Goa tropical beach, Jaipur Hawa Mahal, Munnar tea plantations, and Kerala backwaters houseboat',
+};
 
 const DURATION_OPTIONS = ['3-4 Days', '5-7 Days', '8-10 Days', '10+ Days'];
 
@@ -81,9 +65,6 @@ const DURATION_OPTIONS = ['3-4 Days', '5-7 Days', '8-10 Days', '10+ Days'];
  * real buttons, so the carousel is operable without waiting for the timer.
  */
 export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplorePackages }) => {
-  const [active, setActive] = useState(0);
-  const [paused, setPaused] = useState(false);
-
   const [destination, setDestination] = useState('');
   const [departure, setDeparture] = useState('');
   const [duration, setDuration] = useState('');
@@ -92,15 +73,6 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
   const [dateActive, setDateActive] = useState(false);
 
   const extras = showExtras ? 'block' : 'hidden';
-
-  useEffect(() => {
-    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    if (reduced || paused) return;
-    const id = window.setInterval(() => {
-      if (!document.hidden) setActive((i) => (i + 1) % HERO_SLIDES.length);
-    }, SLIDE_MS);
-    return () => window.clearInterval(id);
-  }, [paused]);
 
   const handleExplore = (e: React.FormEvent) => {
     e.preventDefault();
@@ -123,28 +95,18 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
   return (
     <section id="hero-section" className="w-full bg-white pt-2 sm:pt-3 pb-2 sm:pb-4">
       <div className="w-full max-w-7xl xl:max-w-[1440px] 2xl:max-w-[1600px] mx-auto px-3 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
-        <div
-          className="relative overflow-hidden rounded-[20px] sm:rounded-[28px] lg:rounded-[32px] bg-midnight-blue min-h-[360px] sm:min-h-[440px] lg:min-h-[640px] flex flex-col justify-center"
-          onMouseEnter={() => setPaused(true)}
-          onMouseLeave={() => setPaused(false)}
-        >
-          {HERO_SLIDES.map((slide, i) => (
-            <img
-              key={slide.src}
-              src={slide.src}
-              alt={slide.alt}
-              aria-hidden={i !== 0}
-              className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-[1200ms] ease-in-out ${
-                i === active ? 'opacity-100' : 'opacity-0'
-              }`}
-              fetchPriority={i === 0 ? 'high' : 'auto'}
-              loading={i === 0 ? 'eager' : 'lazy'}
-            />
-          ))}
+        <div className="relative overflow-hidden rounded-[20px] sm:rounded-[28px] lg:rounded-[32px] bg-midnight-blue min-h-[360px] sm:min-h-[440px] lg:min-h-[640px] flex flex-col justify-center">
+          <img
+            src={HERO_IMAGE.src}
+            alt={HERO_IMAGE.alt}
+            className="absolute inset-0 w-full h-full object-cover object-center"
+            fetchPriority="high"
+            loading="eager"
+          />
 
-          <div className="absolute inset-0 bg-[#041D33]/68 xl:hidden" />
-          <div className="absolute inset-0 hidden xl:block bg-gradient-to-r from-[#041D33]/92 from-10% via-[#041D33]/72 via-62% to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#041D33]/45 via-transparent to-[#041D33]/20" />
+          <div className="absolute inset-0 bg-[#041D33]/58 xl:hidden" />
+          <div className="absolute inset-0 hidden xl:block bg-gradient-to-r from-[#041D33]/82 from-5% via-[#041D33]/55 via-55% to-[#041D33]/15" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#041D33]/40 via-transparent to-[#041D33]/15" />
 
           <div className="relative z-10 w-full px-4 sm:px-8 lg:px-12 xl:px-14 pt-10 pb-6 sm:pt-14 sm:pb-10 lg:pt-16 lg:pb-12">
             <div className="grid grid-cols-1 lg:grid-cols-[1.25fr_0.75fr] xl:grid-cols-[1.35fr_0.65fr] gap-6 lg:gap-8 xl:gap-10 items-end">
@@ -285,22 +247,6 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
                 <HeroQuickQueryForm />
               </div>
             </div>
-          </div>
-
-          {/* Slide position, and the only way back to a photo you liked. */}
-          <div className="absolute top-5 right-5 sm:top-7 sm:right-8 lg:right-12 z-10 flex items-center gap-2">
-            {HERO_SLIDES.map((slide, i) => (
-              <button
-                key={slide.src}
-                type="button"
-                onClick={() => setActive(i)}
-                aria-label={`Show photo ${i + 1} of ${HERO_SLIDES.length}: ${slide.alt}`}
-                aria-current={i === active}
-                className={`h-1.5 rounded-full transition-all cursor-pointer ${
-                  i === active ? 'w-7 bg-white' : 'w-1.5 bg-white/55 hover:bg-white/85'
-                }`}
-              />
-            ))}
           </div>
         </div>
 
