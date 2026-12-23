@@ -24,9 +24,9 @@ export const EX_DELHI_PAGES: ExDelhiPageConfig[] = [
     path: '/kashmir-tour-packages-from-delhi',
     destinationName: 'Kashmir',
     title: 'Kashmir Tour Packages from Delhi',
-    seoTitle: 'Kashmir Tour Packages from Delhi – 5D/4N | Safar Trails',
+    seoTitle: 'Kashmir Tour Packages from Delhi (2027) – From ₹16,499',
     seoDescription:
-      'Book custom Kashmir tour packages from Delhi with Srinagar flights/assistance, heated Dal Lake houseboat, Gulmarg snow & private cab from ₹16,499.',
+      'Book 2027 Kashmir winter & snow tour packages from Delhi from ₹16,499. Heated Dal Lake houseboat, Gulmarg Gondola snow, Srinagar flights & private cab.',
     h1: 'Kashmir Tour Packages from Delhi (2026–2027)',
     badge: 'Ex-Delhi Kashmir Specials',
     intro:
@@ -59,9 +59,9 @@ export const EX_DELHI_PAGES: ExDelhiPageConfig[] = [
     path: '/manali-tour-packages-from-delhi',
     destinationName: 'Manali',
     title: 'Manali Tour Packages from Delhi',
-    seoTitle: 'Manali Tour Packages from Delhi – Volvo & Cab | Safar Trails',
+    seoTitle: 'Manali Tour Packages from Delhi (2027) – ₹8,999 Volvo/Cab',
     seoDescription:
-      'Book 4D/3N–6D/5N Manali tour packages from Delhi by AC Volvo or private cab. Includes Solang Valley snow, Atal Tunnel, Sissu, heated stay & meals from ₹8,999.',
+      'Book 4D/3N–6D/5N Manali winter snow tour packages from Delhi from ₹8,999 by AC Volvo or private cab. Solang Valley snow, Atal Tunnel, Sissu & heated stay.',
     h1: 'Manali Tour Packages from Delhi (Volvo & Private Cab)',
     badge: 'Ex-Delhi Bestseller',
     intro:
@@ -96,9 +96,9 @@ export const EX_DELHI_PAGES: ExDelhiPageConfig[] = [
     path: '/auli-tour-packages-from-delhi',
     destinationName: 'Auli',
     title: 'Auli Tour Packages from Delhi',
-    seoTitle: 'Auli Tour Packages from Delhi – Skiing & Snow | Safar Trails',
+    seoTitle: 'Auli Tour Packages from Delhi (2027) – Skiing ₹14,999',
     seoDescription:
-      'Book 4N/5D Auli skiing & snow tour packages from Delhi via Rishikesh & Devprayag. Private mountain cab, heated stays & Gorson Bugyal trek from ₹14,999.',
+      'Book 2027 Auli skiing & winter snow tour packages from Delhi from ₹14,999. Private cab via Rishikesh & Joshimath, heated stays, ropeway & Gorson Bugyal.',
     h1: 'Auli Winter & Skiing Tour Packages from Delhi',
     badge: 'Ex-Delhi Snow & Ski',
     intro:

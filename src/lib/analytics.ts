@@ -143,11 +143,15 @@ export function initGA(): void {
   initMetaPixel();
 
   window.dataLayer = window.dataLayer || [];
-  window.gtag = function gtag(...args: unknown[]) {
-    window.dataLayer!.push(args);
-  };
-  window.gtag('js', new Date());
-  window.gtag('config', GA_MEASUREMENT_ID, { send_page_view: false });
+  // Preserve index.html's native gtag() wrapper (gtag.js requires Arguments objects, not plain Arrays).
+  if (typeof window.gtag !== 'function') {
+    window.gtag = function gtag() {
+      // eslint-disable-next-line prefer-rest-params
+      window.dataLayer!.push(arguments);
+    };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_MEASUREMENT_ID);
+  }
 
   if (GOOGLE_ADS_ID) {
     window.gtag('config', GOOGLE_ADS_ID);

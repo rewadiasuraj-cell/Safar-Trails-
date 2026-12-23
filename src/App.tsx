@@ -1,4 +1,4 @@
-import React, { useState, useEffect, lazy, Suspense } from 'react';
+import React, { useState, useEffect, useRef, lazy, Suspense } from 'react';
 import { Routes, Route, useNavigate, useLocation, Navigate } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import { Header } from './components/Header';
@@ -141,14 +141,20 @@ export default function App() {
   const [aiPlannerSeedPrompt, setAiPlannerSeedPrompt] = useState<string>('');
   const [aiPlannerSeedDestination, setAiPlannerSeedDestination] = useState<string>('');
 
-  // Initialize GA4 once (auto-pageview disabled; page_view is sent per-route below)
+  // Initialize GA4 & Ads config once (initial page_view is fired immediately by index.html gtag config)
   useEffect(() => {
     initGA();
   }, []);
 
-  // Scroll to top and record a GA4 page_view on every route change (including initial load)
+  const hasTrackedInitialRouteRef = useRef(false);
+
+  // Scroll to top and record a GA4 page_view on client-side SPA route changes
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (!hasTrackedInitialRouteRef.current) {
+      hasTrackedInitialRouteRef.current = true;
+      return;
+    }
     trackPageView(location.pathname);
   }, [location.pathname]);
 

@@ -1757,11 +1757,14 @@ export const guidesData: TravelGuide[] = [
     "focusKeyword": "auli skiing tour package cost",
     "secondaryKeywords": [
       "auli snowfall time",
+      "auli snowfall in january 2027",
+      "auli tour package from delhi",
       "delhi to auli winter trip cost",
-      "auli ropeway and skiing charges"
+      "auli ropeway and skiing charges",
+      "joshimath to auli ropeway ticket price"
     ],
     "excerpt": "Planning an Auli winter snow trip from Delhi or Dehradun? Here is the practical 2027 guide covering snowfall months, skiing & equipment costs, Joshimath 4x4 transfers, and hotel budgets.",
-    "seoTitle": "Auli Skiing & Snow Guide 2027 – Cost & Route | Safar Trails",
+    "seoTitle": "Auli Skiing & Snowfall Guide (2027): Cost, Ropeway & Cab",
     "seoDescription": "Complete 2027 Auli winter travel guide: best snowfall months, skiing & gear costs, Joshimath ropeway/4x4 transfers, Delhi route & 5D/4N budget from ₹14,999.",
     "contentSections": [
       {
@@ -2047,12 +2050,15 @@ export const guidesData: TravelGuide[] = [
     "focusKeyword": "best snowfall destinations in india winter",
     "secondaryKeywords": [
       "snowfall places in india in december january",
+      "places to see snowfall in india in january",
+      "snowfall places near delhi in december january",
       "gulmarg vs auli vs manali snow",
-      "winter snow tour packages india"
+      "winter snow tour packages india",
+      "best winter snow destinations india"
     ],
     "excerpt": "Planning a snow holiday in December, January, or February? Compare India’s top 5 winter snowfall destinations—snow reliability, realistic package costs, road conditions, and who each suits best.",
-    "seoTitle": "Best Snowfall Places in India Winter 2027 | Safar Trails",
-    "seoDescription": "Top snowfall places in India for Winter 2026–27: Gulmarg, Manali–Sissu, Auli, Shimla–Kufri & Chopta with snow months & packages from ₹8,999.",
+    "seoTitle": "Best Snowfall Places in India (2027) – Dec–Feb ₹8,999",
+    "seoDescription": "Top snowfall places in India for Winter 2026–27: Gulmarg, Manali–Sissu, Auli, Shimla–Kufri & Sikkim with peak snow months & winter packages from ₹8,999.",
     "contentSections": [
       {
         "heading": "1. Gulmarg & Pahalgam, Kashmir — Best Overall Powder Snow & Luxury Stays",
@@ -2114,7 +2120,7 @@ export const guidesData: TravelGuide[] = [
       },
       {
         "question": "What is the cheapest snowfall trip from Delhi?",
-        "answer": "A 3D/2N or 4D/3N Manali–Solang–Atal Tunnel AC Volvo package from Delhi starts at ₹9,499/person, while a Shimla–Kufri winter weekend trip starts around ₹8,499/person."
+        "answer": "A 4D/3N Manali–Solang–Atal Tunnel AC Volvo winter package from Delhi starts at ₹8,999/person, while a Shimla–Kufri winter weekend trip starts around ₹8,499/person."
       },
       {
         "question": "Do winter packages include room heaters and snow transfers?",
