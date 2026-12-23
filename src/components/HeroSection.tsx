@@ -95,20 +95,34 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
   return (
     <section id="hero-section" className="w-full bg-white pt-2 sm:pt-3 pb-2 sm:pb-4">
       <div className="w-full max-w-7xl xl:max-w-[1440px] 2xl:max-w-[1600px] mx-auto px-3 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
-        <div className="relative overflow-hidden rounded-[20px] sm:rounded-[28px] lg:rounded-[32px] bg-midnight-blue min-h-[360px] sm:min-h-[440px] lg:min-h-[640px] flex flex-col justify-center">
+        <div className="relative overflow-hidden rounded-[20px] sm:rounded-[28px] lg:rounded-[32px] bg-[#041D33] sm:min-h-[440px] lg:min-h-[640px] flex flex-col justify-center">
+          {/* Mobile (<640px): full 16:9 uncropped 5-destination collage banner at top so all 5 destinations show cleanly */}
+          <div className="relative w-full aspect-[16/9] sm:hidden overflow-hidden">
+            <img
+              src={HERO_IMAGE.src}
+              alt={HERO_IMAGE.alt}
+              className="w-full h-full object-cover object-center"
+              fetchPriority="high"
+              loading="eager"
+            />
+            <div className="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#041D33] via-[#041D33]/55 to-transparent" />
+          </div>
+
+          {/* Tablet & Desktop (>=640px): full-bleed background collage with balanced readability scrim */}
           <img
             src={HERO_IMAGE.src}
             alt={HERO_IMAGE.alt}
-            className="absolute inset-0 w-full h-full object-cover object-center"
+            aria-hidden="true"
+            className="hidden sm:block absolute inset-0 w-full h-full object-cover object-center"
             fetchPriority="high"
             loading="eager"
           />
 
-          <div className="absolute inset-0 bg-[#041D33]/58 xl:hidden" />
-          <div className="absolute inset-0 hidden xl:block bg-gradient-to-r from-[#041D33]/82 from-5% via-[#041D33]/55 via-55% to-[#041D33]/15" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#041D33]/40 via-transparent to-[#041D33]/15" />
+          <div className="hidden sm:block xl:hidden absolute inset-0 bg-[#041D33]/55" />
+          <div className="hidden xl:block absolute inset-0 bg-gradient-to-r from-[#041D33]/82 from-5% via-[#041D33]/55 via-55% to-[#041D33]/15" />
+          <div className="hidden sm:block absolute inset-0 bg-gradient-to-t from-[#041D33]/40 via-transparent to-[#041D33]/15" />
 
-          <div className="relative z-10 w-full px-4 sm:px-8 lg:px-12 xl:px-14 pt-10 pb-6 sm:pt-14 sm:pb-10 lg:pt-16 lg:pb-12">
+          <div className="relative z-10 w-full px-4 sm:px-8 lg:px-12 xl:px-14 pt-4 pb-6 sm:pt-14 sm:pb-10 lg:pt-16 lg:pb-12">
             <div className="grid grid-cols-1 lg:grid-cols-[1.25fr_0.75fr] xl:grid-cols-[1.35fr_0.65fr] gap-6 lg:gap-8 xl:gap-10 items-end">
               <div className="min-w-0">
                 <div className="max-w-2xl">
