@@ -144,21 +144,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartAIPlan, onExplo
                       Our Passion.
                     </span>
                   </h1>
-
-                  <p className="hero-in hero-in-3 mt-5 sm:mt-6 text-base sm:text-lg text-white leading-relaxed max-w-lg drop-shadow-[0_1px_10px_rgba(4,29,51,0.6)]">
-                    Personalized travel powered by AI, refined by experts.
-                  </p>
                 </div>
 
-                <form onSubmit={handleExplore} className="hero-in hero-in-4 mt-6 sm:mt-8 lg:mt-12">
-              {/* inline-block, not a full-width block. As a block its box ran the
-                  whole width of the card and out into the side the gradient
-                  clears, so the label was sitting over bare photograph at
-                  1.65:1 on a bright slide. */}
-              <p className="inline-block text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] text-white mb-3 drop-shadow-[0_1px_10px_rgba(4,29,51,0.6)]">
-                Where would you like to go?
-              </p>
-
+                <form onSubmit={handleExplore} className="hero-in hero-in-4 mt-5 sm:mt-7 lg:mt-10">
               <div className="bg-white rounded-2xl sm:rounded-[22px] shadow-[0_18px_50px_-18px_rgba(4,29,51,0.55)] p-2.5 sm:p-2">
                 <div id="hero-search-extras" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_0.9fr_auto] gap-2 lg:gap-0 lg:divide-x lg:divide-[#E2EAF2]">
                   <div className="relative lg:px-4">
