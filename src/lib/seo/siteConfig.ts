@@ -20,7 +20,7 @@ export const BRAND_NAME_COMPACT = 'SafarTrails';
 export const BRAND_TAGLINE = 'Travel with Trust';
 
 /** Verified Indian GSTIN (also verified on IndiaMART & official invoices). */
-export const GST_NUMBER = '07PHOPS4202J1ZP';
+export const GST_NUMBER = '07DDIPR8156Q2ZG';
 
 /**
  * The one primary phone number. Must match Google Business Profile, Facebook
