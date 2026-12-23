@@ -110,11 +110,13 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/guides/innova-crysta-outstation-cab-fare-delhi-per-km-rate/0.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Book a Toyota Innova Crysta for outstation trips from Delhi. Check exact per-km fare (₹19–₹22/km), 250 km/day limit, driver allowance, and fixed Jaipur, Agra, Manali & Chardham cab rates.",
-    "seoTitle": "Innova Crysta Outstation Fare Delhi – Per-KM Rate & Packages",
-    "seoDescription": "Toyota Innova Crysta outstation cab from Delhi at ₹19–₹22/km. Compare 6+1 captain seat fares for Jaipur, Agra, Manali, Nainital & Chardham Yatra.",
-    "focusKeyword": "innova crysta outstation cab fare delhi",
+    "seoTitle": "Innova Crysta Per KM Rate in Delhi (2027): ₹19/km Cab",
+    "seoDescription": "Check 2027 Innova Crysta per km rate in Delhi (₹19–₹22/km outstation, ₹4,500 local 8hr/80km). Book 6+1/7+1 AC Innova for Jaipur, Agra, Manali & Chardham.",
+    "focusKeyword": "innova per km rate in delhi",
     "secondaryKeywords": [
-      "innova crysta per km rate delhi",
+      "innova crysta per km rate in delhi",
+      "innova crysta outstation cab fare delhi",
+      "innova crysta local rental delhi 8hr 80km",
       "delhi to jaipur innova crysta fare",
       "delhi to manali innova crysta cost",
       "7 seater cab for outstation delhi"
@@ -125,6 +127,7 @@ export const guidesData: TravelGuide[] = [
         "content": "For 4 to 6 family members with suitcases, the Toyota Innova Crysta (6+1 Captain Seats or 7+1 Bench) is India's gold-standard highway and mountain SUV.",
         "bulletPoints": [
           "Innova Crysta Per-KM Rate (Outstation): ₹19 – ₹22 per km (Min. 250 km/day)",
+          "Local Delhi NCR Full-Day Package (8 Hours / 80 km): ₹4,500 – ₹5,000",
           "Driver Allowance (DA): ₹400 – ₹500 per day",
           "Toyota Innova Hycross (Hybrid): ₹22 – ₹25 per km",
           "Maruti Ertiga (Budget 6-Seater Alternative): ₹15 – ₹17 per km"
@@ -619,10 +622,13 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/guides/delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost/0.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Khatu Shyam Ji & Salasar Balaji darshan from Delhi? Check exact highway distance (275 km), Sedan/Innova/Tempo Traveller cab fare, darshan timings, and 2D/1N circuit plan.",
-    "seoTitle": "Delhi to Khatu Shyam & Salasar Cab Cost (2026–27): ₹6,500",
-    "seoDescription": "Delhi to Khatu Shyam Ji & Salasar Balaji cab fare from ₹6,500. Check 275 km NH48 route, Sedan/Innova/Tempo Traveller rates & 2D/1N darshan plan.",
+    "seoTitle": "Delhi to Khatu Shyam & Salasar (275 km): Cab & Package",
+    "seoDescription": "Delhi to Khatu Shyam Ji & Salasar Balaji distance (275 km / 680 km circuit) & 2027 tour package cab fare from ₹6,500. Sedan, Innova & Tempo Traveller rates.",
     "focusKeyword": "delhi to khatu shyam ji cab fare",
     "secondaryKeywords": [
+      "delhi to khatu shyam to salasar balaji distance",
+      "delhi to khatu shyam and salasar balaji tour package",
+      "delhi to khatu shyam tour package",
       "delhi to khatu shyam salasar balaji tour",
       "khatu shyam ji distance from delhi",
       "salasar balaji tempo traveller from delhi",
@@ -904,11 +910,16 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/kainchi-dham.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Kainchi Dham (Neem Karoli Baba Ashram) from Delhi? Check 320 km road distance, ashram darshan timings, Sedan/Innova/Tempo Traveller fare & 3D/2N Nainital packages.",
-    "seoTitle": "Delhi to Kainchi Dham Cab Cost (2026–27): ₹8,500 & Route",
-    "seoDescription": "Delhi to Kainchi Dham (Neem Karoli Baba) cab fare from ₹8,500. Check 320 km route, ashram darshan timings, Sedan/Innova/Tempo rates & 2D/3D Nainital packages.",
+    "seoTitle": "Delhi to Kainchi Dham (320 km) – Neem Karoli Cab ₹8,500",
+    "seoDescription": "Delhi to Kainchi Dham (Neem Karoli Baba Ashram) distance is 320 km (6.5–7.5 hrs). Check 2027 cab fare from ₹8,500, darshan timings & 2D/3D Nainital packages.",
     "focusKeyword": "delhi to kainchi dham cab fare",
     "secondaryKeywords": [
       "delhi to neem karoli baba distance by car",
+      "delhi se kainchi dham ki doori",
+      "delhi se neem karoli baba ki doori",
+      "दिल्ली से नीम करोली बाबा की दूरी",
+      "delhi to neemkaroli",
+      "delhi to kainchi dham tour package",
       "kainchi dham nainital tour package",
       "kainchi dham darshan timings",
       "kathgodam to kainchi dham taxi"
@@ -947,6 +958,7 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
+      "kainchi-dham-neem-karoli-baba-nainital-tour-package-3d2n",
       "nainital-tour-package-naini-lake-mall-road-3d2n",
       "uttarakhand-rishikesh-mussoorie-corbett"
     ],
@@ -2204,8 +2216,17 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/rajasthan/3.jpg",
     "category": "Itinerary",
     "excerpt": "Explore India's Golden Triangle (Delhi – Agra – Jaipur) in 4 to 5 days. Check expressway distances, private Sedan/Innova cab cost, Taj Mahal timings & packages.",
-    "seoTitle": "Golden Triangle Tour (Delhi Agra Jaipur) Cost & 5D/4N Plan",
-    "seoDescription": "Delhi Agra Jaipur Golden Triangle tour package cost, 720 km expressway route, Taj Mahal & Amer Fort sightseeing, Sedan/Innova cab & 4★ hotels.",
+    "seoTitle": "Delhi Agra Jaipur Tour Package (2027) – 5D/4N ₹14,999",
+    "seoDescription": "Book Delhi Agra Jaipur Golden Triangle tour package (3D/2N or 5D/4N) from ₹14,999. Private AC Sedan/Innova cab, verified 4★ hotels, Taj Mahal & Amer Fort.",
+    "focusKeyword": "delhi agra jaipur tour package",
+    "secondaryKeywords": [
+      "golden triangle tour package",
+      "delhi agra jaipur tour package by car",
+      "delhi agra jaipur 3 days tour package",
+      "delhi agra jaipur 5 days tour package",
+      "golden triangle tour india cost",
+      "delhi agra jaipur cab cost"
+    ],
     "contentSections": [
       {
         "heading": "Golden Triangle Highway Distances & Driving Times",
@@ -2220,6 +2241,7 @@ export const guidesData: TravelGuide[] = [
         "heading": "Golden Triangle Cab & 5D/4N Package Cost",
         "content": "Compare standalone private chauffeur cab rates against complete hotel + sightseeing + cab packages.",
         "bulletPoints": [
+          "Express 3D/2N Golden Triangle Package (1N Agra + 1N Jaipur): Starting ₹9,999 per person (or ₹10,500–₹13,500 Sedan cab-only)",
           "5D/4N Complete Package (4★ Heritage Hotels + Breakfast + Private Cab): ₹14,999 – ₹22,999 per person",
           "Private Sedan (5 Days Full Loop): ₹14,500 – ₹17,500 total (incl. tolls, state taxes & parking)",
           "Private Innova Crysta (5 Days Full Loop): ₹22,000 – ₹27,000 total"
@@ -2238,6 +2260,7 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
+      "golden-triangle-delhi-agra-jaipur-tour-package-5d4n",
       "jaipur-ranthambore-royal-tiger-safari-4d3n",
       "rajasthan-heritage-tour",
       "royal-rajasthan-heritage-desert-dunes"
@@ -3579,13 +3602,16 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/himachal-pradesh/5.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Travelling from Mumbai to Manali? Compare flying into Chandigarh (IXC) vs Delhi (DEL) vs Bhuntar (KUU), private cab transfer cost & Manali packages from ₹9,499.",
-    "seoTitle": "Mumbai to Manali Distance, Flight, Train & Package (2026)",
-    "seoDescription": "How to reach Manali from Mumbai: compare direct flights to Chandigarh/Delhi, trains, 1,920 km route time & 5D/6D packages from ₹9,499/person.",
+    "seoTitle": "Mumbai to Manali Tour Package (2027) – From ₹8,999 | Flight",
+    "seoDescription": "Book Mumbai to Manali tour package (2027) from ₹8,999/person. Compare Mumbai–Chandigarh/Delhi flights, trains, Volvo & private cab + Solang, Atal Tunnel & Sissu.",
     "focusKeyword": "mumbai to manali",
     "secondaryKeywords": [
       "mumbai to manali tour package",
+      "manali tour package from mumbai",
       "mumbai to manali distance",
-      "mumbai to manali flight and cab cost",
+      "mumbai to manali package with flight",
+      "mumbai to manali couple package",
+      "mumbai to manali volvo package",
       "how to reach manali from mumbai"
     ],
     "contentSections": [
@@ -3629,6 +3655,7 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
       "himachal-manali-solang-sissu-retreat",
       "shimla-manali-honeymoon-package-delhi-6d5n",
       "shimla-manali-kasol-tour-package-7d6n"
@@ -4063,9 +4090,19 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "https://images.unsplash.com/photo-1724432799555-6414c4a669b9?q=80&w=1200&auto=format&fit=crop",
     "category": "Cost Breakdown",
     "excerpt": "The cost of a Chardham Yatra package depends on the itinerary, travel dates, number of travellers and the level of services selected. Here is exactly what drives the price, and what’s included in your package.",
-    "seoTitle": "Chardham Yatra Package Cost 2027 – Road vs Helicopter",
-    "seoDescription": "Transparent 2027 Chardham Yatra budget guide: Haridwar road packages from ₹24,999 vs helicopter & VIP darshan options, hotel tiers & inclusions.",
+    "seoTitle": "Chardham Yatra Package 2027 Cost – Road & Heli ₹24,999",
+    "seoDescription": "Book Chardham Yatra package 2027 from Delhi or Haridwar (10D/9N & 12D/11N) from ₹24,999/person. Compare road vs helicopter cost, biometric registration & meals.",
     "contentSections": [
+      {
+        "heading": "Chardham Yatra 2027 Package Price Breakdown (Road vs Helicopter)",
+        "content": "Compare 2027 Yamunotri, Gangotri, Kedarnath & Badrinath package tiers by departure city and travel style (all-inclusive of hotels, pure-veg MAP meals, cab/Tempo Traveller, tolls & biometric registration support).",
+        "bulletPoints": [
+          "10D/9N Standard Road Package (Ex-Haridwar / Rishikesh): ₹24,500 – ₹29,500 per person (3★ hotels, MAP vegetarian meals, private/group vehicle)",
+          "12D/11N Private Family Package (Ex-Delhi NCR by Innova Crysta / Tempo Traveller): ₹28,500 – ₹38,000 per person",
+          "5D/4N or 6D/5N Luxury Chardham Yatra by Helicopter (Ex-Dehradun): ₹2,30,000 – ₹2,50,000 per person (VIP darshan & luxury stays)"
+        ],
+        "highlightQuote": "Early 2027 bookings (February–March) lock better Kedarnath/Guptkashi hotel inventory and priority Uttarakhand Yatra biometric registration."
+      },
       {
         "heading": "What Affects Your Chardham Yatra Package Cost",
         "content": "At Safar Trails, packages can be customised according to your travel requirements, preferred accommodation and transportation. The final package cost may vary based on several factors.",
@@ -4106,7 +4143,14 @@ export const guidesData: TravelGuide[] = [
       "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n",
       "chardham-yatra-premium"
     ],
-    "focusKeyword": "chardham yatra package cost from delhi",
+    "focusKeyword": "chardham yatra package 2027",
+    "secondaryKeywords": [
+      "chardham yatra package cost from delhi",
+      "char dham yatra package from haridwar 2027",
+      "chardham yatra helicopter package 2027",
+      "best time for char dham yatra 2027",
+      "chardham yatra 10 days package cost"
+    ],
     "faqs": [
       {
         "question": "How much does a Chardham Yatra package from Delhi or Haridwar cost?",

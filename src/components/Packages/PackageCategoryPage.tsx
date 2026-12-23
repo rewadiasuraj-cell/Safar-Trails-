@@ -24,9 +24,9 @@ interface CategoryMeta {
 
 export const CATEGORY_CONFIG: Record<PackageCategoryKey, CategoryMeta> = {
   winter: {
-    title: 'Winter Holiday & Snow Tour Packages 2026–2027',
+    title: 'Winter Tour Packages in India & Snow Package Holidays (2026–2027)',
     subtitle:
-      'Snowfall escapes in Kashmir (Gulmarg & heated Dal Lake houseboats), Manali Atal Tunnel & Sissu, Auli skiing, plus warm winter sun in Jaisalmer desert camps, Goa & Kerala.',
+      'Snowfall escapes in Manali (Solang Valley, Atal Tunnel & Sissu), Kashmir (Gulmarg & heated Dal Lake houseboats), Auli skiing, plus warm winter sun in Jaisalmer desert camps, Goa & Kerala — starting ₹8,999/person.',
     badge: 'Winter Specials',
     filter: (pkg) =>
       /winter|december|january|february|snow/i.test(pkg.season) ||
@@ -36,6 +36,11 @@ export const CATEGORY_CONFIG: Record<PackageCategoryKey, CategoryMeta> = {
         question: 'Which are the best winter snowfall destinations in India for December–February?',
         answer:
           'Gulmarg (Kashmir), Auli (Uttarakhand), Solang & Sissu via Atal Tunnel (Manali), Shimla-Kufri, and Tsomgo Lake (Sikkim) offer the most reliable winter snowfall.',
+      },
+      {
+        question: 'How much do winter tour packages in India cost from Delhi or Mumbai?',
+        answer:
+          'Safar Trails winter snow packages start at ₹8,999 per person for a 4D/3N Manali Snow & Atal Tunnel trip from Delhi (Volvo + heated hotel + meals + sightseeing), and ₹15,000–₹25,000 per person for private cab or Kashmir/Auli itineraries.',
       },
       {
         question: 'Are heated hotels and winter-ready cabs included in Safar Trails winter packages?',

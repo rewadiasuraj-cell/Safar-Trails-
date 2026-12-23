@@ -14,8 +14,17 @@
   "heroImage": "/content/destinations/rajasthan/3.jpg",
   "category": "Itinerary",
   "excerpt": "Explore India's Golden Triangle (Delhi – Agra – Jaipur) in 4 to 5 days. Check expressway distances, private Sedan/Innova cab cost, Taj Mahal timings & packages.",
-  "seoTitle": "Golden Triangle Tour (Delhi Agra Jaipur) Cost & 5D/4N Plan",
-  "seoDescription": "Delhi Agra Jaipur Golden Triangle tour package cost, 720 km expressway route, Taj Mahal & Amer Fort sightseeing, Sedan/Innova cab & 4★ hotels.",
+  "seoTitle": "Delhi Agra Jaipur Tour Package (2027) – 5D/4N ₹14,999",
+  "seoDescription": "Book Delhi Agra Jaipur Golden Triangle tour package (3D/2N or 5D/4N) from ₹14,999. Private AC Sedan/Innova cab, verified 4★ hotels, Taj Mahal & Amer Fort.",
+  "focusKeyword": "delhi agra jaipur tour package",
+  "secondaryKeywords": [
+    "golden triangle tour package",
+    "delhi agra jaipur tour package by car",
+    "delhi agra jaipur 3 days tour package",
+    "delhi agra jaipur 5 days tour package",
+    "golden triangle tour india cost",
+    "delhi agra jaipur cab cost"
+  ],
   "contentSections": [
     {
       "heading": "Golden Triangle Highway Distances & Driving Times",
@@ -30,6 +39,7 @@
       "heading": "Golden Triangle Cab & 5D/4N Package Cost",
       "content": "Compare standalone private chauffeur cab rates against complete hotel + sightseeing + cab packages.",
       "bulletPoints": [
+        "Express 3D/2N Golden Triangle Package (1N Agra + 1N Jaipur): Starting ₹9,999 per person (or ₹10,500–₹13,500 Sedan cab-only)",
         "5D/4N Complete Package (4★ Heritage Hotels + Breakfast + Private Cab): ₹14,999 – ₹22,999 per person",
         "Private Sedan (5 Days Full Loop): ₹14,500 – ₹17,500 total (incl. tolls, state taxes & parking)",
         "Private Innova Crysta (5 Days Full Loop): ₹22,000 – ₹27,000 total"
@@ -48,6 +58,7 @@
     }
   ],
   "relatedPackageSlugs": [
+    "golden-triangle-delhi-agra-jaipur-tour-package-5d4n",
     "jaipur-ranthambore-royal-tiger-safari-4d3n",
     "rajasthan-heritage-tour",
     "royal-rajasthan-heritage-desert-dunes"

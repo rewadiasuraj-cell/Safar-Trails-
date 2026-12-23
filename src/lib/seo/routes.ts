@@ -171,7 +171,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
     description:
       'Safar Trails (safartrails.co.in) — India\'s trusted travel agency for custom Kashmir, Manali, Rajasthan & Kerala tour packages from ₹7,500. Get a free quote!',
     keywords:
-      'Safar Trails, SafarTrails, India tour packages, holiday packages India, tour and travel agency Delhi NCR, honeymoon packages India, family tour packages, weekend getaways from Delhi, tempo traveller on rent in Delhi, Force Urbania rental Delhi, outstation cab service Delhi, Innova Crysta on rent, flight and train ticket booking Delhi, Volvo bus ticket booking, Christmas New Year tour packages, Kashmir Manali Rajasthan Kerala Goa packages',
+      'Safar Trails, SafarTrails, India tour packages, winter tour packages in India, snow package holidays, holiday packages India, tour and travel agency Delhi NCR, Manali snow package, Delhi Agra Jaipur tour package, Chardham Yatra package 2027, honeymoon packages India, family tour packages, weekend getaways from Delhi, Kainchi Dham cab fare, Khatu Shyam Salasar tour package, tempo traveller on rent in Delhi, Force Urbania rental Delhi, outstation cab service Delhi, Innova Crysta per km rate in Delhi, flight and train ticket booking Delhi, Kashmir Manali Rajasthan Kerala Goa packages',
     h1: 'Safar Trails — Custom India Tour Packages & AI Trip Planner',
     intro:
       'Safar Trails builds hand-planned holiday packages across India — Kashmir houseboats, Kerala backwaters, Himachal road trips, Rajasthan forts, Andaman beaches and the Chardham Yatra. Every itinerary starts from your dates, budget and travel style, is checked by a destination specialist, and comes with verified stays, trained drivers and 24x7 on-trip support. Travel with Trust.',
@@ -397,13 +397,108 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/winter-tour-packages',
-    title: 'Winter Holiday & Snow Tour Packages 2027 | Safar Trails',
+    title: 'Winter Tour Packages India 2027 – Snow Trips from ₹8,999',
     description:
-      'Book custom winter holiday & snowfall packages for Kashmir, Manali, Auli, Jaisalmer & Goa. Heated stays, private cabs & 24x7 WhatsApp support from ₹8,999.',
-    h1: 'Winter Holiday & Snow Tour Packages 2026–2027',
+      'Book winter tour packages in India & snow package holidays for Manali Atal Tunnel, Kashmir Gulmarg, Auli, Shimla, Jaisalmer & Goa from ₹8,999. Heated stays & cabs.',
+    keywords:
+      'winter tour packages in India, winter tour packages, snow package holidays, winter holiday packages, winter snow package holidays, winter weekend trips, winter group tour packages, winter special tour packages, Manali snow tour package from Delhi, Kashmir winter snowfall package, Auli winter skiing package',
+    h1: 'Winter Tour Packages in India & Snow Package Holidays (2026–2027)',
     intro:
-      'Curated December–March winter getaways across India: Gulmarg & Dal Lake heated houseboats, Manali Atal Tunnel & Sissu snow drives, Auli skiing, plus warm Jaisalmer desert camps and Goa beaches.',
-    priority: 0.9,
+      'Compare curated winter tour packages in India and snow package holidays for December–March: Manali Snow, Atal Tunnel & Sissu from Delhi, Kashmir Gulmarg & heated Dal Lake houseboats, Auli skiing, plus warm winter escapes in Jaisalmer desert camps, Goa & Kerala — starting ₹8,999 per person with heated stays, private cabs and 24x7 WhatsApp support.',
+    sections: [
+      {
+        heading: 'Top winter snow & holiday packages in India (2026–2027)',
+        bullets: packagesData
+          .filter(
+            (pkg) =>
+              /winter|december|january|february|snow/i.test(pkg.season) ||
+              [
+                'kashmir-winter-snow-gulmarg-holiday-5d4n',
+                'manali-snow-atal-tunnel-sissu-winter-package-4d3n',
+                'jaisalmer-jodhpur-winter-desert-camp-tour-4d3n',
+                'goa-christmas-new-year-winter-escape-4d3n',
+                'auli-himalayan-retreat',
+              ].includes(pkg.slug),
+          )
+          .map(
+            (pkg) =>
+              `${pkg.title} (${pkg.durationDays}D/${pkg.durationNights}N) — Starting ₹${pkg.startingPrice.toLocaleString('en-IN')}/person (${pkg.hotelCategory}, ${pkg.startingCity}).`,
+          ),
+      },
+      {
+        heading: 'Best snowfall vs warm winter escapes from Delhi & Mumbai',
+        bullets: [
+          'Manali Snow, Atal Tunnel & Sissu (4D/3N from ₹8,999): Solang Valley snow play, Atal Tunnel drive to frozen Sissu Waterfall, heated 3★ hotel, Volvo or private cab.',
+          'Kashmir Winter Snow & Gulmarg Holiday (5D/4N): Heated Dal Lake houseboat, Gulmarg Gondola snow slopes, Pahalgam pine valleys & private cab.',
+          'Auli Himalayan Snow & Skiing Retreat: Cable car views of Nanda Devi, beginner skiing slopes & cosy heated stays.',
+          'Warm Winter Escapes (Jaisalmer, Goa & Kerala): Thar Desert luxury camps, beachside Christmas/New Year breaks & backwater houseboats.',
+          'Group, Couple & Family Options: Customised private Innova Crysta, 12/17-seater Tempo Traveller, or Volvo + hotel winter packages.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which are the best winter snowfall destinations in India for December–February?',
+        answer:
+          'Gulmarg (Kashmir), Auli (Uttarakhand), Solang & Sissu via Atal Tunnel (Manali), Shimla-Kufri, and Tsomgo Lake (Sikkim) offer the most reliable winter snowfall.',
+      },
+      {
+        question: 'How much do winter tour packages in India cost from Delhi or Mumbai?',
+        answer:
+          'Safar Trails winter snow packages start at ₹8,999 per person for a 4D/3N Manali Snow & Atal Tunnel trip from Delhi (Volvo + heated hotel + meals + sightseeing), and ₹15,000–₹25,000 per person for private cab or Kashmir/Auli itineraries.',
+      },
+      {
+        question: 'Are heated hotels and winter-ready cabs included in Safar Trails winter packages?',
+        answer:
+          'Yes, all Kashmir, Auli, and Himachal winter packages include heated rooms/houseboats and experienced mountain drivers with snow-route coordination.',
+      },
+    ],
+    relatedLinks: [
+      ...packagesData
+        .filter(
+          (pkg) =>
+            /winter|december|january|february|snow/i.test(pkg.season) ||
+            [
+              'kashmir-winter-snow-gulmarg-holiday-5d4n',
+              'manali-snow-atal-tunnel-sissu-winter-package-4d3n',
+              'jaisalmer-jodhpur-winter-desert-camp-tour-4d3n',
+              'goa-christmas-new-year-winter-escape-4d3n',
+              'auli-himalayan-retreat',
+            ].includes(pkg.slug),
+        )
+        .map((pkg) => ({ label: pkg.title, href: `/tour-packages/${pkg.slug}` })),
+      {
+        label: 'Best Snowfall Destinations in India (Winter 2026–2027 Guide)',
+        href: '/guides/best-snowfall-destinations-india-winter-2026-2027',
+      },
+      {
+        label: 'Manali Snowfall Best Time & Package Cost Guide',
+        href: '/guides/manali-snowfall-best-time-package-cost-guide',
+      },
+      {
+        label: 'Mumbai to Manali Tour Package Cost & Route Guide',
+        href: '/guides/mumbai-to-manali-tour-package-cost-route',
+      },
+    ],
+    extraSchema: () => [
+      itemListSchema(
+        'Safar Trails Winter Tour Packages in India',
+        packagesData
+          .filter(
+            (pkg) =>
+              /winter|december|january|february|snow/i.test(pkg.season) ||
+              [
+                'kashmir-winter-snow-gulmarg-holiday-5d4n',
+                'manali-snow-atal-tunnel-sissu-winter-package-4d3n',
+                'jaisalmer-jodhpur-winter-desert-camp-tour-4d3n',
+                'goa-christmas-new-year-winter-escape-4d3n',
+                'auli-himalayan-retreat',
+              ].includes(pkg.slug),
+          )
+          .map((pkg) => ({ name: pkg.title, url: `/tour-packages/${pkg.slug}` })),
+      ),
+    ],
+    priority: 0.95,
     changefreq: 'weekly',
   },
   {
