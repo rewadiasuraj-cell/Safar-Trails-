@@ -2129,6 +2129,76 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "best-travel-agency-in-dwarka-west-delhi-tour-packages",
+    "destinationSlug": "himachal-pradesh",
+    "destinationName": "New Delhi",
+    "title": "Best Travel Agency in Dwarka & West Delhi for Custom India Tours, Cabs & Flights (2027)",
+    "subtitle": "Visit Safar Trails near Dwarka Mor Metro (Pillar No. 786, New Delhi 110059) — GST-registered travel desk for India & global holidays, flight tickets & outstation cabs.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/hero-india-collage.jpg",
+    "category": "Blog",
+    "focusKeyword": "best travel agency in dwarka delhi",
+    "secondaryKeywords": [
+      "travel agency in dwarka mor",
+      "tour and travel agency in west delhi",
+      "travel agent near dwarka mor metro",
+      "flight ticket booking agency in dwarka delhi",
+      "tempo traveller rental in dwarka delhi"
+    ],
+    "excerpt": "Looking for a trusted, GST-registered travel agency in Dwarka or West Delhi? Compare custom India tour packages, flight booking, Innova Crysta & Tempo Traveller rentals at Safar Trails (Dwarka Mor).",
+    "seoTitle": "Best Travel Agency in Dwarka & West Delhi (2027) | Safar Trails",
+    "seoDescription": "Visit Safar Trails in Dwarka Mor, New Delhi (GST Registered) for custom Kashmir, Manali, Chardham & international tours, flight tickets & outstation cabs.",
+    "contentSections": [
+      {
+        "heading": "Why Families in Dwarka, Janakpuri & West Delhi Prefer a Local Verified Travel Desk",
+        "content": "Booking a ₹40,000–₹2,00,000 family holiday or group flight online often leaves you stuck with automated chatbots when a flight reschedules or a mountain highway closes. Working with a physical, GST-registered travel agency in Dwarka Mor gives you face-to-face accountability, written tax-inclusive quotes, and 24x7 human WhatsApp support.",
+        "bulletPoints": [
+          "Office Location: First Floor, Plot No. 02, Pillar No. 786, Jai Bharat Enclave, Bhagwati Garden, Dwarka Mor, New Delhi – 110059 (walking distance from Dwarka Mor Metro)",
+          "Verified GST Registration: GSTIN 07DDIPR8156Q2ZG (proper GST invoices for corporate & group bookings)",
+          "Direct Helpline & WhatsApp: +91 80766 65782 (30-minute custom itinerary turnaround)",
+          "Doorstep Cab Pickup: Dwarka Sectors 1–23, Uttam Nagar, Janakpuri, Vikaspuri, Rajouri Garden, Gurugram & IGI Airport"
+        ]
+      },
+      {
+        "heading": "Services Available at Safar Trails Dwarka Mor Travel Desk",
+        "content": "Whether you need a 2-day spiritual cab trip, a winter snowfall honeymoon, or 15 wedding flight tickets, everything is coordinated under one roof.",
+        "bulletPoints": [
+          "Custom India Holiday Packages (from ₹7,499/person): Kashmir, Manali, Shimla, Auli, Rajasthan, Golden Triangle, Kerala, Goa & Andaman",
+          "Spiritual & Pilgrimage Circuits: Chardham Yatra 2027 (Road & Helicopter), Kainchi Dham (Neem Karoli Baba), Khatu Shyam Ji & Salasar Balaji, Ayodhya–Varanasi",
+          "International Holidays: Dubai, Bali, Thailand & Vietnam with visa & airport transfer assistance",
+          "Outstation Cabs & Tempo Travellers: AC Sedan (₹11/km), Ertiga (₹14/km), Toyota Innova Crysta (₹18–₹22/km), 12/17-Seater Tempo Traveller & Force Urbania",
+          "Domestic, International & Group Flight Tickets (9+ pax): Corporate, wedding & family group airfares with GST billing"
+        ],
+        "highlightQuote": "Every Safar Trails quote lists hotels, vehicle type, tolls, state taxes, and GST upfront — zero hidden charges on the ground."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
+      "kashmir-winter-snow-gulmarg-holiday-5d4n",
+      "golden-triangle-delhi-agra-jaipur-tour-package-5d4n"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Safar Trails office located in Dwarka, New Delhi?",
+        "answer": "Safar Trails is located at First Floor, Plot No. 02, Pillar No. 786, Jai Bharat Enclave, Bhagwati Garden, Dwarka Mor, New Delhi – 110059, easily accessible from Dwarka Mor Metro Station."
+      },
+      {
+        "question": "Does Safar Trails provide doorstep cab pickup in Dwarka Sectors and West Delhi?",
+        "answer": "Yes! All outstation Sedans, Innova Crystas, and 12–26 seater Tempo Travellers offer doorstep pickup across Dwarka Sectors 1–23, Janakpuri, Vikaspuri, Uttam Nagar, Gurugram, Noida, and IGI Airport."
+      },
+      {
+        "question": "Can I get a GST invoice for corporate flights or group tour bookings?",
+        "answer": "Yes, Safar Trails is GST registered (GSTIN: 07DDIPR8156Q2ZG) and issues proper GST invoices for domestic/international flights, corporate offsites, and group cab/tour bookings."
+      }
+    ]
+  },
+  {
     "slug": "best-winter-holiday-destinations-india-december-january",
     "destinationSlug": "jaisalmer",
     "destinationName": "Jaisalmer",
@@ -2402,6 +2472,138 @@ export const guidesData: TravelGuide[] = [
       {
         "question": "What is the cab cost from Delhi to Auli and Chopta?",
         "answer": "A 5-day round-trip AC Sedan from Delhi to Auli & Chopta starts around ₹18,500–₹21,500, while an Innova Crysta costs ₹26,500–₹31,000 depending on snow conditions."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-ayodhya-varanasi-prayagraj-tour-package-cab-cost",
+    "destinationSlug": "varanasi",
+    "destinationName": "Varanasi & Ayodhya",
+    "title": "Delhi to Ayodhya, Varanasi & Prayagraj Tour Package Cost (2027): Train, Flight & Cab",
+    "subtitle": "Complete 5D/4N Shri Ram Mandir Ayodhya, Kashi Vishwanath Varanasi & Triveni Sangam Prayagraj family pilgrimage guide with exact 2027 pricing.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "category": "Cost Breakdown",
+    "focusKeyword": "delhi to ayodhya varanasi tour package",
+    "secondaryKeywords": [
+      "ayodhya varanasi prayagraj 5 days tour package cost",
+      "delhi to ayodhya ram mandir tour package 2027",
+      "delhi to ayodhya cab fare innova crysta",
+      "varanasi ayodhya prayagraj family pilgrimage package",
+      "delhi to ayodhya vande bharat tour package"
+    ],
+    "excerpt": "Planning Shri Ram Mandir Ayodhya, Kashi Vishwanath Varanasi & Triveni Sangam Prayagraj from Delhi in 2027? Compare 5D/4N family tour packages (from ₹14,999), Vande Bharat/flight options & private cab fares.",
+    "seoTitle": "Delhi to Ayodhya, Varanasi & Prayagraj Tour (2027) ₹14,999",
+    "seoDescription": "Book 5D/4N Delhi to Ayodhya Ram Mandir, Varanasi Kashi Vishwanath & Prayagraj Sangam tour from ₹14,999. Clean family hotels, private AC cab & darshan help.",
+    "contentSections": [
+      {
+        "heading": "2027 Delhi to Ayodhya–Varanasi–Prayagraj Package & Cab Cost",
+        "content": "With the Agra–Lucknow & Purvanchal Expressways plus direct Vande Bharat trains and flights to Ayodhya (AYJ) and Varanasi (VNS), covering Uttar Pradesh's sacred spiritual triangle is comfortable for senior citizens and families.",
+        "bulletPoints": [
+          "5D/4N Complete Pilgrimage Package (Ex-Ayodhya / Varanasi, 3★/4★ Hotels + Pure-Veg Breakfast & Dinner + Private AC Cab): Starting ₹14,999 – ₹19,999 per person",
+          "Private AC Sedan (5D/4N Ex-Delhi Full Expressway Circuit ~1,750 km): ₹22,000 – ₹25,500 total cab",
+          "Private Toyota Innova Crysta (6+1 Family SUV, 5D/4N Ex-Delhi): ₹33,000 – ₹38,500 total cab",
+          "12-Seater AC Tempo Traveller (Joint Family / Senior Group, 5D/4N): ₹45,000 – ₹52,000 total vehicle"
+        ],
+        "highlightQuote": "For senior citizens travelling from Delhi, we recommend taking the Vande Bharat Express or direct flight to Ayodhya (AYJ) and returning from Varanasi (VNS), with our private Innova Crysta handling all local & intercity transfers."
+      },
+      {
+        "heading": "Ideal 5-Day / 4-Night Sacred Triangle Itinerary",
+        "content": "Designed with senior-friendly pacing, early-morning temple darshan slots, and evening Ganga Aarti seating.",
+        "bulletPoints": [
+          "Day 1 (Ayodhya Arrival): Arrive Ayodhya via flight/train/expressway → Check in → Evening Saryu River Aarti & Ram Ki Paidi.",
+          "Day 2 (Shri Ram Mandir → Prayagraj): Early morning Shri Ram Janmabhoomi Mandir, Hanuman Garhi & Kanak Bhawan darshan → Drive to Prayagraj (~170 km / 3.5 hrs) → Overnight Prayagraj.",
+          "Day 3 (Triveni Sangam → Varanasi): Morning holy bath & boat ride at Triveni Sangam, Bade Hanuman Ji Temple → Drive to Varanasi (~125 km / 2.5 hrs) → Evening Dashashwamedh Ghat Ganga Aarti.",
+          "Day 4 (Kashi Vishwanath & Sarnath): Early morning Kashi Vishwanath Corridor darshan, Kal Bhairav, Sankat Mochan & afternoon Sarnath Buddhist stupas → Overnight Varanasi.",
+          "Day 5 (Departure): Morning boat ride past historic ghats, breakfast & drop at Varanasi Airport (VNS) / Railway Station (or return drive to Delhi)."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "varanasi-ayodhya-prayagraj-spiritual-tour-5d4n",
+      "khatu-shyam-ji-salasar-balaji-jaipur-tour-package-3d2n",
+      "mathura-vrindavan-agra-taj-mahal-tour-package-3d2n"
+    ],
+    "faqs": [
+      {
+        "question": "How many days are needed to cover Ayodhya, Prayagraj and Varanasi together?",
+        "answer": "5 Days / 4 Nights (1N Ayodhya, 1N Prayagraj, 2N Varanasi) is the ideal comfortable duration for families and senior citizens to complete Shri Ram Mandir, Triveni Sangam, and Kashi Vishwanath without rushing."
+      },
+      {
+        "question": "Are Sugam Darshan / Aarti slots booked online for Ayodhya Ram Mandir?",
+        "answer": "Yes, free Sugam Darshan and Aarti passes are released on the official Shri Ram Janmabhoomi Teerth Kshetra portal. Safar Trails guides guests on registration windows and plans early-morning temple drop timings."
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-gulmarg-kashmir-snow-package-2027-cost",
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "Delhi to Gulmarg & Kashmir Winter Snow Package 2027: Flight, Gondola & Cost",
+    "subtitle": "Complete 5D/4N Kashmir winter snow itinerary from Delhi (DEL → SXR): heated Dal Lake houseboat, Gulmarg Gondola Phase 1 & 2, Pahalgam & chained 4x4 cab costs.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/kashmir/1.jpg",
+    "category": "Cost Breakdown",
+    "focusKeyword": "gulmarg snow tour package from delhi 2027",
+    "secondaryKeywords": [
+      "delhi to kashmir winter snow package cost",
+      "gulmarg gondola ticket price 2027",
+      "kashmir snowfall package from delhi with flight",
+      "srinagar gulmarg pahalgam 5 days winter itinerary",
+      "heated houseboat in dal lake winter cost"
+    ],
+    "excerpt": "Planning a 2027 winter snowfall trip from Delhi to Gulmarg & Kashmir? Check exact 5D/4N land package prices (from ₹16,499), DEL–SXR flight costs, Gondola tickets, and Tangmarg 4x4 snow cab rules.",
+    "seoTitle": "Delhi to Gulmarg Kashmir Snow Package (2027) – ₹16,499",
+    "seoDescription": "Book 5D/4N Delhi to Gulmarg & Kashmir winter snow package from ₹16,499. Includes heated Dal Lake houseboat, Srinagar pickup, Gondola guidance & Pahalgam.",
+    "contentSections": [
+      {
+        "heading": "2027 Delhi to Gulmarg & Kashmir Winter Package Cost Breakdown",
+        "content": "Direct 90-minute flights from Delhi (DEL) to Srinagar (SXR) make Kashmir the most luxurious snowfall holiday in India between mid-December and March.",
+        "bulletPoints": [
+          "5D/4N Kashmir Winter Snow Land Package (Ex-Srinagar): Starting ₹16,499 – ₹22,999 per person (centrally heated 3★/4★ hotels + 1N heated Dal Lake houseboat + breakfast & dinner + private cab)",
+          "Return Delhi (DEL) – Srinagar (SXR) Direct Flights: ₹6,500 – ₹11,500 per person (book 3–4 weeks early for lowest winter fares)",
+          "Gulmarg Gondola Tickets (Official J&K Cable Car): Phase 1 (Kongdoori) ~₹810 | Phase 2 (Apharwat Peak, 13,050 ft) ~₹1,010 per person",
+          "Tangmarg to Gulmarg Chained 4x4 Snow Cab (when highway has heavy snow): ₹2,500 – ₹3,500 per vehicle (shared or private)"
+        ],
+        "highlightQuote": "Always book Gulmarg Gondola Phase 1 & 2 tickets 2–3 weeks in advance on the official portal — walk-in counters are completely discontinued."
+      },
+      {
+        "heading": "Ideal 5D/4N Delhi to Kashmir Winter Snow Itinerary",
+        "content": "Balanced for couples and families with comfortable heating, shikara rides, and dedicated full-day snow play in Gulmarg.",
+        "bulletPoints": [
+          "Day 1: Morning flight Delhi → Srinagar → Private pickup → Check into heated Dal Lake houseboat → Sunset Shikara ride & Boulevard Road.",
+          "Day 2: Full-day Gulmarg snow excursion → Gulmarg Gondola Phase 1 & 2, skiing/snowboarding & ATV rides → Return to Srinagar or overnight Gulmarg.",
+          "Day 3: Drive to Pahalgam via Pampore saffron fields & Awantipora ruins → Betaab Valley & Aru Valley winter pine landscapes → Overnight Pahalgam.",
+          "Day 4: Return to Srinagar → Mughal Gardens (Nishat & Shalimar), Shankaracharya Temple & Lal Chowk Kashmiri Pashmina/saffron shopping.",
+          "Day 5: Breakfast & private transfer to Srinagar Airport (SXR) for your afternoon flight back to Delhi."
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-winter-snow-gulmarg-holiday-5d4n",
+      "kashmir-escape-houseboat-bliss",
+      "kashmir-honeymoon-package-luxury-houseboat"
+    ],
+    "faqs": [
+      {
+        "question": "Which month has the best snowfall in Gulmarg in 2027?",
+        "answer": "Mid-December through late February offers the thickest powder snowfall in Gulmarg, while March still has deep snow at Kongdoori and Apharwat Peak with brighter sunny skies."
+      },
+      {
+        "question": "Are rooms and Dal Lake houseboats heated in winter?",
+        "answer": "Yes. Safar Trails specifically books centrally heated hotels (or Bukhari/electric-blanket equipped deluxe houseboats) in Srinagar, Gulmarg, and Pahalgam so families and kids stay warm at night."
       }
     ]
   },
