@@ -2152,7 +2152,7 @@ export const guidesData: TravelGuide[] = [
       "tempo traveller rental in dwarka delhi"
     ],
     "excerpt": "Looking for a trusted, GST-registered travel agency in Dwarka or West Delhi? Compare custom India tour packages, flight booking, Innova Crysta & Tempo Traveller rentals at Safar Trails (Dwarka Mor).",
-    "seoTitle": "Best Travel Agency in Dwarka & West Delhi (2027) | Safar Trails",
+    "seoTitle": "Best Travel Agency in Dwarka & West Delhi (2027) – Tours",
     "seoDescription": "Visit Safar Trails in Dwarka Mor, New Delhi (GST Registered) for custom Kashmir, Manali, Chardham & international tours, flight tickets & outstation cabs.",
     "contentSections": [
       {
@@ -2301,7 +2301,7 @@ export const guidesData: TravelGuide[] = [
     ],
     "excerpt": "Landing at Chandigarh Airport (IXC) or Railway Station for Manali? Check 2027 Chandigarh to Manali cab fare (Sedan ₹4,800+, Innova Crysta ₹7,500+), 6.5-hr tunnel route & 4D/3N snow packages.",
     "seoTitle": "Chandigarh to Manali Cab Fare (2027): ₹4,800 Taxi & Tour",
-    "seoDescription": "Check 2027 Chandigarh to Manali cab fare (295 km / 6.5 hrs) — Sedan from ₹4,800, Innova Crysta ₹7,500, Tempo Traveller & 4D/3N snow packages from ₹9,999.",
+    "seoDescription": "2027 Chandigarh to Manali cab fare (295 km / 6.5 hrs): Sedan ₹4,800, Innova Crysta ₹7,500, Tempo Traveller & 4D/3N snow packages from ₹9,999.",
     "contentSections": [
       {
         "heading": "Chandigarh to Manali Distance, New Tunnel Route & Travel Time",
@@ -2632,7 +2632,7 @@ export const guidesData: TravelGuide[] = [
     ],
     "excerpt": "Combine Khatu Shyam Ji, Salasar Balaji & Jaipur Pink City in one comfortable 3D/2N road trip from Delhi NCR. Check 2027 cab-only fares (₹10,500+) and complete hotel + cab packages.",
     "seoTitle": "Delhi to Khatu Shyam, Salasar & Jaipur 3D/2N Tour (2027)",
-    "seoDescription": "Book 3D/2N Delhi to Khatu Shyam Ji, Salasar Balaji & Jaipur tour package. Check 760 km route, Sedan/Innova/Tempo Traveller cab cost & 3★/4★ hotel packages.",
+    "seoDescription": "Book 3D/2N Delhi to Khatu Shyam Ji, Salasar Balaji & Jaipur tour (760 km). Sedan/Innova/Tempo cab rates & 3★/4★ hotel packages from ₹7,999.",
     "contentSections": [
       {
         "heading": "Why Combine Khatu Shyam Ji, Salasar Balaji & Jaipur in 3 Days?",
@@ -3123,7 +3123,7 @@ export const guidesData: TravelGuide[] = [
     ],
     "excerpt": "Confused between Delhi to Manali AC Volvo bus (₹8,999 package) vs Private Cab (₹13,500+ total)? Compare exact 2027 costs for 2, 4, and 6+ travellers, comfort, and sightseeing flexibility.",
     "seoTitle": "Delhi to Manali Volvo vs Cab Cost (2027): ₹8,999 Guide",
-    "seoDescription": "Compare 2027 Delhi to Manali AC Volvo package (from ₹8,999/person) vs Private Sedan/Innova Crysta cab (₹13,500–₹24,000). Best option for couples & families.",
+    "seoDescription": "Compare 2027 Delhi to Manali AC Volvo package (from ₹8,999) vs Private Sedan/Innova cab (₹13,500–₹24,000). Best option for couples & families.",
     "contentSections": [
       {
         "heading": "Quick Verdict: Volvo vs Private Cab from Delhi to Manali",
@@ -3307,7 +3307,7 @@ export const guidesData: TravelGuide[] = [
     ],
     "excerpt": "Planning a 6D/5N Shimla & Manali snow trip from Delhi? Check 2027 package prices (from ₹15,499/person), day-wise Kufri–Solang–Atal Tunnel itinerary, and Sedan/Innova/Tempo cab costs.",
     "seoTitle": "Shimla Manali Tour Package from Delhi (2027): 6D ₹15,499",
-    "seoDescription": "Book 6D/5N Delhi to Shimla & Manali winter snow package from ₹15,499/person. Includes heated 3★/4★ hotels, Kufri, Solang Valley, Atal Tunnel & private cab.",
+    "seoDescription": "Book 6D/5N Delhi to Shimla & Manali snow package from ₹15,499/person. Heated 3★/4★ hotels, Kufri, Solang Valley, Atal Tunnel & private cab.",
     "contentSections": [
       {
         "heading": "2027 Shimla & Manali 6D/5N Package Price Breakdown (Ex-Delhi)",
