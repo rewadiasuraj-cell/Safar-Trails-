@@ -1391,6 +1391,83 @@ export const packagesData: Package[] = [
     "displayOrder": 4
   },
   {
+    "id": "pkg-kainchi-dham-nainital-2d1n",
+    "displayOrder": 5,
+    "slug": "kainchi-dham-neem-karoli-baba-weekend-darshan-package-2d1n",
+    "title": "Kainchi Dham (Neem Karoli Baba) & Nainital Express Package (2D/1N)",
+    "destination": "Kainchi Dham & Nainital",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 5499,
+    "originalPrice": 6999,
+    "tripType": [
+      "Spiritual",
+      "Family",
+      "Weekend"
+    ],
+    "hotelCategory": "Standard 3★",
+    "ratings": 4.9,
+    "reviewCount": 78,
+    "startingCity": "Delhi NCR",
+    "bestFor": "Delhi NCR Weekend Devotees, Families & Senior Citizens",
+    "heroImage": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/kainchi-dham.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/kainchi-dham.jpg",
+        "caption": "Shri Kainchi Dham Ashram (Neem Karoli Baba Temple)"
+      },
+      {
+        "src": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/lake-valley-view.jpg",
+        "caption": "Naini Lake & Kumaon Hills, Nainital"
+      }
+    ],
+    "overview": "A crisp 2-Day / 1-Night spiritual weekend tour from Delhi NCR to Shri Kainchi Dham (Neem Karoli Baba Ashram) and Naini Lake — timed for peaceful early-morning darshan before weekend crowds, with verified 3★ hotel stay, meals, private AC cab, highway tolls, and 24x7 WhatsApp support.",
+    "highlights": [
+      "Early-morning darshan at Shri Kainchi Dham Ashram (Neem Karoli Baba Mandir)",
+      "Evening Naini Lake boating, Naina Devi Temple & Mall Road walk",
+      "Optional stop at Golu Devta Temple (Ghorakhal) or Bhimtal Lake",
+      "Door-to-door pickup from Delhi, Noida, Gurugram, Faridabad & Ghaziabad"
+    ],
+    "inclusions": [
+      "1 Night verified 3★ hotel stay in Nainital, Bhimtal, or Bhowali (twin/family sharing).",
+      "Daily Breakfast & Dinner.",
+      "Private AC Sedan (Dzire/Aura), Innova Crysta, or 12/17-Seater Tempo Traveller for the full ~660 km Delhi–Nainital–Kainchi Dham–Delhi circuit.",
+      "Highway tolls, Uttarakhand green tax, parking & driver allowance (including tax)."
+    ],
+    "exclusions": [
+      "Naini Lake boating tickets, personal temple offerings, and lunches."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi NCR to Nainital / Bhimtal (310 km)",
+        "location": "Nainital / Bhimtal",
+        "description": "Early 5:30 AM pickup from Delhi NCR via Hapur–Moradabad–Haldwani. Check in at your verified Nainital or Bhimtal hotel by early afternoon. Visit Naina Devi Temple, enjoy sunset boating on Naini Lake, and stroll along Mall Road. Dinner and overnight stay."
+      },
+      {
+        "dayNumber": 2,
+        "title": "Early-Morning Kainchi Dham Darshan & Return to Delhi (320 km)",
+        "location": "Kainchi Dham / Delhi",
+        "description": "Depart early at 6:30 AM for peaceful morning darshan at Shri Kainchi Dham Ashram (Neem Karoli Baba Mandir) before peak traffic builds. Optional visit to Golu Devta Temple (Ghorakhal), followed by comfortable highway return to Delhi NCR by evening."
+      }
+    ],
+    "season": "Year-round (Peak: Winter, Weekends & New Year)",
+    "faqs": [
+      {
+        "question": "Can we complete Kainchi Dham and Nainital comfortably in 2 days from Delhi?",
+        "answer": "Yes. Driving to Nainital/Bhimtal on Day 1 and visiting Kainchi Dham early at 7:00 AM on Day 2 is the smoothest 2-day plan, avoiding Bhowali–Kainchi weekend traffic."
+      },
+      {
+        "question": "How much does a 2D/1N Kainchi Dham package or cab-only trip cost from Delhi?",
+        "answer": "Our all-inclusive 2D/1N package (private cab + verified 3★ hotel + breakfast & dinner + tolls + GST) starts at ₹5,499/person (4-pax sharing). Cab-only 2D/1N AC Sedan starts at ₹8,500."
+      }
+    ],
+    "seoTitle": "Kainchi Dham & Nainital 2D/1N Package – ₹5,499",
+    "seoDescription": "Book 2D/1N Delhi to Kainchi Dham (Neem Karoli Baba) & Nainital weekend darshan package from ₹5,499/person with hotel, meals & private AC cab."
+  },
+  {
     "id": "pkg-royal-rajasthan",
     "slug": "royal-rajasthan-heritage-desert-dunes",
     "displayOrder": 5,
@@ -1724,6 +1801,89 @@ export const packagesData: Package[] = [
     "seoDescription": "Book complete 7D/6N Royal Rajasthan tour package starting ₹18,999/person. Includes heritage palace stays, Jaisalmer desert camp safari & private AC cab.",
     "isFeatured": true,
     "isPopular": true
+  },
+  {
+    "id": "pkg-shimla-kufri-snow-3d2n",
+    "displayOrder": 5,
+    "slug": "shimla-kufri-winter-snowfall-weekend-package-3d2n",
+    "title": "Shimla & Kufri Winter Snowfall Weekend Package (3D/2N)",
+    "destination": "Shimla & Kufri",
+    "destinationSlug": "himachal-pradesh",
+    "state": "Himachal Pradesh",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 7999,
+    "originalPrice": 10499,
+    "tripType": [
+      "Family",
+      "Couple",
+      "Weekend"
+    ],
+    "hotelCategory": "Standard 3★",
+    "ratings": 4.9,
+    "reviewCount": 74,
+    "startingCity": "Delhi NCR",
+    "bestFor": "Delhi NCR Families, Couples & First-Time Snow Travellers",
+    "heroImage": "/content/destinations/himachal-pradesh/1.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/destinations/himachal-pradesh/1.jpg",
+        "caption": "Winter Pine Hills & Snow Views in Shimla & Kufri"
+      },
+      {
+        "src": "/content/destinations/himachal-pradesh/5.jpg",
+        "caption": "Snowfall Valley & Himalayan Peaks, Himachal Pradesh"
+      }
+    ],
+    "overview": "Enjoy a hassle-free 3-Day / 2-Night winter snowfall getaway from Delhi NCR to Shimla, Kufri, and Narkanda — featuring heated 3★/4★ mountain stays, daily breakfast & dinner, Christ Church & Mall Road evening walk, Kufri snow slopes, and a dedicated private AC cab with experienced hill drivers.",
+    "highlights": [
+      "Kufri winter snow point, Mahasu Peak & optional Narkanda snow excursion",
+      "Shimla Mall Road, The Ridge, Christ Church & Jakhoo Temple ropeway",
+      "Verified heated 3★/4★ hotels with warm mountain hospitality",
+      "Private AC Sedan, Innova Crysta, or 12-Seater Tempo Traveller from Delhi NCR"
+    ],
+    "inclusions": [
+      "2 Nights verified heated 3★ hotel stay in Shimla/Kufri (twin/family sharing).",
+      "Daily Breakfast & Dinner (2 Breakfasts, 2 Dinners).",
+      "Private AC cab for Delhi–Shimla–Kufri–Delhi highway & local sightseeing.",
+      "Highway tolls, Himachal green tax, parking & driver allowance (including tax)."
+    ],
+    "exclusions": [
+      "Snow adventure activities (skiing/tubing/pony rides), Jakhoo ropeway tickets & lunches."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi NCR to Shimla via Chandigarh (350 km)",
+        "location": "Shimla",
+        "description": "Morning pickup from Delhi NCR (~6:00 AM) via Karnal–Ambala–Pinjore–Solan. Arrive Shimla by afternoon, check into your heated hotel, and enjoy an evening stroll along Mall Road, The Ridge, and Christ Church. Dinner and overnight stay."
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kufri Snow Slopes, Green Valley & Jakhoo Temple",
+        "location": "Kufri / Shimla",
+        "description": "After breakfast, drive to Kufri (16 km) via Green Valley for winter snow play, Himalayan views, and optional snow skiing/Narkanda drive. Return to Shimla for Jakhoo Temple and Lakkar Bazaar shopping. Overnight stay in Shimla."
+      },
+      {
+        "dayNumber": 3,
+        "title": "Shimla to Delhi NCR Return Drive (350 km)",
+        "location": "New Delhi",
+        "description": "After breakfast, check out and enjoy a scenic mountain descent back to Delhi NCR, dropping you at your home, airport, or railway station by evening."
+      }
+    ],
+    "season": "December – February (Peak Winter Snowfall)",
+    "faqs": [
+      {
+        "question": "When is the best time to see snowfall in Shimla and Kufri?",
+        "answer": "Late December through February offers the highest snowfall probability in Kufri, Mashobra, and Narkanda, just 7.5 hours by road from Delhi NCR."
+      },
+      {
+        "question": "Are room heaters and winter-ready hill drivers included?",
+        "answer": "Yes. Safar Trails pairs you with verified heated stays in Shimla/Kufri and experienced mountain drivers comfortable on winter hill roads."
+      }
+    ],
+    "seoTitle": "Shimla & Kufri Winter Snow Package 3D/2N – ₹7,999",
+    "seoDescription": "Book 3D/2N Shimla & Kufri winter snowfall weekend package from Delhi starting ₹7,999/person with heated hotel, meals & private AC cab."
   },
   {
     "id": "pkg-amritsar-dharamshala-dalhousie-6d5n",
