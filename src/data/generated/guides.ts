@@ -910,8 +910,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/kainchi-dham.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Kainchi Dham (Neem Karoli Baba Ashram) from Delhi? Check 320 km road distance, ashram darshan timings, Sedan/Innova/Tempo Traveller fare & 3D/2N Nainital packages.",
-    "seoTitle": "Delhi to Kainchi Dham (320 km) – Neem Karoli Cab ₹8,500",
-    "seoDescription": "Delhi to Kainchi Dham (Neem Karoli Baba Ashram) distance is 320 km (6.5–7.5 hrs). Check 2027 cab fare from ₹8,500, darshan timings & 2D/3D Nainital packages.",
+    "seoTitle": "Delhi to Neem Karoli Baba Kainchi Dham: Distance & Cab",
+    "seoDescription": "Delhi to Neem Karoli Baba (Kainchi Dham) distance: 320 km (6.5 hrs). Check 2027 darshan timings, AC Sedan/Innova cab fare from ₹8,500 & Nainital packages.",
     "focusKeyword": "delhi to kainchi dham cab fare",
     "secondaryKeywords": [
       "delhi to neem karoli baba distance by car",
@@ -4101,7 +4101,7 @@ export const guidesData: TravelGuide[] = [
     "category": "Cost Breakdown",
     "excerpt": "Travelling from Mumbai to Manali? Compare flying into Chandigarh (IXC) vs Delhi (DEL) vs Bhuntar (KUU), private cab transfer cost & Manali packages from ₹9,499.",
     "seoTitle": "Mumbai to Manali Tour Package (2027) – From ₹8,999 | Flight",
-    "seoDescription": "Book Mumbai to Manali tour package (2027) from ₹8,999/person. Compare Mumbai–Chandigarh/Delhi flights, trains, Volvo & private cab + Solang, Atal Tunnel & Sissu.",
+    "seoDescription": "Book Mumbai to Manali tour package (2027) from ₹8,999/person. Compare Chandigarh/Delhi flights, trains, Volvo & cab + Solang, Atal Tunnel & Sissu.",
     "focusKeyword": "mumbai to manali",
     "secondaryKeywords": [
       "mumbai to manali tour package",
@@ -4435,7 +4435,7 @@ export const guidesData: TravelGuide[] = [
       "Kashmir tourism"
     ],
     "robots": "index, follow",
-    "canonical": "https://safartrails.co.in/guides/best-places-to-visit-in-kashmir-first-trip/",
+    "canonical": "https://safartrails.co.in/guides/best-places-to-visit-in-kashmir-first-trip",
     "faqs": [
       {
         "question": "How many days are ideal for a first-time Kashmir trip?",

@@ -94,6 +94,15 @@ function applyHead(template: string, seo: RouteSeo): string {
     html = replaceTag(html, pattern, replacement);
   }
 
+  // Only the homepage renders /hero-india-collage.jpg; preloading it on all
+  // other routes wastes mobile bandwidth and delays their own LCP image.
+  if (seo.path !== '/') {
+    html = html.replace(
+      /\s*<link\s+rel="preload"\s+as="image"\s+href="\/hero-india-collage\.jpg"[^>]*>\s*/i,
+      '\n    ',
+    );
+  }
+
   // Swap the site-wide graph for this route's graph.
   html = html.replace(
     /<script type="application\/ld\+json">[\s\S]*?<\/script>/,
@@ -156,8 +165,8 @@ function renderBody(seo: RouteSeo): string {
 
 const PRERENDER_STYLE = `<style>
   .prerendered-content{max-width:900px;margin:0 auto;padding:6rem 1.25rem 4rem;font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;color:#1E293B;line-height:1.65}
-  .prerendered-content h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.75rem,4vw,2.5rem);line-height:1.2;color:#0A0A0A;margin:0 0 1rem}
-  .prerendered-content h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.25rem,3vw,1.6rem);color:#0A0A0A;margin:2rem 0 .75rem}
+  .prerendered-content h1{font-family:'Outfit',-apple-system,BlinkMacSystemFont,sans-serif;font-size:clamp(1.75rem,4vw,2.5rem);line-height:1.2;color:#0A0A0A;margin:0 0 1rem}
+  .prerendered-content h2{font-family:'Outfit',-apple-system,BlinkMacSystemFont,sans-serif;font-size:clamp(1.25rem,3vw,1.6rem);color:#0A0A0A;margin:2rem 0 .75rem}
   .prerendered-content h3{font-size:1.05rem;color:#0A0A0A;margin:1.25rem 0 .35rem}
   .prerendered-content p{margin:0 0 1rem}
   .prerendered-content ul{margin:0 0 1rem;padding-left:1.25rem}

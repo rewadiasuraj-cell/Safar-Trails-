@@ -1743,7 +1743,7 @@ export const packagesData: Package[] = [
         "answer": "Yes! We offer both Amritsar/Pathankot pickup (for Vande Bharat/flight guests) and complete door-to-door private cab pickup from Delhi NCR."
       }
     ],
-    "seoTitle": "Amritsar, Dharamshala & Dalhousie Tour 6D/5N from ₹15,999 | Safar Trails",
+    "seoTitle": "Amritsar, Dharamshala & Dalhousie 6D/5N Tour from ₹15,999",
     "seoDescription": "Book 6D/5N Amritsar Golden Temple, Wagah Border, Dharamshala & Dalhousie Khajjiar tour from ₹15,999/person with hotels & private cab."
   },
   {
@@ -2357,7 +2357,7 @@ export const packagesData: Package[] = [
         "answer": "Yes! We regularly arrange 12-seater and 17-seater AC Tempo Travellers for joint families from Delhi, Noida, Gurugram, and Faridabad."
       }
     ],
-    "seoTitle": "Mathura, Vrindavan & Agra Tour Package 3D/2N from ₹7,999 | Safar Trails",
+    "seoTitle": "Mathura, Vrindavan & Agra Taj Mahal 3D/2N Tour – ₹7,999",
     "seoDescription": "Book 3D/2N Mathura, Vrindavan & Agra Taj Mahal family tour from Delhi starting ₹7,999/person with hotels, veg meals & private AC cab."
   },
   {
@@ -3113,7 +3113,7 @@ export const packagesData: Package[] = [
         "answer": "Yes! We select ground-accessible or lift-equipped hotels near Har Ki Pauri and Mussoorie Mall Road with door-to-door private cab support."
       }
     ],
-    "seoTitle": "Haridwar, Rishikesh & Mussoorie Tour 4D/3N from ₹9,999 | Safar Trails",
+    "seoTitle": "Haridwar, Rishikesh & Mussoorie 4D/3N Tour – ₹9,999",
     "seoDescription": "Book 4D/3N Haridwar, Rishikesh & Mussoorie package from Delhi starting ₹9,999/person with hotels, meals, private cab & Ganga Aarti."
   },
   {

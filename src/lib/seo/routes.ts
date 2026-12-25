@@ -149,8 +149,10 @@ const SITE_NAV_LINKS = [
   { label: 'Instant cab & tempo fare calculator', href: '/cab-fare-calculator' },
   { label: 'Tempo traveller rental Delhi', href: '/tempo-traveller' },
   { label: 'Same-day & local sightseeing tours', href: '/sightseeing-tours' },
+  { label: 'Delhi to Khatu Shyam & Salasar cab guide', href: '/guides/delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost' },
+  { label: 'Delhi to Kainchi Dham Neem Karoli Baba guide', href: '/guides/delhi-to-kainchi-dham-neem-karoli-baba-nainital-cab-cost' },
   { label: 'India travel guides', href: '/guides' },
-  { label: 'Plan a trip with the AI planner', href: '/ai-planner' },
+  { label: 'Plan a trip with Safar AI Trip Planner', href: '/ai-planner' },
   { label: 'About Safar Trails', href: '/about-us' },
   { label: 'Contact Safar Trails', href: '/contact-us' },
 ];
@@ -247,6 +249,36 @@ const STATIC_PAGES: StaticPageSpec[] = [
     h1: 'India & International Destinations',
     intro:
       'Every Safar Trails destination page carries practical detail: when to go, what a trip actually costs, visa & permit rules, where to stay, how to reach, and customisable packages.',
+    sections: [
+      {
+        heading: 'Explore India & international holiday destinations',
+        paragraphs: [
+          'Compare season-wise weather, realistic per-person budgets, hotel tiers, and private cab or flight connectivity across 23+ hand-picked destinations.',
+        ],
+        bullets: destinationsData.map(
+          (destination) =>
+            `${destination.name} (${destination.state}) — ${destination.tagline}. Starting ₹${destination.startingPrice.toLocaleString('en-IN')}/person (${destination.idealDays}, best time: ${destination.bestTime}).`,
+        ),
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which India destinations are best for winter snowfall in December–February?',
+        answer:
+          'Kashmir (Gulmarg & Pahalgam), Manali (Solang Valley & Atal Tunnel Sissu), Auli, Shimla-Kufri, and North Sikkim offer the best winter snow experiences.',
+      },
+      {
+        question: 'Do Safar Trails destination packages include private cabs and verified stays?',
+        answer:
+          'Yes. Every itinerary includes verified 3★, 4★ or 5★ stays, private AC cabs or Tempo Travellers, transparent tax-inclusive pricing, and 24x7 WhatsApp support.',
+      },
+      {
+        question: 'Can I combine two nearby destinations in one custom itinerary?',
+        answer:
+          'Yes — popular combinations include Shimla + Manali, Jaipur + Udaipur + Jaisalmer, Haridwar + Rishikesh + Mussoorie, and Kainchi Dham + Nainital + Jim Corbett.',
+      },
+    ],
+    relatedLinks: topDestinationLinks(),
     extraSchema: () => [
       itemListSchema(
         'All Safar Trails Destinations',
@@ -322,24 +354,57 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/ai-planner',
-    title: 'AI Trip Planner India – Free Custom Itinerary | Safar Trails',
+    title: 'Safar AI Trip Planner – Free India Itinerary Builder',
     description:
-      'Build a free day-by-day India holiday itinerary with realistic costs in minutes. AI plans your route and Safar Trails travel experts perfect every stay.',
-    h1: 'Free AI Trip Planner for India Holidays',
+      'Plan your India holiday in 60 seconds with Safar AI Trip Planner. Free day-wise itineraries, real cab & hotel budgets, refined by Safar Trails experts.',
+    keywords:
+      'safar trip planner, safar ai trip planner, safar ai, safar ai travel website, free AI trip planner India, custom India itinerary builder, AI travel planner India, Safar Trails',
+    h1: 'Safar AI Trip Planner — Free Custom India Itinerary Builder',
     intro:
-      'Describe the trip you want in plain language — "7 days in Kashmir in December for two, mid-range hotels" — and the planner returns a day-by-day itinerary with stays, travel time and an honest cost estimate. A Safar Trails specialist then reviews it before you book anything.',
+      'Describe the trip you want in plain language — "5 days in Kashmir in January for a couple, heated stays" or "3D/2N Delhi to Kainchi Dham & Nainital by Innova" — and the Safar AI Trip Planner builds a realistic day-by-day itinerary with stays, highway drive times, and honest tax-inclusive budgets. A Safar Trails specialist then refines it on WhatsApp before you book.',
     sections: [
       {
-        heading: 'How the AI trip planner works',
+        heading: 'How the Safar AI Trip Planner works',
         bullets: [
-          'Step 1 — Enter your destination, travel dates, group size and budget band.',
-          'Step 2 — The planner drafts a day-wise itinerary with stays, activities and travel times.',
-          'Step 3 — A destination specialist checks feasibility, distances and seasonal conditions.',
-          'Step 4 — You receive the final itinerary with transparent, itemised pricing.',
+          'Step 1 — Enter your destination, travel dates, starting city, group size, and budget tier.',
+          'Step 2 — Safar AI drafts a complete day-wise itinerary with sightseeing order, realistic highway hours, and stay categories.',
+          'Step 3 — Compare private cab, Tempo Traveller, Volvo, or flight + hotel cost estimates in INR.',
+          'Step 4 — Click to refine with a New Delhi destination specialist on WhatsApp (+91 80766 65782) for confirmed vouchers.',
+        ],
+      },
+      {
+        heading: 'Popular trips people plan with Safar AI',
+        bullets: [
+          'Winter Snow & Honeymoon Circuits: Kashmir (Srinagar–Gulmarg–Pahalgam), Manali–Solang–Atal Tunnel, and Auli.',
+          'Spiritual & Pilgrimage Yatras from Delhi: Khatu Shyam Ji & Salasar Balaji, Kainchi Dham (Neem Karoli Baba), Vaishno Devi, Ayodhya–Varanasi, and Chardham.',
+          'Family & Heritage Holidays: Golden Triangle (Delhi–Agra–Jaipur), Udaipur–Jaisalmer desert camps, Kerala backwaters, Goa, and Andaman.',
+          'International Getaways from India: Dubai, Bali, Thailand, and Vietnam with visa and airport transfer planning.',
         ],
       },
     ],
-    priority: 0.9,
+    faqs: [
+      {
+        question: 'Is the Safar AI Trip Planner completely free to use?',
+        answer:
+          'Yes. You can generate unlimited custom day-wise India and international itineraries with estimated budgets for free — no login or payment card required.',
+      },
+      {
+        question: 'How accurate are the hotel and cab prices shown by Safar AI?',
+        answer:
+          'Budgets are calibrated against current 2026–2027 Indian hotel tariffs and real per-km cab rates from Delhi NCR (Sedan ₹11/km, Innova Crysta ₹18/km, Tempo Traveller ₹22–₹26/km), and verified by a human specialist before booking.',
+      },
+      {
+        question: 'Can I book the exact itinerary generated by Safar AI Trip Planner?',
+        answer:
+          'Yes. Share your generated plan on WhatsApp or via the quote button and a Safar Trails specialist will send a confirmed, GST-inclusive quote with verified hotels and private cab within 30 minutes.',
+      },
+      {
+        question: 'Does Safar AI plan road trips, pilgrimage yatras, and group tours?',
+        answer:
+          'Yes — it handles couple honeymoons, family road trips, senior-friendly spiritual circuits (Khatu Shyam, Kainchi Dham, Chardham), and 12–26 seater Tempo Traveller group itineraries.',
+      },
+    ],
+    priority: 0.95,
     changefreq: 'weekly',
   },
   {
@@ -348,10 +413,32 @@ const STATIC_PAGES: StaticPageSpec[] = [
     description:
       'Season-by-season India travel guides, realistic trip cost breakdowns and itineraries for Kashmir, Kerala, Goa, Rajasthan, Himachal & Northeast.',
     keywords:
-      'India travel guides, Delhi to Manali distance cost, Kashmir trip cost guide, Rajasthan road trip guide, cab vs Volvo cost India',
-    h1: 'India Travel Guides',
+      'India travel guides, Delhi to Manali distance cost, Delhi to Kainchi Dham cab fare, Delhi to Khatu Shyam distance, Kashmir trip cost guide, Rajasthan road trip guide',
+    h1: 'India Travel Guides — Routes, Distances & Cab Cost Breakdowns',
     intro:
-      'Written by the specialists who plan these trips every week: when to visit, what a trip really costs, how many days each region deserves, and the mistakes first-timers make.',
+      'Written by the Safar Trails specialists who plan these routes every week: exact highway distances, best months to visit, darshan timings, realistic 2026–2027 cab and hotel costs, and practical tips for families and first-timers.',
+    sections: [
+      {
+        heading: 'Most-read route, pilgrimage & winter travel guides',
+        bullets: [
+          'Pilgrimage & Temple Circuits from Delhi: Khatu Shyam Ji & Salasar Balaji (275 km), Kainchi Dham Neem Karoli Baba (320 km), Vaishno Devi Katra, Ayodhya–Varanasi & Chardham Yatra.',
+          'Winter & Snowfall Planning (2026–2027): Best snowfall destinations in India, Gulmarg snow guide, Manali Atal Tunnel & Sissu winter road trips.',
+          'Ex-Delhi, Mumbai & Bangalore Cost Guides: Compare flights, trains, Volvo buses, and private AC cabs with transparent per-km calculations.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are the cab fares and package costs in Safar Trails guides up to date for 2026–2027?',
+        answer:
+          'Yes. Every route guide is updated with current highway tolls, seasonal hotel ranges, and real per-km rates for AC Sedan, Innova Crysta, and Tempo Traveller rentals.',
+      },
+      {
+        question: 'Do your pilgrimage guides cover darshan timings and senior-citizen tips?',
+        answer:
+          'Yes — our Khatu Shyam Ji, Kainchi Dham, Vaishno Devi, Ayodhya, and Chardham guides include darshan slots, crowd-avoidance windows, and comfortable overnight stopovers.',
+      },
+    ],
     relatedLinks: allGuideLinks(),
     extraSchema: () => [
       itemListSchema(
@@ -372,17 +459,36 @@ const STATIC_PAGES: StaticPageSpec[] = [
       'About Safar Trails: New Delhi travel agency crafting hand-planned India & global tours with verified stays, transparent pricing and 24x7 WhatsApp support.',
     h1: 'About Safar Trails — Travel with Trust',
     intro:
-      'Safar Trails is a New Delhi-based travel agency planning custom holidays across India and abroad. "Travel with Trust" is not a tagline we print and forget: it means written inclusions and exclusions, hotels we have actually verified, drivers we know by name, and a human reachable on WhatsApp for the entire length of your trip.',
+      'Safar Trails is a GST-registered New Delhi travel agency (GSTIN: 07DDIPR8156Q2ZG) planning custom holidays across India and abroad. "Travel with Trust" means written inclusions and exclusions, hotels we have actually verified, trained drivers we know by name, and a human reachable on WhatsApp for the entire length of your trip.',
     sections: [
       {
         heading: 'What Travel with Trust means in practice',
         bullets: [
-          'Transparent pricing — every inclusion and exclusion is written down before you pay.',
+          'Transparent pricing — every inclusion, exclusion, and tax is written down before you pay.',
           'Verified stays — we check hotels, houseboats and homestays rather than reselling blind inventory.',
           'Trained local drivers and guides on every route, briefed on your specific itinerary.',
-          '24x7 on-trip support, with an average WhatsApp response time under three minutes.',
-          'A simple, plainly worded refund and cancellation policy.',
+          '24x7 on-trip support on WhatsApp (+91 80766 65782), with an average response time under three minutes.',
+          'GST-invoiced bookings for families, couples, pilgrimage groups, and corporate teams.',
         ],
+      },
+      {
+        heading: 'Registered New Delhi office & verification',
+        paragraphs: [
+          'Office Address: First Floor, Plot No. 02, Pillar No. 786, Jai Bharat Enclave, Bhagwati Garden, Dwarka Mod, New Delhi 110059.',
+          'Verified GSTIN: 07DDIPR8156Q2ZG | Phone & WhatsApp: +91 80766 65782 | Email: info@safartrails.co.in.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is Safar Trails a registered travel agency in India?',
+        answer:
+          'Yes. Safar Trails is a GST-registered travel agency (GSTIN: 07DDIPR8156Q2ZG) operating from Dwarka Mod, New Delhi 110059, with verified profiles on Google Business Profile, Tripadvisor, Justdial, Trustpilot, and IndiaMART.',
+      },
+      {
+        question: 'What services does Safar Trails provide?',
+        answer:
+          'We arrange custom India and international tour packages, domestic and international flight tickets (including 9+ passenger group fares), outstation AC cabs (Sedan, Ertiga, Innova Crysta), and 9–26 seater Tempo Traveller & Force Urbania rentals.',
       },
     ],
     priority: 0.7,
@@ -393,9 +499,38 @@ const STATIC_PAGES: StaticPageSpec[] = [
     title: 'Contact Safar Trails – Free Itinerary in 30 Mins',
     description:
       'Talk to a Safar Trails destination specialist. Call, WhatsApp or send your dates and get a custom India itinerary with pricing back within 30 minutes.',
-    h1: 'Contact Safar Trails',
+    h1: 'Contact Safar Trails — Call, WhatsApp or Visit Our Delhi Desk',
     intro:
       'Send your destination, travel dates and group size and a destination specialist will come back with a custom itinerary and transparent pricing — usually within 30 minutes during working hours.',
+    sections: [
+      {
+        heading: 'Direct phone, WhatsApp & New Delhi office details',
+        bullets: [
+          'Call / 24x7 WhatsApp Support: +91 80766 65782',
+          'Official Email: info@safartrails.co.in',
+          'Office Address: First Floor, Plot No. 02, Pillar No. 786, Jai Bharat Enclave, Bhagwati Garden, Dwarka Mod, New Delhi 110059',
+          'Verified GSTIN: 07DDIPR8156Q2ZG — GST invoices available on all tour, cab & flight bookings',
+        ],
+      },
+      {
+        heading: 'How fast do we send custom quotes?',
+        paragraphs: [
+          'Most outstation cab quotes (Delhi to Kainchi Dham, Khatu Shyam Ji, Agra, Jaipur, Manali, Shimla) are shared within 10–15 minutes on WhatsApp. Multi-day custom holiday itineraries with hotel options are delivered within 30 minutes.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How can I get the fastest custom tour or cab quote from Safar Trails?',
+        answer:
+          'Call or WhatsApp +91 80766 65782 with your pickup city, destination, travel dates, and number of travellers. Our Delhi desk responds within 15–30 minutes with an itemised quote.',
+      },
+      {
+        question: 'Can I visit the Safar Trails office in New Delhi before booking?',
+        answer:
+          'Yes, you are welcome to visit our office near Pillar No. 786, Dwarka Mod, New Delhi 110059, or schedule a video/phone consultation with a destination specialist.',
+      },
+    ],
     priority: 0.7,
     changefreq: 'monthly',
   },
@@ -762,7 +897,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/honeymoon-packages',
-    title: 'Honeymoon Tour Packages India & Abroad – Couples | Safar Trails',
+    title: 'Honeymoon Tour Packages India & Abroad | Safar Trails',
     description:
       'Book romantic honeymoon packages for Kashmir, Manali, Bali, Kerala, Goa, Andaman & Udaipur with private cabs, verified stays & candlelight dinners.',
     keywords:
@@ -847,7 +982,7 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/weekend-getaways',
-    title: 'Weekend Getaways from Delhi NCR (2D–4D) from ₹7,499 | Safar Trails',
+    title: 'Weekend Getaways from Delhi NCR (2D–4D) | Safar Trails',
     description:
       'Book 2-to-4 day weekend trips from Delhi to Kainchi Dham, Jim Corbett, Nainital, Shimla, Mathura-Agra, Khatu Shyam Ji & Jaipur with private cab & hotel.',
     keywords:

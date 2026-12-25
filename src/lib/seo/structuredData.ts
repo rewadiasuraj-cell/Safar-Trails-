@@ -142,11 +142,6 @@ export function webSiteSchema(): JsonLd {
     name: `${BRAND_NAME} — Custom India Tour Packages & AI Trip Planner`,
     alternateName: ['SafarTrails', 'Safar Trails India', 'safartrails.co.in'],
     publisher: { '@id': ORGANIZATION_ID },
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: { '@type': 'EntryPoint', urlTemplate: `${SITE_URL}/?search={search_term_string}` },
-      'query-input': 'required name=search_term_string',
-    },
   };
 }
 
@@ -294,6 +289,8 @@ export function touristTripSchema(pkg: Package, canonicalPath: string): JsonLd {
 
 export function guideArticleSchema(guide: TravelGuide): JsonLd {
   const url = absoluteUrl(`/guides/${guide.slug}`);
+  const published = parsePublishedDate(guide.publishedDate);
+  const modified = new Date().toISOString().slice(0, 10);
   return {
     '@type': 'Article',
     '@id': `${url}#article`,
@@ -301,7 +298,8 @@ export function guideArticleSchema(guide: TravelGuide): JsonLd {
     description: guide.excerpt,
     url,
     image: absoluteUrl(guide.heroImage),
-    datePublished: parsePublishedDate(guide.publishedDate),
+    datePublished: published,
+    dateModified: modified,
     author: { '@type': 'Person', name: guide.author.name, jobTitle: guide.author.role },
     publisher: { '@id': ORGANIZATION_ID },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
