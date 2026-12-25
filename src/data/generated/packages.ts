@@ -976,6 +976,87 @@ export const packagesData: Package[] = [
     "isPopular": true
   },
   {
+    "id": "pkg-khatu-shyam-salasar-2d1n",
+    "displayOrder": 4,
+    "slug": "khatu-shyam-salasar-balaji-weekend-darshan-package-2d1n",
+    "title": "Khatu Shyam Ji & Salasar Balaji Weekend Darshan Package (2D/1N)",
+    "destination": "Khatu Shyam Ji & Salasar Balaji",
+    "destinationSlug": "rajasthan",
+    "state": "Rajasthan",
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 4999,
+    "originalPrice": 6499,
+    "tripType": [
+      "Family",
+      "Spiritual",
+      "Weekend"
+    ],
+    "hotelCategory": "Standard 3★",
+    "ratings": 4.9,
+    "reviewCount": 64,
+    "startingCity": "Delhi NCR",
+    "bestFor": "Delhi NCR Families, Senior Citizens & Weekend Devotees",
+    "heroImage": "/content/guides/delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost/0.jpg",
+    "galleryImages": [
+      {
+        "src": "/content/guides/delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost/0.jpg",
+        "caption": "Shri Khatu Shyam Ji Temple, Sikar Rajasthan"
+      },
+      {
+        "src": "/content/destinations/rajasthan/1.jpg",
+        "caption": "Shekhawati Spiritual Circuit, Rajasthan"
+      }
+    ],
+    "overview": "A comfortable 2-Day / 1-Night spiritual weekend darshan tour from Delhi NCR covering Shri Khatu Shyam Ji Temple, Shyam Kund, Jeen Mata Temple, and Shri Salasar Balaji Dham — complete with verified pure-veg hotel stay, private AC Sedan, Innova Crysta or Tempo Traveller, highway tolls, and 24x7 WhatsApp support.",
+    "highlights": [
+      "Peaceful darshan at Shri Khatu Shyam Ji Temple & Shyam Kund (Sikar)",
+      "Afternoon darshan at sacred Jeen Mata Temple (~28 km from Khatu)",
+      "Early morning Shri Salasar Balaji Dham darshan in Churu",
+      "Door-to-door pickup from Delhi, Noida, Gurugram, Faridabad & Ghaziabad"
+    ],
+    "inclusions": [
+      "1 Night verified clean AC hotel stay near Khatu Shyam Ji or Sikar (twin/family sharing).",
+      "Pure vegetarian Dinner & Breakfast.",
+      "Private AC Sedan (Dzire/Aura), Innova Crysta, or 12/17-Seater Tempo Traveller for the full ~680 km round-trip circuit.",
+      "All highway tolls, Rajasthan state border tax, parking & driver allowance (including tax)."
+    ],
+    "exclusions": [
+      "Personal temple offerings, prasad, lunches, and optional VIP/special puja slips."
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi NCR to Khatu Shyam Ji & Jeen Mata Darshan (275 km)",
+        "location": "Khatu / Sikar",
+        "description": "Early 5:30 AM pickup from Delhi NCR via NH48 (Gurugram–Behror–Kotputli–Ringas). Arrive Khatu Shyam Ji by ~11:00 AM for darshan and Shyam Kund visit. After lunch, visit Jeen Mata Temple (45 mins). Evening aarti and overnight stay at a verified hotel near Khatu or Sikar."
+      },
+      {
+        "dayNumber": 2,
+        "title": "Salasar Balaji Darshan & Return to Delhi NCR (405 km)",
+        "location": "Salasar / Delhi",
+        "description": "After early breakfast, drive 2 hours (105 km) to Shri Salasar Balaji Dham for morning darshan and prasad. Begin comfortable highway return via Sikar – Neem Ka Thana – Gurugram, reaching Delhi NCR by 8:00–9:00 PM."
+      }
+    ],
+    "season": "Year-round (Peak: Winter, Ekadashi & New Year Weekends)",
+    "faqs": [
+      {
+        "question": "How much does a 2D/1N Khatu Shyam Ji & Salasar Balaji package cost from Delhi?",
+        "answer": "Our 2D/1N all-inclusive package (private AC cab, verified hotel, veg breakfast & dinner, tolls, state tax, and GST) starts at ₹4,999 per person on a 4-person sharing basis. Cab-only Sedan packages start at ₹7,800."
+      },
+      {
+        "question": "Is this 2D/1N itinerary comfortable for senior citizens?",
+        "answer": "Yes. Splitting the ~680 km round trip into 2 days with an overnight stay near Khatu/Sikar avoids exhausting late-night highway driving and lets senior citizens attend darshan comfortably."
+      },
+      {
+        "question": "Can we book a 12-seater or 17-seater Tempo Traveller for a joint family?",
+        "answer": "Yes, we operate pushback AC 12-seater and 17-seater Tempo Travellers as well as Toyota Innova Crysta from Delhi, Noida, Gurugram, and Dwarka."
+      }
+    ],
+    "seoTitle": "Khatu Shyam & Salasar Balaji 2D/1N Package – ₹4,999",
+    "seoDescription": "Book 2D/1N Khatu Shyam Ji, Jeen Mata & Salasar Balaji weekend darshan package from Delhi starting ₹4,999/person with hotel, veg meals & private AC cab."
+  },
+  {
     "id": "pkg-romantic-goa-boutique",
     "slug": "romantic-goa-boutique-beach-backwater",
     "title": "Goa Tour Package: Explore Beaches & Enjoy Your Vacation",

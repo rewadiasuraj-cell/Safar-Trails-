@@ -163,6 +163,87 @@ export const guidesData: TravelGuide[] = [
     ]
   },
   {
+    "slug": "new-year-2027-weekend-trips-from-delhi-snow-budget-guide",
+    "displayOrder": 2,
+    "destinationSlug": "himachal-pradesh",
+    "destinationName": "Himachal Pradesh",
+    "title": "New Year 2027 Weekend Trips from Delhi: Best Snow, Hills & Budget Cabs",
+    "subtitle": "Where to go from Delhi NCR for New Year 2027 & January weekends — live snowfall spots (Manali, Auli, Gulmarg, Shimla) plus spiritual & desert escapes from ₹4,999.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/himachal-pradesh/5.jpg",
+    "category": "Itinerary",
+    "excerpt": "Planning a New Year 2027 or January weekend trip from Delhi? Compare top snowfall hills (Manali, Shimla, Auli, Gulmarg), desert camps & pilgrimage circuits with real cab & package costs.",
+    "seoTitle": "New Year 2027 Trips from Delhi – Snow & Cab Guide",
+    "seoDescription": "Best New Year 2027 & January weekend trips from Delhi: Manali snow (₹8,999), Shimla-Kufri, Auli, Kashmir Gulmarg, Kainchi Dham & Khatu Shyam cab packages.",
+    "focusKeyword": "new year 2027 trips from delhi",
+    "secondaryKeywords": [
+      "new year weekend getaway from delhi",
+      "january snowfall trip from delhi",
+      "new year tour packages from delhi 2027",
+      "best places to visit near delhi in january",
+      "manali new year package from delhi",
+      "kainchi dham new year darshan cab",
+      "khatu shyam new year weekend package"
+    ],
+    "contentSections": [
+      {
+        "heading": "Top 4 Snowfall Trips from Delhi for New Year & January 2027",
+        "content": "Late December and January bring the highest snowfall probability across Himachal Pradesh, Uttarakhand, and Kashmir. Booking heated stays and experienced mountain drivers in advance prevents last-minute highway delays.",
+        "bulletPoints": [
+          "Manali, Solang Valley & Atal Tunnel Sissu (530 km | 4D/3N from ₹8,999/person): Overnight AC Volvo or private cab; guaranteed winter snow views across Solang & Sissu Waterfall.",
+          "Shimla, Kufri & Narkanda (350 km | 3D/2N from ₹7,999/person): Shortest snow-hill drive from Delhi NCR (~7.5 hrs); ideal for families with kids and senior citizens.",
+          "Auli & Joshimath Skiing Retreat (500 km | 4D/3N from ₹14,999/person): India's premier ski slopes, Asia's longest cable car & panoramic Nanda Devi snow peaks.",
+          "Kashmir Gulmarg & Heated Dal Lake Houseboat (1.5 hr flight from DEL | 5D/4N from ₹16,499/person): Deep winter powder snow, Gondola Phase 1 & 2, and cosy bukhari-heated houseboats."
+        ]
+      },
+      {
+        "heading": "Peaceful New Year Spiritual & Pilgrimage Circuits from Delhi",
+        "content": "Many Delhi NCR families prefer starting 2027 with peaceful temple darshan instead of crowded hill-station traffic. Expressways make these 2-day circuits effortless.",
+        "bulletPoints": [
+          "Khatu Shyam Ji & Salasar Balaji (275 km | 2D/1N Package from ₹4,999/person | Sedan cab ₹7,800+): Smooth NH48 highway drive with overnight stay near Khatu/Sikar.",
+          "Kainchi Dham (Neem Karoli Baba) & Nainital (320 km | 2D/1N Sedan from ₹8,500 | 3D/2N Package ₹7,999/person): Early-morning ashram darshan + crisp winter Naini Lake views.",
+          "Mathura, Vrindavan & Agra Taj Mahal (165 km | 3D/2N from ₹7,999/person): Banke Bihari Ji, Prem Mandir evening illumination & sunrise Taj Mahal via Yamuna Expressway."
+        ]
+      },
+      {
+        "heading": "Warm Winter & Wildlife Escapes (No Freezing Cold)",
+        "content": "If you want pleasant daytime sunshine (18°C–24°C) for New Year or January weekends, Rajasthan and Uttarakhand's tiger reserve offer unbeatable winter weather.",
+        "bulletPoints": [
+          "Jaisalmer Thar Desert Swiss Camps & Jodhpur (4D/3N from ₹12,499/person): Camel safari, folk dance bonfires & Sam Sand Dunes under starry winter skies.",
+          "Jim Corbett Tiger Reserve (245 km | 2D/1N or 3D/2N): 5-hour drive from Delhi NCR with morning Jeep safari in Bijrani/Jhirna zones and riverside bonfires.",
+          "Jaipur & Udaipur Heritage Escape (280 km via NE4 Expressway): Royal forts, Lake Pichola sunset boat rides & luxury winter dining."
+        ],
+        "highlightQuote": "Need a confirmed New Year or January 2027 cab, Tempo Traveller, or heated hotel package? Call/WhatsApp Safar Trails on +91 80766 65782 for an itemised quote in 15–30 minutes."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
+      "kashmir-winter-snow-gulmarg-holiday-5d4n",
+      "khatu-shyam-salasar-balaji-weekend-darshan-package-2d1n",
+      "kainchi-dham-neem-karoli-baba-nainital-tour-package-3d2n"
+    ],
+    "faqs": [
+      {
+        "question": "Where can I see guaranteed snow near Delhi in late December and January 2027?",
+        "answer": "Solang Valley and Sissu (via Atal Tunnel in Manali), Auli (Uttarakhand), Narkanda/Kufri (near Shimla), and Gulmarg (Kashmir) offer the most reliable snow in late December and January."
+      },
+      {
+        "question": "How much does a New Year 2027 weekend trip from Delhi cost?",
+        "answer": "Budget spiritual & hill weekend packages start at ₹4,999/person for 2D/1N Khatu Shyam–Salasar, ₹7,999/person for Shimla-Kufri or Kainchi Dham–Nainital, and ₹8,999/person for 4D/3N Manali Snow & Atal Tunnel."
+      },
+      {
+        "question": "Should we book a private cab or Volvo for Manali during New Year snow season?",
+        "answer": "For 2 travellers, overnight AC Volvo + local 4x4 snow cab is the most economical (from ₹8,999/person). For 4–6 family members or seniors, a private Toyota Innova Crysta or 12-seater Tempo Traveller gives door-to-door comfort and flexible stops."
+      }
+    ]
+  },
+  {
     "slug": "delhi-to-outstation-cab-tempo-traveller-fare-per-km-guide",
     "displayOrder": 3,
     "destinationSlug": "rajasthan",
