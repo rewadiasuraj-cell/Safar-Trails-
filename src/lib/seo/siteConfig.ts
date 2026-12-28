@@ -128,6 +128,7 @@ export const SOCIAL_PROFILES = [
   'https://www.indiamart.com/safar-trails/',
   'https://medium.com/@info.safartrails',
   'https://www.quora.com/profile/Safar-Trails',
+  'https://www.linkedin.com/in/safar-trails-284007458/',
 ];
 
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`;
