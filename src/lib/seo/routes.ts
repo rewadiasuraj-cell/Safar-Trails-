@@ -293,14 +293,14 @@ const STATIC_PAGES: StaticPageSpec[] = [
   },
   {
     path: '/packages',
-    title: 'India & Global Tour Packages (50+ Tours) | Safar Trails',
+    title: 'India Tour Packages 2027 (From ₹4,999) | Safar Trails',
     description:
-      'Compare 50+ curated India & global holiday packages from ₹7,499 with day-wise itineraries, verified stays & clear pricing. Customise to your dates!',
+      'Compare 53+ custom India & global holiday packages from ₹4,999 with private cabs, verified stays & 4.8★ Google rating. Get a custom quote on WhatsApp!',
     keywords:
       'India holiday packages, India tour packages, honeymoon packages India, family tour packages, weekend getaways from Delhi, Chardham Yatra package, Safar Trails packages',
     h1: 'India & Global Holiday Packages',
     intro:
-      'Browse 46+ hand-planned holiday packages across India and abroad — Kashmir, Manali, Rajasthan, Kerala, Uttarakhand, Goa, Andaman, Dubai, Bali, Thailand and Vietnam. Day counts, hotel categories, transport and add-ons can all be adjusted to your dates.',
+      'Browse 53+ hand-planned holiday packages across India and abroad — Kashmir, Manali, Rajasthan, Kerala, Uttarakhand, Goa, Andaman, Dubai, Bali, Thailand and Vietnam. Day counts, hotel categories, transport and add-ons can all be adjusted to your dates.',
     sections: [
       {
         heading: 'Browse tour packages by travel theme',

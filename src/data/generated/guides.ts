@@ -109,9 +109,9 @@ export const guidesData: TravelGuide[] = [
     "publishedDate": "December 2026",
     "heroImage": "/content/guides/innova-crysta-outstation-cab-fare-delhi-per-km-rate/0.jpg",
     "category": "Cost Breakdown",
-    "excerpt": "Book a Toyota Innova Crysta for outstation trips from Delhi. Check exact per-km fare (₹19–₹22/km), 250 km/day limit, driver allowance, and fixed Jaipur, Agra, Manali & Chardham cab rates.",
-    "seoTitle": "Innova Crysta Per KM Rate in Delhi (2027): ₹19/km Cab",
-    "seoDescription": "Check 2027 Innova Crysta per km rate in Delhi (₹19–₹22/km outstation, ₹4,500 local 8hr/80km). Book 6+1/7+1 AC Innova for Jaipur, Agra, Manali & Chardham.",
+    "excerpt": "Book a Toyota Innova Crysta for outstation trips from Delhi. Check exact 2027 per-km fare (₹18–₹20/km), 250 km/day limit, driver allowance & fixed Jaipur, Agra, Manali & Chardham cab rates.",
+    "seoTitle": "Innova Crysta Per KM Rate in Delhi 2027: ₹18/km Outstation",
+    "seoDescription": "Check 2027 Innova Crysta per km rate in Delhi (₹18–₹20/km outstation, ₹4,500 local 8hr/80km). Book 6+1/7+1 AC Innova for Jaipur, Agra, Manali & Chardham.",
     "focusKeyword": "innova per km rate in delhi",
     "secondaryKeywords": [
       "innova crysta per km rate in delhi",
@@ -126,7 +126,7 @@ export const guidesData: TravelGuide[] = [
         "heading": "Toyota Innova Crysta Outstation Rates from Delhi NCR",
         "content": "For 4 to 6 family members with suitcases, the Toyota Innova Crysta (6+1 Captain Seats or 7+1 Bench) is India's gold-standard highway and mountain SUV.",
         "bulletPoints": [
-          "Innova Crysta Per-KM Rate (Outstation): ₹19 – ₹22 per km (Min. 250 km/day)",
+          "Innova Crysta Per-KM Rate (Outstation): ₹18 – ₹20 per km (Min. 250 km/day)",
           "Local Delhi NCR Full-Day Package (8 Hours / 80 km): ₹4,500 – ₹5,000",
           "Driver Allowance (DA): ₹400 – ₹500 per day",
           "Toyota Innova Hycross (Hybrid): ₹22 – ₹25 per km",
@@ -159,6 +159,10 @@ export const guidesData: TravelGuide[] = [
       {
         "question": "What is the minimum km per day for Innova Crysta outstation rental?",
         "answer": "Like all North India outstation cabs, Innova Crysta billing uses a 250 km/day minimum average, plus ₹400–₹500/day driver allowance and actual tolls/state taxes."
+      },
+      {
+        "question": "Does Safar Trails offer all-inclusive fixed Innova Crysta fares from Delhi?",
+        "answer": "Yes. Along with transparent ₹18/km billing, you can book fixed all-inclusive round-trip fares (fuel, tolls, state tax & driver allowance included) for Agra (₹6,800+), Jaipur (₹11,500+), Kainchi Dham (₹14,500+), and Manali (₹22,000+)."
       }
     ]
   },
@@ -992,7 +996,7 @@ export const guidesData: TravelGuide[] = [
     "category": "Cost Breakdown",
     "excerpt": "Planning Kainchi Dham (Neem Karoli Baba Ashram) from Delhi? Check 320 km road distance, ashram darshan timings, Sedan/Innova/Tempo Traveller fare & 3D/2N Nainital packages.",
     "seoTitle": "Delhi to Neem Karoli Baba Kainchi Dham: Distance & Cab",
-    "seoDescription": "Delhi to Neem Karoli Baba (Kainchi Dham) distance: 320 km (6.5 hrs). Check 2027 darshan timings, AC Sedan/Innova cab fare from ₹8,500 & Nainital packages.",
+    "seoDescription": "Delhi to Neem Karoli Baba (Kainchi Dham) distance is 320 km (6.5 hrs). Check 2027 darshan timings, cab fare from ₹8,500 & 2D/1N packages from ₹5,499/person.",
     "focusKeyword": "delhi to kainchi dham cab fare",
     "secondaryKeywords": [
       "delhi to neem karoli baba distance by car",
@@ -1039,11 +1043,16 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
+      "kainchi-dham-neem-karoli-baba-weekend-darshan-package-2d1n",
       "kainchi-dham-neem-karoli-baba-nainital-tour-package-3d2n",
       "nainital-tour-package-naini-lake-mall-road-3d2n",
       "uttarakhand-rishikesh-mussoorie-corbett"
     ],
     "faqs": [
+      {
+        "question": "What is the exact distance from Delhi to Neem Karoli Baba (Kainchi Dham) by road?",
+        "answer": "Delhi to Neem Karoli Baba Ashram (Kainchi Dham) distance is approximately 320 km via Hapur, Moradabad, Rampur, Haldwani, and Bhowali (6.5 to 7.5 hours by private car). Delhi se Kainchi Dham ki doori lagbhag 320 km hai."
+      },
       {
         "question": "Can we visit Kainchi Dham and Nainital together in 2 days from Delhi?",
         "answer": "Yes. Drive from Delhi on Day 1 to Nainital/Bhimtal for lake sightseeing, visit Kainchi Dham early at 7:00 AM on Day 2 before weekend crowds build up, and return to Delhi by evening."
@@ -1124,6 +1133,91 @@ export const guidesData: TravelGuide[] = [
       {
         "question": "Can we cover Jaipur, Ajmer, and Pushkar in 3 days from Delhi?",
         "answer": "Yes! A 3D/2N weekend road trip (1 night Jaipur, 1 night Pushkar/Ajmer) is one of the easiest and most affordable Rajasthan circuits from Delhi NCR."
+      }
+    ]
+  },
+  {
+    "slug": "february-2027-honeymoon-snowfall-trips-india-valentine-guide",
+    "displayOrder": 14,
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "Best Places to Visit in February 2027 in India: Valentine's & Snowfall Guide",
+    "subtitle": "Valentine's Day 2027 falls on Sunday (Feb 12–14 weekend) — top snow, lake & beach couple getaways with exact 2027 package & cab costs.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/kashmir/1.jpg",
+    "category": "Best Time",
+    "excerpt": "Planning a February 2027 honeymoon or Valentine's weekend (Feb 12–14) trip in India? Compare Kashmir, Manali, Shimla, Udaipur, Goa & Kerala couple packages from ₹7,999.",
+    "seoTitle": "Best Places to Visit in Feb 2027 India: Snow & Valentine's",
+    "seoDescription": "Best places to visit in February 2027 in India for snow & Valentine's Day (Feb 12–14): Kashmir, Manali, Udaipur, Goa & Kerala couple packages from ₹7,999.",
+    "focusKeyword": "best places to visit in india in february 2027",
+    "secondaryKeywords": [
+      "valentine day weekend trips from delhi 2027",
+      "february honeymoon destinations in india",
+      "snowfall places in india in february",
+      "couple tour packages february 2027",
+      "kashmir manali udaipur february trip cost"
+    ],
+    "contentSections": [
+      {
+        "heading": "Why February 2027 Is Peak Season for Snow & Couple Trips",
+        "content": "February brings the best balance of fresh Himalayan snowfall and sunny coastal weather across India. Because Valentine's Day (14 February 2027) falls on a Sunday, couples get a natural Friday–Sunday long weekend (Feb 12–14) without taking extra leave.",
+        "bulletPoints": [
+          "Snowfall Sweet Spot: Gulmarg, Pahalgam, Manali (Solang & Atal Tunnel Sissu), Auli, and Shimla–Kufri hold deep powder snow all through February",
+          "Pleasant Warm Escapes: Udaipur lakes, Jaisalmer dunes, Goa beaches, Kerala backwaters, and Andaman islands sit at a comfortable 22°C–29°C",
+          "Lower Crowds than New Year: February hotel rates are 15–25% lower than Christmas–New Year week (except Feb 12–15 Valentine's slots)"
+        ]
+      },
+      {
+        "heading": "Top Snowfall Destinations in India in February 2027",
+        "content": "If you want guaranteed snow, fireplaces, and candlelit mountain stays for a February honeymoon or Valentine's trip, choose one of these four Himalayan circuits.",
+        "bulletPoints": [
+          "Kashmir (Srinagar, Gulmarg & Pahalgam — 5D/4N from ₹16,499/person): Heated Dal Lake houseboat, private sunset Shikara, and Gulmarg Gondola snow skiing",
+          "Manali, Solang Valley & Atal Tunnel Sissu (4D/3N ex-Delhi from ₹8,999/person): AC Volvo or private cab, heated boutique resort, and snow adventure activities",
+          "Shimla & Kufri Winter Weekend (3D/2N ex-Delhi from ₹7,999/person): Perfect 3-day Valentine's drive from Delhi NCR (350 km / 7.5 hrs)",
+          "Auli Skiing & Snow Retreat (5D/4N from ₹19,999/person): Groomed ski slopes, Joshimath ropeway, and panoramic Nanda Devi peaks"
+        ]
+      },
+      {
+        "heading": "Best Romantic Lake, Heritage & Beach Getaways (No-Snow Picks)",
+        "content": "Prefer warm sunsets, heritage palaces, or beachfront resorts over sub-zero temperatures? These four destinations shine in February.",
+        "bulletPoints": [
+          "Udaipur (3D/2N from ₹7,999/person): Lake Pichola sunset boat ride, City Palace, Sajjangarh Monsoon Palace, and rooftop candlelit dining",
+          "Goa Beach Resorts (4D/3N from ₹11,999/person): Calm sunny seas, South Goa beachfront retreats (Colva/Palolem), and North Goa shacks",
+          "Kerala Munnar & Alleppey Houseboat (6D/5N from ₹15,999/person): Misty tea gardens paired with an overnight private backwater houseboat",
+          "Andaman Havelock Island (6D/5N from ₹21,999/person): Crystal-clear scuba visibility and Radhanagar Beach sunsets"
+        ],
+        "highlightQuote": "Call or WhatsApp Safar Trails on +91 80766 65782 to reserve Valentine's Day (Feb 12–14, 2027) candlelit dinners, floral room setups & verified private cabs."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-winter-snow-gulmarg-holiday-5d4n",
+      "kashmir-honeymoon-package-luxury-houseboat",
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
+      "shimla-kufri-winter-snowfall-weekend-package-3d2n",
+      "udaipur-tour-package-city-palace-lake-pichola-3d2n"
+    ],
+    "faqs": [
+      {
+        "question": "Where can we see guaranteed snowfall in India in February 2027?",
+        "answer": "Gulmarg and Pahalgam in Kashmir, Solang Valley and Atal Tunnel–Sissu near Manali, Auli in Uttarakhand, and Kufri near Shimla offer the highest chances of snow throughout February."
+      },
+      {
+        "question": "What are the best Valentine's Day weekend trips from Delhi in February 2027?",
+        "answer": "Since February 14, 2027 falls on a Sunday, the best 3-day Valentine's getaways from Delhi are Shimla–Kufri (₹7,999+), Udaipur (₹7,999+), Manali (₹8,999+), Jim Corbett luxury resorts, and Jaipur–Agra."
+      },
+      {
+        "question": "How much does a February 2027 honeymoon package cost in India?",
+        "answer": "A 4D/3N Manali or Goa couple package starts around ₹18,000–₹24,000 per couple, while a 5D/4N to 6D/5N Kashmir houseboat & Gulmarg or Kerala honeymoon package ranges from ₹33,000 to ₹48,000 per couple."
+      },
+      {
+        "question": "How early should we book for Valentine's weekend (Feb 12–14, 2027)?",
+        "answer": "Book 3 to 5 weeks in advance (by mid-January) to lock heated valley-view rooms in Gulmarg/Manali, lake-view heritage hotels in Udaipur, and complimentary honeymoon/Valentine inclusions."
       }
     ]
   },
@@ -2301,8 +2395,8 @@ export const guidesData: TravelGuide[] = [
       "warm winter destinations india"
     ],
     "excerpt": "Not sure whether to chase Himalayan snow or warm winter sunshine this December–February? Here is Safar Trails’ shortlist of India’s best winter holiday spots for families, couples, and groups.",
-    "seoTitle": "Best Winter Holiday Destinations in India 2027 | Safar Trails",
-    "seoDescription": "Explore India’s best winter holiday destinations for Dec–Feb 2027: Jaisalmer, Goa, Kerala, Andaman, Kashmir, Auli & Darjeeling with realistic costs.",
+    "seoTitle": "Best Winter Holiday Destinations in India (Jan–Feb 2027)",
+    "seoDescription": "Best winter holiday destinations in India (Jan–Feb 2027): Kashmir, Manali & Auli snow or Jaisalmer, Goa & Kerala sun — custom packages from ₹7,999/person.",
     "contentSections": [
       {
         "heading": "Warm Winter Sun & Desert Escapes (22°C–30°C Days)",
@@ -3116,9 +3210,9 @@ export const guidesData: TravelGuide[] = [
     "publishedDate": "December 2026",
     "heroImage": "/content/destinations/manali/1.jpg",
     "category": "Cost Breakdown",
-    "excerpt": "Planning Delhi to Manali? Check exact road distance (530 km), Volvo vs private cab fare, Solang & Sissu sightseeing costs, and 3N/4D packages starting ₹9,499/person.",
-    "seoTitle": "Delhi to Manali Package & Cab Cost (2026–27): From ₹9,499",
-    "seoDescription": "Delhi to Manali tour package from ₹9,499/person & cab fare from ₹13,500. Compare Volvo vs Sedan/Innova, 530 km NH44 route & 3N/4D Solang-Sissu itinerary.",
+    "excerpt": "Planning Delhi to Manali? Check exact road distance (530 km), Volvo vs private cab fare, Solang & Sissu sightseeing costs, and 3N/4D snow packages from ₹8,999/person.",
+    "seoTitle": "Delhi to Manali Tour Package & Cab Cost 2027: From ₹8,999",
+    "seoDescription": "Delhi to Manali 4D/3N tour package from ₹8,999/person & private cab from ₹13,500. Compare AC Volvo vs Sedan/Innova, 530 km NH44 route & Solang–Sissu itinerary.",
     "focusKeyword": "delhi to manali tour package price",
     "secondaryKeywords": [
       "delhi to manali cab fare",
@@ -3141,7 +3235,7 @@ export const guidesData: TravelGuide[] = [
         "heading": "Delhi to Manali Volvo vs Private Cab Cost (Round-Trip)",
         "content": "Your transport choice determines both comfort and total trip budget. Couples on a budget prefer overnight AC Volvo + local cab for sightseeing, while families choose a dedicated Sedan or Innova Crysta from Delhi.",
         "bulletPoints": [
-          "AC Volvo Package (2 Adults): ₹9,499 – ₹12,999 per person (includes Volvo tickets, 3★ hotel, breakfast & dinner, local sightseeing)",
+          "AC Volvo Snow Package (4D/3N, 2 Adults): ₹8,999 – ₹12,999 per person (includes Volvo tickets, 3★ heated hotel, breakfast & dinner, local sightseeing)",
           "Private Sedan (Dzire/Etios, 2–4 Guests): ₹13,500 – ₹16,500 total round-trip cab (incl. fuel, tolls, state tax & driver allowance)",
           "Private SUV (Ertiga/Innova Crysta, 4–6 Guests): ₹19,500 – ₹25,500 total round-trip",
           "Atal Tunnel & Sissu (Lahaul) Local Permit / Union Cab Add-on: ₹2,500 – ₹3,500 per cab depending on snow conditions"
@@ -3160,6 +3254,7 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
       "himachal-manali-solang-sissu-retreat",
       "shimla-manali-honeymoon-package-delhi-6d5n",
       "shimla-manali-kasol-tour-package-7d6n"
@@ -3167,7 +3262,7 @@ export const guidesData: TravelGuide[] = [
     "faqs": [
       {
         "question": "How much does a Delhi to Manali 3N/4D tour package cost?",
-        "answer": "A Delhi to Manali 3N/4D Volvo package starts at ₹9,499 per person including AC Volvo tickets, 3-star hotel, daily breakfast & dinner, and local sightseeing. Private Sedan packages start around ₹12,500–₹15,000 per person for 2–4 travellers."
+        "answer": "A Delhi to Manali 3N/4D Volvo snow package starts at ₹8,999 per person including AC Volvo tickets, 3-star heated hotel, daily breakfast & dinner, and local sightseeing. Private Sedan packages start around ₹12,500–₹15,000 per person for 2–4 travellers."
       },
       {
         "question": "Which is better from Delhi to Manali: AC Volvo or Private Cab?",
@@ -3963,9 +4058,9 @@ export const guidesData: TravelGuide[] = [
     "publishedDate": "December 2026",
     "heroImage": "/content/destinations/manali/2.avif",
     "category": "Best Time",
-    "excerpt": "Want live snowfall in Manali? Check month-by-month snow chances from Dec to May, where to see snow around Solang & Sissu, heated hotel tips & packages from ₹9,499.",
-    "seoTitle": "Best Time for Snowfall in Manali & Package Cost from ₹9,499",
-    "seoDescription": "Best months for snowfall in Manali (Dec–Feb), Solang Valley & Sissu snow points, 4x4 cab rules & heated hotel packages from ₹9,499/person.",
+    "excerpt": "Want live snowfall in Manali? Check month-by-month snow chances (Dec–Mar), Solang Valley & Sissu snow points, heated hotel tips & 4D/3N snow packages from ₹8,999.",
+    "seoTitle": "Manali Snowfall Time 2027 (Dec–Feb) & Snow Package ₹8,999",
+    "seoDescription": "Best time for snowfall in Manali is late Dec to Feb. Check Solang Valley & Atal Tunnel Sissu snow points, 4x4 cab rules & 4D/3N packages from ₹8,999/person.",
     "contentSections": [
       {
         "heading": "Month-by-Month Snowfall Guide for Manali",
@@ -3980,7 +4075,7 @@ export const guidesData: TravelGuide[] = [
         "heading": "Winter Manali Package Tips & Cost",
         "content": "Always confirm central heating or room heaters and 4x4 snow-chain local cab arrangements during peak winter.",
         "bulletPoints": [
-          "3N/4D Manali Solang & Sissu Snow Package: Starting ₹9,499 per person",
+          "3N/4D Manali Snow, Solang & Atal Tunnel Sissu Package: Starting ₹8,999 per person",
           "5N/6D Shimla & Manali Winter Honeymoon: Starting ₹15,499 per person",
           "4x4 Local Gypsy / Sumo during Heavy Snow: ₹3,000 – ₹4,500 per cab (required when regular sedans cannot cross snow)"
         ],
@@ -3994,10 +4089,15 @@ export const guidesData: TravelGuide[] = [
       },
       {
         "question": "How much does a winter Manali snow package from Delhi cost?",
-        "answer": "A 3N/4D Manali package from Delhi starts at ₹9,499 per person (Volvo, 3★ heated stay, meals, and Solang–Sissu sightseeing), with private cab options available for families and couples."
+        "answer": "A 4D/3N Manali winter snow package from Delhi starts at ₹8,999 per person (AC Volvo, 3★ heated stay, breakfast & dinner, and Solang–Sissu sightseeing), with private cab options for families and couples."
+      },
+      {
+        "question": "Is Atal Tunnel and Sissu open for snow trips in January and February 2027?",
+        "answer": "Yes, Atal Tunnel remains open on most clear winter days, though after heavy fresh snowfall police restrict movement to 4x4 vehicles only. Safar Trails coordinates local 4x4 snow-chain cabs whenever needed."
       }
     ],
     "relatedPackageSlugs": [
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
       "himachal-manali-solang-sissu-retreat",
       "shimla-manali-honeymoon-package-delhi-6d5n",
       "shimla-manali-kasol-tour-package-7d6n"
@@ -4180,9 +4280,9 @@ export const guidesData: TravelGuide[] = [
     "publishedDate": "December 2026",
     "heroImage": "/content/destinations/himachal-pradesh/5.jpg",
     "category": "Cost Breakdown",
-    "excerpt": "Travelling from Mumbai to Manali? Compare flying into Chandigarh (IXC) vs Delhi (DEL) vs Bhuntar (KUU), private cab transfer cost & Manali packages from ₹9,499.",
-    "seoTitle": "Mumbai to Manali Tour Package (2027) – From ₹8,999 | Flight",
-    "seoDescription": "Book Mumbai to Manali tour package (2027) from ₹8,999/person. Compare Chandigarh/Delhi flights, trains, Volvo & cab + Solang, Atal Tunnel & Sissu.",
+    "excerpt": "Travelling from Mumbai to Manali? Compare flying into Chandigarh (IXC) vs Delhi (DEL) vs Bhuntar (KUU), private cab transfer cost & 2027 Manali packages from ₹8,999.",
+    "seoTitle": "Mumbai to Manali Tour Package 2027 – ₹8,999 (Flight & Cab)",
+    "seoDescription": "Book Mumbai to Manali tour package 2027 from ₹8,999/person. Compare Chandigarh/Delhi flights, Volvo & private cab + Solang Valley, Atal Tunnel & Sissu.",
     "focusKeyword": "mumbai to manali",
     "secondaryKeywords": [
       "mumbai to manali tour package",
@@ -5699,8 +5799,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/goa/1.jpg",
     "category": "Cost Breakdown",
     "excerpt": "North Goa or South, how many days you actually need, what a package includes and what it leaves out, and when to go — before you compare two quotes.",
-    "seoTitle": "Goa Travel Guide 2027 – North vs South, Cost & Best Time",
-    "seoDescription": "North Goa nightlife vs South Goa beaches: compare resort areas, how many days you need, Oct–Mar season & 4D–5D package costs from ₹12,999.",
+    "seoTitle": "Goa Beach Tour Packages 2027 – North vs South Cost (₹11,999)",
+    "seoDescription": "Compare North Goa nightlife vs South Goa beachfront resorts, 4D–5D on-the-beach Goa tour packages from ₹11,999/person, private airport cabs & Jan–Mar season.",
     "contentSections": [
       {
         "heading": "The one decision that shapes a Goa package: North or South",
@@ -5787,18 +5887,30 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
+      "goa-christmas-new-year-winter-escape-4d3n",
       "romantic-goa-boutique-beach-backwater",
       "goa-premium-holiday"
     ],
     "focusKeyword": "goa tour package cost north vs south",
+    "secondaryKeywords": [
+      "goa beach tour package",
+      "on the beach goa package",
+      "ऑन द बीच गोवा पैकेज",
+      "goa tour package from delhi",
+      "north goa vs south goa resorts"
+    ],
     "faqs": [
       {
         "question": "Should we choose North Goa or South Goa for a holiday?",
         "answer": "Choose North Goa (Calangute, Baga, Anjuna, Vagator) for nightlife, beach shacks, and water sports; choose South Goa (Palolem, Colva, Benaulim) for peaceful beachfront resorts and honeymoon privacy."
       },
       {
-        "question": "How much does a 4D/3N Goa tour package cost?",
-        "answer": "A 4D/3N Goa package with 3-star/4-star resort stay, breakfast, airport transfers, and North + South Goa sightseeing starts around ₹11,999 per person."
+        "question": "How much does a 4D/3N Goa beach tour package cost?",
+        "answer": "A 4D/3N Goa tour package with 3-star/4-star resort stay, daily breakfast, private airport transfers, and North + South Goa sightseeing starts at ₹11,999 per person. Direct on-the-beach 4★/5★ resort packages start from ₹17,500 per person."
+      },
+      {
+        "question": "Which airport is better for Goa beach resorts — Mopa (GOX) or Dabolim (GOI)?",
+        "answer": "Mopa Airport (GOX) is closer to North Goa beaches like Anjuna, Vagator, Morjim, and Calangute (45–60 min), while Dabolim Airport (GOI) is closer to South Goa beaches like Colva, Benaulim, and Panaji (35–50 min)."
       }
     ]
   },
@@ -5937,8 +6049,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=1200&auto=format&fit=crop",
     "category": "Best Time",
     "excerpt": "The best time to visit Kashmir depends on your travel goals: March to May offers blooming flowers and the Indira Gandhi Tulip Garden, June to August provides cool summer weather for families, September to November showcases golden Chinar leaves, and December to February brings heavy snowfall and Gulmarg skiing.",
-    "seoTitle": "Best Time to Visit Kashmir 2027 – Snow, Tulips & Months",
-    "seoDescription": "Month-by-month Kashmir travel guide: Dec–Feb Gulmarg snowfall, late Mar–Apr Tulip Festival, Jun–Aug meadows & Sept–Nov golden Chinar leaves.",
+    "seoTitle": "Best Time to Visit Kashmir for Snowfall 2027 (Month Guide)",
+    "seoDescription": "Best time to visit Kashmir for snowfall is late Dec to Feb (Gulmarg, Pahalgam & Sonamarg). Check month-by-month weather, Tulip Festival & 5D/4N packages ₹16,499.",
     "contentSections": [
       {
         "heading": "Quick Answer: When is the Best Time to Visit Kashmir?",
@@ -5988,19 +6100,30 @@ export const guidesData: TravelGuide[] = [
       }
     ],
     "relatedPackageSlugs": [
+      "kashmir-winter-snow-gulmarg-holiday-5d4n",
       "kashmir-escape-houseboat-bliss",
       "kashmir-honeymoon-package-luxury-houseboat",
       "kashmir-premium-escape"
     ],
-    "focusKeyword": "best time to visit kashmir",
+    "focusKeyword": "best time to visit kashmir for snowfall",
+    "secondaryKeywords": [
+      "best time to visit kashmir",
+      "kashmir snowfall months 2027",
+      "gulmarg snowfall time",
+      "kashmir winter tour package cost"
+    ],
     "faqs": [
       {
         "question": "Which month is best for snowfall in Kashmir?",
-        "answer": "Mid-December to February is peak snowfall season in Gulmarg, Pahalgam, and Srinagar. For snow without extreme cold, March and early April in Gulmarg Phase 2 & Sonamarg are great."
+        "answer": "Late December to February (especially January) is the best time for live snowfall in Gulmarg, Pahalgam, Sonamarg, and Srinagar. For snow without extreme cold, March and early April at Gulmarg Gondola Phase 2 are ideal."
       },
       {
         "question": "When is the Kashmir Tulip Garden open?",
         "answer": "Indira Gandhi Memorial Tulip Garden in Srinagar typically opens from late March to late April every year, coinciding with pleasant spring weather."
+      },
+      {
+        "question": "How much does a Kashmir winter snowfall tour package cost in 2027?",
+        "answer": "A 5D/4N Kashmir winter snow package (Srinagar heated hotel, Dal Lake houseboat, Gulmarg & Pahalgam transfers, breakfast & dinner) starts at ₹16,499 per person with Safar Trails."
       }
     ]
   }
