@@ -417,8 +417,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/2.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Mata Vaishno Devi Yatra from Delhi? Compare Vande Bharat Express, Jammu flights, private cab cost (640 km), Katra–Sanjichhat helicopter price & 3D/2N family packages.",
-    "seoTitle": "Delhi to Vaishno Devi Katra Tour Package & Cost Guide 2027",
-    "seoDescription": "Delhi to Vaishno Devi Katra tour package cost guide: Vande Bharat vs cab (640 km), Katra hotel stays, helicopter fare & Shiv Khori 3D/2N itinerary.",
+    "seoTitle": "Delhi to Vaishno Devi Katra Package 2027: From ₹6,999",
+    "seoDescription": "Delhi to Vaishno Devi Katra tour package 2027 from ₹6,999/person. Compare Vande Bharat (8 hrs), private cab (640 km), helicopter ₹2,100 & Shiv Khori stays.",
     "focusKeyword": "delhi to vaishno devi katra tour package cost",
     "secondaryKeywords": [
       "vaishno devi yatra package from delhi",
@@ -439,7 +439,7 @@ export const guidesData: TravelGuide[] = [
       },
       {
         "heading": "Vaishno Devi Package Cost, Helicopter & Bhairon Baba Ropeway",
-        "content": "Families and senior citizens can combineKatras' verified hotels with helicopter, battery car, or Shiv Khori transfers.",
+        "content": "Families and senior citizens can combine Katra's verified hotels with helicopter, battery car, or Shiv Khori transfers.",
         "bulletPoints": [
           "3D/2N Katra Family Package (3★ Hotel, Meals & Jammu/Katra Transfers): Starting ₹6,999 – ₹9,499 per person",
           "4D/3N Vaishno Devi + Shiv Khori + Patnitop (with Private Cab): ₹10,999 – ₹13,999 per person",
@@ -461,6 +461,10 @@ export const guidesData: TravelGuide[] = [
       {
         "question": "Can we combine Vaishno Devi with a Kashmir tour package?",
         "answer": "Yes! Many families take Vande Bharat or a cab to Katra for 2 nights, then continue by road via Patnitop/Banihal Tunnel to Srinagar for a 5–6 day Kashmir houseboat and Gulmarg tour."
+      },
+      {
+        "question": "How much is the Katra to Sanjichhat helicopter ticket for Vaishno Devi in 2027?",
+        "answer": "The official Shrine Board helicopter fare from Katra to Sanjichhat is approximately ₹2,100 one-way or ₹4,200 round-trip per person (bookable directly on maavaishnodevi.org 30–60 days ahead)."
       }
     ]
   },
@@ -546,8 +550,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/guides/delhi-to-agra-taj-mahal-same-day-tour-package-cab-cost/0.jpg",
     "category": "Itinerary",
     "excerpt": "Planning a Delhi to Agra Taj Mahal trip by car? Check Yamuna Expressway distance (230 km), same-day Sedan/Innova cab cost, Taj Mahal ticket prices, and Friday closure rules.",
-    "seoTitle": "Delhi to Agra Taj Mahal Tour by Car – Cab Fare & Itinerary",
-    "seoDescription": "Delhi to Agra Taj Mahal same-day cab tour from ₹4,500. Check 230 km Yamuna Expressway drive time, ticket prices, sunrise timings & Golden Triangle upgrades.",
+    "seoTitle": "Delhi to Agra Taj Mahal Cab Fare 2027: Same-Day ₹4,500",
+    "seoDescription": "Delhi to Agra Taj Mahal same-day cab tour 2027 from ₹4,500 (230 km Yamuna Expressway, 3.5 hrs). Check Taj ticket prices, sunrise timings & Innova cab fare.",
     "focusKeyword": "delhi to agra taj mahal tour by car",
     "secondaryKeywords": [
       "delhi to agra cab fare",
@@ -608,6 +612,10 @@ export const guidesData: TravelGuide[] = [
       {
         "question": "Can we combine Mathura Vrindavan on the same Delhi to Agra cab trip?",
         "answer": "Yes! Mathura and Vrindavan sit directly along the Yamuna Expressway route. Adding an evening stop at Prem Mandir or Banke Bihari Temple works best on an overnight 2D/1N Agra–Mathura cab trip."
+      },
+      {
+        "question": "What is the Taj Mahal entry ticket price in 2027?",
+        "answer": "For Indian citizens, Taj Mahal entry is ₹50 plus ₹200 optional main mausoleum entry (₹250 total). For foreign tourists, the total ticket including mausoleum entry is ₹1,300."
       }
     ]
   },
@@ -628,8 +636,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/guides/delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost/0.jpg",
     "category": "Itinerary",
     "excerpt": "Planning a Braj Darshan from Delhi? Check Delhi to Mathura Vrindavan distance (165 km), Banke Bihari & Prem Mandir timings, Sedan/Innova/Tempo Traveller fare, and 2D/1N family packages.",
-    "seoTitle": "Delhi to Mathura Vrindavan Cab Tour – Fare & Temple Timings",
-    "seoDescription": "Book Delhi to Mathura Vrindavan cab tour from ₹3,800. Check 165 km Yamuna Expressway route, Banke Bihari & Prem Mandir darshan timings, and 2D/1N itinerary.",
+    "seoTitle": "Delhi to Mathura Vrindavan Cab Cost 2027: ₹3,800 & Timings",
+    "seoDescription": "Delhi to Mathura Vrindavan cab tour 2027 from ₹3,800 (165 km Yamuna Expressway). Check Banke Bihari & Prem Mandir timings, 2D/1N itinerary & Holi cab rates.",
     "focusKeyword": "delhi to mathura vrindavan tour by car",
     "secondaryKeywords": [
       "delhi to mathura vrindavan cab fare",
@@ -686,7 +694,11 @@ export const guidesData: TravelGuide[] = [
       },
       {
         "question": "What is the best season to visit Mathura and Vrindavan?",
-        "answer": "October to March offers the best weather for temple walking and parikrama. Holi in Barsana/Vrindavan and Janmashtami in August/September are iconic peak festivals requiring advance hotel & cab booking."
+        "answer": "October to March offers the best weather for temple walking and parikrama. Holi 2027 (March 21–22, with Barsana Lathmar Holi a week prior) and Janmashtami are iconic peak festivals requiring advance hotel & cab booking."
+      },
+      {
+        "question": "How much does a Delhi to Mathura Vrindavan round-trip cab cost in 2027?",
+        "answer": "A same-day AC Sedan (Dzire/Etios) round trip from Delhi to Mathura and Vrindavan costs ₹3,800–₹4,800, while a 2D/1N Innova Crysta or Ertiga covering Govardhan and Barsana costs ₹7,500–₹10,500."
       }
     ]
   },
@@ -1281,6 +1293,93 @@ export const guidesData: TravelGuide[] = [
       {
         "question": "Can we combine Amritsar with Vaishno Devi or Dalhousie?",
         "answer": "Yes! Both Katra (Vaishno Devi, ~260 km) and Dalhousie (~200 km) are easy 4–5 hour drives from Amritsar."
+      }
+    ]
+  },
+  {
+    "slug": "kashmir-tulip-festival-2027-dates-ticket-price-tour-package-cost",
+    "displayOrder": 15,
+    "destinationSlug": "kashmir",
+    "destinationName": "Kashmir",
+    "title": "Kashmir Tulip Festival 2027: Dates, Ticket Price & 6D/5N Package Cost",
+    "subtitle": "Asia's largest Tulip Garden in Srinagar opens late March to April 2027 — exact timings, ticket price, Dal Lake houseboats & spring tour costs.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Tariq Mir",
+      "role": "Senior Destination Specialist, Srinagar",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/kashmir/2.jpg",
+    "category": "Best Time",
+    "excerpt": "Planning Kashmir Tulip Festival 2027 in Srinagar? Check expected late March–April bloom dates, ₹75 ticket price, timings, Dal Lake houseboats & 6D/5N packages from ₹17,499.",
+    "seoTitle": "Kashmir Tulip Festival 2027: Dates, Tickets & Package Cost",
+    "seoDescription": "Kashmir Tulip Festival 2027 (Srinagar): Expected late Mar–Apr bloom dates, ₹75 ticket price, 9 AM–7 PM timings & 6D/5N Kashmir tour packages from ₹17,499.",
+    "focusKeyword": "kashmir tulip festival 2027 dates",
+    "secondaryKeywords": [
+      "srinagar tulip garden 2027 opening date",
+      "indira gandhi tulip garden ticket price",
+      "kashmir tulip festival tour package cost",
+      "kashmir trip in march april 2027",
+      "best time to visit tulip garden srinagar"
+    ],
+    "contentSections": [
+      {
+        "heading": "Kashmir Tulip Festival 2027 Dates, Timings & Entry Ticket Price",
+        "content": "The Indira Gandhi Memorial Tulip Garden at the foothills of the Zabarwan Range overlooking Dal Lake in Srinagar is Asia's largest tulip garden, displaying 1.5+ million tulips across 60+ varieties every spring.",
+        "bulletPoints": [
+          "Expected 2027 Opening Window: Late March to late April 2027 (peak full bloom typically falls between March 25 and April 15 depending on winter snowmelt)",
+          "Garden Timings: 9:00 AM to 7:00 PM daily (arrive between 9:00 AM and 10:30 AM for soft morning light and shorter queues)",
+          "Entry Ticket Price: Approx. ₹75 per adult and ₹30 per child (available at the gate and online via J&K Floriculture portal)",
+          "Location: Siraj Bagh, Cheshma Shahi, Srinagar — just 15–20 minutes from Dal Lake Boulevard Road"
+        ]
+      },
+      {
+        "heading": "Kashmir Spring & Tulip Festival 6D/5N Package Cost (2027)",
+        "content": "Because the tulip bloom lasts only 3–4 weeks, Srinagar hotels, Dal Lake houseboats, and Delhi/Mumbai flights fill fast. Booking 6–8 weeks in advance saves 20–30%.",
+        "bulletPoints": [
+          "6D/5N Kashmir Houseboat & Tulip Garden Package (3★/4★ Stays + Breakfast & Dinner + Private Cab): Starting ₹17,499 per person",
+          "6D/5N Kashmir Luxury Honeymoon Package (Dal/Nigeen Houseboat + Shikara + Gulmarg + Pahalgam): Starting ₹21,999 per person",
+          "7D/6N Kashmir Premium Escape (5★ Boutique Stays + Sonamarg + Gulmarg Gondola transfers): Starting ₹24,999 per person",
+          "Bonus in Late March–April: You get blooming tulips in Srinagar PLUS lingering snow at Gulmarg Gondola Phase 2 (13,780 ft) and Sonamarg on the same trip!"
+        ],
+        "highlightQuote": "Call or WhatsApp Safar Trails on +91 80766 65782 to lock early-bird March–April 2027 Kashmir Tulip Festival houseboats and private cabs."
+      },
+      {
+        "heading": "Ideal 6-Day Kashmir Tulip Festival Itinerary",
+        "content": "Combine the Tulip Garden and Mughal Gardens in Srinagar with snow-capped Gulmarg and lush Pahalgam valleys.",
+        "bulletPoints": [
+          "Day 1: Arrive Srinagar Airport -> Check in to Dal Lake Houseboat -> Evening sunset Shikara ride",
+          "Day 2: Morning visit to Indira Gandhi Memorial Tulip Garden -> Nishat Bagh, Shalimar Bagh & Chashme Shahi -> Shankaracharya Temple",
+          "Day 3: Day excursion to Gulmarg -> Gondola Phase 1 & Phase 2 snow point -> Return to Srinagar",
+          "Day 4: Drive to Pahalgam via Pampore saffron fields & Awantipora ruins -> Overnight stay in Pahalgam",
+          "Day 5: Pahalgam Aru Valley, Betaab Valley & Baisaran meadow -> Return to Srinagar",
+          "Day 6: Morning local handicraft/dry-fruit shopping -> Drop at Srinagar Airport (SXR)"
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "kashmir-escape-houseboat-bliss",
+      "kashmir-honeymoon-package-luxury-houseboat",
+      "kashmir-premium-escape",
+      "kashmir-winter-snow-gulmarg-holiday-5d4n"
+    ],
+    "faqs": [
+      {
+        "question": "When does the Srinagar Tulip Garden open in 2027?",
+        "answer": "Indira Gandhi Memorial Tulip Garden in Srinagar typically opens in the third or fourth week of March and stays open until late April. Peak bloom is usually from late March to mid-April."
+      },
+      {
+        "question": "What is the ticket price for Kashmir Tulip Garden in 2027?",
+        "answer": "Entry tickets for the Indira Gandhi Memorial Tulip Garden cost approximately ₹75 for adults and ₹30 for children, with garden hours from 9:00 AM to 7:00 PM."
+      },
+      {
+        "question": "Can we see both tulips and snow in Kashmir in April 2027?",
+        "answer": "Yes! Late March to mid-April is the only window where you can walk through 1.5 million blooming tulips in Srinagar and still enjoy fresh snow at Gulmarg Gondola Phase 2 and Sonamarg."
+      },
+      {
+        "question": "How much does a Kashmir Tulip Festival tour package cost per person?",
+        "answer": "A 6D/5N Kashmir Tulip Festival package with Dal Lake houseboat, 3★/4★ hotels, breakfast & dinner, and private cab for Srinagar, Gulmarg, and Pahalgam starts at ₹17,499 per person with Safar Trails."
       }
     ]
   },
@@ -2544,8 +2643,8 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/destinations/rajasthan/3.jpg",
     "category": "Itinerary",
     "excerpt": "Explore India's Golden Triangle (Delhi – Agra – Jaipur) in 4 to 5 days. Check expressway distances, private Sedan/Innova cab cost, Taj Mahal timings & packages.",
-    "seoTitle": "Delhi Agra Jaipur Tour Package (2027) – 5D/4N ₹14,999",
-    "seoDescription": "Book Delhi Agra Jaipur Golden Triangle tour package (3D/2N or 5D/4N) from ₹14,999. Private AC Sedan/Innova cab, verified 4★ hotels, Taj Mahal & Amer Fort.",
+    "seoTitle": "Delhi Agra Jaipur Tour Package 2027 (3D–5D from ₹9,999)",
+    "seoDescription": "Book Delhi Agra Jaipur Golden Triangle tour package 2027 (3D/2N from ₹9,999 or 5D/4N from ₹14,999). Private AC Sedan/Innova, verified 4★ hotels & Taj Mahal.",
     "focusKeyword": "delhi agra jaipur tour package",
     "secondaryKeywords": [
       "golden triangle tour package",
@@ -2585,6 +2684,10 @@ export const guidesData: TravelGuide[] = [
       {
         "question": "How much does a private cab cost for the Golden Triangle?",
         "answer": "A 5-day private chauffeur-driven Sedan (Dzire/Etios) costs roughly ₹14,500–₹17,500 total including fuel, highway tolls, and state taxes, while an Innova Crysta costs ₹22,000–₹27,000."
+      },
+      {
+        "question": "Can we do Delhi Agra Jaipur Golden Triangle in 3 days?",
+        "answer": "Yes, an express 3D/2N Golden Triangle tour (1 night Agra + 1 night Jaipur) starts at ₹9,999 per person with private AC cab and verified hotels—just avoid scheduling Agra on a Friday when the Taj Mahal is closed."
       }
     ],
     "relatedPackageSlugs": [
@@ -3363,8 +3466,15 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/packages/nainital-tour-package-naini-lake-mall-road-3d2n/lake-valley-view.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Delhi to Mussoorie & Dhanaulti? Check 290 km driving time, Sedan vs Innova cab fare, Landour cafes, Mall Road stays & 3D/2N weekend packages.",
-    "seoTitle": "Delhi to Mussoorie & Dhanaulti Package Cost – 290 km Cab",
-    "seoDescription": "Delhi to Mussoorie & Dhanaulti tour package cost, 290 km route time via Dehradun, Sedan/Innova cab fare, Landour & Mall Road stays. Get a free quote.",
+    "seoTitle": "Delhi to Mussoorie & Dhanaulti Package 2027: ₹8,499 & Cab",
+    "seoDescription": "Delhi to Mussoorie & Dhanaulti 3D/2N package 2027 from ₹8,499/person & Sedan cab from ₹9,500 (290 km via Dehradun). Covers Mall Road, Landour & Eco Park.",
+    "focusKeyword": "delhi to mussoorie tour package cost",
+    "secondaryKeywords": [
+      "delhi to mussoorie cab fare",
+      "delhi to mussoorie dhanaulti distance",
+      "mussoorie weekend package from delhi",
+      "delhi to landour mussoorie cab"
+    ],
     "contentSections": [
       {
         "heading": "Delhi to Mussoorie Distance & Route via Dehradun",
@@ -3394,6 +3504,10 @@ export const guidesData: TravelGuide[] = [
       {
         "question": "Is Dhanaulti worth adding to a Mussoorie trip?",
         "answer": "Yes, Dhanaulti is only 25 km (1 hour) from Mussoorie, much quieter than Mall Road, and often receives heavier winter snow between late December and February."
+      },
+      {
+        "question": "How much does a Delhi to Mussoorie private cab cost for 3 days?",
+        "answer": "A 3-day round-trip AC Sedan (Dzire/Etios) from Delhi to Mussoorie and Dhanaulti costs ₹9,500–₹11,500, while an Innova Crysta or Ertiga costs ₹13,500–₹17,500."
       }
     ],
     "relatedPackageSlugs": [
