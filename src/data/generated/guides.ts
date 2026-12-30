@@ -14,6 +14,168 @@ import { TravelGuide } from '../../types';
 
 export const guidesData: TravelGuide[] = [
   {
+    "slug": "delhi-to-shimla-kufri-snowfall-cab-cost-january-2027",
+    "displayOrder": 1,
+    "destinationSlug": "himachal-pradesh",
+    "destinationName": "Himachal Pradesh",
+    "title": "Delhi to Shimla & Kufri Snowfall Cab Cost & 3D/2N Guide (Jan 2027)",
+    "subtitle": "350 km via NH44 & Kalka–Shimla highway — live January 2027 snowfall spots in Kufri & Narkanda, AC Sedan/Innova/Tempo Traveller cab fares & 3D/2N packages from ₹7,999.",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/himachal-pradesh/1.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning a January 2027 snowfall trip from Delhi to Shimla & Kufri? Check exact 350 km route time (7.5 hrs), Sedan/Innova/Tempo Traveller cab fare, snow points & 3D/2N packages from ₹7,999.",
+    "seoTitle": "Delhi to Shimla & Kufri Snowfall Cab Cost (Jan 2027)",
+    "seoDescription": "Delhi to Shimla & Kufri snowfall distance (350 km / 7.5 hrs) & Jan 2027 cab fare: Sedan from ₹9,500, Innova ₹14,500 & 3D/2N heated hotel packages from ₹7,999.",
+    "focusKeyword": "delhi to shimla kufri snowfall cab cost",
+    "secondaryKeywords": [
+      "delhi to shimla cab fare 2027",
+      "shimla kufri snowfall january 2027",
+      "delhi to shimla 3 day tour package cost",
+      "delhi to shimla innova crysta fare",
+      "delhi to shimla tempo traveller rate",
+      "kufri narkanda snow trip from delhi"
+    ],
+    "contentSections": [
+      {
+        "heading": "Delhi to Shimla & Kufri Distance, Route & January Snowfall Tips",
+        "content": "Shimla and Kufri are the easiest family-friendly snowfall hill stations reachable by road from Delhi NCR in a single day (~7.5 hours), making them ideal for January and Republic Day 2027 weekends.",
+        "bulletPoints": [
+          "Distance: ~350 km from Delhi NCR via Karnal – Ambala – Zirakpur – Pinjore – Parwanoo – Solan – Shimla (7.5–8.5 hours)",
+          "Kufri Snow Point: 16 km (45 mins) above Shimla along the Hindustan–Tibet highway (NH5)",
+          "Best Guaranteed Snow Stretch in Jan 2027: Kufri (Mahasu Peak), Fagu, Mashobra & Narkanda (60 km from Shimla)",
+          "Mountain Driving Tip: Start from Delhi by 5:30–6:00 AM to cross Chandigarh/Pinjore smoothly and reach Shimla before sunset"
+        ]
+      },
+      {
+        "heading": "Delhi to Shimla & Kufri Cab Fare & 3D/2N Package Cost (Jan 2027)",
+        "content": "You can book either a dedicated round-trip outstation cab from Delhi NCR or an all-inclusive 3D/2N heated hotel + meals + private cab package.",
+        "bulletPoints": [
+          "3D/2N AC Sedan (Dzire/Aura) Round-Trip Cab: ₹9,500 – ₹11,500 (including driver allowance; tolls/state tax at actuals or fixed quote)",
+          "3D/2N Toyota Innova Crysta (Family SUV): ₹14,500 – ₹17,500 total cab",
+          "3D/2N 12-Seater AC Tempo Traveller (Group Snow Trip): ₹21,000 – ₹25,000 total vehicle",
+          "3D/2N All-Inclusive Shimla & Kufri Snowfall Package (Heated 3★ Hotel, Breakfast & Dinner + Private Cab): Starting ₹7,999/person"
+        ],
+        "highlightQuote": "Call or WhatsApp Safar Trails on +91 80766 65782 for confirmed January & Republic Day 2027 Shimla–Kufri heated stays and experienced hill-route drivers."
+      },
+      {
+        "heading": "Ideal 3-Day / 2-Night Shimla & Kufri Winter Itinerary",
+        "content": "This balanced 3-day plan keeps drive hours comfortable for families, kids, and senior citizens while giving a full day in Kufri's snow slopes.",
+        "bulletPoints": [
+          "Day 1: Delhi NCR -> Shimla via Pinjore & Solan -> Heated hotel check-in -> Evening Mall Road, The Ridge & Christ Church walk",
+          "Day 2: Morning drive to Kufri via Green Valley -> Mahasu Peak snow play / horse ride & optional Fagu/Narkanda drive -> Jakhoo Temple ropeway & Lakkar Bazaar",
+          "Day 3: Leisurely breakfast -> Scenic descent back to Delhi NCR by evening"
+        ]
+      }
+    ],
+    "relatedPackageSlugs": [
+      "shimla-kufri-winter-snowfall-weekend-package-3d2n",
+      "shimla-tour-package-kufri-mall-road-3d2n",
+      "shimla-manali-honeymoon-package-delhi-6d5n",
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n"
+    ],
+    "faqs": [
+      {
+        "question": "Is there snowfall in Shimla and Kufri in January 2027?",
+        "answer": "Yes. January is peak winter snowfall season in Kufri, Fagu, Mashobra, and Narkanda near Shimla, with fresh snow spells common throughout the month and around the Republic Day weekend."
+      },
+      {
+        "question": "How much does a 3-day Delhi to Shimla & Kufri private cab cost?",
+        "answer": "A 3D/2N round-trip AC Sedan from Delhi to Shimla and Kufri starts around ₹9,500–₹11,500, while a Toyota Innova Crysta costs ₹14,500–₹17,500. Complete 3D/2N heated hotel + cab packages start at ₹7,999/person."
+      },
+      {
+        "question": "Is Shimla or Manali better for a 3-day January weekend from Delhi?",
+        "answer": "For a 3-day weekend (2 nights), Shimla–Kufri (350 km, 7.5 hrs) is much more relaxed than Manali (530 km, 11–12 hrs). Choose Manali when you have 4–5 days."
+      }
+    ]
+  },
+  {
+    "slug": "january-2027-long-weekend-trips-from-delhi-snow-pilgrimage",
+    "displayOrder": 1,
+    "destinationSlug": "uttarakhand",
+    "destinationName": "Uttarakhand",
+    "title": "January 2027 Weekend & Republic Day (26 Jan) Trips from Delhi: Snow & Darshan",
+    "subtitle": "Best 2-to-5 day January 2027 & Republic Day long weekend escapes from Delhi NCR — live snow spots, warm Rajasthan forts & spiritual circuits from ₹4,999.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/destinations/uttarakhand/1.jpg",
+    "category": "Itinerary",
+    "excerpt": "Planning January 2027 weekends or the 26 January Republic Day long weekend from Delhi? Compare top snow hills (Manali, Shimla, Auli, Gulmarg), desert camps & temple cab circuits from ₹4,999.",
+    "seoTitle": "January & Republic Day 2027 Trips from Delhi – ₹4,999+",
+    "seoDescription": "Best January 2027 & 26 Jan Republic Day long weekend trips from Delhi: Shimla snow (₹7,999), Manali (₹8,999), Kashmir (₹16,499), Kainchi Dham & Khatu Shyam.",
+    "focusKeyword": "january 2027 weekend trips from delhi",
+    "secondaryKeywords": [
+      "26 january 2027 long weekend trips from delhi",
+      "republic day weekend packages from delhi 2027",
+      "best places to visit near delhi in january 2027",
+      "january snowfall tour package from delhi",
+      "kainchi dham january cab from delhi",
+      "khatu shyam january weekend package"
+    ],
+    "contentSections": [
+      {
+        "heading": "Republic Day 2027 Long Weekend (23–26 January) — Plan Early!",
+        "content": "Republic Day falls on Tuesday, 26 January 2027 — taking just 1 day of leave on Monday (25 Jan) unlocks a 4-day long weekend (23–26 Jan), making it the biggest winter travel rush after New Year.",
+        "bulletPoints": [
+          "Shimla & Kufri Snowfall (3D/2N from ₹7,999/person): 350 km from Delhi; heated 3★ hotel, meals & private cab.",
+          "Manali Snow, Solang & Atal Tunnel Sissu (4D/3N from ₹8,999/person): Peak snow adventure via Volvo or private Innova Crysta.",
+          "Kashmir Gulmarg & Heated Dal Lake Houseboat (5D/4N from ₹16,499/person): Direct 1.5-hr Delhi–Srinagar flight + snow skiing & Gondola.",
+          "Auli Skiing & Himalayan Retreat (5D/4N from ₹19,999/person): India's premier ski slopes & Joshimath cable car views."
+        ]
+      },
+      {
+        "heading": "2-Day January Spiritual & Family Cab Circuits from Delhi NCR",
+        "content": "Ideal for any regular Saturday–Sunday weekend in January 2027 with zero office leave required.",
+        "bulletPoints": [
+          "Khatu Shyam Ji & Salasar Balaji (2D/1N from ₹4,999/person | Sedan cab ₹7,800+): 275 km via NH48 with pure-veg hotel stay & private AC cab.",
+          "Kainchi Dham (Neem Karoli Baba) & Nainital (2D/1N from ₹5,499/person | 3D/2N ₹7,999/person): 320 km Kumaon route with crisp winter lake views and early-morning darshan.",
+          "Mathura, Vrindavan & Agra Taj Mahal (3D/2N from ₹7,999/person): Express Yamuna Expressway darshan + sunrise Taj Mahal."
+        ]
+      },
+      {
+        "heading": "Sunny Winter Heritage & Wildlife Escapes (No Heavy Winter Gear Needed)",
+        "content": "Prefer pleasant daytime sunshine (20°C–24°C) in January? Rajasthan and Jim Corbett are at their absolute best.",
+        "bulletPoints": [
+          "Jaisalmer Thar Desert Swiss Camps & Jodhpur (4D/3N from ₹12,499/person): Sam Sand Dunes camel safari, bonfires & folk evenings.",
+          "Jaipur & Ranthambore Tiger Safari (4D/3N from ₹13,999/person): Royal Amber Fort + thrilling winter tiger spotting.",
+          "Jim Corbett National Park (245 km / 5 hrs from Delhi): Riverside resorts, morning Jeep safari & bonfires."
+        ],
+        "highlightQuote": "Lock your Republic Day (23–26 Jan 2027) heated hotel or Tempo Traveller early before peak tariffs jump — Call/WhatsApp +91 80766 65782 or use Safar AI Trip Planner."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "shimla-kufri-winter-snowfall-weekend-package-3d2n",
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
+      "kashmir-winter-snow-gulmarg-holiday-5d4n",
+      "khatu-shyam-salasar-balaji-weekend-darshan-package-2d1n",
+      "kainchi-dham-neem-karoli-baba-weekend-darshan-package-2d1n"
+    ],
+    "faqs": [
+      {
+        "question": "How can I make a 4-day Republic Day 2027 long weekend?",
+        "answer": "Republic Day is on Tuesday, 26 January 2027. Taking Monday, 25 January off gives you a 4-day break from Saturday 23 Jan to Tuesday 26 Jan — ideal for Manali, Shimla–Kufri, Jaisalmer, or Kashmir."
+      },
+      {
+        "question": "What are the best budget January weekend trips from Delhi under ₹8,000?",
+        "answer": "Top verified packages under ₹8,000/person include Khatu Shyam–Salasar (2D/1N ₹4,999), Kainchi Dham & Nainital Express (2D/1N ₹5,499), and Shimla–Kufri Winter Snowfall (3D/2N ₹7,999)."
+      },
+      {
+        "question": "How early should we book hotels and cabs for 23–26 January 2027?",
+        "answer": "Because 23–26 Jan is a 4-day peak snowfall weekend, booking 2–3 weeks in advance secures heated mountain rooms and confirmed Innova Crysta / Tempo Traveller rates without last-minute surges."
+      }
+    ]
+  },
+  {
     "slug": "tempo-traveller-on-rent-delhi-price-per-km-9-12-17-20-seater",
     "displayOrder": 1,
     "destinationSlug": "himachal-pradesh",
