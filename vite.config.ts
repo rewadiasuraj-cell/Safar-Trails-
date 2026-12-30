@@ -21,13 +21,26 @@ export default defineConfig(() => {
       rollupOptions: {
         output: {
           manualChunks(id) {
-            if (id.includes('node_modules')) {
-              if (id.includes('react') || id.includes('react-dom')) {
+            const normalized = id.replace(/\\/g, '/');
+            if (normalized.includes('node_modules')) {
+              if (normalized.includes('react') || normalized.includes('react-dom')) {
                 return 'vendor-react';
               }
-              if (id.includes('lucide-react')) {
+              if (normalized.includes('lucide-react')) {
                 return 'vendor-icons';
               }
+              if (normalized.includes('/gsap/')) {
+                return 'vendor-gsap';
+              }
+            }
+            if (normalized.includes('src/data/generated/packages')) {
+              return 'data-packages';
+            }
+            if (normalized.includes('src/data/generated/guides')) {
+              return 'data-guides';
+            }
+            if (normalized.includes('src/data/generated/destinations')) {
+              return 'data-destinations';
             }
           },
         },
