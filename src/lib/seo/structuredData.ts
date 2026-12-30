@@ -48,6 +48,17 @@ export function travelAgencySchema(): JsonLd {
     email: PRIMARY_EMAIL,
     taxID: GST_NUMBER,
     legalName: BRAND_NAME,
+    disambiguatingDescription:
+      'Official Indian travel agency Safar Trails (safartrails.co.in), GSTIN 07DDIPR8156Q2ZG, headquartered in Dwarka Mod, New Delhi, India — crafting custom India & international holiday packages, outstation cabs, and AI trip planning.',
+    foundingLocation: {
+      '@type': 'Place',
+      name: 'New Delhi, India',
+    },
+    identifier: {
+      '@type': 'PropertyValue',
+      name: 'GSTIN',
+      value: GST_NUMBER,
+    },
     priceRange: '₹₹ - ₹₹₹₹',
     address: { '@type': 'PostalAddress', ...POSTAL_ADDRESS },
     geo: { '@type': 'GeoCoordinates', latitude: GEO.latitude, longitude: GEO.longitude },
@@ -139,8 +150,17 @@ export function webSiteSchema(): JsonLd {
     '@type': 'WebSite',
     '@id': WEBSITE_ID,
     url: SITE_URL,
-    name: `${BRAND_NAME} — Custom India Tour Packages & AI Trip Planner`,
-    alternateName: ['SafarTrails', 'Safar Trails India', 'safartrails.co.in'],
+    // Google Site Name guidelines recommend the exact concise brand name here
+    // so SERPs display "Safar Trails" prominently with Brand Sitelinks.
+    name: BRAND_NAME,
+    alternateName: [
+      'SafarTrails',
+      'Safar Trails India',
+      'Safar Trails New Delhi',
+      'Safar Trails Official',
+      'safartrails.co.in',
+    ],
+    inLanguage: 'en-IN',
     publisher: { '@id': ORGANIZATION_ID },
   };
 }

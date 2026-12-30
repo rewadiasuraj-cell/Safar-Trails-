@@ -226,7 +226,14 @@ const STATIC_PAGES: StaticPageSpec[] = [
         ],
       },
     ],
-    faqs: generalFaqs,
+    faqs: [
+      {
+        question: 'What is the official website and contact number of Safar Trails India?',
+        answer:
+          'The official website of Safar Trails (New Delhi, India) is https://safartrails.co.in. We are a GST-registered Indian travel agency (GSTIN: 07DDIPR8156Q2ZG) located at Pillar No. 786, Dwarka Mod, New Delhi 110059, reachable 24x7 on Call & WhatsApp at +91 80766 65782.',
+      },
+      ...generalFaqs,
+    ],
     extraSchema: () => [
       itemListSchema(
         'Popular India & International Tour Destinations',
@@ -480,6 +487,11 @@ const STATIC_PAGES: StaticPageSpec[] = [
       },
     ],
     faqs: [
+      {
+        question: 'What is the official website of Safar Trails in India?',
+        answer:
+          'Safar Trails India’s official website is https://safartrails.co.in (GSTIN: 07DDIPR8156Q2ZG, Dwarka Mod, New Delhi 110059, official phone & WhatsApp +91 80766 65782).',
+      },
       {
         question: 'Is Safar Trails a registered travel agency in India?',
         answer:

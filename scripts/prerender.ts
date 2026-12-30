@@ -77,6 +77,18 @@ function applyHead(template: string, seo: RouteSeo): string {
     `<link rel="canonical" href="${escapeHtml(seo.canonical)}" />`,
   );
 
+  html = replaceTag(
+    html,
+    /<link\s+rel="alternate"\s+hreflang="en-IN"[^>]*>/,
+    `<link rel="alternate" hreflang="en-IN" href="${escapeHtml(seo.canonical)}" />`,
+  );
+
+  html = replaceTag(
+    html,
+    /<link\s+rel="alternate"\s+hreflang="x-default"[^>]*>/,
+    `<link rel="alternate" hreflang="x-default" href="${escapeHtml(seo.canonical)}" />`,
+  );
+
   const ogAlt = `${seo.h1} — ${BRAND_NAME}`;
   const metaReplacements: [RegExp, string][] = [
     [/<meta\s+property="og:type"[^>]*>/, `<meta property="og:type" content="${seo.ogType}" />`],
