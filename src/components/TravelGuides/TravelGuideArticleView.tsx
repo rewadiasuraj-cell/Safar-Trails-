@@ -38,6 +38,25 @@ export const TravelGuideArticleView: React.FC<TravelGuideArticleViewProps> = ({
 }) => {
   const [quickSearch, setQuickSearch] = useState('');
   const [openFaqs, setOpenFaqs] = useState<Record<number, boolean>>({ 0: true });
+  const [selectedPax, setSelectedPax] = useState<'2 Pax' | '4 Pax' | '6 Pax' | '12+ Group'>('4 Pax');
+  const [selectedTripMode, setSelectedTripMode] = useState<'Full Package' | 'Cab Only'>('Full Package');
+
+  // Detect pricing bullet lists (e.g. "4 Travellers (Family): ₹9,499/person")
+  // so they render as scannable semantic <table> rows with 1-click WhatsApp quote.
+  const parsePricingRows = (bullets?: string[]) => {
+    if (!bullets || bullets.length < 2) return null;
+    const parsed = bullets.map((bp) => {
+      const idx = bp.indexOf(':');
+      if (idx === -1) return null;
+      const label = bp.slice(0, idx).trim();
+      const value = bp.slice(idx + 1).trim();
+      if (!label || !value || !/₹/.test(value)) return null;
+      return { label, value };
+    });
+    const pricedCount = parsed.filter(Boolean).length;
+    if (pricedCount < 2 || pricedCount < Math.ceil(bullets.length * 0.6)) return null;
+    return parsed.filter((r): r is { label: string; value: string } => Boolean(r));
+  };
 
   // Partition contentSections into standard article sections and FAQ accordion sections
   const faqHeaderIndex = guide.contentSections.findIndex(
@@ -199,53 +218,88 @@ export const TravelGuideArticleView: React.FC<TravelGuideArticleViewProps> = ({
           "{guide.excerpt}"
         </p>
 
-        {/* Direct Above-the-Fold Inquiry Bar for AI Search & Organic Visitors */}
-        <div className="rounded-2xl bg-white border border-sky-200/90 p-4 sm:p-5 shadow-xs space-y-3">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        {/* Direct Above-the-Fold Route-Specific Inquiry Bar for Mobile, Organic & AI Visitors */}
+        <div className="rounded-2xl bg-white border border-sky-200/90 p-4 sm:p-5 shadow-xs space-y-3.5">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
               <p className="text-xs font-bold uppercase tracking-wider text-deep-emerald">
-                Custom {guide.destinationName} Quote in 30 Mins
+                Instant {guide.destinationName} Quote in 15–30 Mins
               </p>
               <p className="text-sm font-semibold text-stone-900 mt-0.5">
-                Want exact hotel options, cab rates &amp; day-wise itinerary for your dates?
+                Pick your group size &amp; tap WhatsApp for exact 2027 tax-inclusive rates:
               </p>
             </div>
-            <div className="flex flex-wrap items-center gap-2 shrink-0">
-              <button
-                type="button"
-                onClick={() =>
-                  onOpenQuoteModal(
-                    `Enquiring from ${guide.destinationName} guide: ${guide.title}`,
-                  )
-                }
-                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-warm-orange hover:brightness-105 text-cta-ink text-xs font-bold shadow-sm transition-all cursor-pointer"
-              >
-                <Send className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>Get Free Quote</span>
-              </button>
-              <button
-                type="button"
-                onClick={() =>
-                  openWhatsApp(
-                    `Hi Safar Trails! I was reading "${guide.title}" and want a custom ${guide.destinationName} itinerary & price estimate.`,
-                    'guide_top_cta',
-                    guide.destinationName,
-                  )
-                }
-                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-whatsapp hover:bg-whatsapp-hover text-white text-xs font-bold shadow-sm transition-all cursor-pointer"
-              >
-                <span>WhatsApp Specialist</span>
-              </button>
-              <a
-                href={`tel:${PRIMARY_PHONE}`}
-                onClick={() => trackPhoneCallClick(`guide_top_${guide.slug}`)}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-midnight-blue hover:bg-slate-800 text-white text-xs font-bold shadow-sm transition-all"
-              >
-                <Phone className="w-3.5 h-3.5 text-luxury-gold" aria-hidden="true" />
-                <span>{PRIMARY_PHONE_DISPLAY}</span>
-              </a>
-            </div>
+            <a
+              href={`tel:${PRIMARY_PHONE}`}
+              onClick={() => trackPhoneCallClick(`guide_top_${guide.slug}`)}
+              className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-midnight-blue hover:bg-slate-800 text-white text-xs font-bold shadow-sm transition-all shrink-0 self-start sm:self-auto"
+            >
+              <Phone className="w-3.5 h-3.5 text-luxury-gold" aria-hidden="true" />
+              <span>{PRIMARY_PHONE_DISPLAY}</span>
+            </a>
           </div>
+
+          {/* 2-Tap Group Size + Trip Mode Selector */}
+          <div className="flex flex-wrap items-center gap-2">
+            {(['2 Pax', '4 Pax', '6 Pax', '12+ Group'] as const).map((pax) => (
+              <button
+                key={pax}
+                type="button"
+                onClick={() => setSelectedPax(pax)}
+                className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors cursor-pointer ${
+                  selectedPax === pax
+                    ? 'bg-midnight-blue text-white border-midnight-blue'
+                    : 'bg-stone-50 text-stone-700 border-stone-200 hover:border-stone-400'
+                }`}
+              >
+                {pax}
+              </button>
+            ))}
+            <span className="text-stone-300 hidden sm:inline">|</span>
+            {(['Full Package', 'Cab Only'] as const).map((mode) => (
+              <button
+                key={mode}
+                type="button"
+                onClick={() => setSelectedTripMode(mode)}
+                className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors cursor-pointer ${
+                  selectedTripMode === mode
+                    ? 'bg-orange-600 text-white border-orange-600'
+                    : 'bg-stone-50 text-stone-700 border-stone-200 hover:border-stone-400'
+                }`}
+              >
+                {mode}
+              </button>
+            ))}
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() =>
+                openWhatsApp(
+                  `Hi Safar Trails! I need a ${selectedTripMode} quote for "${guide.title}" (${selectedPax}). Please share exact 2027 tax-inclusive price & itinerary.`,
+                  'guide_top_cta',
+                  guide.destinationName,
+                )
+              }
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-whatsapp hover:bg-whatsapp-hover text-white text-xs font-bold shadow-sm transition-all cursor-pointer"
+            >
+              <span>Get {selectedPax} {selectedTripMode} on WhatsApp</span>
+            </button>
+            <button
+              type="button"
+              onClick={() =>
+                onOpenQuoteModal(
+                  `${selectedTripMode} (${selectedPax}) — Enquiring from ${guide.destinationName} guide: ${guide.title}`,
+                )
+              }
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-warm-orange hover:brightness-105 text-cta-ink text-xs font-bold shadow-sm transition-all cursor-pointer"
+            >
+              <Send className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>Request Callback</span>
+            </button>
+          </div>
+
           <div className="pt-2.5 border-t border-stone-100 flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] font-medium text-stone-600">
             <span className="inline-flex items-center gap-1 text-emerald-700 font-semibold">
               <ShieldCheck className="w-3.5 h-3.5" aria-hidden="true" />
@@ -256,44 +310,139 @@ export const TravelGuideArticleView: React.FC<TravelGuideArticleViewProps> = ({
           </div>
         </div>
 
-        {sectionsToRender.map((sec, idx) => (
-          <section key={idx} className="space-y-4 pt-2">
+        {sectionsToRender.map((sec, idx) => {
+          const pricingRows = parsePricingRows(sec.bulletPoints);
+          return (
+            <section key={idx} className="space-y-4 pt-2">
+              <h2 className="text-2xl font-serif font-bold text-stone-900 tracking-tight">
+                {sec.heading}
+              </h2>
+              <p className="text-stone-700 text-base leading-relaxed font-normal">
+                {sec.content}
+              </p>
+
+              {pricingRows ? (
+                <div className="overflow-x-auto bg-white rounded-2xl border border-stone-200 shadow-2xs">
+                  <table className="w-full text-left border-collapse text-sm">
+                    <thead>
+                      <tr className="bg-stone-50 border-b border-stone-200 text-xs font-bold text-stone-700">
+                        <th className="py-3 px-4">Option / Group Size</th>
+                        <th className="py-3 px-4">2027 Fare ({GST_NOTE})</th>
+                        <th className="py-3 px-4 text-right">Quick Quote</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-stone-100">
+                      {pricingRows.map((row, rIdx) => (
+                        <tr key={rIdx} className="hover:bg-sky-50/40 transition-colors">
+                          <td className="py-3 px-4 font-semibold text-stone-900">{row.label}</td>
+                          <td className="py-3 px-4 text-stone-700 font-medium">{row.value}</td>
+                          <td className="py-3 px-4 text-right whitespace-nowrap">
+                            <button
+                              type="button"
+                              onClick={() =>
+                                openWhatsApp(
+                                  `Hi Safar Trails! Please share exact quote for "${row.label}" (${row.value}) from your guide: ${guide.title}`,
+                                  'guide_pricing_table',
+                                  guide.destinationName,
+                                )
+                              }
+                              className="inline-flex items-center px-3 py-1.5 rounded-lg bg-whatsapp hover:bg-whatsapp-hover text-white text-xs font-bold transition-colors cursor-pointer"
+                            >
+                              Book / Quote
+                            </button>
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              ) : sec.bulletPoints && sec.bulletPoints.length > 0 ? (
+                <ul className="space-y-2 bg-white p-5 rounded-2xl border border-stone-200 text-sm text-stone-700 font-normal shadow-2xs">
+                  {sec.bulletPoints.map((bp, i) => (
+                    <li key={i} className="flex items-start gap-2.5">
+                      <span className="text-luxury-gold font-bold text-base">•</span>
+                      <span>{bp}</span>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+
+              {sec.image && (
+                <div className="my-5 max-w-lg sm:max-w-xl mx-auto rounded-2xl overflow-hidden border border-stone-200 shadow-2xs aspect-[16/9] bg-stone-100">
+                  <img
+                    src={sec.image}
+                    alt={sec.heading}
+                    className="w-full h-full object-cover block"
+                    loading="lazy"
+                  />
+                </div>
+              )}
+
+              {sec.highlightQuote && (
+                <div className="p-4 rounded-xl bg-orange-50/70 text-stone-900 text-sm font-semibold border-l-3 border-luxury-gold">
+                  💡 {sec.highlightQuote}
+                </div>
+              )}
+            </section>
+          );
+        })}
+
+        {/* Structured FAQs from guide.faqs (keeps visible page 100% synced with FAQPage JSON-LD) */}
+        {!hasFaqAccordion && guide.faqs && guide.faqs.length > 0 && (
+          <section className="pt-8 border-t border-stone-200 space-y-5">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-stone-100 text-stone-800 text-[10px] font-bold uppercase tracking-widest">
+              <HelpCircle className="w-3.5 h-3.5 text-luxury-gold" />
+              <span>Frequently Asked Questions</span>
+            </div>
             <h2 className="text-2xl font-serif font-bold text-stone-900 tracking-tight">
-              {sec.heading}
+              Common Questions About {guide.destinationName}
             </h2>
-            <p className="text-stone-700 text-base leading-relaxed font-normal">
-              {sec.content}
-            </p>
-
-            {sec.bulletPoints && sec.bulletPoints.length > 0 && (
-              <ul className="space-y-2 bg-white p-5 rounded-2xl border border-stone-200 text-sm text-stone-700 font-normal shadow-2xs">
-                {sec.bulletPoints.map((bp, i) => (
-                  <li key={i} className="flex items-start gap-2.5">
-                    <span className="text-luxury-gold font-bold text-base">•</span>
-                    <span>{bp}</span>
-                  </li>
-                ))}
-              </ul>
-            )}
-
-            {sec.image && (
-              <div className="my-5 max-w-lg sm:max-w-xl mx-auto rounded-2xl overflow-hidden border border-stone-200 shadow-2xs aspect-[16/9] bg-stone-100">
-                <img
-                  src={sec.image}
-                  alt={sec.heading}
-                  className="w-full h-full object-cover block"
-                  loading="lazy"
-                />
-              </div>
-            )}
-
-            {sec.highlightQuote && (
-              <div className="p-4 rounded-xl bg-orange-50/70 text-stone-900 text-sm font-semibold border-l-3 border-luxury-gold">
-                💡 {sec.highlightQuote}
-              </div>
-            )}
+            <div className="space-y-3">
+              {guide.faqs.map((faq, idx) => {
+                const isOpen = Boolean(openFaqs[idx]);
+                return (
+                  <div
+                    key={idx}
+                    className={`rounded-2xl border transition-all duration-200 overflow-hidden ${
+                      isOpen
+                        ? 'bg-white border-luxury-gold/60 shadow-sm'
+                        : 'bg-white/90 border-stone-200 hover:border-stone-300 shadow-2xs'
+                    }`}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => toggleFaq(idx)}
+                      className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 cursor-pointer focus:outline-none select-none hover:bg-stone-50/60 transition-colors"
+                      aria-expanded={isOpen}
+                    >
+                      <span className="font-serif font-bold text-base sm:text-lg text-stone-900 tracking-tight">
+                        {faq.question}
+                      </span>
+                      <div
+                        className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-colors ${
+                          isOpen ? 'bg-luxury-gold/15 text-luxury-gold' : 'bg-stone-100 text-stone-500'
+                        }`}
+                      >
+                        <ChevronDown
+                          className={`w-4 h-4 transition-transform duration-200 ${
+                            isOpen ? 'rotate-180' : ''
+                          }`}
+                        />
+                      </div>
+                    </button>
+                    {isOpen && (
+                      <div className="px-4 sm:px-5 pb-5 pt-1 border-t border-stone-100">
+                        <p className="text-stone-700 text-sm sm:text-base leading-relaxed font-normal">
+                          {faq.answer}
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
           </section>
-        ))}
+        )}
 
         {/* Clickable FAQ Accordion Section */}
         {hasFaqAccordion && faqHeaderSection && (
