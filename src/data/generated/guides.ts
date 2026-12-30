@@ -56,12 +56,23 @@ export const guidesData: TravelGuide[] = [
         "heading": "Delhi to Shimla & Kufri Cab Fare & 3D/2N Package Cost (Jan 2027)",
         "content": "You can book either a dedicated round-trip outstation cab from Delhi NCR or an all-inclusive 3D/2N heated hotel + meals + private cab package.",
         "bulletPoints": [
-          "3D/2N AC Sedan (Dzire/Aura) Round-Trip Cab: ₹9,500 – ₹11,500 (including driver allowance; tolls/state tax at actuals or fixed quote)",
+          "3D/2N AC Sedan (Dzire/Aura) Round-Trip Cab: ₹9,500 – ₹11,500 total cab",
+          "3D/2N Maruti Ertiga SUV (6-Seater): ₹12,500 – ₹14,500 total cab",
           "3D/2N Toyota Innova Crysta (Family SUV): ₹14,500 – ₹17,500 total cab",
           "3D/2N 12-Seater AC Tempo Traveller (Group Snow Trip): ₹21,000 – ₹25,000 total vehicle",
           "3D/2N All-Inclusive Shimla & Kufri Snowfall Package (Heated 3★ Hotel, Breakfast & Dinner + Private Cab): Starting ₹7,999/person"
         ],
         "highlightQuote": "Call or WhatsApp Safar Trails on +91 80766 65782 for confirmed January & Republic Day 2027 Shimla–Kufri heated stays and experienced hill-route drivers."
+      },
+      {
+        "heading": "Delhi to Shimla & Kufri 3D/2N Package Cost by Group Size (Jan 2027)",
+        "content": "Compare exact tax-inclusive per-person 3D/2N Shimla & Kufri snowfall package rates from Delhi NCR (includes heated 3★ hotel, daily breakfast & dinner, private AC vehicle, highway tolls & GST):",
+        "bulletPoints": [
+          "2 Travellers (Couple — Private AC Sedan): ₹9,499/person",
+          "4 Travellers (Family — Private AC Sedan / Ertiga): ₹7,999/person",
+          "6 Travellers (Family / Friends — Private Innova Crysta): ₹7,299/person",
+          "12 Travellers (Group — 12-Seater AC Tempo Traveller): ₹6,499/person"
+        ]
       },
       {
         "heading": "Ideal 3-Day / 2-Night Shimla & Kufri Winter Itinerary",
@@ -3501,9 +3512,21 @@ export const guidesData: TravelGuide[] = [
         "content": "Your transport choice determines both comfort and total trip budget. Couples on a budget prefer overnight AC Volvo + local cab for sightseeing, while families choose a dedicated Sedan or Innova Crysta from Delhi.",
         "bulletPoints": [
           "AC Volvo Snow Package (4D/3N, 2 Adults): ₹8,999 – ₹12,999 per person (includes Volvo tickets, 3★ heated hotel, breakfast & dinner, local sightseeing)",
-          "Private Sedan (Dzire/Etios, 2–4 Guests): ₹13,500 – ₹16,500 total round-trip cab (incl. fuel, tolls, state tax & driver allowance)",
-          "Private SUV (Ertiga/Innova Crysta, 4–6 Guests): ₹19,500 – ₹25,500 total round-trip",
-          "Atal Tunnel & Sissu (Lahaul) Local Permit / Union Cab Add-on: ₹2,500 – ₹3,500 per cab depending on snow conditions"
+          "Private Sedan (Dzire/Etios, 4D/3N Round-Trip): ₹13,500 – ₹16,500 total cab (incl. fuel, tolls, state tax & driver allowance)",
+          "Private Ertiga SUV (4D/3N Round-Trip): ₹17,500 – ₹20,500 total cab",
+          "Private Toyota Innova Crysta (4D/3N Round-Trip): ₹21,500 – ₹25,500 total cab",
+          "12-Seater AC Tempo Traveller (4D/3N Group Snow Trip): ₹28,500 – ₹34,000 total vehicle",
+          "Atal Tunnel & Sissu (Lahaul) Local 4x4 Snow Cab Add-on: ₹2,500 – ₹3,500 per cab depending on snow conditions"
+        ]
+      },
+      {
+        "heading": "Delhi to Manali 4D/3N Package Cost by Group Size (2027 Tax-Inclusive)",
+        "content": "Per-person cost drops sharply when travelling as a family of 4–6 or a 12-person group from Delhi NCR. All prices below include heated 3★ hotel, daily breakfast & dinner, private AC cab (or Volvo for 2 pax), tolls, and GST.",
+        "bulletPoints": [
+          "2 Travellers (Couple — AC Volvo + Local Cab): ₹8,999/person | Private AC Sedan: ₹13,499/person",
+          "4 Travellers (Family — Private AC Sedan / Ertiga): ₹9,499/person",
+          "6 Travellers (Family / Friends — Private Innova Crysta): ₹8,499/person",
+          "12 Travellers (Group — 12-Seater AC Tempo Traveller): ₹7,499/person"
         ]
       },
       {
@@ -3651,11 +3674,23 @@ export const guidesData: TravelGuide[] = [
         "heading": "Mussoorie Weekend Package & Cab Cost",
         "content": "A private cab from Delhi NCR lets you explore Mall Road, Gun Hill, Company Garden, Kempty Falls, Landour Bakehouse, and Dhanaulti smoothly.",
         "bulletPoints": [
-          "3D/2N Mussoorie Weekend Package (3★ Hotel + Private Cab + Meals): ₹8,499 – ₹12,999 per person",
-          "Private Sedan Round-Trip Cab (3 Days from Delhi): ₹9,500 – ₹11,500 total",
-          "Private Innova / Ertiga (3 Days from Delhi): ₹13,500 – ₹17,500 total"
+          "3D/2N Mussoorie & Dhanaulti Weekend Package (3★ Hotel + Private Cab + Meals): ₹8,499 – ₹12,999 per person",
+          "Private AC Sedan Round-Trip Cab (3 Days from Delhi): ₹9,500 – ₹11,500 total",
+          "Private Maruti Ertiga SUV (3 Days from Delhi): ₹12,000 – ₹14,000 total",
+          "Private Toyota Innova Crysta (3 Days from Delhi): ₹14,500 – ₹17,500 total",
+          "12-Seater AC Tempo Traveller (3 Days from Delhi): ₹19,500 – ₹23,500 total"
         ],
         "highlightQuote": "Add Rishikesh Ganga Aarti on the return drive to turn Mussoorie into a complete 4D/3N Uttarakhand circuit."
+      },
+      {
+        "heading": "Delhi to Mussoorie & Dhanaulti 3D/2N Package Cost by Group Size (2027)",
+        "content": "Exact tax-inclusive per-person 3D/2N Mussoorie, Landour & Dhanaulti weekend rates from Delhi NCR (includes verified 3★ hotel, daily breakfast & dinner, private AC cab, tolls & GST):",
+        "bulletPoints": [
+          "2 Travellers (Couple — Private AC Sedan): ₹9,999/person",
+          "4 Travellers (Family — Private AC Sedan / Ertiga): ₹8,499/person",
+          "6 Travellers (Family / Friends — Private Innova Crysta): ₹7,499/person",
+          "12 Travellers (Group — 12-Seater AC Tempo Traveller): ₹6,699/person"
+        ]
       }
     ],
     "faqs": [
@@ -3709,12 +3744,24 @@ export const guidesData: TravelGuide[] = [
         "heading": "Uttarakhand Cab & Weekend Package Pricing",
         "content": "Ideal for families, couples, and Kainchi Dham weekend trips with doorstep pickup from Delhi NCR.",
         "bulletPoints": [
-          "Nainital & Kainchi Dham 3D/2N Package: Starting ₹7,999 per person (hotel, breakfast & dinner, sightseeing)",
-          "Rishikesh – Mussoorie – Jim Corbett Circuit: Customizable 4D/3N & 5D/4N plans",
-          "Private Sedan Round-Trip Cab (3 Days from Delhi NCR): ₹9,000 – ₹11,500 total",
-          "Private Innova / Ertiga (3 Days from Delhi NCR): ₹13,500 – ₹17,000 total"
+          "Nainital & Kainchi Dham 3D/2N Package: Starting ₹7,999 per person (2D/1N Express from ₹5,499/person)",
+          "Haridwar, Rishikesh & Mussoorie 4D/3N Package: Starting ₹9,999 per person",
+          "Private AC Sedan Round-Trip Cab (3 Days from Delhi NCR): ₹9,000 – ₹11,500 total",
+          "Private Maruti Ertiga SUV (3 Days from Delhi NCR): ₹12,000 – ₹14,000 total",
+          "Private Toyota Innova Crysta (3 Days from Delhi NCR): ₹14,500 – ₹17,500 total",
+          "12-Seater AC Tempo Traveller (3 Days from Delhi NCR): ₹19,500 – ₹23,000 total"
         ],
         "highlightQuote": "Combine Nainital Lake, Naina Devi Temple, Snow View Point, and Kainchi Dham Ashram smoothly in a 3-day private cab plan."
+      },
+      {
+        "heading": "Uttarakhand 3D/2N & 4D/3N Package Cost by Group Size from Delhi (2027)",
+        "content": "Transparent tax-inclusive per-person pricing for Nainital–Kainchi Dham (3D/2N) and Haridwar–Rishikesh–Mussoorie (4D/3N) from Delhi NCR (includes verified 3★ hotel, breakfast & dinner, private cab, tolls & GST):",
+        "bulletPoints": [
+          "2 Travellers (Couple — Private AC Sedan): ₹9,499/person (3D/2N Nainital) | ₹11,999/person (4D/3N Rishikesh–Mussoorie)",
+          "4 Travellers (Family — Private AC Sedan / Ertiga): ₹7,999/person (3D/2N) | ₹9,999/person (4D/3N)",
+          "6 Travellers (Family / Friends — Private Innova Crysta): ₹7,199/person (3D/2N) | ₹8,999/person (4D/3N)",
+          "12 Travellers (Group — 12-Seater AC Tempo Traveller): ₹6,299/person (3D/2N) | ₹7,999/person (4D/3N)"
+        ]
       }
     ],
     "relatedPackageSlugs": [
