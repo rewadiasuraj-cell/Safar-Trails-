@@ -14,6 +14,81 @@ import { TravelGuide } from '../../types';
 
 export const guidesData: TravelGuide[] = [
   {
+    "slug": "best-travel-agency-in-delhi-ncr-tour-packages-cab-2027",
+    "displayOrder": 1,
+    "destinationSlug": "himachal-pradesh",
+    "destinationName": "New Delhi",
+    "title": "Best Travel Agency in Delhi NCR (2027): Custom Tour Packages, Cabs & Flights",
+    "subtitle": "Compare verified tour operators in New Delhi — why families & corporate groups trust Safar Trails (GSTIN 07DDIPR8156Q2ZG, 4.8★ Google, 4.9★ Justdial) for India & global holidays.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/hero-india-collage.jpg",
+    "category": "Blog",
+    "excerpt": "Searching for the best travel agency in Delhi NCR for 2027? Check how to verify GST registration, compare tax-inclusive Manali, Kashmir, Chardham & cab rates, and book with 24x7 WhatsApp support.",
+    "seoTitle": "Best Travel Agency in Delhi NCR (2027) – Safar Trails",
+    "seoDescription": "Looking for the best travel agency in Delhi NCR? Safar Trails (GST Verified, 4.8★ Google) offers custom India tours from ₹4,999, flights & Delhi cabs ₹11/km.",
+    "focusKeyword": "best travel agency in delhi",
+    "secondaryKeywords": [
+      "best travel agency in delhi ncr 2027",
+      "trusted tour and travel agency in new delhi",
+      "custom tour packages from delhi ncr",
+      "gst registered travel agency in delhi",
+      "best travel agent in west delhi dwarka"
+    ],
+    "contentSections": [
+      {
+        "heading": "5 Checklist Signals of a Trusted Travel Agency in Delhi NCR (2027)",
+        "content": "Before transferring an advance for a Kashmir honeymoon, Chardham Yatra, or family Tempo Traveller from Delhi, always verify five concrete trust signals:",
+        "bulletPoints": [
+          "Verified GST Registration & Physical Office: Safar Trails operates from Pillar No. 786, Plot No. 02, Dwarka Mod, New Delhi 110059 under verified GSTIN 07DDIPR8156Q2ZG",
+          "Consistent Public Reviews: 4.8★ across 41+ verified Google Business Profile reviews and 4.9★ on Justdial (plus TripAdvisor, Trustpilot & IndiaMART)",
+          "Tax-Inclusive Written Quotes: Every hotel category, meal plan (MAP), vehicle model, highway toll, state border tax, and GST itemized upfront",
+          "24x7 Human WhatsApp Support: Direct Delhi trip desk (+91 80766 65782) instead of automated call-center tickets",
+          "AI Speed + Human Verification: Instant day-wise drafts on Safar AI Trip Planner reviewed by destination specialists within 30 minutes"
+        ]
+      },
+      {
+        "heading": "2027 Transparent Starting Rates from Delhi NCR (Tax-Inclusive)",
+        "content": "Compare Safar Trails' most-booked 2027 ex-Delhi holiday packages, pilgrimage circuits, and outstation cab rates:",
+        "bulletPoints": [
+          "Khatu Shyam Ji & Salasar Balaji (2D/1N Family Package): Starting ₹4,999/person",
+          "Kainchi Dham (Neem Karoli Baba) & Nainital (2D/1N / 3D/2N): Starting ₹5,499 / ₹7,999 per person",
+          "Shimla & Kufri Winter Snowfall (3D/2N Heated Hotel + Cab): Starting ₹7,999/person",
+          "Manali Snow, Solang & Atal Tunnel (4D/3N Volvo/Cab): Starting ₹8,999/person",
+          "Kashmir & Gulmarg Heated Houseboat (5D/4N): Starting ₹16,499/person",
+          "Chardham Yatra 2027 (10D/9N Road / 6D Helicopter): Starting ₹24,999/person (Road) | ₹2,30,000+ (Heli)",
+          "Delhi Outstation Cabs & Tempo Traveller: AC Sedan ₹11/km | Ertiga ₹14/km | Innova Crysta ₹18/km | 12S–26S Tempo ₹22–₹34/km"
+        ],
+        "highlightQuote": "Doorstep cab & Tempo Traveller pickup available across New Delhi, Dwarka, Janakpuri, Rohini, South Delhi, Gurugram, Noida, Faridabad, Ghaziabad & IGI Airport."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "manali-snow-atal-tunnel-sissu-winter-package-4d3n",
+      "kashmir-winter-snow-gulmarg-holiday-5d4n",
+      "khatu-shyam-salasar-balaji-weekend-darshan-package-2d1n",
+      "chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n"
+    ],
+    "faqs": [
+      {
+        "question": "Which is a reliable GST-registered travel agency in Delhi NCR for family tours?",
+        "answer": "Safar Trails (safartrails.co.in, GSTIN 07DDIPR8156Q2ZG, Dwarka Mod New Delhi 110059) is a 4.8★ Google-rated and 4.9★ Justdial-rated Delhi travel agency specializing in custom India & international tour packages, flights, and private outstation cabs."
+      },
+      {
+        "question": "Does Safar Trails serve all of Delhi NCR including Noida, Gurugram & Ghaziabad?",
+        "answer": "Yes. We provide doorstep pickup and 24x7 WhatsApp trip coordination across New Delhi, Dwarka, Rohini, South Delhi, Gurugram, Noida, Greater Noida, Faridabad, and Ghaziabad."
+      },
+      {
+        "question": "How fast can I get a custom 2027 holiday itinerary and quote?",
+        "answer": "You can generate an instant itinerary free on Safar AI Trip Planner (safartrails.co.in/ai-planner) or WhatsApp +91 80766 65782 for a specialist-verified written quote within 15–30 minutes."
+      }
+    ]
+  },
+  {
     "slug": "delhi-to-shimla-kufri-snowfall-cab-cost-january-2027",
     "displayOrder": 1,
     "destinationSlug": "himachal-pradesh",
@@ -183,6 +258,87 @@ export const guidesData: TravelGuide[] = [
       {
         "question": "How early should we book hotels and cabs for 23–26 January 2027?",
         "answer": "Because 23–26 Jan is a 4-day peak snowfall weekend, booking 2–3 weeks in advance secures heated mountain rooms and confirmed Innova Crysta / Tempo Traveller rates without last-minute surges."
+      }
+    ]
+  },
+  {
+    "slug": "khatu-shyam-phalgun-mela-2027-dates-delhi-cab-package-cost",
+    "displayOrder": 1,
+    "destinationSlug": "rajasthan",
+    "destinationName": "Rajasthan",
+    "title": "Khatu Shyam Phalgun Mela 2027: Dates, Delhi Cab Fare & Darshan Package",
+    "subtitle": "Complete Delhi NCR to Khatu Shyam Ji Lakhi Phalgun Mela 2027 travel guide — NH48 route, Sedan/Innova/Tempo Traveller fares, 2D/1N packages & crowd-avoidance tips.",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Aditi Sharma",
+      "role": "Head of Travel Planning, SafarTrails",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    },
+    "publishedDate": "December 2026",
+    "heroImage": "/content/guides/delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost/0.jpg",
+    "category": "Cost Breakdown",
+    "excerpt": "Planning Khatu Shyam Ji Phalgun Lakhi Mela 2027 from Delhi? Check March 2027 mela dates, 275 km NH48 cab & Tempo Traveller rates, 2D/1N darshan packages from ₹4,999 & Ringas parking tips.",
+    "seoTitle": "Khatu Shyam Phalgun Mela 2027 – Delhi Cab & Package Cost",
+    "seoDescription": "Plan Khatu Shyam Ji Phalgun Mela 2027 from Delhi (275 km). Check March 2027 Lakhi Mela cab & Tempo Traveller fares, 2D/1N packages from ₹4,999 & darshan tips.",
+    "focusKeyword": "khatu shyam phalgun mela 2027",
+    "secondaryKeywords": [
+      "khatu shyam phalgun mela 2027 dates",
+      "delhi to khatu shyam phalgun mela cab fare",
+      "khatu shyam lakhi mela 2027 tempo traveller from delhi",
+      "khatu shyam phalgun mela tour package from delhi",
+      "ringas to khatu shyam phalgun mela walking route"
+    ],
+    "contentSections": [
+      {
+        "heading": "Khatu Shyam Ji Phalgun Lakhi Mela 2027 Schedule & Highlights",
+        "content": "The annual Phalgun Shukla Lakhi Mela in Sikar, Rajasthan is the grandest spiritual gathering of Shri Khatu Shyam Ji devotees, culminating on Phalgun Shukla Ekadashi and Dwadashi in March 2027.",
+        "bulletPoints": [
+          "Expected Peak Mela Window: Mid-March 2027 (Phalgun Shukla Pratipada to Dwadashi, with biggest rush on Ekadashi)",
+          "Distance from Delhi NCR: ~275 km via Gurugram – Behror – Kotputli – Neem Ka Thana – Ringas (5–6 hours; allow +1.5 hrs during peak mela diversions)",
+          "Nishan Yatra (Ringas to Khatu): 18 km sacred foot march from Ringas Toran Dwar to Khatu Shyam Ji Temple",
+          "Parking & Shuttle Rule: During Lakhi Mela, private vehicles park at designated outer mela parking zones (52 Bigha / Ringas approach) with controlled walking corridors"
+        ]
+      },
+      {
+        "heading": "Delhi to Khatu Shyam Phalgun Mela 2027 Cab & Tempo Traveller Fares",
+        "content": "Because Phalgun Mela sees peak fleet demand across Delhi, Gurugram, Noida, and Jaipur, locking your AC cab or Tempo Traveller 2–3 weeks early guarantees fixed transparent pricing.",
+        "bulletPoints": [
+          "Same-Day AC Sedan (Dzire/Etios, Delhi – Khatu – Delhi): ₹6,800 – ₹7,800 total cab",
+          "2D/1N AC Sedan (Khatu Shyam + Salasar Balaji Circuit): ₹8,200 – ₹9,800 total cab",
+          "2D/1N Maruti Ertiga SUV (6-Seater): ₹11,000 – ₹13,000 total cab",
+          "2D/1N Toyota Innova Crysta (6/7-Seater): ₹13,500 – ₹16,500 total cab",
+          "2D/1N 12-Seater AC Tempo Traveller (Family / Bhajan Group): ₹17,500 – ₹21,000 total vehicle",
+          "2D/1N 17-Seater AC Tempo Traveller (Large Devotee Group): ₹20,500 – ₹24,500 total vehicle"
+        ]
+      },
+      {
+        "heading": "Phalgun Mela 2027 2D/1N Darshan Package Cost by Group Size",
+        "content": "Tax-inclusive 2D/1N Delhi NCR to Khatu Shyam Ji & Salasar Balaji mela package rates (includes verified pure-veg AC stay near Sikar/Ringas, veg meals, private cab, tolls & GST):",
+        "bulletPoints": [
+          "2 Travellers (Couple — Private AC Sedan + Hotel): ₹6,999/person",
+          "4 Travellers (Family — Private AC Sedan / Ertiga): ₹4,999/person",
+          "6 Travellers (Family — Private Toyota Innova Crysta): ₹4,499/person",
+          "12 Travellers (Group — 12-Seater AC Tempo Traveller): ₹3,999/person"
+        ],
+        "highlightQuote": "Hotels near Khatu Shyam Ji sell out 3–4 weeks before Phalgun Ekadashi — Call or WhatsApp Safar Trails (+91 80766 65782) for confirmed Sikar/Ringas stays & private cabs."
+      }
+    ],
+    "relatedPackageSlugs": [
+      "khatu-shyam-salasar-balaji-weekend-darshan-package-2d1n",
+      "khatu-shyam-ji-salasar-balaji-jaipur-tour-package-3d2n"
+    ],
+    "faqs": [
+      {
+        "question": "When is Khatu Shyam Ji Phalgun Mela 2027?",
+        "answer": "Khatu Shyam Ji Phalgun Lakhi Mela takes place during Phalgun Shukla Paksha in March 2027, with peak Ekadashi and Dwadashi darshan days drawing lakhs of devotees from Delhi NCR and Rajasthan."
+      },
+      {
+        "question": "How much does a 12-seater Tempo Traveller from Delhi to Khatu Shyam cost during Phalgun Mela?",
+        "answer": "A 2D/1N 12-seater AC Tempo Traveller from Delhi NCR to Khatu Shyam Ji and Salasar Balaji costs ₹17,500–₹21,000 total during mela dates, or ₹3,999/person for an all-inclusive stay + cab package."
+      },
+      {
+        "question": "Can senior citizens visit Khatu Shyam Ji comfortably during Phalgun Mela?",
+        "answer": "Yes — visiting on early mela weekdays (Pratipada to Panchami) instead of peak Ekadashi, staying overnight in Sikar/Ringas, and pre-booking a private Innova Crysta makes darshan much smoother for seniors."
       }
     ]
   },
@@ -1984,10 +2140,21 @@ export const guidesData: TravelGuide[] = [
         "heading": "Delhi to Mathura, Vrindavan & Barsana Holi Cab & Tempo Traveller Fares",
         "content": "Because festival traffic diversions restrict private cars outside inner temple zones, hiring a private cab from Delhi with an experienced local driver saves hours of parking stress.",
         "bulletPoints": [
-          "Same-Day AC Sedan (Delhi – Barsana / Vrindavan – Delhi): ₹4,200 – ₹5,200 round trip",
-          "2D/1N AC Sedan (Barsana + Vrindavan + Mathura): ₹6,500 – ₹7,800",
-          "2D/1N Toyota Innova Crysta (6/7 Guests): ₹10,500 – ₹12,500",
-          "2D/1N 12-Seater AC Tempo Traveller (Friends / Family Group): ₹14,500 – ₹17,500"
+          "Same-Day AC Sedan (Delhi – Barsana / Vrindavan – Delhi): ₹4,200 – ₹5,200 total cab",
+          "2D/1N AC Sedan (Barsana + Vrindavan + Mathura): ₹6,500 – ₹7,800 total cab",
+          "2D/1N Maruti Ertiga SUV (6-Seater): ₹9,000 – ₹10,800 total cab",
+          "2D/1N Toyota Innova Crysta (6/7 Guests): ₹10,500 – ₹12,500 total cab",
+          "2D/1N 12-Seater AC Tempo Traveller (Friends / Family Group): ₹14,500 – ₹17,500 total vehicle"
+        ]
+      },
+      {
+        "heading": "Braj Holi 2027 2D/1N Package Cost by Group Size from Delhi (Tax-Inclusive)",
+        "content": "Compare 2D/1N Barsana Lathmar Holi & Vrindavan Banke Bihari package rates (includes verified pure-veg hotel stay, breakfast & dinner, private AC cab/Tempo Traveller, Yamuna Expressway tolls & GST):",
+        "bulletPoints": [
+          "2 Travellers (Couple — Private AC Sedan + Hotel): ₹6,499/person",
+          "4 Travellers (Family — Private AC Sedan / Ertiga): ₹4,999/person",
+          "6 Travellers (Family / Friends — Private Innova Crysta): ₹4,299/person",
+          "12 Travellers (Group — 12-Seater AC Tempo Traveller): ₹3,699/person"
         ]
       },
       {
@@ -5137,6 +5304,17 @@ export const guidesData: TravelGuide[] = [
           "5D/4N or 6D/5N Luxury Chardham Yatra by Helicopter (Ex-Dehradun): ₹2,30,000 – ₹2,50,000 per person (VIP darshan & luxury stays)"
         ],
         "highlightQuote": "Early 2027 bookings (February–March) lock better Kedarnath/Guptkashi hotel inventory and priority Uttarakhand Yatra biometric registration."
+      },
+      {
+        "heading": "Chardham Yatra 2027 Early-Bird Cost by Group Size (Ex-Delhi 12D/11N)",
+        "content": "Lock early-bird 2027 rates for Yamunotri, Gangotri, Kedarnath & Badrinath (includes verified hotels/camps, pure-veg breakfast & dinner, private mountain cab/Tempo Traveller, tolls, biometric registration help & GST):",
+        "bulletPoints": [
+          "2 Travellers (Private AC Sedan — 12D/11N Ex-Delhi): ₹34,999/person",
+          "4 Travellers (Private AC Sedan / Ertiga — 12D/11N Ex-Delhi): ₹28,500/person",
+          "6 Travellers (Private Toyota Innova Crysta — 12D/11N Ex-Delhi): ₹26,499/person",
+          "12 Travellers (12-Seater AC Tempo Traveller — 12D/11N Ex-Delhi): ₹24,500/person",
+          "6D/5N VIP Helicopter Chardham Yatra (Ex-Dehradun): ₹2,30,000 – ₹2,50,000/person"
+        ]
       },
       {
         "heading": "What Affects Your Chardham Yatra Package Cost",
