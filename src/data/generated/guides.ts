@@ -919,10 +919,22 @@ export const guidesData: TravelGuide[] = [
         "heading": "Cab & Tempo Traveller Rates for Khatu Shyam – Salasar Circuit",
         "content": "Because the full Delhi – Khatu Shyam Ji – Salasar Balaji – Delhi round trip covers ~680 km, an overnight 2D/1N trip is both safer and more economical than rushing in one day.",
         "bulletPoints": [
-          "AC Sedan (Dzire/Etios, 2D/1N Round-Trip): ₹7,800 – ₹9,200 (per-km + DA; tolls/state tax at actuals or fixed all-inclusive quote)",
-          "AC SUV (Ertiga / Innova Crysta, 2D/1N): ₹10,500 – ₹14,500",
-          "12-Seater AC Tempo Traveller (2D/1N Family Group): ₹16,500 – ₹19,500",
-          "Same-Day Only Khatu Shyam Ji (Sedan): ₹6,500 – ₹7,500"
+          "Same-Day Only Khatu Shyam Ji (AC Sedan Dzire/Etios): ₹6,500 – ₹7,500 total cab",
+          "2D/1N AC Sedan (Dzire/Etios, Full 680 km Circuit): ₹7,800 – ₹9,200 total cab",
+          "2D/1N Maruti Ertiga SUV (6-Seater): ₹10,500 – ₹12,500 total cab",
+          "2D/1N Toyota Innova Crysta (6/7-Seater): ₹13,000 – ₹15,500 total cab",
+          "2D/1N 12-Seater AC Tempo Traveller (Family Group): ₹16,500 – ₹19,500 total vehicle",
+          "2D/1N 17-Seater AC Tempo Traveller (Large Group): ₹19,500 – ₹23,000 total vehicle"
+        ]
+      },
+      {
+        "heading": "Delhi to Khatu Shyam & Salasar 2D/1N Package Cost by Group Size (2027)",
+        "content": "All-inclusive 2-Day / 1-Night family darshan package rates from Delhi NCR (includes verified pure-veg AC hotel near Khatu/Sikar, veg dinner & breakfast, private AC cab/Tempo Traveller, highway tolls, Rajasthan state tax & GST):",
+        "bulletPoints": [
+          "2 Travellers (Couple — Private AC Sedan + 3★ Hotel): ₹6,999/person",
+          "4 Travellers (Family — Private AC Sedan / Ertiga + 3★ Hotel): ₹4,999/person",
+          "6 Travellers (Family — Private Toyota Innova Crysta + 3★ Hotel): ₹4,499/person",
+          "12 Travellers (Group — 12-Seater AC Tempo Traveller + 3★ Hotel): ₹3,999/person"
         ]
       },
       {
@@ -1210,11 +1222,22 @@ export const guidesData: TravelGuide[] = [
         "content": "Because Kainchi Dham weekend traffic gets busy after 10 AM, an overnight stay in Nainital, Bhimtal, or Bhowali allows peaceful early-morning darshan.",
         "bulletPoints": [
           "2D/1N Private AC Sedan (Delhi – Kainchi Dham – Nainital – Delhi): ₹8,500 – ₹10,200 total cab",
+          "2D/1N Maruti Ertiga SUV (6-Seater): ₹11,500 – ₹13,500 total cab",
+          "2D/1N Toyota Innova Crysta (6/7-Seater): ₹13,500 – ₹15,500 total cab",
           "3D/2N Toyota Innova Crysta (Family Trip): ₹14,500 – ₹17,500 total cab",
-          "3D/2N Nainital + Kainchi Dham Complete Package (3★ Hotel, Breakfast & Dinner + Private Cab): Starting ₹7,999 per person",
-          "12-Seater AC Tempo Traveller (2D/1N Group Yatra): ₹17,500 – ₹21,000 total vehicle"
+          "2D/1N 12-Seater AC Tempo Traveller (Group Yatra): ₹17,500 – ₹21,000 total vehicle"
         ],
         "highlightQuote": "Call or WhatsApp +91 80766 65782 for peaceful Kainchi Dham, Nainital, Bhimtal & Jageshwar Dham packages."
+      },
+      {
+        "heading": "Delhi to Kainchi Dham 2D/1N & 3D/2N Package Cost by Group Size (2027)",
+        "content": "Compare exact tax-inclusive per-person package fares from Delhi NCR (includes verified 3★ hotel in Nainital/Bhimtal/Bhowali, daily breakfast & dinner, private AC cab/Tempo Traveller, highway tolls & GST):",
+        "bulletPoints": [
+          "2 Travellers (Couple — Private AC Sedan): ₹7,499/person (2D/1N) | ₹9,999/person (3D/2N)",
+          "4 Travellers (Family — Private AC Sedan / Ertiga): ₹5,499/person (2D/1N) | ₹7,999/person (3D/2N)",
+          "6 Travellers (Family — Private Toyota Innova Crysta): ₹4,899/person (2D/1N) | ₹6,999/person (3D/2N)",
+          "12 Travellers (Group — 12-Seater AC Tempo Traveller): ₹4,299/person (2D/1N) | ₹5,999/person (3D/2N)"
+        ]
       },
       {
         "heading": "Best Time, Darshan Tips & Avoiding Weekend Traffic",
@@ -3029,6 +3052,16 @@ export const guidesData: TravelGuide[] = [
           "Tangmarg to Gulmarg Chained 4x4 Snow Cab (when highway has heavy snow): ₹2,500 – ₹3,500 per vehicle (shared or private)"
         ],
         "highlightQuote": "Always book Gulmarg Gondola Phase 1 & 2 tickets 2–3 weeks in advance on the official portal — walk-in counters are completely discontinued."
+      },
+      {
+        "heading": "Kashmir & Gulmarg 5D/4N Winter Snow Package Cost by Group Size (2027)",
+        "content": "Transparent ex-Srinagar tax-inclusive per-person winter package pricing (includes 1N heated Dal Lake houseboat, 3N centrally heated 3★/4★ hotels, daily breakfast & dinner, private Srinagar–Gulmarg–Pahalgam cab & GST):",
+        "bulletPoints": [
+          "2 Travellers (Couple — Private AC Sedan + Heated Stays): ₹16,499/person",
+          "4 Travellers (Family — Private Toyota Innova + Heated Stays): ₹14,999/person",
+          "6 Travellers (Family / Friends — Private Innova Crysta): ₹13,999/person",
+          "12 Travellers (Group — 12-Seater Tempo Traveller): ₹12,499/person"
+        ]
       },
       {
         "heading": "Ideal 5D/4N Delhi to Kashmir Winter Snow Itinerary",
@@ -6373,7 +6406,7 @@ export const guidesData: TravelGuide[] = [
     "category": "Best Time",
     "excerpt": "The best time to visit Kashmir depends on your travel goals: March to May offers blooming flowers and the Indira Gandhi Tulip Garden, June to August provides cool summer weather for families, September to November showcases golden Chinar leaves, and December to February brings heavy snowfall and Gulmarg skiing.",
     "seoTitle": "Best Time to Visit Kashmir for Snowfall 2027 (Month Guide)",
-    "seoDescription": "Best time to visit Kashmir for snowfall is late Dec to Feb (Gulmarg, Pahalgam & Sonamarg). Check month-by-month weather, Tulip Festival & 5D/4N packages ₹16,499.",
+    "seoDescription": "Best time to visit Kashmir for snowfall is late Dec–Feb (Gulmarg, Pahalgam & Sonamarg). Check month-by-month weather, Tulip Festival & packages ₹16,499.",
     "contentSections": [
       {
         "heading": "Quick Answer: When is the Best Time to Visit Kashmir?",

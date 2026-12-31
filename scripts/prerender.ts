@@ -128,15 +128,37 @@ function applyHead(template: string, seo: RouteSeo): string {
  * Body content
  * ------------------------------------------------------------------ */
 
+function renderPricingTable(bullets?: string[]): string | null {
+  if (!bullets || bullets.length < 2) return null;
+  const rows = bullets
+    .map((bp) => {
+      const idx = bp.indexOf(':');
+      if (idx === -1) return null;
+      const label = bp.slice(0, idx).trim();
+      const value = bp.slice(idx + 1).trim();
+      if (!label || !value || !/₹/.test(value)) return null;
+      return { label, value };
+    })
+    .filter((r): r is { label: string; value: string } => Boolean(r));
+  if (rows.length < 2 || rows.length < Math.ceil(bullets.length * 0.6)) return null;
+  const body = rows
+    .map((r) => `<tr><td>${escapeHtml(r.label)}</td><td>${escapeHtml(r.value)}</td></tr>`)
+    .join('');
+  return `<table><thead><tr><th>Option / Group Size</th><th>2027 Fare (Tax-Inclusive)</th></tr></thead><tbody>${body}</tbody></table>`;
+}
+
 function renderSections(seo: RouteSeo): string {
   return seo.sections
     .map((section) => {
       const paragraphs = (section.paragraphs ?? [])
         .map((text) => `<p>${escapeHtml(text)}</p>`)
         .join('');
-      const bullets = section.bullets?.length
-        ? `<ul>${section.bullets.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`
-        : '';
+      const table = renderPricingTable(section.bullets);
+      const bullets = table
+        ? table
+        : section.bullets?.length
+          ? `<ul>${section.bullets.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`
+          : '';
       return `<section><h2>${escapeHtml(section.heading)}</h2>${paragraphs}${bullets}</section>`;
     })
     .join('');
@@ -183,6 +205,9 @@ const PRERENDER_STYLE = `<style>
   .prerendered-content p{margin:0 0 1rem}
   .prerendered-content ul{margin:0 0 1rem;padding-left:1.25rem}
   .prerendered-content li{margin-bottom:.45rem}
+  .prerendered-content table{width:100%;border-collapse:collapse;margin:0 0 1.25rem;font-size:.95rem}
+  .prerendered-content th,.prerendered-content td{border:1px solid #E2E8F0;padding:.55rem .75rem;text-align:left}
+  .prerendered-content th{background:#F8FAFC;font-weight:700}
   .prerendered-content a{color:#B44900;text-decoration:underline}
   .prerendered-intro{font-size:1.05rem;color:#334155}
 </style>`;
