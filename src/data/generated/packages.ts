@@ -2218,13 +2218,13 @@ export const packagesData: Package[] = [
         "transfers": "Private Cab"
       }
     ],
-    "season": "Dev Deepawali — Kartik Purnima, 24 November 2026",
+    "season": "Dev Deepawali — Kartik Purnima, 13 November 2027",
     "seoTitle": "Dev Deepawali Kashi Package 2027 (3D/2N) – Ganga Boat",
     "seoDescription": "Witness Dev Deepawali in Varanasi with Safar Trails — 3 Days 2 Nights from ₹11,999, including hotel, private cab and a Ganga boat ride on the big night.",
     "faqs": [
       {
-        "question": "When is Dev Deepawali 2026?",
-        "answer": "24 November 2026. It falls on Kartik Purnima, fifteen days after Diwali, and it is one night only — the trip is built around being in Varanasi on that evening."
+        "question": "When is Dev Deepawali 2027?",
+        "answer": "Saturday, 13 November 2027. It falls on Kartik Purnima, fifteen days after Diwali, and it is one night only — the trip is built around being in Varanasi on that evening."
       },
       {
         "question": "What does ₹11,999 per person cover?",

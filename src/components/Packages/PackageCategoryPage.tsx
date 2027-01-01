@@ -24,7 +24,7 @@ interface CategoryMeta {
 
 export const CATEGORY_CONFIG: Record<PackageCategoryKey, CategoryMeta> = {
   winter: {
-    title: 'Winter Tour Packages in India & Snow Package Holidays (2026–2027)',
+    title: 'Winter Tour Packages in India & Snow Package Holidays (2027)',
     subtitle:
       'Snowfall escapes in Manali (Solang Valley, Atal Tunnel & Sissu), Kashmir (Gulmarg & heated Dal Lake houseboats), Auli skiing, plus warm winter sun in Jaisalmer desert camps, Goa & Kerala — starting ₹8,999/person.',
     badge: 'Winter Specials',

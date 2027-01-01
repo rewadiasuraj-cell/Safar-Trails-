@@ -16,7 +16,7 @@ export const PolicyModals: React.FC<PolicyModalsProps> = ({ type, onClose }) => 
       body: (
         <div className="space-y-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
           <p>
-            <strong>Effective Date:</strong> January 1, 2026
+            <strong>Effective Date:</strong> January 1, 2027
           </p>
           <p>
             At SafarTrails (SafarTrails Private Limited), we respect your personal data and privacy. This Privacy Policy details how we collect, handle, and protect your information when using our website and holiday booking services.

@@ -27,7 +27,7 @@ export const EX_DELHI_PAGES: ExDelhiPageConfig[] = [
     seoTitle: 'Kashmir Tour Packages from Delhi (2027) – From ₹16,499',
     seoDescription:
       'Book 2027 Kashmir winter & snow tour packages from Delhi from ₹16,499. Heated Dal Lake houseboat, Gulmarg Gondola snow, Srinagar flights & private cab.',
-    h1: 'Kashmir Tour Packages from Delhi (2026–2027)',
+    h1: 'Kashmir Tour Packages from Delhi (2027)',
     badge: 'Ex-Delhi Kashmir Specials',
     intro:
       'Fly direct from Delhi (DEL) to Srinagar (SXR) in 90 minutes and step straight into heated Dal Lake houseboats, Gulmarg Gondola snow slopes, and Pahalgam pine valleys — with verified stays, private Kashmiri cab, and 24×7 WhatsApp concierge.',
@@ -246,7 +246,7 @@ export const EX_DELHI_PAGES: ExDelhiPageConfig[] = [
     seoTitle: 'Shimla Tour Packages from Delhi – 3D/2N Cab | Safar Trails',
     seoDescription:
       'Book Shimla & Kufri weekend tour packages from Delhi by private cab or Kalka Toy Train. Includes Mall Road stay, Kufri snow & meals from ₹8,499.',
-    h1: 'Shimla & Kufri Tour Packages from Delhi (2026–2027)',
+    h1: 'Shimla & Kufri Tour Packages from Delhi (2027)',
     badge: 'Ex-Delhi Family & Weekend',
     intro:
       'Just a smooth 7–8 hour highway drive from Delhi NCR via Chandigarh and Parwanoo, Shimla is India’s easiest winter snow and family hill getaway. Pair Kufri snow points, Christ Church, and Mall Road with Narkanda or Chail in a private AC Sedan, Innova Crysta, or Kalka–Shimla Toy Train.',

@@ -680,7 +680,7 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/packages/chardham-yatra-haridwar-yamunotri-gangotri-kedarnath-badrinath-10d9n/0.jpg",
     "category": "Itinerary",
     "excerpt": "Planning a Delhi to Haridwar & Rishikesh weekend trip? Check 220 km expressway drive time, Sedan/Innova/Tempo Traveller cab cost, Ganga Aarti timings, and 3D/2N packages.",
-    "seoTitle": "Delhi to Haridwar & Rishikesh Cab Cost (2026–27): ₹5,299",
+    "seoTitle": "Delhi to Haridwar & Rishikesh Cab Cost (2027): ₹5,299",
     "seoDescription": "Book Delhi to Haridwar & Rishikesh cab tour from ₹5,500. Check 220 km Delhi-Meerut Expressway time, Ganga Aarti, river rafting & 3D/2N packages.",
     "focusKeyword": "delhi to haridwar rishikesh cab fare",
     "secondaryKeywords": [
@@ -1752,7 +1752,7 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/guides/delhi-to-khatu-shyam-ji-salasar-balaji-tour-package-cab-cost/0.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Mehandipur Balaji darshan from Delhi? Check 265 km NE4 expressway route time (~4.5 hrs), Sedan/Ertiga/Innova/Tempo Traveller fares from ₹5,800, and darshan rules.",
-    "seoTitle": "Delhi to Mehandipur Balaji Cab Cost (2026–27): ₹5,800 & Route",
+    "seoTitle": "Delhi to Mehandipur Balaji Cab Cost (2027): ₹5,800 & Route",
     "seoDescription": "Book Delhi to Mehandipur Balaji cab from ₹5,800. Check 265 km Delhi-Mumbai Expressway route (4.5 hrs), Sedan/Innova/Tempo Traveller rates & darshan rules.",
     "focusKeyword": "delhi to mehandipur balaji cab fare",
     "secondaryKeywords": [
@@ -1830,7 +1830,7 @@ export const guidesData: TravelGuide[] = [
     "heroImage": "/content/guides/delhi-to-mathura-vrindavan-weekend-tour-package-cab-cost/0.jpg",
     "category": "Cost Breakdown",
     "excerpt": "Planning Braj Bhoomi darshan from Delhi? Check exact Yamuna Expressway cab fares from ₹3,800 for Prem Mandir, Banke Bihari, Barsana Radha Rani & Govardhan Parikrama.",
-    "seoTitle": "Delhi to Prem Mandir, Barsana & Govardhan Cab Cost (2026–27)",
+    "seoTitle": "Delhi to Prem Mandir, Barsana & Govardhan Cab Cost (2027)",
     "seoDescription": "Book Delhi to Prem Mandir, Barsana & Govardhan cab from ₹3,800. Check 165 km Yamuna Expressway route, Sedan/Innova/Tempo rates & 2D/1N Braj darshan plan.",
     "focusKeyword": "delhi to barsana govardhan cab fare",
     "secondaryKeywords": [
@@ -2673,7 +2673,7 @@ export const guidesData: TravelGuide[] = [
     "slug": "best-snowfall-destinations-india-winter-2026-2027",
     "destinationSlug": "kashmir",
     "destinationName": "Kashmir",
-    "title": "Best Snowfall Destinations in India for Winter 2026–2027 (Costs & Best Months)",
+    "title": "Best Snowfall Destinations in India for Winter 2027 (Costs & Best Months)",
     "subtitle": "Where to find guaranteed snow in December, January & February: Gulmarg, Auli, Manali-Sissu, Shimla-Kufri & Sikkim compared.",
     "readTime": "7 min read",
     "author": {
@@ -2695,7 +2695,7 @@ export const guidesData: TravelGuide[] = [
     ],
     "excerpt": "Planning a snow holiday in December, January, or February? Compare India’s top 5 winter snowfall destinations—snow reliability, realistic package costs, road conditions, and who each suits best.",
     "seoTitle": "Best Snowfall Places in India (2027) – Dec–Feb ₹8,999",
-    "seoDescription": "Top snowfall places in India for Winter 2026–27: Gulmarg, Manali–Sissu, Auli, Shimla–Kufri & Sikkim with peak snow months & winter packages from ₹8,999.",
+    "seoDescription": "Top snowfall places in India for Winter 2027: Gulmarg, Manali–Sissu, Auli, Shimla–Kufri & Sikkim with peak snow months & winter packages from ₹8,999.",
     "contentSections": [
       {
         "heading": "1. Gulmarg & Pahalgam, Kashmir — Best Overall Powder Snow & Luxury Stays",
@@ -2882,7 +2882,7 @@ export const guidesData: TravelGuide[] = [
         ]
       },
       {
-        "heading": "Quick Winter Booking Checklist for 2026–2027",
+        "heading": "Quick Winter Booking Checklist for 2027",
         "content": "Winter holidays overlap with Christmas, New Year, and Republic Day long weekends, so early planning saves 20–30% on flights and hotels.",
         "bulletPoints": [
           "Lock in flights and heated hill hotels or Sam desert camps 4–6 weeks ahead",
