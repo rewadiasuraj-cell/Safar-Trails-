@@ -429,8 +429,15 @@ const STATIC_PAGES: StaticPageSpec[] = [
         heading: 'Most-read route, pilgrimage & winter travel guides',
         bullets: [
           'Pilgrimage & Temple Circuits from Delhi: Khatu Shyam Ji & Salasar Balaji (275 km), Kainchi Dham Neem Karoli Baba (320 km), Vaishno Devi Katra, Ayodhya–Varanasi & Chardham Yatra.',
-          'Winter & Snowfall Planning (2027): Best snowfall destinations in India, Gulmarg snow guide, Manali Atal Tunnel & Sissu winter road trips.',
+          'Winter & Snowfall Planning (2027): Best snowfall destinations in India, Gulmarg snow guide, Manali Atal Tunnel & Sissu winter road trips, and Shimla–Kufri snow itineraries.',
           'Ex-Delhi, Mumbai & Bangalore Cost Guides: Compare flights, trains, Volvo buses, and private AC cabs with transparent per-km calculations.',
+          'Group & Family Budgeting (2/4/6/12 Pax): Every flagship Safar Trails guide compares couple, 4-person family, 6-person Innova Crysta, and 12-seater Tempo Traveller per-person costs.',
+        ],
+      },
+      {
+        heading: 'How Safar Trails verifies every travel guide',
+        paragraphs: [
+          'Unlike generic travel blogs, every distance, toll estimate, darshan timing, and hotel range is verified by our New Delhi operations desk (Dwarka Mod, GSTIN 07DDIPR8156Q2ZG) based on active weekly departures across North India, Rajasthan, Himachal, Uttarakhand, Kashmir, and Kerala.',
         ],
       },
     ],
@@ -528,6 +535,14 @@ const STATIC_PAGES: StaticPageSpec[] = [
         heading: 'How fast do we send custom quotes?',
         paragraphs: [
           'Most outstation cab quotes (Delhi to Kainchi Dham, Khatu Shyam Ji, Agra, Jaipur, Manali, Shimla) are shared within 10–15 minutes on WhatsApp. Multi-day custom holiday itineraries with hotel options are delivered within 30 minutes.',
+        ],
+      },
+      {
+        heading: 'Delhi NCR Pickup & Service Coverage',
+        bullets: [
+          'Doorstep cab & Tempo Traveller pickup across Dwarka, Janakpuri, Uttam Nagar, Vikaspuri, Rajouri Garden, Rohini, South Delhi, and Central Delhi.',
+          '24x7 pickup and drop at IGI Airport Terminals 1, 2 & 3, New Delhi Railway Station, and Gurugram, Noida, Ghaziabad & Faridabad.',
+          'Transparent written quotes with zero hidden charges, verified hotel vouchers, and dedicated on-trip WhatsApp concierge.',
         ],
       },
     ],
@@ -690,7 +705,14 @@ const STATIC_PAGES: StaticPageSpec[] = [
           'Delhi to Agra Taj Mahal cab (230 km) — Sedan from ₹4,999, Innova Crysta from ₹7,999.',
           'Delhi to Jaipur Pink City cab (280 km) — Sedan from ₹5,499, Innova Crysta from ₹8,999.',
           'Delhi to Kainchi Dham & Nainital cab (310 km) — Sedan from ₹7,499, Innova Crysta from ₹11,999.',
+          'Delhi to Khatu Shyam Ji & Salasar Balaji cab (275 km) — Sedan from ₹6,499, Innova Crysta from ₹9,800.',
           'Delhi to Jim Corbett Safari cab (245 km) — Sedan from ₹6,499, Innova Crysta from ₹10,499.',
+        ],
+      },
+      {
+        heading: 'Delhi NCR doorstep pickup & safety guarantee',
+        paragraphs: [
+          'Every outstation taxi is dispatched from our verified Delhi NCR fleet covering Dwarka Mod, Janakpuri, Uttam Nagar, South Delhi, IGI Airport T1/T2/T3, Gurugram, Noida, Ghaziabad, and Faridabad with uniformed highway-experienced chauffeurs and GST-invoiced billing.',
         ],
       },
     ],
@@ -745,6 +767,13 @@ const STATIC_PAGES: StaticPageSpec[] = [
         bullets: [
           'Delhi (DEL) to Srinagar (SXR), Goa (GOI/GOX), Kochi (COK), Leh (IXL) & Port Blair (IXZ).',
           'Delhi (DEL) to Dubai (DXB), Bali (DPS), Bangkok/Phuket & Hanoi/Ho Chi Minh City.',
+          'Corporate & wedding group block fares (9+ passengers) with flexible name-change windows and GST tax invoices.',
+        ],
+      },
+      {
+        heading: 'Why Delhi NCR travellers book air tickets with Safar Trails',
+        paragraphs: [
+          'Operating from Dwarka Mod, New Delhi (GSTIN 07DDIPR8156Q2ZG), our ticketing desk compares live airline inventory without hidden portal convenience fees and bundles IGI Airport cab transfers and verified hotel stays on a single WhatsApp thread.',
         ],
       },
     ],
@@ -842,12 +871,27 @@ const STATIC_PAGES: StaticPageSpec[] = [
           'Luxury Force Urbania (12/17-Seater): ₹34/km (min 250 km/day), driver allowance ₹700/day.',
         ],
       },
+      {
+        heading: 'Popular group routes & Delhi NCR pickup zones',
+        paragraphs: [
+          'We provide doorstep group pickup across Dwarka, West Delhi, South Delhi, Rohini, IGI Airport, Gurugram, Noida, Ghaziabad, and Faridabad for Manali, Shimla, Kainchi Dham, Khatu Shyam Ji, Braj Holi, Jaipur–Udaipur, and Chardham Yatra 2027.',
+        ],
+        bullets: [
+          'All vehicles feature reclining pushback seats, individual AC vents, charging ports, luggage carrier, and mountain-certified drivers.',
+          'Fixed all-inclusive quotes (fuel + tolls + state tax + driver allowance) shared on WhatsApp (+91 80766 65782) within 15 minutes with GST invoice.',
+        ],
+      },
     ],
     faqs: [
       {
         question: 'Which Tempo Traveller size is best for Himachal, Uttarakhand or Rajasthan group trips?',
         answer:
           'For 8–12 travellers we recommend a 12-Seater Maharaja/Pushback Tempo Traveller for generous luggage space; for 13–17 travellers choose our 17-Seater AC Tempo Traveller or Luxury Force Urbania.',
+      },
+      {
+        question: 'How is Delhi Tempo Traveller outstation fare calculated for hill stations?',
+        answer:
+          'Outstation Tempo Traveller rentals from Delhi are billed per km (starting ₹22/km for 9-seater, ₹24/km for 12-seater, ₹26/km for 17-seater) with a 250 km/day minimum running limit plus driver allowance, state taxes, and tolls, or as a fixed all-inclusive package quote.',
       },
     ],
     extraSchema: () => [
@@ -885,12 +929,27 @@ const STATIC_PAGES: StaticPageSpec[] = [
           'Mathura, Vrindavan & Gokul Darshan: Sedan ₹3,499 | Innova Crysta ₹5,499.',
         ],
       },
+      {
+        heading: 'What every Safar Trails sightseeing tour includes',
+        paragraphs: [
+          'Every local and same-day sightseeing cab includes doorstep hotel, home, or IGI Airport pickup across Delhi NCR (Dwarka, Connaught Place, Aerocity, Gurugram, Noida), sanitized AC vehicles, and courteous English/Hindi-speaking chauffeurs who know optimal monument timings to beat crowds.',
+        ],
+        bullets: [
+          'Flexible itinerary stops for family meals, shopping, and senior-citizen rest breaks.',
+          'Transparent fixed pricing with zero hidden surge charges and instant WhatsApp booking at +91 80766 65782.',
+        ],
+      },
     ],
     faqs: [
       {
         question: 'Are monument entry tickets and guide charges included in sightseeing cab fares?',
         answer:
           'The fixed fare covers the private AC cab, fuel, and driver for the full sightseeing circuit. Monument tickets and optional licensed local guides can be added on request.',
+      },
+      {
+        question: 'Can I book a same-day Taj Mahal or Mathura-Vrindavan sightseeing cab from Delhi Airport?',
+        answer:
+          'Yes. Our drivers offer 24x7 pickup directly from IGI Airport T1/T2/T3, Aerocity, Dwarka, South Delhi, Gurugram, and Noida for same-day Agra Taj Mahal (from ₹4,999) and Mathura-Vrindavan darshan tours.',
       },
     ],
     extraSchema: () => [
@@ -969,6 +1028,16 @@ const STATIC_PAGES: StaticPageSpec[] = [
             (pkg) =>
               `${pkg.title} (${pkg.durationDays}D/${pkg.durationNights}N) — Starting ₹${pkg.startingPrice.toLocaleString('en-IN')}/person.`,
           ),
+      },
+      {
+        heading: 'Why families across Delhi NCR choose Safar Trails',
+        paragraphs: [
+          'Every family itinerary is paced for kids and senior citizens with verified 3★ and 4★ family rooms, interconnecting room requests, private AC Innova Crysta or 12-seater Tempo Traveller from Delhi NCR, and 24x7 live WhatsApp support from our Dwarka Mod desk.',
+        ],
+        bullets: [
+          'Custom 2027 family pricing for 4, 6, 8, and 12+ travellers with GST-invoiced transparency.',
+          'Pure-veg, Jain, and kid-friendly meal preferences coordinated directly with partner hotels.',
+        ],
       },
     ],
     faqs: [
@@ -1054,6 +1123,16 @@ const STATIC_PAGES: StaticPageSpec[] = [
               `${pkg.title} (${pkg.durationDays}D/${pkg.durationNights}N) — Starting ₹${pkg.startingPrice.toLocaleString('en-IN')}/person.`,
           ),
       },
+      {
+        heading: 'Senior-friendly darshan planning & 2027 yatra support',
+        paragraphs: [
+          'Our Delhi pilgrimage specialists coordinate Uttarakhand biometric registration for Chardham Yatra 2027, early-morning VIP/line darshan windows at Khatu Shyam Ji, Salasar Balaji, and Kainchi Dham Neem Karoli Baba, and clean pure-veg stays close to temple premises.',
+        ],
+        bullets: [
+          'Private AC Sedan, Innova Crysta, and 12–17 seater Tempo Traveller departures directly from Delhi NCR.',
+          '24x7 on-trip WhatsApp assistance (+91 80766 65782) for elderly devotees and multi-generation families.',
+        ],
+      },
     ],
     faqs: [
       {
@@ -1096,12 +1175,28 @@ const STATIC_PAGES: StaticPageSpec[] = [
               `${pkg.title} (${pkg.durationDays}D/${pkg.durationNights}N) — Starting ₹${pkg.startingPrice.toLocaleString('en-IN')}/person.`,
           ),
       },
+      {
+        heading: 'End-to-end international holiday support from New Delhi',
+        paragraphs: [
+          'From round-trip international flight bookings out of Delhi IGI Airport (DEL), Mumbai (BOM), and Bengaluru (BLR) to e-visa documentation, private airport transfers, Indian-friendly meals, and curated excursions, Safar Trails handles every detail on a single GST-invoiced booking.',
+        ],
+        bullets: [
+          'Dubai 2027 Packages: Burj Khalifa 124th Floor, Desert Safari BBQ, Marina Dhow Cruise & Abu Dhabi city tour.',
+          'Bali, Thailand & Vietnam 2027: Private pool villas, Nusa Penida / Phi Phi / Ha Long Bay cruises, and honeymoon setups.',
+          'Transparent all-in quotes in INR with zero surprise forex markups and 24x7 WhatsApp support (+91 80766 65782).',
+        ],
+      },
     ],
     faqs: [
       {
         question: 'Do international packages include visa assistance and airport transfers?',
         answer:
           'Yes, all international packages include airport transfers, guided sightseeing, and visa documentation support.',
+      },
+      {
+        question: 'What is the starting cost of Dubai, Bali, Thailand, and Vietnam packages from Delhi in 2027?',
+        answer:
+          'Land packages start from ₹24,999/person for Thailand and Vietnam, ₹28,999/person for Dubai (5D/4N with Desert Safari & Dhow Cruise), and ₹32,999/person for Bali honeymoon villas, with optional return flights from Delhi IGI Airport.',
       },
     ],
     relatedLinks: packagesData
@@ -1472,6 +1567,16 @@ function exDelhiRoute(page: ExDelhiPageConfig): RouteSeo {
           (pkg) =>
             `${pkg.title} (${pkg.durationNights}N/${pkg.durationDays}D) — From ₹${pkg.startingPrice.toLocaleString('en-IN')}/person`,
         ),
+      },
+      {
+        heading: 'Why book Ex-Delhi packages with Safar Trails (GST Verified)',
+        paragraphs: [
+          `Safar Trails operates directly from Dwarka Mod, New Delhi (GSTIN 07DDIPR8156Q2ZG) with doorstep pickup across Dwarka, Janakpuri, South Delhi, West Delhi, IGI Airport T1/T2/T3, Gurugram, Noida, Ghaziabad, and Faridabad. Every ${page.title.toLowerCase()} quote is shared in writing on WhatsApp (+91 80766 65782) within 30 minutes.`,
+        ],
+        bullets: [
+          '2027 transparent all-inclusive pricing for couples (2 pax), families (4–6 pax in Innova Crysta), and groups (12–17 seater Tempo Traveller).',
+          'Verified 3★, 4★ & boutique hotels with written inclusions, GST tax invoice, and 24x7 on-trip WhatsApp concierge.',
+        ],
       },
     ],
     faqs: page.faqs,
